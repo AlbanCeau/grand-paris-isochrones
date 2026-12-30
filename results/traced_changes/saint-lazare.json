@@ -1,0 +1,418 @@
+{
+ "name": "traced_changes/saint-lazare",
+ "headline": {
+  "changes": 48,
+  "rule_minus_traced_median_s": 10.6,
+  "within_30_s": 18,
+  "shorter_by_more": 12,
+  "longer_by_more": 18,
+  "idfm_walk_minus_traced_median_s": -2.9,
+  "idfm_pairs": 48,
+  "platform_part_median_s": 17.8,
+  "rest_median_s": -16.6,
+  "platform_walk_share": 0.39,
+  "platform_walk_m": 30,
+  "platform_rule_m": 54,
+  "longest_mean_m": 321,
+  "longest_m": 365,
+  "by_lines": {
+   "12-13": 71,
+   "12-14": 15,
+   "13-14": -70,
+   "3-12": 25,
+   "3-13": -47,
+   "3-14": 21
+  }
+ },
+ "tables": {
+  "changes": [
+   {
+    "change": "3 Levallois -> 12 Front Populaire",
+    "traced_s": 229,
+    "traced_m": 284,
+    "rule_s": 272,
+    "idfm_walk_s": 280.0
+   },
+   {
+    "change": "3 Levallois -> 12 Issy",
+    "traced_s": 226,
+    "traced_m": 280,
+    "rule_s": 269,
+    "idfm_walk_s": 275.0
+   },
+   {
+    "change": "3 Levallois -> 13 Châtillon",
+    "traced_s": 111,
+    "traced_m": 121,
+    "rule_s": 72,
+    "idfm_walk_s": 108.0
+   },
+   {
+    "change": "3 Levallois -> 13 Saint-Denis",
+    "traced_s": 97,
+    "traced_m": 95,
+    "rule_s": 72,
+    "idfm_walk_s": 108.0
+   },
+   {
+    "change": "3 Levallois -> 14 platform 1",
+    "traced_s": 105,
+    "traced_m": 98,
+    "rule_s": 127,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "3 Levallois -> 14 platform 2",
+    "traced_s": 117,
+    "traced_m": 129,
+    "rule_s": 124,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "3 Gallieni -> 12 Front Populaire",
+    "traced_s": 270,
+    "traced_m": 311,
+    "rule_s": 272,
+    "idfm_walk_s": 302.0
+   },
+   {
+    "change": "3 Gallieni -> 12 Issy",
+    "traced_s": 267,
+    "traced_m": 308,
+    "rule_s": 269,
+    "idfm_walk_s": 297.0
+   },
+   {
+    "change": "3 Gallieni -> 13 Châtillon",
+    "traced_s": 122,
+    "traced_m": 130,
+    "rule_s": 72,
+    "idfm_walk_s": 108.0
+   },
+   {
+    "change": "3 Gallieni -> 13 Saint-Denis",
+    "traced_s": 195,
+    "traced_m": 186,
+    "rule_s": 72,
+    "idfm_walk_s": 147.0
+   },
+   {
+    "change": "3 Gallieni -> 14 platform 1",
+    "traced_s": 146,
+    "traced_m": 125,
+    "rule_s": 126,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "3 Gallieni -> 14 platform 2",
+    "traced_s": 64,
+    "traced_m": 54,
+    "rule_s": 123,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "12 Front Populaire -> 3 Levallois",
+    "traced_s": 229,
+    "traced_m": 283,
+    "rule_s": 272,
+    "idfm_walk_s": 207.0
+   },
+   {
+    "change": "12 Front Populaire -> 3 Gallieni",
+    "traced_s": 266,
+    "traced_m": 306,
+    "rule_s": 272,
+    "idfm_walk_s": 263.0
+   },
+   {
+    "change": "12 Front Populaire -> 13 Châtillon",
+    "traced_s": 150,
+    "traced_m": 144,
+    "rule_s": 227,
+    "idfm_walk_s": 149.0
+   },
+   {
+    "change": "12 Front Populaire -> 13 Saint-Denis",
+    "traced_s": 164,
+    "traced_m": 151,
+    "rule_s": 229,
+    "idfm_walk_s": 141.0
+   },
+   {
+    "change": "12 Front Populaire -> 14 platform 1",
+    "traced_s": 288,
+    "traced_m": 321,
+    "rule_s": 278,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "12 Front Populaire -> 14 platform 2",
+    "traced_s": 270,
+    "traced_m": 304,
+    "rule_s": 275,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "12 Issy -> 3 Levallois",
+    "traced_s": 226,
+    "traced_m": 279,
+    "rule_s": 269,
+    "idfm_walk_s": 220.0
+   },
+   {
+    "change": "12 Issy -> 3 Gallieni",
+    "traced_s": 263,
+    "traced_m": 302,
+    "rule_s": 269,
+    "idfm_walk_s": 253.0
+   },
+   {
+    "change": "12 Issy -> 13 Châtillon",
+    "traced_s": 147,
+    "traced_m": 140,
+    "rule_s": 223,
+    "idfm_walk_s": 139.0
+   },
+   {
+    "change": "12 Issy -> 13 Saint-Denis",
+    "traced_s": 161,
+    "traced_m": 147,
+    "rule_s": 225,
+    "idfm_walk_s": 131.0
+   },
+   {
+    "change": "12 Issy -> 14 platform 1",
+    "traced_s": 285,
+    "traced_m": 317,
+    "rule_s": 275,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "12 Issy -> 14 platform 2",
+    "traced_s": 267,
+    "traced_m": 300,
+    "rule_s": 273,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "13 Châtillon -> 3 Levallois",
+    "traced_s": 117,
+    "traced_m": 130,
+    "rule_s": 73,
+    "idfm_walk_s": 108.0
+   },
+   {
+    "change": "13 Châtillon -> 3 Gallieni",
+    "traced_s": 129,
+    "traced_m": 141,
+    "rule_s": 73,
+    "idfm_walk_s": 114.0
+   },
+   {
+    "change": "13 Châtillon -> 12 Front Populaire",
+    "traced_s": 146,
+    "traced_m": 149,
+    "rule_s": 228,
+    "idfm_walk_s": 170.0
+   },
+   {
+    "change": "13 Châtillon -> 12 Issy",
+    "traced_s": 143,
+    "traced_m": 145,
+    "rule_s": 224,
+    "idfm_walk_s": 165.0
+   },
+   {
+    "change": "13 Châtillon -> 14 platform 1",
+    "traced_s": 208,
+    "traced_m": 212,
+    "rule_s": 107,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "13 Châtillon -> 14 platform 2",
+    "traced_s": 90,
+    "traced_m": 120,
+    "rule_s": 104,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "13 Saint-Denis -> 3 Levallois",
+    "traced_s": 95,
+    "traced_m": 93,
+    "rule_s": 73,
+    "idfm_walk_s": 108.0
+   },
+   {
+    "change": "13 Saint-Denis -> 3 Gallieni",
+    "traced_s": 193,
+    "traced_m": 184,
+    "rule_s": 73,
+    "idfm_walk_s": 118.0
+   },
+   {
+    "change": "13 Saint-Denis -> 12 Front Populaire",
+    "traced_s": 172,
+    "traced_m": 162,
+    "rule_s": 230,
+    "idfm_walk_s": 179.0
+   },
+   {
+    "change": "13 Saint-Denis -> 12 Issy",
+    "traced_s": 169,
+    "traced_m": 159,
+    "rule_s": 226,
+    "idfm_walk_s": 173.0
+   },
+   {
+    "change": "13 Saint-Denis -> 14 platform 1",
+    "traced_s": 217,
+    "traced_m": 213,
+    "rule_s": 105,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "13 Saint-Denis -> 14 platform 2",
+    "traced_s": 155,
+    "traced_m": 164,
+    "rule_s": 102,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "14 platform 1 -> 3 Levallois",
+    "traced_s": 93,
+    "traced_m": 81,
+    "rule_s": 150,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "14 platform 1 -> 3 Gallieni",
+    "traced_s": 130,
+    "traced_m": 103,
+    "rule_s": 149,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "14 platform 1 -> 12 Front Populaire",
+    "traced_s": 276,
+    "traced_m": 304,
+    "rule_s": 301,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "14 platform 1 -> 12 Issy",
+    "traced_s": 274,
+    "traced_m": 300,
+    "rule_s": 299,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "14 platform 1 -> 13 Châtillon",
+    "traced_s": 226,
+    "traced_m": 224,
+    "rule_s": 129,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "14 platform 1 -> 13 Saint-Denis",
+    "traced_s": 214,
+    "traced_m": 210,
+    "rule_s": 128,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "14 platform 2 -> 3 Levallois",
+    "traced_s": 128,
+    "traced_m": 144,
+    "rule_s": 147,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "14 platform 2 -> 3 Gallieni",
+    "traced_s": 75,
+    "traced_m": 69,
+    "rule_s": 147,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "14 platform 2 -> 12 Front Populaire",
+    "traced_s": 266,
+    "traced_m": 310,
+    "rule_s": 299,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "14 platform 2 -> 12 Issy",
+    "traced_s": 263,
+    "traced_m": 306,
+    "rule_s": 297,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "14 platform 2 -> 13 Châtillon",
+    "traced_s": 94,
+    "traced_m": 125,
+    "rule_s": 126,
+    "idfm_walk_s": 180.0
+   },
+   {
+    "change": "14 platform 2 -> 13 Saint-Denis",
+    "traced_s": 167,
+    "traced_m": 181,
+    "rule_s": 125,
+    "idfm_walk_s": 180.0
+   }
+  ],
+  "platforms": [
+   {
+    "platform": "3 Levallois",
+    "stop": "IDFM:21963",
+    "shift_m": 21
+   },
+   {
+    "platform": "3 Gallieni",
+    "stop": "IDFM:462971",
+    "shift_m": 20
+   },
+   {
+    "platform": "12 Front Populaire",
+    "stop": "IDFM:462969",
+    "shift_m": 17
+   },
+   {
+    "platform": "12 Issy",
+    "stop": "IDFM:21964",
+    "shift_m": 21
+   },
+   {
+    "platform": "13 Châtillon",
+    "stop": "IDFM:462970",
+    "shift_m": 66
+   },
+   {
+    "platform": "13 Saint-Denis",
+    "stop": "IDFM:22218",
+    "shift_m": 58
+   },
+   {
+    "platform": "14 platform 1",
+    "stop": "IDFM:462972",
+    "shift_m": 8
+   },
+   {
+    "platform": "14 platform 2",
+    "stop": "IDFM:21962",
+    "shift_m": 7
+   }
+  ]
+ },
+ "stamp": {
+  "script": "traced_changes.py",
+  "argv": [
+   "saint-lazare"
+  ],
+  "scenario": "current",
+  "commit": "988a378-dirty",
+  "time": "2026-12-22T14:25:03"
+ }
+}

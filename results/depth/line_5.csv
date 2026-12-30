@@ -1,0 +1,23 @@
+order,station,flights_best,direction,height_m,height_source,mezzanine,lift_drawn,structure,confidence,notes,wikipedia_oldid,drawing
+1,Bobigny - Pablo Picasso,2,down,,,no,no,shallow box under the street,medium,"stairs to an end hall with the gates then a short flight to each platform, Wikipedia: 8 m under the roadway",241521720,bobigny_pablo_picasso.png
+2,Bobigny-Pantin - Raymond Queneau,2,down,,,yes,no,island platform under a mezzanine,high,stairs down to a mezzanine with the gates over the island platform then a flight to the platform,236035308,bobigny_pantin_raymond_queneau.png
+3,Église de Pantin,2,down,,,no,no,vault under the avenue,medium,stairs to end halls with the gates then a short flight to each platform,236028920,eglise_de_pantin.png
+4,Hoche,2,down,,,no,no,vault under the street,medium,stairs to a hall with the gates then a short flight to each platform,238803343,hoche.png
+5,Porte de Pantin,2,down,,,no,yes,"vault (three tracks, two platforms)",high,"stairs to the main hall then a flight to each platform, lifts street to hall and hall to the Bobigny platform (Wikipedia agrees)",239750659,porte_de_pantin.png
+6,Ourcq,2,down,,,no,no,vault under the avenue,high,"stairs to a hall with the gates then a flight to each platform, exit escalator from the Bobigny platform",236324648,ourcq.png
+7,Laumière,2,down,,,no,no,vault under the avenue,high,stairs to a hall with the gates then a flight to each platform (Wikipedia: stair from the hall to the Bobigny platform),236324833,laumiere.png
+8,Jaurès,2,down,,,no,no,"vault (line 2 on viaduct, line 7bis underground)",medium,line 5 has its own entrance: stairs to a small hall with the gates then a flight to each platform,242052874,jaures.png
+9,Stalingrad,2,down,,,no,no,"vault (line 2 on viaduct, line 7 underground)",medium,stairs to the main hall with the gates (Wikipedia: near access 1 and the west end of the line 5 platforms) then a flight to the platform,237265913,stalingrad.png
+10,Gare du Nord,2,down,,,no,no,vault,low,complex with the RER below: entrance flight to the hall with the gates then a flight down to the line 5 platform,242106749,nord.png
+11,Gare de l'Est,2,down,,,no,no,vault above line 4,low,complex: stairs to the upper hall with the gates then a flight down to the line 5 platform (lines 5 and 7 over line 4),240492751,est.png
+12,Jacques Bonsergent,2,down,,,no,no,vault under the boulevard,high,stairs to a hall with the gates then a short flight to each platform,241666865,jacques_bonsergent.png
+13,République,2,down,,,no,no,vault under the square,low,five-line complex: stairs to a hall with the gates at the line 5 platform end then a short flight,242130833,republique.png
+14,Oberkampf,1,down,,,no,no,vault,high,"stairs straight to each platform end, gates on the platform",240781849,oberkampf.png
+15,Richard-Lenoir,2,down,,,no,no,flush under the roadway on a metal deck,high,"Wikipedia: flush under the roadway, stairs to an end hall with the gates then a short flight to each platform",232888060,richard_lenoir.png
+16,Bréguet-Sabin,2,down,,,no,no,flush under the roadway on a metal deck,high,"Wikipedia: flush under the roadway, stairs to an end hall with the gates then a short flight to each platform",233355546,breguet_sabin.png
+17,Bastille,2,down,,,no,no,"vault (line 1 partly elevated, line 8 deepest)",low,long corridors: entrance flight to a corridor and hall with the gates then a flight to the line 5 platform,240492696,bastille.png
+18,Quai de la Rapée,1,down,,,no,no,open air on a metal viaduct over the canal Saint-Martin lock,medium,"street entrance with the gates then one flight down to the platform, underpass under the tracks to the other platform",240492790,quai_rapee.png
+19,Gare d'Austerlitz,2,up,,,no,no,viaduct across the train shed of the Austerlitz station,medium,from the street-level entrance stairs up to a hall with the gates then a flight up to each platform,242042461,austerlitz.png
+20,Saint-Marcel,2,down,,,no,no,vault,high,"stairs to a hall with the gates then a flight to each platform, last underground station before the southern viaduct",240492811,st_marcel.png
+21,Campo-Formio,2,down,,,no,no,vault,high,single access: stairs to a hall with the gates then a flight to each platform,234539526,campo_formio.png
+22,Place d'Italie,2,down,,,no,no,vault (terminal loop of line 5),medium,stairs to a hall with the gates then a flight down to the loop platform,240765401,place_d_italie.png

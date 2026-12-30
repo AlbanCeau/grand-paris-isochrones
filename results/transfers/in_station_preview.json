@@ -1,0 +1,1183 @@
+{
+ "name": "transfers/in_station_preview",
+ "headline": {
+  "changes in transfers.txt": 193753,
+  "marked inside a station": 3156,
+  "of which between two lines": 1770,
+  "marked, the pages' pairs exactly": true,
+  "files of the feed that differ": [
+   "transfers.txt"
+  ],
+  "feed times that move": 3101,
+  "feed, inside a station": {
+   "move": 103,
+   "shorter": 99,
+   "shorter by over 5 s": 80,
+   "shorter by over 60 s": 0,
+   "seconds saved on those over 5 s": {
+    "p25": 10,
+    "median": 19,
+    "p75": 28,
+    "max": 50
+   },
+   "longer": 4,
+   "longer by over 5 s": 4,
+   "longer by over 60 s": 2,
+   "seconds added": {
+    "p25": 54,
+    "median": 72,
+    "p75": 91,
+    "max": 91
+   }
+  },
+  "feed, inside a station, the 4 of surface_transfers.csv apart": {
+   "move": 99,
+   "shorter": 99,
+   "shorter by over 5 s": 80,
+   "shorter by over 60 s": 0,
+   "seconds saved on those over 5 s": {
+    "p25": 10,
+    "median": 19,
+    "p75": 28,
+    "max": 50
+   },
+   "longer": 0,
+   "longer by over 5 s": 0,
+   "longer by over 60 s": 0,
+   "seconds added": {}
+  },
+  "feed, between two stations": {
+   "move": 2998,
+   "shorter": 0,
+   "shorter by over 5 s": 0,
+   "shorter by over 60 s": 0,
+   "seconds saved on those over 5 s": {},
+   "longer": 2998,
+   "longer by over 5 s": 2766,
+   "longer by over 60 s": 151,
+   "seconds added": {
+    "p25": 15,
+    "median": 24,
+    "p75": 40,
+    "max": 138
+   }
+  },
+  "feed, neither": 0,
+  "out and back in taken": 103,
+  "in stations": 17,
+  "by where the station's time comes from": {
+   "rule": 1746,
+   "declared": 20,
+   "surface": 4
+  },
+  "engine's table": {
+   "walks": 685089,
+   "inside a station": {
+    "move": 933,
+    "shorter": 929,
+    "shorter by over 5 s": 802,
+    "shorter by over 60 s": 166,
+    "seconds saved on those over 5 s": {
+     "p25": 13,
+     "median": 25,
+     "p75": 53,
+     "max": 639
+    },
+    "longer": 4,
+    "longer by over 5 s": 4,
+    "longer by over 60 s": 2,
+    "seconds added": {
+     "p25": 46,
+     "median": 65,
+     "p75": 83,
+     "max": 84
+    }
+   },
+   "the others": {
+    "move": 2919,
+    "shorter": 0,
+    "shorter by over 5 s": 0,
+    "shorter by over 60 s": 0,
+    "seconds saved on those over 5 s": {},
+    "longer": 2919,
+    "longer by over 5 s": 2681,
+    "longer by over 60 s": 110,
+    "seconds added": {
+     "p25": 15,
+     "median": 24,
+     "p75": 40,
+     "max": 138
+    }
+   }
+  },
+  "engine: changes between two lines that move by over 5 s": 422,
+  "engine: of which longer": 4,
+  "engine: shorter by over 60 s": 110,
+  "engine median s: now": 152,
+  "engine median s: new": 144,
+  "engine: seconds saved between two lines, on those over 5 s": {
+   "p25": 17,
+   "median": 33,
+   "p75": 63,
+   "max": 547
+  },
+  "engine median s: rule alone": 144,
+  "one line, two platforms: changes": 1386,
+  "one line: shorter by over 5 s without the floor": 384,
+  "one line: seconds saved on those": {
+   "p25": 11,
+   "median": 21,
+   "p75": 41,
+   "max": 639
+  },
+  "first measure, no half platform: shorter than the rule by over 5 s": 661,
+  "first measure: engine median s": 125,
+  "step-free, current network: changes kept": 334,
+  "step-free: of which out and back in for the walker": 27,
+  "step-free: the feed's changes between two stations, against today": {
+   "changes": 60401,
+   "move": 950,
+   "shorter": 0,
+   "shorter by over 5 s": 0,
+   "shorter by over 60 s": 0,
+   "seconds saved on those over 5 s": {},
+   "longer": 950,
+   "longer by over 5 s": 882,
+   "longer by over 60 s": 91,
+   "seconds added": {
+    "p25": 15,
+    "median": 22,
+    "p75": 27,
+    "max": 138
+   }
+  },
+  "step-free: the feed's changes inside a station, against today": {
+   "changes": 54594,
+   "move": 4,
+   "shorter": 0,
+   "shorter by over 5 s": 0,
+   "shorter by over 60 s": 0,
+   "seconds saved on those over 5 s": {},
+   "longer": 4,
+   "longer by over 5 s": 4,
+   "longer by over 60 s": 4,
+   "seconds added": {
+    "p25": 63,
+    "median": 82,
+    "p75": 100,
+    "max": 100
+   }
+  },
+  "GPE 2031: changes of its platforms": 180,
+  "GPE 2031: at a published time": 176,
+  "GPE 2031: the engine's table, published times as they are": {
+   "walks": 690888,
+   "inside a station": {
+    "move": 75,
+    "shorter": 75,
+    "shorter by over 5 s": 71,
+    "shorter by over 60 s": 49,
+    "seconds saved on those over 5 s": {
+     "p25": 45,
+     "median": 134,
+     "p75": 291,
+     "max": 452
+    },
+    "longer": 0,
+    "longer by over 5 s": 0,
+    "longer by over 60 s": 0,
+    "seconds added": {}
+   },
+   "the others": {
+    "move": 0,
+    "shorter": 0,
+    "shorter by over 5 s": 0,
+    "shorter by over 60 s": 0,
+    "seconds saved on those over 5 s": {},
+    "longer": 0,
+    "longer by over 5 s": 0,
+    "longer by over 60 s": 0,
+    "seconds added": {}
+   }
+  },
+  "GPE 2031: at the project's own time, left as today": 4,
+  "GPE 2031: of those, lengthened by the floor by over 5 s": 4,
+  "GPE 2031: seconds the floor adds on those": {
+   "p25": 57,
+   "median": 64,
+   "p75": 71,
+   "max": 71
+  }
+ },
+ "tables": {
+  "not on the rule": [
+   {
+    "station": "aeroport-d-orly-orly-1-2-3",
+    "from_line": "14",
+    "to_line": "ORLYVAL",
+    "in_station": "declared",
+    "before": 370,
+    "station_s": "370",
+    "after": 370,
+    "engine_now": 412.4021,
+    "engine_new": 360,
+    "from_stop_id": "IDFM:490917",
+    "to_stop_id": "IDFM:473827"
+   },
+   {
+    "station": "aeroport-d-orly-orly-1-2-3",
+    "from_line": "14",
+    "to_line": "ORLYVAL",
+    "in_station": "declared",
+    "before": 370,
+    "station_s": "370",
+    "after": 370,
+    "engine_now": 402.4074,
+    "engine_new": 360,
+    "from_stop_id": "IDFM:490908",
+    "to_stop_id": "IDFM:473827"
+   },
+   {
+    "station": "aeroport-d-orly-orly-1-2-3",
+    "from_line": "14",
+    "to_line": "ORLYVAL",
+    "in_station": "declared",
+    "before": 370,
+    "station_s": "370",
+    "after": 370,
+    "engine_now": 364.5881,
+    "engine_new": 360,
+    "from_stop_id": "IDFM:490908",
+    "to_stop_id": "IDFM:492974"
+   },
+   {
+    "station": "aeroport-d-orly-orly-1-2-3",
+    "from_line": "14",
+    "to_line": "ORLYVAL",
+    "in_station": "declared",
+    "before": 370,
+    "station_s": "370",
+    "after": 370,
+    "engine_now": 374.5829,
+    "engine_new": 360,
+    "from_stop_id": "IDFM:490917",
+    "to_stop_id": "IDFM:492974"
+   },
+   {
+    "station": "aeroport-d-orly-orly-1-2-3",
+    "from_line": "ORLYVAL",
+    "to_line": "14",
+    "in_station": "declared",
+    "before": 370,
+    "station_s": "370",
+    "after": 370,
+    "engine_now": 374.5829,
+    "engine_new": 360,
+    "from_stop_id": "IDFM:492974",
+    "to_stop_id": "IDFM:490917"
+   },
+   {
+    "station": "aeroport-d-orly-orly-1-2-3",
+    "from_line": "ORLYVAL",
+    "to_line": "14",
+    "in_station": "declared",
+    "before": 370,
+    "station_s": "370",
+    "after": 370,
+    "engine_now": 364.5881,
+    "engine_new": 360,
+    "from_stop_id": "IDFM:492974",
+    "to_stop_id": "IDFM:490908"
+   },
+   {
+    "station": "aeroport-d-orly-orly-1-2-3",
+    "from_line": "ORLYVAL",
+    "to_line": "14",
+    "in_station": "declared",
+    "before": 370,
+    "station_s": "370",
+    "after": 370,
+    "engine_now": 412.4021,
+    "engine_new": 360,
+    "from_stop_id": "IDFM:473827",
+    "to_stop_id": "IDFM:490917"
+   },
+   {
+    "station": "aeroport-d-orly-orly-1-2-3",
+    "from_line": "ORLYVAL",
+    "to_line": "14",
+    "in_station": "declared",
+    "before": 370,
+    "station_s": "370",
+    "after": 370,
+    "engine_now": 402.4074,
+    "engine_new": 360,
+    "from_stop_id": "IDFM:473827",
+    "to_stop_id": "IDFM:490908"
+   },
+   {
+    "station": "aeroport-d-orly-orly-4",
+    "from_line": "ORLYVAL",
+    "to_line": "T7",
+    "in_station": "declared",
+    "before": 215,
+    "station_s": "215",
+    "after": 215,
+    "engine_now": 293.3286,
+    "engine_new": 205,
+    "from_stop_id": "IDFM:474424",
+    "to_stop_id": "IDFM:35927"
+   },
+   {
+    "station": "aeroport-d-orly-orly-4",
+    "from_line": "ORLYVAL",
+    "to_line": "T7",
+    "in_station": "declared",
+    "before": 206,
+    "station_s": "206",
+    "after": 206,
+    "engine_now": 196.0,
+    "engine_new": 196,
+    "from_stop_id": "IDFM:474424",
+    "to_stop_id": "IDFM:29894"
+   },
+   {
+    "station": "aeroport-d-orly-orly-4",
+    "from_line": "T7",
+    "to_line": "ORLYVAL",
+    "in_station": "declared",
+    "before": 206,
+    "station_s": "206",
+    "after": 206,
+    "engine_now": 740.0855,
+    "engine_new": 196,
+    "from_stop_id": "IDFM:29894",
+    "to_stop_id": "IDFM:474424"
+   },
+   {
+    "station": "aeroport-d-orly-orly-4",
+    "from_line": "T7",
+    "to_line": "ORLYVAL",
+    "in_station": "declared",
+    "before": 215,
+    "station_s": "215",
+    "after": 215,
+    "engine_now": 293.3286,
+    "engine_new": 205,
+    "from_stop_id": "IDFM:35927",
+    "to_stop_id": "IDFM:474424"
+   },
+   {
+    "station": "pointe-du-lac",
+    "from_line": "8",
+    "to_line": "C1",
+    "in_station": "declared",
+    "before": 70,
+    "station_s": "70",
+    "after": 70,
+    "engine_now": 60.0,
+    "engine_new": 60,
+    "from_stop_id": "IDFM:21784",
+    "to_stop_id": "IDFM:494021"
+   },
+   {
+    "station": "pointe-du-lac",
+    "from_line": "8",
+    "to_line": "C1",
+    "in_station": "declared",
+    "before": 59,
+    "station_s": "59",
+    "after": 59,
+    "engine_now": 49.0,
+    "engine_new": 49,
+    "from_stop_id": "IDFM:463057",
+    "to_stop_id": "IDFM:494115"
+   },
+   {
+    "station": "pointe-du-lac",
+    "from_line": "8",
+    "to_line": "C1",
+    "in_station": "declared",
+    "before": 50,
+    "station_s": "50",
+    "after": 50,
+    "engine_now": 40.0,
+    "engine_new": 40,
+    "from_stop_id": "IDFM:463057",
+    "to_stop_id": "IDFM:494021"
+   },
+   {
+    "station": "pointe-du-lac",
+    "from_line": "8",
+    "to_line": "C1",
+    "in_station": "declared",
+    "before": 62,
+    "station_s": "62",
+    "after": 62,
+    "engine_now": 52.0,
+    "engine_new": 52,
+    "from_stop_id": "IDFM:21784",
+    "to_stop_id": "IDFM:494115"
+   },
+   {
+    "station": "pointe-du-lac",
+    "from_line": "C1",
+    "to_line": "8",
+    "in_station": "declared",
+    "before": 53,
+    "station_s": "53",
+    "after": 53,
+    "engine_now": 43.0,
+    "engine_new": 43,
+    "from_stop_id": "IDFM:494021",
+    "to_stop_id": "IDFM:21784"
+   },
+   {
+    "station": "pointe-du-lac",
+    "from_line": "C1",
+    "to_line": "8",
+    "in_station": "declared",
+    "before": 62,
+    "station_s": "62",
+    "after": 62,
+    "engine_now": 52.0,
+    "engine_new": 52,
+    "from_stop_id": "IDFM:494115",
+    "to_stop_id": "IDFM:21784"
+   },
+   {
+    "station": "pointe-du-lac",
+    "from_line": "C1",
+    "to_line": "8",
+    "in_station": "declared",
+    "before": 70,
+    "station_s": "70",
+    "after": 70,
+    "engine_now": 60.0,
+    "engine_new": 60,
+    "from_stop_id": "IDFM:494021",
+    "to_stop_id": "IDFM:463057"
+   },
+   {
+    "station": "pointe-du-lac",
+    "from_line": "C1",
+    "to_line": "8",
+    "in_station": "declared",
+    "before": 59,
+    "station_s": "59",
+    "after": 59,
+    "engine_now": 49.0,
+    "engine_new": 49,
+    "from_stop_id": "IDFM:494115",
+    "to_stop_id": "IDFM:463057"
+   },
+   {
+    "station": "pont-cardinet",
+    "from_line": "14",
+    "to_line": "L",
+    "in_station": "surface",
+    "before": 325,
+    "station_s": "388",
+    "after": 379,
+    "engine_now": 323.2063,
+    "engine_new": 369,
+    "from_stop_id": "IDFM:480286",
+    "to_stop_id": "IDFM:monomodalStopPlace:45493"
+   },
+   {
+    "station": "pont-cardinet",
+    "from_line": "14",
+    "to_line": "L",
+    "in_station": "surface",
+    "before": 325,
+    "station_s": "388",
+    "after": 379,
+    "engine_now": 322.3533,
+    "engine_new": 369,
+    "from_stop_id": "IDFM:480340",
+    "to_stop_id": "IDFM:monomodalStopPlace:45493"
+   },
+   {
+    "station": "pont-cardinet",
+    "from_line": "L",
+    "to_line": "14",
+    "in_station": "surface",
+    "before": 325,
+    "station_s": "425",
+    "after": 416,
+    "engine_now": 323.2063,
+    "engine_new": 406,
+    "from_stop_id": "IDFM:monomodalStopPlace:45493",
+    "to_stop_id": "IDFM:480286"
+   },
+   {
+    "station": "pont-cardinet",
+    "from_line": "L",
+    "to_line": "14",
+    "in_station": "surface",
+    "before": 325,
+    "station_s": "425",
+    "after": 416,
+    "engine_now": 322.3533,
+    "engine_new": 406,
+    "from_stop_id": "IDFM:monomodalStopPlace:45493",
+    "to_stop_id": "IDFM:480340"
+   }
+  ],
+  "ground checks, medians": [
+   {
+    "station": "chatelet-les-halles",
+    "from_line": "4",
+    "to_line": "B/D",
+    "engine_now": 245.0,
+    "rule_s": 150.0,
+    "out_first": 236.0,
+    "out_s": 284.0,
+    "engine_new": 150.0
+   },
+   {
+    "station": "chatelet-les-halles",
+    "from_line": "A",
+    "to_line": "7",
+    "engine_now": 630.0,
+    "rule_s": 630.0,
+    "out_first": 502.0,
+    "out_s": 621.0,
+    "engine_new": 620.0
+   },
+   {
+    "station": "gare-de-lyon",
+    "from_line": "D",
+    "to_line": "1",
+    "engine_now": 444.0,
+    "rule_s": 430.0,
+    "out_first": 324.0,
+    "out_s": 462.0,
+    "engine_new": 430.0
+   }
+  ],
+  "GPE 2031, the project's own times": [
+   {
+    "from_stop_id": "GPE:GA01:17",
+    "to_stop_id": "GPE:GA01:16",
+    "feed_s": 20,
+    "engine_now": 77.4569,
+    "floor_adds": 57.4569
+   },
+   {
+    "from_stop_id": "GPE:GA01:16",
+    "to_stop_id": "GPE:GA01:17",
+    "feed_s": 20,
+    "engine_now": 77.4569,
+    "floor_adds": 57.4569
+   },
+   {
+    "from_stop_id": "GPE:GA34:17",
+    "to_stop_id": "GPE:GA34:16",
+    "feed_s": 20,
+    "engine_now": 91.2018,
+    "floor_adds": 71.2018
+   },
+   {
+    "from_stop_id": "GPE:GA34:16",
+    "to_stop_id": "GPE:GA34:17",
+    "feed_s": 20,
+    "engine_now": 91.2018,
+    "floor_adds": 71.2018
+   }
+  ],
+  "GPE 2031, most lengthened today": [
+   {
+    "from_stop_id": "IDFM:monomodalStopPlace:47923",
+    "to_stop_id": "GPE:GA29:15S",
+    "feed_s": 230,
+    "engine_now": 682.2956,
+    "floor_adds": 452.2956
+   },
+   {
+    "from_stop_id": "GPE:GA29:15S",
+    "to_stop_id": "IDFM:monomodalStopPlace:47923",
+    "feed_s": 230,
+    "engine_now": 682.2956,
+    "floor_adds": 452.2956
+   },
+   {
+    "from_stop_id": "IDFM:22236",
+    "to_stop_id": "GPE:GA20:15S",
+    "feed_s": 230,
+    "engine_now": 632.2723,
+    "floor_adds": 402.2723
+   },
+   {
+    "from_stop_id": "IDFM:478992",
+    "to_stop_id": "GPE:GA15:15S",
+    "feed_s": 200,
+    "engine_now": 600.8245,
+    "floor_adds": 400.8245
+   },
+   {
+    "from_stop_id": "IDFM:22632",
+    "to_stop_id": "GPE:GA34:17",
+    "feed_s": 200,
+    "engine_now": 599.9647,
+    "floor_adds": 399.9647
+   },
+   {
+    "from_stop_id": "IDFM:22632",
+    "to_stop_id": "GPE:GA34:16",
+    "feed_s": 200,
+    "engine_now": 599.9647,
+    "floor_adds": 399.9647
+   },
+   {
+    "from_stop_id": "IDFM:463214",
+    "to_stop_id": "GPE:GA20:15S",
+    "feed_s": 230,
+    "engine_now": 625.8672,
+    "floor_adds": 395.8672
+   },
+   {
+    "from_stop_id": "IDFM:22628",
+    "to_stop_id": "GPE:GA34:16",
+    "feed_s": 200,
+    "engine_now": 555.4726,
+    "floor_adds": 355.4726
+   },
+   {
+    "from_stop_id": "IDFM:22628",
+    "to_stop_id": "GPE:GA34:17",
+    "feed_s": 200,
+    "engine_now": 555.4726,
+    "floor_adds": 355.4726
+   },
+   {
+    "from_stop_id": "IDFM:483423",
+    "to_stop_id": "GPE:GA19:15S",
+    "feed_s": 170,
+    "engine_now": 523.4179,
+    "floor_adds": 353.4179
+   },
+   {
+    "from_stop_id": "GPE:GA19:15S",
+    "to_stop_id": "IDFM:483423",
+    "feed_s": 170,
+    "engine_now": 523.4179,
+    "floor_adds": 353.4179
+   },
+   {
+    "from_stop_id": "IDFM:23301",
+    "to_stop_id": "GPE:GA34:16",
+    "feed_s": 200,
+    "engine_now": 507.9565,
+    "floor_adds": 307.9565
+   },
+   {
+    "from_stop_id": "IDFM:23301",
+    "to_stop_id": "GPE:GA34:17",
+    "feed_s": 200,
+    "engine_now": 507.9565,
+    "floor_adds": 307.9565
+   },
+   {
+    "from_stop_id": "IDFM:24428",
+    "to_stop_id": "GPE:GA34:16",
+    "feed_s": 200,
+    "engine_now": 501.9002,
+    "floor_adds": 301.9002
+   },
+   {
+    "from_stop_id": "IDFM:24428",
+    "to_stop_id": "GPE:GA34:17",
+    "feed_s": 200,
+    "engine_now": 501.9002,
+    "floor_adds": 301.9002
+   },
+   {
+    "from_stop_id": "GPE:GA18:15S",
+    "to_stop_id": "IDFM:monomodalStopPlace:43067",
+    "feed_s": 230,
+    "engine_now": 524.6497,
+    "floor_adds": 294.6497
+   },
+   {
+    "from_stop_id": "IDFM:monomodalStopPlace:43067",
+    "to_stop_id": "GPE:GA18:15S",
+    "feed_s": 230,
+    "engine_now": 524.6497,
+    "floor_adds": 294.6497
+   },
+   {
+    "from_stop_id": "IDFM:35945",
+    "to_stop_id": "GPE:GA16:15S",
+    "feed_s": 200,
+    "engine_now": 493.4651,
+    "floor_adds": 293.4651
+   },
+   {
+    "from_stop_id": "IDFM:460559",
+    "to_stop_id": "GPE:GA16:15S",
+    "feed_s": 200,
+    "engine_now": 489.0023,
+    "floor_adds": 289.0023
+   },
+   {
+    "from_stop_id": "GPE:GA37:17",
+    "to_stop_id": "IDFM:monomodalStopPlace:47878",
+    "feed_s": 140,
+    "engine_now": 377.9857,
+    "floor_adds": 237.9857
+   }
+  ],
+  "most saved in the feed": [
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "T8",
+    "to_line": "T1",
+    "in_station": "rule",
+    "before": 329,
+    "station_s": "329",
+    "after": 279,
+    "engine_now": 319.0,
+    "engine_new": 269
+   },
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "T1",
+    "to_line": "T8",
+    "in_station": "rule",
+    "before": 332,
+    "station_s": "332",
+    "after": 282,
+    "engine_now": 322.0,
+    "engine_new": 272
+   },
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "T1",
+    "to_line": "T8",
+    "in_station": "rule",
+    "before": 327,
+    "station_s": "327",
+    "after": 281,
+    "engine_now": 317.0,
+    "engine_new": 271
+   },
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "T8",
+    "to_line": "T1",
+    "in_station": "rule",
+    "before": 324,
+    "station_s": "324",
+    "after": 278,
+    "engine_now": 314.0,
+    "engine_new": 268
+   },
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "T1",
+    "to_line": "T8",
+    "in_station": "rule",
+    "before": 333,
+    "station_s": "333",
+    "after": 287,
+    "engine_now": 323.0,
+    "engine_new": 277
+   },
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "T8",
+    "to_line": "T1",
+    "in_station": "rule",
+    "before": 330,
+    "station_s": "330",
+    "after": 285,
+    "engine_now": 320.0,
+    "engine_new": 275
+   },
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "T1",
+    "to_line": "T8",
+    "in_station": "rule",
+    "before": 328,
+    "station_s": "328",
+    "after": 287,
+    "engine_now": 318.0,
+    "engine_new": 277
+   },
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "T8",
+    "to_line": "T1",
+    "in_station": "rule",
+    "before": 325,
+    "station_s": "325",
+    "after": 285,
+    "engine_now": 315.0,
+    "engine_new": 275
+   },
+   {
+    "station": "porte-de-charenton",
+    "from_line": "8",
+    "to_line": "T3a",
+    "in_station": "rule",
+    "before": 406,
+    "station_s": "406",
+    "after": 367,
+    "engine_now": 396.0,
+    "engine_new": 357
+   },
+   {
+    "station": "porte-de-charenton",
+    "from_line": "8",
+    "to_line": "T3a",
+    "in_station": "rule",
+    "before": 406,
+    "station_s": "406",
+    "after": 367,
+    "engine_now": 396.0,
+    "engine_new": 357
+   },
+   {
+    "station": "porte-de-charenton",
+    "from_line": "T3a",
+    "to_line": "8",
+    "in_station": "rule",
+    "before": 388,
+    "station_s": "388",
+    "after": 349,
+    "engine_now": 378.0,
+    "engine_new": 339
+   },
+   {
+    "station": "porte-de-charenton",
+    "from_line": "T3a",
+    "to_line": "8",
+    "in_station": "rule",
+    "before": 388,
+    "station_s": "388",
+    "after": 349,
+    "engine_now": 378.0,
+    "engine_new": 339
+   },
+   {
+    "station": "porte-de-vincennes",
+    "from_line": "1",
+    "to_line": "T3a",
+    "in_station": "rule",
+    "before": 186,
+    "station_s": "186",
+    "after": 150,
+    "engine_now": 176.0,
+    "engine_new": 140
+   },
+   {
+    "station": "porte-de-vincennes",
+    "from_line": "T3a",
+    "to_line": "1",
+    "in_station": "rule",
+    "before": 161,
+    "station_s": "161",
+    "after": 125,
+    "engine_now": 151.0,
+    "engine_new": 115
+   },
+   {
+    "station": "porte-de-charenton",
+    "from_line": "T3a",
+    "to_line": "8",
+    "in_station": "rule",
+    "before": 377,
+    "station_s": "377",
+    "after": 342,
+    "engine_now": 367.0,
+    "engine_new": 332
+   },
+   {
+    "station": "porte-de-charenton",
+    "from_line": "8",
+    "to_line": "T3a",
+    "in_station": "rule",
+    "before": 395,
+    "station_s": "395",
+    "after": 360,
+    "engine_now": 385.0,
+    "engine_new": 350
+   },
+   {
+    "station": "porte-dauphine-avenue-foch",
+    "from_line": "2",
+    "to_line": "T3b",
+    "in_station": "rule",
+    "before": 324,
+    "station_s": "324",
+    "after": 289,
+    "engine_now": 314.0,
+    "engine_new": 279
+   },
+   {
+    "station": "porte-de-charenton",
+    "from_line": "T3a",
+    "to_line": "8",
+    "in_station": "rule",
+    "before": 377,
+    "station_s": "377",
+    "after": 343,
+    "engine_now": 367.0,
+    "engine_new": 333
+   },
+   {
+    "station": "porte-de-charenton",
+    "from_line": "8",
+    "to_line": "T3a",
+    "in_station": "rule",
+    "before": 395,
+    "station_s": "395",
+    "after": 361,
+    "engine_now": 385.0,
+    "engine_new": 351
+   },
+   {
+    "station": "porte-de-pantin-parc-de-la-villette",
+    "from_line": "5",
+    "to_line": "T3b",
+    "in_station": "rule",
+    "before": 339,
+    "station_s": "339",
+    "after": 310,
+    "engine_now": 329.0,
+    "engine_new": 300
+   },
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "T8",
+    "to_line": "D/H",
+    "in_station": "rule",
+    "before": 237,
+    "station_s": "237",
+    "after": 209,
+    "engine_now": 227.0,
+    "engine_new": 199
+   },
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "D/H",
+    "to_line": "T8",
+    "in_station": "rule",
+    "before": 358,
+    "station_s": "358",
+    "after": 330,
+    "engine_now": 348.0,
+    "engine_new": 320
+   },
+   {
+    "station": "porte-dauphine-avenue-foch",
+    "from_line": "2",
+    "to_line": "T3b",
+    "in_station": "rule",
+    "before": 336,
+    "station_s": "336",
+    "after": 308,
+    "engine_now": 326.0,
+    "engine_new": 298
+   },
+   {
+    "station": "rungis-la-fraternelle",
+    "from_line": "T7",
+    "to_line": "C",
+    "in_station": "rule",
+    "before": 181,
+    "station_s": "181",
+    "after": 155,
+    "engine_now": 171.0,
+    "engine_new": 145
+   },
+   {
+    "station": "rungis-la-fraternelle",
+    "from_line": "C",
+    "to_line": "T7",
+    "in_station": "rule",
+    "before": 274,
+    "station_s": "274",
+    "after": 248,
+    "engine_now": 264.0,
+    "engine_new": 238
+   },
+   {
+    "station": "porte-de-vincennes",
+    "from_line": "1",
+    "to_line": "T3a",
+    "in_station": "rule",
+    "before": 186,
+    "station_s": "186",
+    "after": 160,
+    "engine_now": 176.0,
+    "engine_new": 150
+   },
+   {
+    "station": "porte-de-vincennes",
+    "from_line": "T3a",
+    "to_line": "1",
+    "in_station": "rule",
+    "before": 176,
+    "station_s": "176",
+    "after": 150,
+    "engine_now": 166.0,
+    "engine_new": 140
+   },
+   {
+    "station": "porte-de-vincennes",
+    "from_line": "T3a",
+    "to_line": "1",
+    "in_station": "rule",
+    "before": 161,
+    "station_s": "161",
+    "after": 136,
+    "engine_now": 151.0,
+    "engine_new": 126
+   },
+   {
+    "station": "porte-de-pantin-parc-de-la-villette",
+    "from_line": "5",
+    "to_line": "T3b",
+    "in_station": "rule",
+    "before": 335,
+    "station_s": "335",
+    "after": 310,
+    "engine_now": 325.0,
+    "engine_new": 300
+   },
+   {
+    "station": "porte-de-vincennes",
+    "from_line": "1",
+    "to_line": "T3a",
+    "in_station": "rule",
+    "before": 200,
+    "station_s": "200",
+    "after": 175,
+    "engine_now": 190.0,
+    "engine_new": 165
+   },
+   {
+    "station": "porte-de-pantin-parc-de-la-villette",
+    "from_line": "5",
+    "to_line": "T3b",
+    "in_station": "rule",
+    "before": 343,
+    "station_s": "343",
+    "after": 318,
+    "engine_now": 333.0,
+    "engine_new": 308
+   },
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "D/H",
+    "to_line": "T8",
+    "in_station": "rule",
+    "before": 363,
+    "station_s": "363",
+    "after": 341,
+    "engine_now": 353.0,
+    "engine_new": 331
+   },
+   {
+    "station": "porte-d-italie",
+    "from_line": "T3a",
+    "to_line": "7",
+    "in_station": "rule",
+    "before": 132,
+    "station_s": "132",
+    "after": 110,
+    "engine_now": 122.0,
+    "engine_new": 100
+   },
+   {
+    "station": "porte-d-italie",
+    "from_line": "T3a",
+    "to_line": "7",
+    "in_station": "rule",
+    "before": 132,
+    "station_s": "132",
+    "after": 110,
+    "engine_now": 122.0,
+    "engine_new": 100
+   },
+   {
+    "station": "porte-dauphine-avenue-foch",
+    "from_line": "T3b",
+    "to_line": "2",
+    "in_station": "rule",
+    "before": 307,
+    "station_s": "307",
+    "after": 285,
+    "engine_now": 297.0,
+    "engine_new": 275
+   },
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "T8",
+    "to_line": "D/H",
+    "in_station": "rule",
+    "before": 242,
+    "station_s": "242",
+    "after": 220,
+    "engine_now": 232.0,
+    "engine_new": 210
+   },
+   {
+    "station": "porte-d-italie",
+    "from_line": "7",
+    "to_line": "T3a",
+    "in_station": "rule",
+    "before": 149,
+    "station_s": "149",
+    "after": 128,
+    "engine_now": 139.0,
+    "engine_new": 118
+   },
+   {
+    "station": "porte-d-italie",
+    "from_line": "7",
+    "to_line": "T3a",
+    "in_station": "rule",
+    "before": 149,
+    "station_s": "149",
+    "after": 128,
+    "engine_now": 139.0,
+    "engine_new": 118
+   },
+   {
+    "station": "porte-de-pantin-parc-de-la-villette",
+    "from_line": "5",
+    "to_line": "T3b",
+    "in_station": "rule",
+    "before": 338,
+    "station_s": "338",
+    "after": 318,
+    "engine_now": 328.0,
+    "engine_new": 308
+   },
+   {
+    "station": "basilique-de-saint-denis",
+    "from_line": "13",
+    "to_line": "T1",
+    "in_station": "rule",
+    "before": 254,
+    "station_s": "254",
+    "after": 235,
+    "engine_now": 293.8515,
+    "engine_new": 225
+   }
+  ]
+ },
+ "stamp": {
+  "script": "in_station_preview.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "09baff1-dirty",
+  "time": "2026-12-24T19:13:12",
+  "v9": "IDFM-corrected-v9-gtfs.zip",
+  "preview": "IDFM-corrected-v9-in-station-preview-gtfs.zip"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "name": "matrix_ops/compare-gpe2031",
+ "headline": {
+  "a": "allpairs/ee4bcc8d4c72679a",
+  "b": "less_final/ee4bcc8d4c72679a",
+  "same_settings": true,
+  "pairs": 6355597284,
+  "differ": 0,
+  "a_lower": 0,
+  "reached": 1834800006,
+  "worst_min": 0
+ },
+ "tables": {
+  "curves": [
+   {
+    "curve": "reach",
+    "values": 19133280,
+    "differ": 0
+   },
+   {
+    "curve": "reach_neighbours",
+    "values": 17894880,
+    "differ": 0
+   },
+   {
+    "curve": "reach_petite_couronne",
+    "values": 260880,
+    "differ": 0
+   },
+   {
+    "curve": "reach_rail",
+    "values": 448320,
+    "differ": 0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "matrix_ops.py",
+  "argv": [
+   "compare",
+   "--scenario",
+   "gpe2031",
+   "--dirs",
+   "allpairs/ee4bcc8d4c72679a",
+   "less_final/ee4bcc8d4c72679a",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "bc34a8b-dirty",
+  "time": "2026-12-25T14:19:31"
+ }
+}

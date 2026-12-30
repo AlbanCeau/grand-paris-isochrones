@@ -1,0 +1,52 @@
+code,station,kind,url,found
+GA01,Le Bourget RER,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-12/pm_1_162_162714-dpluit6mko.pdf,search
+GA02,Le Blanc-Mesnil,fascicule,https://www.grandparisexpress.fr/sites/default/files/2025-03/SGP_L16_LBM_Fascicule_gare_A5_WEB.pdf,station page
+GA02,Le Blanc-Mesnil,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-12/pm_1_122_122729-jbacfw8pa9.pdf,search
+GA03,Aulnay,fascicule,https://www.grandparisexpress.fr/sites/default/files/2026-09/SGP_L16_Fascicule_gare_Aulnay-Val-Francilia.pdf,station page
+GA04,Sevran - Beaudottes,fascicule,https://www.grandparisexpress.fr/sites/default/files/2026-09/SGP_L16_Fascicule_gare_Sevran-Beaudottes.pdf,station page
+GA04,Sevran - Beaudottes,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-12/pm_1_167_167868-30cah2ldx3.pdf,search
+GA05,Sevran - Livry,fascicule,https://www.grandparisexpress.fr/sites/default/files/2026-09/SGP_L16_Fascicule_gare_Sevran-Livry.pdf,station page
+GA05,Sevran - Livry,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-12/pm_1_157_157380-23a2o9co5y.pdf,search
+GA06,Clichy - Montfermeil,fascicule,https://www.grandparisexpress.fr/sites/default/files/2026-09/SGP_L16_Fascicule_gare_Clichy-Montfermeil.pdf,station page
+GA06,Clichy - Montfermeil,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-12/pm_1_159_159013-mm007ct5t7.pdf,search
+GA07,Chelles,fascicule,https://www.grandparisexpress.fr/sites/default/files/2026-09/SGP_L16_Fascicule_gare_Chelles-Gournay.pdf,station page
+GA10,Champigny Centre,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-12/pm_1_161_161955-k5lya6ie0b.pdf,search
+GA11,Saint-Maur - Créteil,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-10/pm_1_172_172780-5aklbqi6j6.pdf,user
+GA13,Le Vert de Maisons,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-10/Plaquette%20Gare%20du%20Vert%20de%20Maisons.pdf,search
+GA15,Vitry Centre,plaquette,https://www.grandparisexpress.fr/sites/default/files/2024-08/240222_PLAQUETTE-GARE_VIC_V5_PF[33].pdf,search
+GA16,Villejuif Louis Aragon,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-10/pm_1_118_118868-46jb5m1exr.pdf,search
+GA17,Villejuif Institut Gustave Roussy,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-12/200520-3E-FIVC-PlaqGare-web.pdf,"search (checked: not this station, it is the Fort d'Issy - Vanves - Clamart leaflet of Dec. 2021)"
+GA18,Arcueil - Cachan,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-12/pm_1_104_104726-ad0c554326.pdf,search
+GA19,Bagneux,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-12/Plaquette%20gare%20Bagneux.pdf,search
+GA20,Châtillon - Montrouge,plaquette,https://www.grandparisexpress.fr/sites/default/files/2023-01/211001_Q3_GC_Plaquette_CHM_V2-4_NC.pdf,search
+GA21,Fort d'Issy - Vanves - Clamart,plaquette,https://media-mediatheque.sgp.fr/permalinks/domain12814/2018/01/12/640-Plaquette_gare_Fort_d_Issy_-_Vanves_-_Clamart.pdf,search
+GA22,Issy RER,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-12/pm_1_148_148875-hud4hqj6ac.pdf,search
+GA23,Pont de Sèvres,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-10/pm_1_143_143733-w6coktw13y.pdf,user
+GA24,Saint-Cloud,fascicule,https://www.grandparisexpress.fr/sites/default/files/2025-01/241212_L15O_SCL_Fascicule%20A5_gare_EXE.pdf,station page
+GA25,Rueil - Suresnes Mont-Valérien,fascicule,https://www.grandparisexpress.fr/sites/default/files/2025-12/250123_L15O_RSM_Fascicule%20A5_gare_EXE%20PAP.pdf,station page
+GA26,Nanterre La Boule,fascicule,https://www.grandparisexpress.fr/sites/default/files/2025-02/241217_L15O_NLB_Fascicule%20A5_gare_EXE%20PAP.pdf,station page
+GA27,Nanterre La Folie,fascicule,https://www.grandparisexpress.fr/sites/default/files/2026-01/250625_L15O_NLF_FasciculeA5_Gare_BDpap.pdf,station page
+GA28,La Défense,fascicule,https://www.grandparisexpress.fr/sites/default/files/2025-07/250625_L15O_DEF_FasciculeGareA5_BDpap.pdf,station page
+GA29,Bécon-les-Bruyères,fascicule,https://www.grandparisexpress.fr/sites/default/files/2026-08/340824-oox17ny78n.pdf,"station page (checked: station fascicule, July 2026)"
+GA30,Bois-Colombes,fascicule,https://www.grandparisexpress.fr/sites/default/files/2026-08/340818-0h1prcdmtm.pdf,"station page (checked: station fascicule, June 2026)"
+GA31,Les Agnettes,fascicule,https://www.grandparisexpress.fr/sites/default/files/2026-08/340830-vjuyildf1p.pdf,"station page (checked: station fascicule, June 2026)"
+GA32,Les Grésillons,fascicule,https://media-mediatheque.sgp.fr/pm_12814_340_340833-u6qg3qj3jt.pdf,search
+GA33,Saint-Denis Pleyel,plaquette,https://www.grandparisexpress.fr/sites/default/files/2024-04/230523_GC_PLAQUETTE-GARE_SDP_ED3_EXE.pdf,search
+GA34,La Courneuve Six Routes,plaquette,https://media-mediatheque.sgp.fr/pm_12814_122_122730-ga7by6v19p.pdf,search
+GA35,Le Bourget Aéroport,plaquette,https://www.grandparisexpress.fr/sites/default/files/2022-10/190924_Q3_GC_Plaquette_LBA_VF_WEB.PDF,search
+GA37,Parc des Expositions,fascicule,https://www.grandparisexpress.fr/sites/default/files/2025-03/510_SGP%20L17_Fascicule%20gare%20PEX-Fev%202025.pdf,search
+GA38,Aéroport Charles de Gaulle T2,document,https://www.grandparisexpress.fr/sites/default/files/2023-07/188544-58kt6vdf54.pdf,"station page (checked: not a station leaflet, the line 17 newsletter of July 2023, nothing on this station's access)"
+GA48,Massy Opéra,document,https://www.grandparisexpress.fr/sites/default/files/2026-01/324411-kqhqmxe8cb.pdf,"station page (checked: station document, Dec. 2025)"
+GA49,Massy - Palaiseau,document,https://www.grandparisexpress.fr/sites/default/files/2026-01/315411-0fjj450bro.pdf,"station page (checked: station document, Oct. 2025)"
+GA50,Palaiseau,document,https://www.grandparisexpress.fr/sites/default/files/2025-12/297502-o7w0jrjh34.pdf,"station page (checked: booklet of the three line 18 aerial stations, June 2025, with a plan of each: Polytechnique, Université Paris-Saclay, Christ de Saclay)"
+GA51,Orsay - Gif,document,https://www.grandparisexpress.fr/sites/default/files/2025-12/297502-o7w0jrjh34.pdf,"station page of Palaiseau (checked: the line 18 aerial stations booklet has this station's plan, as Université Paris-Saclay)"
+GA52,CEA Saint-Aubin,document,https://www.grandparisexpress.fr/sites/default/files/2025-12/297502-o7w0jrjh34.pdf,"station page of Palaiseau (checked: the line 18 aerial stations booklet has this station's plan, as Christ de Saclay)"
+GA56,Versailles Chantiers,plaquette,https://media-mediatheque.sgp.fr/medias/domain12814/media100788/236669-vc5ty3a7ba-75.pdf,"search (checked: station leaflet, May 2024)"
+GA64,Stade de France,fascicule,https://www.grandparisexpress.fr/sites/default/files/2026-11/Fasicule%20de%20pr%C3%A9sentation%20de%20la%20gare%20Stade%20de%20France.pdf,station page
+GA64,Stade de France,fascicule,https://www.grandparisexpress.fr/sites/default/files/2024-12/262381-da8gm6sv8c.pdf,search
+GA65,Mairie d'Aubervilliers,fascicule,https://www.grandparisexpress.fr/sites/default/files/2025-03/250221_SGP_L15E_MAU_Fascicule_gare_A5_EXE-BD_PaP.pdf,search
+GA66,Fort d'Aubervilliers,fascicule,https://www.grandparisexpress.fr/sites/default/files/2025-12/250106_SGP_L15E_FAU_Fascicule_gare_A5_EXE-BD.pdf,search
+GA68,Bobigny Pablo Picasso,document,https://www.grandparisexpress.fr/sites/default/files/2025-12/251080-dxpvvdjoqu.pdf,"station page (checked: not a station leaflet, the line 15 booklet of Jan. 2025)"
+GA68,Bobigny Pablo Picasso,fascicule,https://www.grandparisexpress.fr/sites/default/files/2024-12/267529-jtp9hrl00n.pdf,search
+GA69,Pont de Bondy,document,https://www.grandparisexpress.fr/sites/default/files/2026-03/330081-djw2rp2fq4.pdf,"station page (checked: works leaflet of March 2026, text on the two footbridges, no access plan)"
+GA69,Pont de Bondy,fascicule,https://www.grandparisexpress.fr/sites/default/files/2025-04/250428_SGP_L15E_PBO_Fascicule_gare_A5_EXE_BD_PaP.pdf,search

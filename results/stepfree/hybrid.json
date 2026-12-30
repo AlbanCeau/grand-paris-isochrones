@@ -1,0 +1,99 @@
+{
+ "name": "stepfree/hybrid",
+ "headline": {
+  "transfers_shorter": 10622,
+  "access_shorter_from_nation": 35
+ },
+ "tables": {
+  "faster_than_everyone": [
+   {
+    "network": "streets hybrid",
+    "Nation": {
+     "cells": 1802,
+     "residents": 452730,
+     "max_gain_min": 27.0
+    },
+    "Créteil": {
+     "cells": 866,
+     "residents": 232610,
+     "max_gain_min": 27.0
+    },
+    "Saint-Denis": {
+     "cells": 1022,
+     "residents": 175738,
+     "max_gain_min": 31.0
+    }
+   },
+   {
+    "network": "feed hybrid",
+    "Nation": {
+     "cells": 535,
+     "residents": 32417,
+     "max_gain_min": 14.0
+    },
+    "Créteil": {
+     "cells": 298,
+     "residents": 38751,
+     "max_gain_min": 3.0
+    },
+    "Saint-Denis": {
+     "cells": 254,
+     "residents": 30856,
+     "max_gain_min": 9.0
+    }
+   },
+   {
+    "network": "step-free",
+    "Nation": {
+     "cells": 1,
+     "residents": 0,
+     "max_gain_min": 1.0
+    },
+    "Créteil": {
+     "cells": 2,
+     "residents": 572,
+     "max_gain_min": 1.0
+    },
+    "Saint-Denis": {
+     "cells": 1,
+     "residents": 202,
+     "max_gain_min": 1.0
+    }
+   }
+  ],
+  "access_shorter_from_nation": [
+   {
+    "count": 35,
+    "examples": [
+     "av. du Trône: 118 -> 93 s",
+     "Nation: 161 -> 137 s",
+     "Bastille: 1732 -> 1713 s",
+     "Bastille: 1741 -> 1722 s",
+     "Entrée / Sortie: 1629 -> 1611 s"
+    ]
+   }
+  ],
+  "transfers_shorter": [
+   {
+    "count": 10622,
+    "by_100m": 830,
+    "examples": [
+     "Aéroport d'Orly -> Orly 4: 987 -> 341 m",
+     "Entrée / Sortie -> Argenteuil: 679 -> 50 m",
+     "Entrée / Sortie -> Argenteuil: 591 -> 140 m",
+     "Bassin -> Noisy-le-Grand - Mont d'Est: 481 -> 39 m",
+     "Tuilerie -> Tuilerie Bignon: 968 -> 535 m"
+    ]
+   }
+  ]
+ },
+ "stamp": {
+  "script": "stepfree_hybrid.py",
+  "argv": [
+   "compare"
+  ],
+  "scenario": "current",
+  "commit": "649503e-dirty",
+  "time": "2026-12-07T14:29:27"
+ }
+}

@@ -1,0 +1,25 @@
+# data & outputs (large, regenerable: see README)
+data/
+# small committed test references (ticket #17)
+!tests/data/
+outputs/
+# documents some values are read from (src/idf_transit/documents.py): the scripts say where they come from
+Bibliography/
+# python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+
+# secrets
+.env
+rust/**/target/
+
+# Cloudflare wrangler cache
+.wrangler/
+
+# the station review's screenshots, and Claude Code's own folder
+results/station_pages/images/
+.claude/

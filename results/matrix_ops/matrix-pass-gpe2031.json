@@ -1,0 +1,40 @@
+{
+ "name": "matrix_ops/matrix-pass-gpe2031",
+ "headline": {
+  "s": 195.9542,
+  "matrices": "pass",
+  "matrix": "ee4bcc8d4c72679a",
+  "peak_gb": 1.7835,
+  "load": 7.6
+ },
+ "tables": {
+  "log": [
+   {
+    "line": "backward pass: 157239 origins, 312 blocks of destinations, 2 threads"
+   },
+   {
+    "line": "backward pass: minimums 1027708857, origin_minimums 7152985153, labels 64753433, labels_s 68, minutes_s 110"
+   },
+   {
+    "line": "332246 pairs in doubt: 4176 origins by the search, to 2342 destinations. 1000 origins as a check, to all"
+   },
+   {
+    "line": "matrix ee4bcc8d4c72679a by the backward pass: pass 111 s, search 38 s, rows and curves 40 s, files 0 s. 30546 pairs of 12535407558 put right by the search"
+   }
+  ]
+ },
+ "stamp": {
+  "script": "matrix_ops.py",
+  "argv": [
+   "matrix",
+   "--scenario",
+   "gpe2031",
+   "--into",
+   "less_final",
+   "--record"
+  ],
+  "scenario": "gpe2031",
+  "commit": "bc34a8b-dirty",
+  "time": "2026-12-25T14:19:21"
+ }
+}

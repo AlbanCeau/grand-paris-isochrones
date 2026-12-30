@@ -1,0 +1,413 @@
+{
+ "name": "web/reach_load",
+ "headline": {
+  "emulation": "idf-transit web --serve --slow (200 ms ping, 2 MB/s, or 400 ms, 0.4 MB/s; engine 5x slower, page main thread not slowed), Chrome headless, Residents tab opened at 45 min, slider moved to 90 min after the first picture. whole: every budget of the network shown. all: the four networks (before: only the ones shown are loaded). mb: the page's memory outside the JavaScript heap",
+  "current_before": {
+   "runs": 3,
+   "first_s": 3.5,
+   "slider_s": 0.11,
+   "whole_s": 3.63,
+   "all_s": 3.63,
+   "mb": 62
+  },
+  "current_after": {
+   "runs": 3,
+   "first_s": 0.42,
+   "slider_s": 0.6,
+   "whole_s": 3.78,
+   "all_s": 11.94,
+   "mb": 97
+  },
+  "gpe2031_before": {
+   "runs": 3,
+   "first_s": 6.97,
+   "slider_s": 0.03,
+   "whole_s": 7.01,
+   "all_s": 7.01,
+   "mb": 94
+  },
+  "gpe2031_after": {
+   "runs": 7,
+   "first_s": 0.33,
+   "slider_s": 0.64,
+   "whole_s": 6.55,
+   "all_s": 12.08,
+   "mb": 101
+  },
+  "gpe2031_before_slower_line": {
+   "runs": 2,
+   "first_s": 26.62,
+   "slider_s": 0.03,
+   "whole_s": 26.66,
+   "all_s": 26.66,
+   "mb": 94.0
+  },
+  "gpe2031_after_slower_line": {
+   "runs": 2,
+   "first_s": 0.8,
+   "slider_s": 1.0,
+   "whole_s": 15.63,
+   "all_s": 26.8,
+   "mb": 101.0
+  },
+  "first_picture_kb": {
+   "current_before": 4136,
+   "current_after": 114,
+   "gpe2031_before": 8222,
+   "gpe2031_after": 127
+  },
+  "export": {
+   "reach_mb_before": 28.7,
+   "reach_mb_after": 14.5,
+   "files_before": 10961,
+   "files_after": 11723
+  },
+  "small_device_mb_highest": {
+   "current_before": 102,
+   "current_after": 97,
+   "gpe2031_before": 122,
+   "gpe2031_after": 112
+  },
+  "tablet": "results/web/reach_load_tablet.json"
+ },
+ "tables": {
+  "runs": [
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "current",
+    "page": "before",
+    "first_s": 3.53,
+    "slider_s": 0.11,
+    "whole_s": 3.65,
+    "all_s": 3.65,
+    "mb_before_tab": 24,
+    "mb": 62
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "current",
+    "page": "after",
+    "ahead": 4,
+    "first_s": 0.41,
+    "slider_s": 0.58,
+    "whole_s": 3.76,
+    "all_s": 11.94,
+    "mb_before_tab": 24,
+    "mb": 97
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 4,
+    "first_s": 0.34,
+    "slider_s": 0.67,
+    "whole_s": 6.4,
+    "all_s": 11.76,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "current",
+    "page": "before",
+    "first_s": 3.49,
+    "slider_s": 0.11,
+    "whole_s": 3.61,
+    "all_s": 3.61,
+    "mb_before_tab": 24,
+    "mb": 62
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "current",
+    "page": "after",
+    "ahead": 4,
+    "first_s": 0.42,
+    "slider_s": 0.68,
+    "whole_s": 3.98,
+    "all_s": 12.08,
+    "mb_before_tab": 24,
+    "mb": 97
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "before",
+    "first_s": 6.77,
+    "slider_s": 0.03,
+    "whole_s": 6.81,
+    "all_s": 6.81,
+    "mb_before_tab": 24,
+    "mb": 94
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 4,
+    "first_s": 0.33,
+    "slider_s": 0.64,
+    "whole_s": 6.37,
+    "all_s": 11.78,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "current",
+    "page": "before",
+    "first_s": 3.5,
+    "slider_s": 0.12,
+    "whole_s": 3.63,
+    "all_s": 3.63,
+    "mb_before_tab": 24,
+    "mb": 62
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "current",
+    "page": "after",
+    "ahead": 4,
+    "first_s": 0.42,
+    "slider_s": 0.6,
+    "whole_s": 3.78,
+    "all_s": 11.92,
+    "mb_before_tab": 24,
+    "mb": 97
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "before",
+    "first_s": 6.97,
+    "slider_s": 0.03,
+    "whole_s": 7.01,
+    "all_s": 7.01,
+    "mb_before_tab": 24,
+    "mb": 94
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 4,
+    "first_s": 0.33,
+    "slider_s": 0.58,
+    "whole_s": 6.56,
+    "all_s": 12.1,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "before",
+    "first_s": 7.61,
+    "slider_s": 0.03,
+    "whole_s": 7.65,
+    "all_s": 7.65,
+    "mb_before_tab": 24,
+    "mb": 94
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 4,
+    "first_s": 0.35,
+    "slider_s": 0.7,
+    "whole_s": 6.55,
+    "all_s": 12.07,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "400 ms, 0.4 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 4,
+    "first_s": 0.79,
+    "slider_s": 1,
+    "whole_s": 15.59,
+    "all_s": 26.78,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "400 ms, 0.4 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 8,
+    "first_s": 0.8,
+    "slider_s": 1.48,
+    "whole_s": 12.79,
+    "all_s": 20.38,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "400 ms, 0.4 MB/s",
+    "network": "gpe2031",
+    "page": "before",
+    "first_s": 26.64,
+    "slider_s": 0.03,
+    "whole_s": 26.68,
+    "all_s": 26.68,
+    "mb_before_tab": 24,
+    "mb": 94
+   },
+   {
+    "line": "400 ms, 0.4 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 4,
+    "first_s": 0.8,
+    "slider_s": 1,
+    "whole_s": 15.68,
+    "all_s": 26.83,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "400 ms, 0.4 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 8,
+    "first_s": 0.81,
+    "slider_s": 1.53,
+    "whole_s": 12.91,
+    "all_s": 20.46,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "400 ms, 0.4 MB/s",
+    "network": "gpe2031",
+    "page": "before",
+    "first_s": 26.6,
+    "slider_s": 0.03,
+    "whole_s": 26.64,
+    "all_s": 26.64,
+    "mb_before_tab": 24,
+    "mb": 94
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 2,
+    "first_s": 0.33,
+    "slider_s": 0.57,
+    "whole_s": 12.37,
+    "all_s": 23.45,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 4,
+    "first_s": 0.32,
+    "slider_s": 0.59,
+    "whole_s": 6.48,
+    "all_s": 12.08,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 8,
+    "first_s": 0.33,
+    "slider_s": 0.6,
+    "whole_s": 4.51,
+    "all_s": 8.16,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 2,
+    "first_s": 0.35,
+    "slider_s": 0.63,
+    "whole_s": 12.29,
+    "all_s": 23.38,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 4,
+    "first_s": 0.33,
+    "slider_s": 0.68,
+    "whole_s": 6.59,
+    "all_s": 12.18,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 8,
+    "first_s": 0.33,
+    "slider_s": 0.64,
+    "whole_s": 4.59,
+    "all_s": 8.25,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 2,
+    "first_s": 0.33,
+    "slider_s": 0.59,
+    "whole_s": 12.39,
+    "all_s": 23.8,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 4,
+    "first_s": 0.34,
+    "slider_s": 0.6,
+    "whole_s": 6.66,
+    "all_s": 12.34,
+    "mb_before_tab": 24,
+    "mb": 101
+   },
+   {
+    "line": "200 ms, 2 MB/s",
+    "network": "gpe2031",
+    "page": "after",
+    "ahead": 8,
+    "first_s": 0.34,
+    "slider_s": 0.59,
+    "whole_s": 4.55,
+    "all_s": 8.21,
+    "mb_before_tab": 24,
+    "mb": 101
+   }
+  ]
+ },
+ "stamp": {
+  "script": "reach_load.mjs",
+  "argv": [],
+  "scenario": "current",
+  "commit": "5fb3101",
+  "time": "2026-12-25T13:31:05",
+  "note": "before: the page of commit 2963002 on the same data"
+ }
+}

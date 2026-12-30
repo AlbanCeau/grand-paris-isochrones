@@ -1,0 +1,2339 @@
+{
+ "name": "disturbed_network/2026-12-22",
+ "headline": {
+  "trips": 594,
+  "draws": 8,
+  "timetable_mean_min": 53.7867,
+  "keeps_mean": 1.1915,
+  "knows_mean": 0.5808,
+  "metro_irregular_on_metro_trips_s": 15.6036,
+  "stretched_keeps_mean": 1.9469,
+  "stretched_knows_mean": 1.1924,
+  "timetable_mean": 52.6992,
+  "timetable_p95": 56.3208,
+  "real_mean": 53.7183,
+  "real_p95": 60.4779,
+  "stretched_p95": 59.4058
+ },
+ "tables": {
+  "costs": [
+   {
+    "network": "all",
+    "rider": "keeps",
+    "group": "every trip",
+    "trips": 594,
+    "mean": 1.1915,
+    "sd": 0.1169,
+    "median": 0.3083,
+    "p95": 9.0531,
+    "over5": 0.1054,
+    "stranded": 0.0001
+   },
+   {
+    "network": "all",
+    "rider": "keeps",
+    "group": "with the metro",
+    "trips": 371,
+    "mean": 0.9003,
+    "sd": 0.099,
+    "median": 0.2323,
+    "p95": 6.7518,
+    "over5": 0.0748,
+    "stranded": 0.0
+   },
+   {
+    "network": "all",
+    "rider": "keeps",
+    "group": "metro and trams only",
+    "trips": 157,
+    "mean": 0.388,
+    "sd": 0.054,
+    "median": 0.0771,
+    "p95": 3.4419,
+    "over5": 0.0149,
+    "stranded": 0.0
+   },
+   {
+    "network": "all",
+    "rider": "keeps",
+    "group": "with a train",
+    "trips": 383,
+    "mean": 1.443,
+    "sd": 0.1987,
+    "median": 0.4917,
+    "p95": 10.2198,
+    "over5": 0.134,
+    "stranded": 0.0
+   },
+   {
+    "network": "all",
+    "rider": "keeps",
+    "group": "with a bus",
+    "trips": 150,
+    "mean": 2.129,
+    "sd": 0.1203,
+    "median": 0.549,
+    "p95": 14.6083,
+    "over5": 0.196,
+    "stranded": 0.0002
+   },
+   {
+    "network": "all",
+    "rider": "keeps",
+    "group": "searched again",
+    "trips": 200,
+    "mean": 1.1668,
+    "sd": 0.1142,
+    "median": 0.3458,
+    "p95": 8.7386,
+    "over5": 0.1041,
+    "stranded": 0.0001
+   },
+   {
+    "network": "all",
+    "rider": "knows",
+    "group": "every trip",
+    "trips": 200,
+    "mean": 0.5808,
+    "sd": 0.111,
+    "median": 0.2552,
+    "p95": 6.0526,
+    "over5": 0.067,
+    "stranded": 0.0
+   },
+   {
+    "network": "all",
+    "rider": "knows",
+    "group": "with the metro",
+    "trips": 123,
+    "mean": 0.4366,
+    "sd": 0.0961,
+    "median": 0.2083,
+    "p95": 4.8721,
+    "over5": 0.0467,
+    "stranded": 0.0
+   },
+   {
+    "network": "all",
+    "rider": "knows",
+    "group": "metro and trams only",
+    "trips": 47,
+    "mean": 0.2704,
+    "sd": 0.0726,
+    "median": 0.0625,
+    "p95": 2.9906,
+    "over5": 0.0055,
+    "stranded": 0.0
+   },
+   {
+    "network": "all",
+    "rider": "knows",
+    "group": "with a train",
+    "trips": 140,
+    "mean": 0.6881,
+    "sd": 0.1522,
+    "median": 0.3688,
+    "p95": 6.9146,
+    "over5": 0.0884,
+    "stranded": 0.0
+   },
+   {
+    "network": "all",
+    "rider": "knows",
+    "group": "with a bus",
+    "trips": 43,
+    "mean": 0.8053,
+    "sd": 0.1752,
+    "median": 0.3563,
+    "p95": 8.1841,
+    "over5": 0.1132,
+    "stranded": 0.0
+   },
+   {
+    "network": "all",
+    "rider": "knows",
+    "group": "searched again",
+    "trips": 200,
+    "mean": 0.5808,
+    "sd": 0.111,
+    "median": 0.2552,
+    "p95": 6.0526,
+    "over5": 0.067,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro gaps",
+    "rider": "keeps",
+    "group": "every trip",
+    "trips": 594,
+    "mean": 0.0362,
+    "sd": 0.008,
+    "median": 0.0,
+    "p95": 0.6438,
+    "over5": 0.0021,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro gaps",
+    "rider": "keeps",
+    "group": "with the metro",
+    "trips": 371,
+    "mean": 0.0579,
+    "sd": 0.0128,
+    "median": 0.0,
+    "p95": 1.0314,
+    "over5": 0.0034,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro gaps",
+    "rider": "keeps",
+    "group": "metro and trams only",
+    "trips": 157,
+    "mean": 0.0655,
+    "sd": 0.0077,
+    "median": 0.0,
+    "p95": 1.5592,
+    "over5": 0.0002,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro gaps",
+    "rider": "keeps",
+    "group": "with a train",
+    "trips": 383,
+    "mean": 0.0266,
+    "sd": 0.0131,
+    "median": 0.0,
+    "p95": 0.3708,
+    "over5": 0.003,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro gaps",
+    "rider": "keeps",
+    "group": "with a bus",
+    "trips": 150,
+    "mean": 0.0197,
+    "sd": 0.0161,
+    "median": 0.0,
+    "p95": 0.1155,
+    "over5": 0.0028,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro gaps",
+    "rider": "keeps",
+    "group": "searched again",
+    "trips": 200,
+    "mean": 0.0473,
+    "sd": 0.0126,
+    "median": 0.0,
+    "p95": 0.7547,
+    "over5": 0.0025,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro missing",
+    "rider": "keeps",
+    "group": "every trip",
+    "trips": 594,
+    "mean": 0.1263,
+    "sd": 0.0208,
+    "median": 0.0,
+    "p95": 0.0,
+    "over5": 0.0035,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro missing",
+    "rider": "keeps",
+    "group": "with the metro",
+    "trips": 371,
+    "mean": 0.2021,
+    "sd": 0.0332,
+    "median": 0.0,
+    "p95": 1.8859,
+    "over5": 0.0057,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro missing",
+    "rider": "keeps",
+    "group": "metro and trams only",
+    "trips": 157,
+    "mean": 0.2801,
+    "sd": 0.05,
+    "median": 0.0,
+    "p95": 2.4177,
+    "over5": 0.0058,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro missing",
+    "rider": "keeps",
+    "group": "with a train",
+    "trips": 383,
+    "mean": 0.0602,
+    "sd": 0.0096,
+    "median": 0.0,
+    "p95": 0.0,
+    "over5": 0.0022,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro missing",
+    "rider": "keeps",
+    "group": "with a bus",
+    "trips": 150,
+    "mean": 0.066,
+    "sd": 0.0207,
+    "median": 0.0,
+    "p95": 0.0,
+    "over5": 0.003,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro missing",
+    "rider": "keeps",
+    "group": "searched again",
+    "trips": 200,
+    "mean": 0.1197,
+    "sd": 0.0203,
+    "median": 0.0,
+    "p95": 0.0,
+    "over5": 0.0038,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro rides",
+    "rider": "keeps",
+    "group": "every trip",
+    "trips": 594,
+    "mean": -0.0641,
+    "sd": 0.0,
+    "median": 0.0,
+    "p95": 0.9,
+    "over5": 0.0009,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro rides",
+    "rider": "keeps",
+    "group": "with the metro",
+    "trips": 371,
+    "mean": -0.1025,
+    "sd": 0.0,
+    "median": 0.0,
+    "p95": 1.0842,
+    "over5": 0.0015,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro rides",
+    "rider": "keeps",
+    "group": "metro and trams only",
+    "trips": 157,
+    "mean": -0.0469,
+    "sd": 0.0,
+    "median": 0.0,
+    "p95": 1.55,
+    "over5": 0.0,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro rides",
+    "rider": "keeps",
+    "group": "with a train",
+    "trips": 383,
+    "mean": -0.0816,
+    "sd": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "over5": 0.0007,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro rides",
+    "rider": "keeps",
+    "group": "with a bus",
+    "trips": 150,
+    "mean": -0.0229,
+    "sd": 0.0,
+    "median": 0.0,
+    "p95": 0.045,
+    "over5": 0.002,
+    "stranded": 0.0
+   },
+   {
+    "network": "metro rides",
+    "rider": "keeps",
+    "group": "searched again",
+    "trips": 200,
+    "mean": -0.0606,
+    "sd": 0.0,
+    "median": 0.0,
+    "p95": 0.85,
+    "over5": 0.001,
+    "stranded": 0.0
+   },
+   {
+    "network": "trains late",
+    "rider": "keeps",
+    "group": "every trip",
+    "trips": 594,
+    "mean": 0.357,
+    "sd": 0.0717,
+    "median": 0.0,
+    "p95": 4.6894,
+    "over5": 0.0422,
+    "stranded": 0.0
+   },
+   {
+    "network": "trains late",
+    "rider": "keeps",
+    "group": "with the metro",
+    "trips": 371,
+    "mean": 0.2789,
+    "sd": 0.0474,
+    "median": 0.0,
+    "p95": 3.5874,
+    "over5": 0.0275,
+    "stranded": 0.0
+   },
+   {
+    "network": "trains late",
+    "rider": "keeps",
+    "group": "metro and trams only",
+    "trips": 157,
+    "mean": 0.0,
+    "sd": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "over5": 0.0,
+    "stranded": 0.0
+   },
+   {
+    "network": "trains late",
+    "rider": "keeps",
+    "group": "with a train",
+    "trips": 383,
+    "mean": 0.5533,
+    "sd": 0.1111,
+    "median": 0.0,
+    "p95": 6.3146,
+    "over5": 0.0654,
+    "stranded": 0.0
+   },
+   {
+    "network": "trains late",
+    "rider": "keeps",
+    "group": "with a bus",
+    "trips": 150,
+    "mean": 0.3654,
+    "sd": 0.1204,
+    "median": 0.0,
+    "p95": 6.7159,
+    "over5": 0.0584,
+    "stranded": 0.0
+   },
+   {
+    "network": "trains late",
+    "rider": "keeps",
+    "group": "searched again",
+    "trips": 200,
+    "mean": 0.4125,
+    "sd": 0.1103,
+    "median": 0.0,
+    "p95": 5.0935,
+    "over5": 0.0464,
+    "stranded": 0.0
+   },
+   {
+    "network": "trains cancelled",
+    "rider": "keeps",
+    "group": "every trip",
+    "trips": 594,
+    "mean": 0.361,
+    "sd": 0.0841,
+    "median": 0.0,
+    "p95": 0.5208,
+    "over5": 0.0229,
+    "stranded": 0.0
+   },
+   {
+    "network": "trains cancelled",
+    "rider": "keeps",
+    "group": "with the metro",
+    "trips": 371,
+    "mean": 0.2424,
+    "sd": 0.0618,
+    "median": 0.0,
+    "p95": 0.0,
+    "over5": 0.0151,
+    "stranded": 0.0
+   },
+   {
+    "network": "trains cancelled",
+    "rider": "keeps",
+    "group": "metro and trams only",
+    "trips": 157,
+    "mean": 0.0,
+    "sd": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "over5": 0.0,
+    "stranded": 0.0
+   },
+   {
+    "network": "trains cancelled",
+    "rider": "keeps",
+    "group": "with a train",
+    "trips": 383,
+    "mean": 0.5596,
+    "sd": 0.1304,
+    "median": 0.0,
+    "p95": 3.5427,
+    "over5": 0.0355,
+    "stranded": 0.0
+   },
+   {
+    "network": "trains cancelled",
+    "rider": "keeps",
+    "group": "with a bus",
+    "trips": 150,
+    "mean": 0.3449,
+    "sd": 0.1437,
+    "median": 0.0,
+    "p95": 0.0,
+    "over5": 0.0229,
+    "stranded": 0.0
+   },
+   {
+    "network": "trains cancelled",
+    "rider": "keeps",
+    "group": "searched again",
+    "trips": 200,
+    "mean": 0.3636,
+    "sd": 0.0628,
+    "median": 0.0,
+    "p95": 1.0467,
+    "over5": 0.0247,
+    "stranded": 0.0
+   },
+   {
+    "network": "buses and trams",
+    "rider": "keeps",
+    "group": "every trip",
+    "trips": 594,
+    "mean": 0.4171,
+    "sd": 0.0407,
+    "median": 0.0,
+    "p95": 3.4831,
+    "over5": 0.0358,
+    "stranded": 0.0
+   },
+   {
+    "network": "buses and trams",
+    "rider": "keeps",
+    "group": "with the metro",
+    "trips": 371,
+    "mean": 0.2438,
+    "sd": 0.0634,
+    "median": 0.0,
+    "p95": 1.5756,
+    "over5": 0.0192,
+    "stranded": 0.0
+   },
+   {
+    "network": "buses and trams",
+    "rider": "keeps",
+    "group": "metro and trams only",
+    "trips": 157,
+    "mean": 0.0353,
+    "sd": 0.0104,
+    "median": 0.0,
+    "p95": 0.0584,
+    "over5": 0.0016,
+    "stranded": 0.0
+   },
+   {
+    "network": "buses and trams",
+    "rider": "keeps",
+    "group": "with a train",
+    "trips": 383,
+    "mean": 0.4094,
+    "sd": 0.0696,
+    "median": 0.0,
+    "p95": 2.9717,
+    "over5": 0.0339,
+    "stranded": 0.0
+   },
+   {
+    "network": "buses and trams",
+    "rider": "keeps",
+    "group": "with a bus",
+    "trips": 150,
+    "mean": 1.5484,
+    "sd": 0.1755,
+    "median": 0.0792,
+    "p95": 12.1365,
+    "over5": 0.1339,
+    "stranded": 0.0001
+   },
+   {
+    "network": "buses and trams",
+    "rider": "keeps",
+    "group": "searched again",
+    "trips": 200,
+    "mean": 0.3517,
+    "sd": 0.0849,
+    "median": 0.0,
+    "p95": 2.4223,
+    "over5": 0.0287,
+    "stranded": 0.0001
+   },
+   {
+    "network": "stretched",
+    "rider": "keeps",
+    "group": "every trip",
+    "trips": 594,
+    "mean": 1.9469,
+    "sd": null,
+    "median": 0.9167,
+    "p95": 11.65,
+    "over5": 0.1759,
+    "stranded": 0.0001
+   },
+   {
+    "network": "stretched",
+    "rider": "keeps",
+    "group": "with the metro",
+    "trips": 371,
+    "mean": 1.3032,
+    "sd": null,
+    "median": 0.55,
+    "p95": 8.4342,
+    "over5": 0.1132,
+    "stranded": 0.0
+   },
+   {
+    "network": "stretched",
+    "rider": "keeps",
+    "group": "metro and trams only",
+    "trips": 157,
+    "mean": 0.4024,
+    "sd": null,
+    "median": 0.1,
+    "p95": 3.035,
+    "over5": 0.0041,
+    "stranded": 0.0
+   },
+   {
+    "network": "stretched",
+    "rider": "keeps",
+    "group": "with a train",
+    "trips": 383,
+    "mean": 2.4218,
+    "sd": null,
+    "median": 1.3833,
+    "p95": 13.3175,
+    "over5": 0.2258,
+    "stranded": 0.0
+   },
+   {
+    "network": "stretched",
+    "rider": "keeps",
+    "group": "with a bus",
+    "trips": 150,
+    "mean": 4.0593,
+    "sd": null,
+    "median": 2.7667,
+    "p95": 18.7833,
+    "over5": 0.3828,
+    "stranded": 0.0003
+   },
+   {
+    "network": "stretched",
+    "rider": "keeps",
+    "group": "searched again",
+    "trips": 200,
+    "mean": 1.7232,
+    "sd": null,
+    "median": 1.0167,
+    "p95": 10.6667,
+    "over5": 0.1591,
+    "stranded": 0.0003
+   },
+   {
+    "network": "stretched",
+    "rider": "knows",
+    "group": "every trip",
+    "trips": 200,
+    "mean": 1.1924,
+    "sd": null,
+    "median": 0.75,
+    "p95": 7.8333,
+    "over5": 0.1258,
+    "stranded": 0.0003
+   },
+   {
+    "network": "stretched",
+    "rider": "knows",
+    "group": "with the metro",
+    "trips": 123,
+    "mean": 0.8892,
+    "sd": null,
+    "median": 0.55,
+    "p95": 5.8833,
+    "over5": 0.0768,
+    "stranded": 0.0
+   },
+   {
+    "network": "stretched",
+    "rider": "knows",
+    "group": "metro and trams only",
+    "trips": 47,
+    "mean": 0.3828,
+    "sd": null,
+    "median": 0.1333,
+    "p95": 2.9342,
+    "over5": 0.0043,
+    "stranded": 0.0
+   },
+   {
+    "network": "stretched",
+    "rider": "knows",
+    "group": "with a train",
+    "trips": 140,
+    "mean": 1.4143,
+    "sd": null,
+    "median": 0.9833,
+    "p95": 8.5358,
+    "over5": 0.1607,
+    "stranded": 0.0
+   },
+   {
+    "network": "stretched",
+    "rider": "knows",
+    "group": "with a bus",
+    "trips": 43,
+    "mean": 2.2065,
+    "sd": null,
+    "median": 1.75,
+    "p95": 10.35,
+    "over5": 0.2596,
+    "stranded": 0.0012
+   },
+   {
+    "network": "stretched",
+    "rider": "knows",
+    "group": "searched again",
+    "trips": 200,
+    "mean": 1.1924,
+    "sd": null,
+    "median": 0.75,
+    "p95": 7.8333,
+    "over5": 0.1258,
+    "stranded": 0.0003
+   }
+  ],
+  "targets": [
+   {
+    "planned with": "model",
+    "trips": 508,
+    "leaves earlier": 0.0,
+    "late over 1 min": 0.255,
+    "late over 5": 0.1004,
+    "late over 10": 0.0421,
+    "minutes late, on average": 1.5598,
+    "minutes early, on average": 2.6048,
+    "95 in 100 by": 8.9333,
+    "spread": 6.2927
+   },
+   {
+    "planned with": "prim",
+    "trips": 508,
+    "leaves earlier": 2.5565,
+    "late over 1 min": 0.1389,
+    "late over 5": 0.0598,
+    "late over 10": 0.0255,
+    "minutes late, on average": 0.9118,
+    "minutes early, on average": 4.3622,
+    "95 in 100 by": 6.05,
+    "spread": 6.2936
+   },
+   {
+    "planned with": "flat",
+    "trips": 508,
+    "leaves earlier": 2.557,
+    "late over 1 min": 0.1358,
+    "late over 5": 0.0637,
+    "late over 10": 0.0271,
+    "minutes late, on average": 0.9379,
+    "minutes early, on average": 4.5525,
+    "95 in 100 by": 6.4167,
+    "spread": 6.2779
+   }
+  ],
+  "riders": [
+   {
+    "rider": "random",
+    "group": "every trip",
+    "trips": 594,
+    "median": 0.3,
+    "mean": 1.2059,
+    "worst_tenth": 5.2667,
+    "over_5_min": 0.1054
+   },
+   {
+    "rider": "random",
+    "group": "with the metro",
+    "trips": 371,
+    "median": 0.2167,
+    "mean": 0.8965,
+    "worst_tenth": 3.9167,
+    "over_5_min": 0.0741
+   },
+   {
+    "rider": "random",
+    "group": "metro and trams only",
+    "trips": 157,
+    "median": 0.0833,
+    "mean": 0.3784,
+    "worst_tenth": 2.0,
+    "over_5_min": 0.0137
+   },
+   {
+    "rider": "random",
+    "group": "with a train",
+    "trips": 383,
+    "median": 0.5,
+    "mean": 1.4731,
+    "worst_tenth": 6.5833,
+    "over_5_min": 0.1353
+   },
+   {
+    "rider": "random",
+    "group": "with a bus",
+    "trips": 150,
+    "median": 0.5667,
+    "mean": 2.1758,
+    "worst_tenth": 10.05,
+    "over_5_min": 0.1953
+   },
+   {
+    "rider": "timed",
+    "group": "every trip",
+    "trips": 594,
+    "median": 0.6,
+    "mean": 1.9685,
+    "worst_tenth": 6.1667,
+    "over_5_min": 0.1266
+   },
+   {
+    "rider": "timed",
+    "group": "with the metro",
+    "trips": 371,
+    "median": 0.3833,
+    "mean": 1.4678,
+    "worst_tenth": 4.5,
+    "over_5_min": 0.0874
+   },
+   {
+    "rider": "timed",
+    "group": "metro and trams only",
+    "trips": 157,
+    "median": 0.2167,
+    "mean": 0.6538,
+    "worst_tenth": 2.4,
+    "over_5_min": 0.0176
+   },
+   {
+    "rider": "timed",
+    "group": "with a train",
+    "trips": 383,
+    "median": 0.8667,
+    "mean": 2.3684,
+    "worst_tenth": 7.9167,
+    "over_5_min": 0.1596
+   },
+   {
+    "rider": "timed",
+    "group": "with a bus",
+    "trips": 150,
+    "median": 0.9667,
+    "mean": 3.6237,
+    "worst_tenth": 12.4667,
+    "over_5_min": 0.2514
+   }
+  ],
+  "line_delays": [
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "1",
+    "published": 1.0,
+    "median": 0.0,
+    "mean": 0.0,
+    "worst_tenth": 0.0,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "1",
+    "published": 1.0,
+    "median": 0.0,
+    "mean": 0.0,
+    "worst_tenth": 0.0,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "10",
+    "published": 0.9822,
+    "median": -0.0833,
+    "mean": -0.1381,
+    "worst_tenth": 0.75,
+    "over_5_min": 0.0015
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "10",
+    "published": 0.9822,
+    "median": -0.0333,
+    "mean": 0.1453,
+    "worst_tenth": 0.8333,
+    "over_5_min": 0.0017
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "11",
+    "published": 0.9781,
+    "median": 0.1333,
+    "mean": -0.0919,
+    "worst_tenth": 0.7,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "11",
+    "published": 0.9781,
+    "median": 0.2333,
+    "mean": 0.3662,
+    "worst_tenth": 0.8,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "12",
+    "published": 0.892,
+    "median": 0.6833,
+    "mean": 0.6785,
+    "worst_tenth": 1.1333,
+    "over_5_min": 0.0136
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "12",
+    "published": 0.892,
+    "median": 0.8,
+    "mean": 1.0551,
+    "worst_tenth": 2.8,
+    "over_5_min": 0.0169
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "13",
+    "published": 0.8745,
+    "median": 0.2333,
+    "mean": 0.4807,
+    "worst_tenth": 1.8833,
+    "over_5_min": 0.0105
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "13",
+    "published": 0.8745,
+    "median": 0.25,
+    "mean": 0.5556,
+    "worst_tenth": 1.8833,
+    "over_5_min": 0.0077
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "14",
+    "published": 1.0,
+    "median": 0.0,
+    "mean": 0.0,
+    "worst_tenth": 0.0,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "14",
+    "published": 1.0,
+    "median": 0.0,
+    "mean": 0.0,
+    "worst_tenth": 0.0,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "2",
+    "published": 0.9844,
+    "median": -0.2333,
+    "mean": -0.2418,
+    "worst_tenth": 0.35,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "2",
+    "published": 0.9844,
+    "median": -0.1833,
+    "mean": -0.098,
+    "worst_tenth": 0.3833,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "3",
+    "published": 0.924,
+    "median": -0.2833,
+    "mean": -0.1979,
+    "worst_tenth": 0.6667,
+    "over_5_min": 0.0007
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "3",
+    "published": 0.924,
+    "median": -0.2333,
+    "mean": -0.0155,
+    "worst_tenth": 0.8167,
+    "over_5_min": 0.0005
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "3B",
+    "published": 0.924,
+    "median": 0.0,
+    "mean": 0.3458,
+    "worst_tenth": 0.0,
+    "over_5_min": 0.0112
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "3B",
+    "published": 0.924,
+    "median": 0.0,
+    "mean": 0.3359,
+    "worst_tenth": 0.0,
+    "over_5_min": 0.0106
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "4",
+    "published": 0.9997,
+    "median": 0.0,
+    "mean": 0.0,
+    "worst_tenth": 0.0,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "4",
+    "published": 0.9997,
+    "median": 0.0,
+    "mean": 0.0,
+    "worst_tenth": 0.0,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "5",
+    "published": 0.9918,
+    "median": -0.7333,
+    "mean": -0.6725,
+    "worst_tenth": 0.4,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "5",
+    "published": 0.9918,
+    "median": -0.6167,
+    "mean": -0.4985,
+    "worst_tenth": 0.4833,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "6",
+    "published": 0.8906,
+    "median": 0.0,
+    "mean": 0.2556,
+    "worst_tenth": 2.0,
+    "over_5_min": 0.003
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "6",
+    "published": 0.8906,
+    "median": 0.0,
+    "mean": 0.2526,
+    "worst_tenth": 2.0,
+    "over_5_min": 0.0027
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "7",
+    "published": 0.9316,
+    "median": 0.95,
+    "mean": 0.6992,
+    "worst_tenth": 1.6833,
+    "over_5_min": 0.0106
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "7",
+    "published": 0.9316,
+    "median": 1.25,
+    "mean": 1.2858,
+    "worst_tenth": 1.6833,
+    "over_5_min": 0.0084
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "7B",
+    "published": 0.9316,
+    "median": 0.6833,
+    "mean": 0.9074,
+    "worst_tenth": 4.9833,
+    "over_5_min": 0.0965
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "7B",
+    "published": 0.9316,
+    "median": 1.3667,
+    "mean": 2.2357,
+    "worst_tenth": 5.5667,
+    "over_5_min": 0.1379
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "8",
+    "published": 0.9058,
+    "median": 0.9,
+    "mean": 0.7571,
+    "worst_tenth": 2.3833,
+    "over_5_min": 0.0122
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "8",
+    "published": 0.9058,
+    "median": 1.1,
+    "mean": 1.4604,
+    "worst_tenth": 3.1333,
+    "over_5_min": 0.0151
+   },
+   {
+    "rider": "random",
+    "mode": "metro",
+    "line": "9",
+    "published": 0.9675,
+    "median": -0.0333,
+    "mean": -0.0503,
+    "worst_tenth": 0.6167,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "timed",
+    "mode": "metro",
+    "line": "9",
+    "published": 0.9675,
+    "median": 0.0167,
+    "mean": 0.1707,
+    "worst_tenth": 0.7,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "random",
+    "mode": "rer",
+    "line": "A",
+    "published": 0.9419,
+    "median": 0.4333,
+    "mean": 0.5628,
+    "worst_tenth": 3.1,
+    "over_5_min": 0.0586
+   },
+   {
+    "rider": "timed",
+    "mode": "rer",
+    "line": "A",
+    "published": 0.9419,
+    "median": 0.65,
+    "mean": 1.3663,
+    "worst_tenth": 3.2333,
+    "over_5_min": 0.0568
+   },
+   {
+    "rider": "random",
+    "mode": "rer",
+    "line": "B",
+    "published": 0.8755,
+    "median": 0.2167,
+    "mean": 0.7685,
+    "worst_tenth": 3.9167,
+    "over_5_min": 0.0808
+   },
+   {
+    "rider": "timed",
+    "mode": "rer",
+    "line": "B",
+    "published": 0.8755,
+    "median": 0.6833,
+    "mean": 1.4455,
+    "worst_tenth": 3.95,
+    "over_5_min": 0.0738
+   },
+   {
+    "rider": "random",
+    "mode": "rer",
+    "line": "C",
+    "published": 0.8721,
+    "median": 0.6667,
+    "mean": 0.4996,
+    "worst_tenth": 4.3333,
+    "over_5_min": 0.0402
+   },
+   {
+    "rider": "timed",
+    "mode": "rer",
+    "line": "C",
+    "published": 0.8721,
+    "median": 1.1,
+    "mean": 1.6218,
+    "worst_tenth": 4.3167,
+    "over_5_min": 0.0494
+   },
+   {
+    "rider": "random",
+    "mode": "rer",
+    "line": "D",
+    "published": 0.8271,
+    "median": 0.3833,
+    "mean": 1.0846,
+    "worst_tenth": 5.3,
+    "over_5_min": 0.1057
+   },
+   {
+    "rider": "timed",
+    "mode": "rer",
+    "line": "D",
+    "published": 0.8271,
+    "median": 0.7333,
+    "mean": 2.1918,
+    "worst_tenth": 6.0667,
+    "over_5_min": 0.1212
+   },
+   {
+    "rider": "random",
+    "mode": "rer",
+    "line": "E",
+    "published": 0.8988,
+    "median": 0.0,
+    "mean": 1.0423,
+    "worst_tenth": 3.7,
+    "over_5_min": 0.0813
+   },
+   {
+    "rider": "timed",
+    "mode": "rer",
+    "line": "E",
+    "published": 0.8988,
+    "median": 0.1,
+    "mean": 1.3767,
+    "worst_tenth": 4.4667,
+    "over_5_min": 0.0856
+   },
+   {
+    "rider": "random",
+    "mode": "transilien",
+    "line": "H",
+    "published": 0.9437,
+    "median": 0.2,
+    "mean": 1.7777,
+    "worst_tenth": 1.6333,
+    "over_5_min": 0.0597
+   },
+   {
+    "rider": "timed",
+    "mode": "transilien",
+    "line": "H",
+    "published": 0.9437,
+    "median": 0.25,
+    "mean": 2.2914,
+    "worst_tenth": 2.1,
+    "over_5_min": 0.0725
+   },
+   {
+    "rider": "random",
+    "mode": "transilien",
+    "line": "J",
+    "published": 0.9139,
+    "median": 0.35,
+    "mean": 0.715,
+    "worst_tenth": 4.0667,
+    "over_5_min": 0.0794
+   },
+   {
+    "rider": "timed",
+    "mode": "transilien",
+    "line": "J",
+    "published": 0.9139,
+    "median": 0.6417,
+    "mean": 1.7628,
+    "worst_tenth": 4.75,
+    "over_5_min": 0.0934
+   },
+   {
+    "rider": "random",
+    "mode": "transilien",
+    "line": "K",
+    "published": 0.9361,
+    "median": 0.4333,
+    "mean": -0.606,
+    "worst_tenth": 4.9833,
+    "over_5_min": 0.0933
+   },
+   {
+    "rider": "timed",
+    "mode": "transilien",
+    "line": "K",
+    "published": 0.9361,
+    "median": 1.2833,
+    "mean": 5.1567,
+    "worst_tenth": 11.7833,
+    "over_5_min": 0.1707
+   },
+   {
+    "rider": "random",
+    "mode": "transilien",
+    "line": "L",
+    "published": 0.9302,
+    "median": 0.3,
+    "mean": 0.3915,
+    "worst_tenth": 2.9,
+    "over_5_min": 0.0544
+   },
+   {
+    "rider": "timed",
+    "mode": "transilien",
+    "line": "L",
+    "published": 0.9302,
+    "median": 0.6,
+    "mean": 1.3492,
+    "worst_tenth": 3.3167,
+    "over_5_min": 0.0647
+   },
+   {
+    "rider": "random",
+    "mode": "transilien",
+    "line": "N",
+    "published": 0.94,
+    "median": 0.3,
+    "mean": 0.6207,
+    "worst_tenth": 3.7833,
+    "over_5_min": 0.0642
+   },
+   {
+    "rider": "timed",
+    "mode": "transilien",
+    "line": "N",
+    "published": 0.94,
+    "median": 0.55,
+    "mean": 1.7592,
+    "worst_tenth": 4.2,
+    "over_5_min": 0.0771
+   },
+   {
+    "rider": "random",
+    "mode": "transilien",
+    "line": "P",
+    "published": 0.9057,
+    "median": 0.3667,
+    "mean": 2.7543,
+    "worst_tenth": 4.8333,
+    "over_5_min": 0.0969
+   },
+   {
+    "rider": "timed",
+    "mode": "transilien",
+    "line": "P",
+    "published": 0.9057,
+    "median": 0.4333,
+    "mean": 3.5946,
+    "worst_tenth": 5.1333,
+    "over_5_min": 0.1017
+   },
+   {
+    "rider": "random",
+    "mode": "transilien",
+    "line": "R",
+    "published": 0.8769,
+    "median": 0.3,
+    "mean": -0.1788,
+    "worst_tenth": 2.5833,
+    "over_5_min": 0.0451
+   },
+   {
+    "rider": "timed",
+    "mode": "transilien",
+    "line": "R",
+    "published": 0.8769,
+    "median": 0.4833,
+    "mean": 1.247,
+    "worst_tenth": 3.0667,
+    "over_5_min": 0.055
+   },
+   {
+    "rider": "random",
+    "mode": "transilien",
+    "line": "U",
+    "published": 0.9179,
+    "median": 0.4167,
+    "mean": 1.2792,
+    "worst_tenth": 5.3,
+    "over_5_min": 0.1023
+   },
+   {
+    "rider": "timed",
+    "mode": "transilien",
+    "line": "U",
+    "published": 0.9179,
+    "median": 0.6667,
+    "mean": 2.9809,
+    "worst_tenth": 9.72,
+    "over_5_min": 0.1262
+   },
+   {
+    "rider": "random",
+    "mode": "tram",
+    "line": "T1",
+    "published": null,
+    "median": 0.4333,
+    "mean": 0.0589,
+    "worst_tenth": 2.15,
+    "over_5_min": 0.0044
+   },
+   {
+    "rider": "timed",
+    "mode": "tram",
+    "line": "T1",
+    "published": null,
+    "median": 0.8,
+    "mean": 1.0646,
+    "worst_tenth": 2.3333,
+    "over_5_min": 0.0056
+   },
+   {
+    "rider": "random",
+    "mode": "tram",
+    "line": "T10",
+    "published": null,
+    "median": 0.15,
+    "mean": 0.5843,
+    "worst_tenth": 3.7333,
+    "over_5_min": 0.0653
+   },
+   {
+    "rider": "timed",
+    "mode": "tram",
+    "line": "T10",
+    "published": null,
+    "median": 0.5333,
+    "mean": 1.2105,
+    "worst_tenth": 4.0,
+    "over_5_min": 0.0689
+   },
+   {
+    "rider": "random",
+    "mode": "tram",
+    "line": "T11",
+    "published": null,
+    "median": 0.1667,
+    "mean": 0.7481,
+    "worst_tenth": 3.95,
+    "over_5_min": 0.0654
+   },
+   {
+    "rider": "timed",
+    "mode": "tram",
+    "line": "T11",
+    "published": null,
+    "median": 0.4167,
+    "mean": 1.1964,
+    "worst_tenth": 4.18,
+    "over_5_min": 0.0686
+   },
+   {
+    "rider": "random",
+    "mode": "tram",
+    "line": "T14",
+    "published": null,
+    "median": 0.3667,
+    "mean": 0.0836,
+    "worst_tenth": 2.9,
+    "over_5_min": 0.0199
+   },
+   {
+    "rider": "timed",
+    "mode": "tram",
+    "line": "T14",
+    "published": null,
+    "median": 0.1,
+    "mean": 0.9644,
+    "worst_tenth": 3.3333,
+    "over_5_min": 0.0439
+   },
+   {
+    "rider": "random",
+    "mode": "tram",
+    "line": "T2",
+    "published": null,
+    "median": 0.2333,
+    "mean": -0.0427,
+    "worst_tenth": 1.1833,
+    "over_5_min": 0.0017
+   },
+   {
+    "rider": "timed",
+    "mode": "tram",
+    "line": "T2",
+    "published": null,
+    "median": 0.35,
+    "mean": 0.6213,
+    "worst_tenth": 1.2833,
+    "over_5_min": 0.0016
+   },
+   {
+    "rider": "random",
+    "mode": "tram",
+    "line": "T3a",
+    "published": null,
+    "median": 0.35,
+    "mean": 0.1108,
+    "worst_tenth": 2.1167,
+    "over_5_min": 0.0046
+   },
+   {
+    "rider": "timed",
+    "mode": "tram",
+    "line": "T3a",
+    "published": null,
+    "median": 0.6833,
+    "mean": 1.0007,
+    "worst_tenth": 2.4333,
+    "over_5_min": 0.0061
+   },
+   {
+    "rider": "random",
+    "mode": "tram",
+    "line": "T3b",
+    "published": null,
+    "median": 0.0,
+    "mean": 0.1042,
+    "worst_tenth": 0.0,
+    "over_5_min": 0.0021
+   },
+   {
+    "rider": "timed",
+    "mode": "tram",
+    "line": "T3b",
+    "published": null,
+    "median": 0.0,
+    "mean": 0.1056,
+    "worst_tenth": 0.0,
+    "over_5_min": 0.0021
+   },
+   {
+    "rider": "random",
+    "mode": "tram",
+    "line": "T4",
+    "published": null,
+    "median": 0.2833,
+    "mean": 0.5393,
+    "worst_tenth": 3.1333,
+    "over_5_min": 0.0503
+   },
+   {
+    "rider": "timed",
+    "mode": "tram",
+    "line": "T4",
+    "published": null,
+    "median": 0.6,
+    "mean": 1.1858,
+    "worst_tenth": 3.45,
+    "over_5_min": 0.0504
+   },
+   {
+    "rider": "random",
+    "mode": "tram",
+    "line": "T5",
+    "published": null,
+    "median": 0.3167,
+    "mean": -0.0421,
+    "worst_tenth": 0.95,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "timed",
+    "mode": "tram",
+    "line": "T5",
+    "published": null,
+    "median": 0.3833,
+    "mean": 0.5025,
+    "worst_tenth": 1.0667,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "random",
+    "mode": "tram",
+    "line": "T6",
+    "published": null,
+    "median": 0.3833,
+    "mean": 0.2064,
+    "worst_tenth": 2.15,
+    "over_5_min": 0.0115
+   },
+   {
+    "rider": "timed",
+    "mode": "tram",
+    "line": "T6",
+    "published": null,
+    "median": 0.6333,
+    "mean": 1.034,
+    "worst_tenth": 2.6833,
+    "over_5_min": 0.0147
+   },
+   {
+    "rider": "random",
+    "mode": "tram",
+    "line": "T7",
+    "published": null,
+    "median": 0.2333,
+    "mean": -0.0689,
+    "worst_tenth": 1.1,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "timed",
+    "mode": "tram",
+    "line": "T7",
+    "published": null,
+    "median": 0.2667,
+    "mean": 0.4445,
+    "worst_tenth": 1.1333,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "random",
+    "mode": "tram",
+    "line": "T8",
+    "published": null,
+    "median": 0.3,
+    "mean": -0.2099,
+    "worst_tenth": 1.2167,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "timed",
+    "mode": "tram",
+    "line": "T8",
+    "published": null,
+    "median": 0.3333,
+    "mean": 0.5108,
+    "worst_tenth": 1.2583,
+    "over_5_min": 0.0
+   },
+   {
+    "rider": "random",
+    "mode": "tram",
+    "line": "T9",
+    "published": null,
+    "median": 0.3833,
+    "mean": 0.8018,
+    "worst_tenth": 4.1,
+    "over_5_min": 0.0601
+   },
+   {
+    "rider": "timed",
+    "mode": "tram",
+    "line": "T9",
+    "published": null,
+    "median": 0.75,
+    "mean": 1.3701,
+    "worst_tenth": 4.4833,
+    "over_5_min": 0.0692
+   }
+  ],
+  "lines": [
+   {
+    "mode": "tram",
+    "name": "T9",
+    "gaps": 1.1972,
+    "ride": 1.0299,
+    "trips": 74
+   },
+   {
+    "mode": "tram",
+    "name": "T3b",
+    "gaps": 1.052,
+    "ride": 0.9991,
+    "trips": 89
+   },
+   {
+    "mode": "tram",
+    "name": "T1",
+    "gaps": 1.0758,
+    "ride": 0.9882,
+    "trips": 71
+   },
+   {
+    "mode": "tram",
+    "name": "T2",
+    "gaps": 1.1074,
+    "ride": 1.0008,
+    "trips": 99
+   },
+   {
+    "mode": "tram",
+    "name": "T3a",
+    "gaps": 1.1156,
+    "ride": 1.0,
+    "trips": 91
+   },
+   {
+    "mode": "tram",
+    "name": "T5",
+    "gaps": 1.0193,
+    "ride": 1.0001,
+    "trips": 78
+   },
+   {
+    "mode": "tram",
+    "name": "T6",
+    "gaps": 1.1353,
+    "ride": 1.0,
+    "trips": 83
+   },
+   {
+    "mode": "tram",
+    "name": "T7",
+    "gaps": 1.0092,
+    "ride": 1.0,
+    "trips": 52
+   },
+   {
+    "mode": "tram",
+    "name": "T8",
+    "gaps": 1.0068,
+    "ride": 1.0022,
+    "trips": 80
+   },
+   {
+    "mode": "metro",
+    "name": "1",
+    "gaps": 1.0,
+    "ride": 1.0,
+    "trips": 199
+   },
+   {
+    "mode": "metro",
+    "name": "2",
+    "gaps": 1.0531,
+    "ride": 0.98,
+    "trips": 168
+   },
+   {
+    "mode": "metro",
+    "name": "3",
+    "gaps": 1.2197,
+    "ride": 0.9764,
+    "trips": 166
+   },
+   {
+    "mode": "metro",
+    "name": "4",
+    "gaps": 1.0,
+    "ride": 1.0,
+    "trips": 170
+   },
+   {
+    "mode": "metro",
+    "name": "5",
+    "gaps": 1.0995,
+    "ride": 0.9525,
+    "trips": 171
+   },
+   {
+    "mode": "metro",
+    "name": "6",
+    "gaps": 1.2255,
+    "ride": 0.9998,
+    "trips": 160
+   },
+   {
+    "mode": "metro",
+    "name": "7",
+    "gaps": 1.129,
+    "ride": 1.0354,
+    "trips": 171
+   },
+   {
+    "mode": "metro",
+    "name": "8",
+    "gaps": 1.2847,
+    "ride": 1.0186,
+    "trips": 132
+   },
+   {
+    "mode": "metro",
+    "name": "9",
+    "gaps": 1.1036,
+    "ride": 0.9935,
+    "trips": 163
+   },
+   {
+    "mode": "metro",
+    "name": "10",
+    "gaps": 1.0759,
+    "ride": 0.981,
+    "trips": 113
+   },
+   {
+    "mode": "metro",
+    "name": "11",
+    "gaps": 1.0974,
+    "ride": 1.0001,
+    "trips": 166
+   },
+   {
+    "mode": "metro",
+    "name": "12",
+    "gaps": 1.2374,
+    "ride": 1.0262,
+    "trips": 133
+   },
+   {
+    "mode": "metro",
+    "name": "13",
+    "gaps": 1.2586,
+    "ride": 1.0078,
+    "trips": 186
+   },
+   {
+    "mode": "metro",
+    "name": "14",
+    "gaps": 1.0,
+    "ride": 1.0,
+    "trips": 194
+   },
+   {
+    "mode": "metro",
+    "name": "3B",
+    "gaps": 1.1674,
+    "ride": 0.9999,
+    "trips": 101
+   },
+   {
+    "mode": "metro",
+    "name": "7B",
+    "gaps": 1.3219,
+    "ride": 1.0007,
+    "trips": 69
+   },
+   {
+    "mode": "tram",
+    "name": "FUN",
+    "gaps": 1.0,
+    "ride": 1.0,
+    "trips": 178
+   },
+   {
+    "mode": "metro",
+    "name": "ORLYVAL",
+    "gaps": 1.0,
+    "ride": 1.0,
+    "trips": 56
+   },
+   {
+    "mode": "tram",
+    "name": "T13",
+    "gaps": 1.0,
+    "ride": 1.0,
+    "trips": 0
+   },
+   {
+    "mode": "tram",
+    "name": "T12",
+    "gaps": 1.0,
+    "ride": 1.0,
+    "trips": 0
+   },
+   {
+    "mode": "tram",
+    "name": "T4",
+    "gaps": 1.0668,
+    "ride": 1.0344,
+    "trips": 85
+   },
+   {
+    "mode": "tram",
+    "name": "T14",
+    "gaps": 1.0016,
+    "ride": 1.044,
+    "trips": 7
+   },
+   {
+    "mode": "tram",
+    "name": "T11",
+    "gaps": 1.107,
+    "ride": 1.0597,
+    "trips": 60
+   },
+   {
+    "mode": "rer",
+    "name": "A",
+    "gaps": 1.0901,
+    "ride": 1.0022,
+    "trips": 127
+   },
+   {
+    "mode": "transilien",
+    "name": "J",
+    "gaps": 1.0471,
+    "ride": 1.0136,
+    "trips": 91
+   },
+   {
+    "mode": "rer",
+    "name": "B",
+    "gaps": 1.0874,
+    "ride": 1.0075,
+    "trips": 92
+   },
+   {
+    "mode": "transilien",
+    "name": "V",
+    "gaps": 1.0,
+    "ride": 0.9517,
+    "trips": 21
+   },
+   {
+    "mode": "transilien",
+    "name": "H",
+    "gaps": 1.0964,
+    "ride": 0.997,
+    "trips": 93
+   },
+   {
+    "mode": "rer",
+    "name": "D",
+    "gaps": 1.0597,
+    "ride": 1.0108,
+    "trips": 99
+   },
+   {
+    "mode": "rer",
+    "name": "C",
+    "gaps": 1.0151,
+    "ride": 1.0052,
+    "trips": 91
+   },
+   {
+    "mode": "transilien",
+    "name": "TER",
+    "gaps": 1.0283,
+    "ride": 1.0103,
+    "trips": 54
+   },
+   {
+    "mode": "transilien",
+    "name": "N",
+    "gaps": 1.0574,
+    "ride": 1.0085,
+    "trips": 38
+   },
+   {
+    "mode": "rer",
+    "name": "E",
+    "gaps": 1.1157,
+    "ride": 1.0056,
+    "trips": 82
+   },
+   {
+    "mode": "transilien",
+    "name": "P",
+    "gaps": 1.0939,
+    "ride": 0.9955,
+    "trips": 41
+   },
+   {
+    "mode": "transilien",
+    "name": "U",
+    "gaps": 1.0708,
+    "ride": 1.0071,
+    "trips": 19
+   },
+   {
+    "mode": "transilien",
+    "name": "R",
+    "gaps": 1.0,
+    "ride": 0.9976,
+    "trips": 18
+   },
+   {
+    "mode": "transilien",
+    "name": "K",
+    "gaps": 1.0674,
+    "ride": 1.0073,
+    "trips": 6
+   },
+   {
+    "mode": "transilien",
+    "name": "L",
+    "gaps": 1.0194,
+    "ride": 1.0131,
+    "trips": 111
+   },
+   {
+    "mode": "tram",
+    "name": "C1",
+    "gaps": 1.0,
+    "ride": 1.0,
+    "trips": 358
+   },
+   {
+    "mode": "metro",
+    "name": "CDG VAL",
+    "gaps": 1.0,
+    "ride": 1.0,
+    "trips": 80
+   },
+   {
+    "mode": "tram",
+    "name": "T10",
+    "gaps": 1.0997,
+    "ride": 1.0411,
+    "trips": 53
+   }
+  ],
+  "fit": [
+   {
+    "type": "0",
+    "line": "T1",
+    "found": 1.0,
+    "out": 0.0,
+    "wait_tt": 186.8465,
+    "wait_seen": 202.4068,
+    "spread": 70.0
+   },
+   {
+    "type": "0",
+    "line": "T2",
+    "found": 0.9615,
+    "out": 0.0385,
+    "wait_tt": 126.9,
+    "wait_seen": 143.3873,
+    "spread": 30.0
+   },
+   {
+    "type": "0",
+    "line": "T3a",
+    "found": 1.0,
+    "out": 0.0,
+    "wait_tt": 141.7741,
+    "wait_seen": 156.9768,
+    "spread": 60.0
+   },
+   {
+    "type": "0",
+    "line": "T3b",
+    "found": 0.9756,
+    "out": 0.0244,
+    "wait_tt": 161.5458,
+    "wait_seen": 170.6698,
+    "spread": 0.0
+   },
+   {
+    "type": "0",
+    "line": "T5",
+    "found": 1.0,
+    "out": 0.0,
+    "wait_tt": 150.0,
+    "wait_seen": 155.4629,
+    "spread": 30.0
+   },
+   {
+    "type": "0",
+    "line": "T6",
+    "found": 0.9783,
+    "out": 0.0217,
+    "wait_tt": 130.3562,
+    "wait_seen": 149.6248,
+    "spread": 50.0
+   },
+   {
+    "type": "0",
+    "line": "T7",
+    "found": 1.0,
+    "out": 0.0,
+    "wait_tt": 226.6337,
+    "wait_seen": 229.9169,
+    "spread": 30.0
+   },
+   {
+    "type": "0",
+    "line": "T8",
+    "found": 1.0,
+    "out": 0.0,
+    "wait_tt": 300.0,
+    "wait_seen": 301.8524,
+    "spread": 30.0
+   },
+   {
+    "type": "1",
+    "line": "1",
+    "found": 1.0045,
+    "out": 0.0,
+    "wait_tt": 60.0915,
+    "wait_seen": 64.0326,
+    "spread": 0.0
+   },
+   {
+    "type": "1",
+    "line": "10",
+    "found": 0.9821,
+    "out": 0.0179,
+    "wait_tt": 114.4304,
+    "wait_seen": 126.6919,
+    "spread": 30.0
+   },
+   {
+    "type": "1",
+    "line": "11",
+    "found": 0.9892,
+    "out": 0.0108,
+    "wait_tt": 68.8315,
+    "wait_seen": 78.0887,
+    "spread": 20.0
+   },
+   {
+    "type": "1",
+    "line": "12",
+    "found": 0.9351,
+    "out": 0.0649,
+    "wait_tt": 84.0552,
+    "wait_seen": 97.8894,
+    "spread": 0.0
+   },
+   {
+    "type": "1",
+    "line": "13",
+    "found": 0.8532,
+    "out": 0.1468,
+    "wait_tt": 64.7215,
+    "wait_seen": 91.5892,
+    "spread": 0.0
+   },
+   {
+    "type": "1",
+    "line": "14",
+    "found": 1.0105,
+    "out": 0.0,
+    "wait_tt": 71.875,
+    "wait_seen": 69.9936,
+    "spread": 0.0
+   },
+   {
+    "type": "1",
+    "line": "2",
+    "found": 0.989,
+    "out": 0.011,
+    "wait_tt": 72.8836,
+    "wait_seen": 83.6933,
+    "spread": 20.0
+   },
+   {
+    "type": "1",
+    "line": "3",
+    "found": 0.9651,
+    "out": 0.0349,
+    "wait_tt": 74.6707,
+    "wait_seen": 86.5394,
+    "spread": 20.0
+   },
+   {
+    "type": "1",
+    "line": "3B",
+    "found": 0.7333,
+    "out": 0.2667,
+    "wait_tt": 139.5542,
+    "wait_seen": 205.2795,
+    "spread": 0.0
+   },
+   {
+    "type": "1",
+    "line": "4",
+    "found": 0.96,
+    "out": 0.04,
+    "wait_tt": 64.6455,
+    "wait_seen": 71.6797,
+    "spread": 0.0
+   },
+   {
+    "type": "1",
+    "line": "5",
+    "found": 0.9896,
+    "out": 0.0104,
+    "wait_tt": 68.1368,
+    "wait_seen": 82.8088,
+    "spread": 40.0
+   },
+   {
+    "type": "1",
+    "line": "6",
+    "found": 0.7356,
+    "out": 0.2644,
+    "wait_tt": 75.2973,
+    "wait_seen": 123.5104,
+    "spread": 0.0
+   },
+   {
+    "type": "1",
+    "line": "7",
+    "found": 0.957,
+    "out": 0.043,
+    "wait_tt": 74.7092,
+    "wait_seen": 87.5818,
+    "spread": 0.0
+   },
+   {
+    "type": "1",
+    "line": "7B",
+    "found": 0.775,
+    "out": 0.225,
+    "wait_tt": 157.5,
+    "wait_seen": 240.8623,
+    "spread": 110.0
+   },
+   {
+    "type": "1",
+    "line": "8",
+    "found": 1.0132,
+    "out": 0.0,
+    "wait_tt": 88.4364,
+    "wait_seen": 98.0134,
+    "spread": 30.0
+   },
+   {
+    "type": "1",
+    "line": "9",
+    "found": 0.9344,
+    "out": 0.0656,
+    "wait_tt": 73.4494,
+    "wait_seen": 89.8462,
+    "spread": 20.0
+   }
+  ],
+  "bus_modes": [
+   {
+    "index": "count",
+    "gaps": 1918.0,
+    "ride": 1918.0
+   },
+   {
+    "index": "mean",
+    "gaps": 1.048,
+    "ride": 1.009
+   },
+   {
+    "index": "std",
+    "gaps": 0.0906,
+    "ride": 0.0347
+   },
+   {
+    "index": "min",
+    "gaps": 1.0,
+    "ride": 0.8518
+   },
+   {
+    "index": "25%",
+    "gaps": 1.0,
+    "ride": 0.9983
+   },
+   {
+    "index": "50%",
+    "gaps": 1.0,
+    "ride": 1.0012
+   },
+   {
+    "index": "75%",
+    "gaps": 1.0647,
+    "ride": 1.017
+   },
+   {
+    "index": "max",
+    "gaps": 2.0,
+    "ride": 1.5035
+   }
+  ]
+ },
+ "stamp": {
+  "script": "disturbed_network.py",
+  "argv": [
+   "2026-12-22",
+   "--draws",
+   "8",
+   "--knows",
+   "200"
+  ],
+  "scenario": "current",
+  "commit": "294540c-dirty",
+  "time": "2026-12-22T16:54:47"
+ }
+}

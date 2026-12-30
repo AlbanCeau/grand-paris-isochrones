@@ -1,0 +1,41 @@
+{
+ "name": "web/identity_real",
+ "headline": {
+  "queries": 200,
+  "identical": 200,
+  "cells_differing": 0,
+  "routes": 792,
+  "routes_identical": 792,
+  "tagged_minutes_identical": 200,
+  "tags_same_share": 0.9978,
+  "answers_identical": 200,
+  "fine_queries": 40,
+  "fine_identical": 40,
+  "fine_points": 219200,
+  "fine_reached": 203548
+ },
+ "tables": {},
+ "stamp": {
+  "script": "web_identity.py",
+  "argv": [
+   "--real",
+   "--site",
+   "outputs/web-exact-delays"
+  ],
+  "scenario": "current",
+  "commit": "e08e690-dirty",
+  "time": "2026-12-23T16:30:11",
+  "site_commit": "e08e690-dirty",
+  "networks": [
+   "current",
+   "gpe2027",
+   "gpe2029",
+   "gpe2031",
+   "current-stepfree",
+   "gpe2027-stepfree",
+   "gpe2029-stepfree",
+   "gpe2031-stepfree"
+  ],
+  "seed": 0
+ }
+}

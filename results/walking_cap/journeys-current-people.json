@@ -1,0 +1,61 @@
+{
+ "name": "walking_cap/journeys-current-people",
+ "headline": {
+  "where": "people",
+  "departure": "2026-12-22 08:00",
+  "journeys": 1600,
+  "longest_walk_median_min": 30.3333,
+  "saved_median_min": 2.0,
+  "minutes_median": 100.0
+ },
+ "tables": {
+  "longest_walk_pct": [
+   {
+    "band": "under 30",
+    "pct": 48.5497
+   },
+   {
+    "band": "30-35",
+    "pct": 20.3114
+   },
+   {
+    "band": "35-45",
+    "pct": 19.4232
+   },
+   {
+    "band": "45-60",
+    "pct": 5.8338
+   },
+   {
+    "band": "60 or more",
+    "pct": 5.8819
+   }
+  ],
+  "kind_pct": [
+   {
+    "kind": "all the way",
+    "pct": 5.9544
+   },
+   {
+    "kind": "to the first stop",
+    "pct": 45.2017
+   },
+   {
+    "kind": "under 30 min, by another way",
+    "pct": 48.844
+   }
+  ]
+ },
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "journeys",
+   "--where",
+   "people",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "3f075bf",
+  "time": "2026-12-25T12:09:37"
+ }
+}

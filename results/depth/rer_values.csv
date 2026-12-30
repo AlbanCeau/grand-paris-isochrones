@@ -1,0 +1,5 @@
+lines,station,depth_m,levels_below_street,doc,date,locator,quote,url
+A/B/D,Châtelet - Les Halles,22.5,5,ae_2011_83_les_halles,2012-02-08,p. 4,"numérotés de 0 en surface (+35 NGF [2] ) jusqu'à -5 pour la salle des quais des lignes A, B et D du RER (+12,50 NGF)",https://www.igedd.developpement-durable.gouv.fr/IMG/pdf/008100-01_avis-delibere_ae_cle12f912.pdf
+12,Aimé Césaire,22.0,,ratp_l12_dossier_presse_2022,2022-05-31,p. 5,5 500 m² de surface de plancher 22 mètres de profondeur,https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/20220531_ratp__dp_la_ligne_12_rejoint_le_coeur_d_aubervilliers.pdf
+12,Aimé Césaire,22.0,,stif_l12_depliant_2015,2015-05-13,p. 2,Aimé Césaire 15000 voyageursattendus parjour de 120 22 mètres deprofondeur,https://www.iledefrance-mobilites.fr/medias/portail-idfm/19e2281a-1188-4bc1-80be-a2aefef70d4a_D%C3%A9pliant-G%C3%A9n%C3%A9rique.pdf
+12,Mairie d'Aubervilliers,20.0,,stif_l12_depliant_2015,2015-05-13,p. 2,220 20 mètres deprofondeur,https://www.iledefrance-mobilites.fr/medias/portail-idfm/19e2281a-1188-4bc1-80be-a2aefef70d4a_D%C3%A9pliant-G%C3%A9n%C3%A9rique.pdf

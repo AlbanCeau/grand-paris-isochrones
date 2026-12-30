@@ -1,0 +1,143 @@
+{
+ "name": "walking_cap/clicks-current-people-2400m",
+ "headline": {
+  "where": "people",
+  "departure": "2026-12-22 08:00",
+  "origins": 400,
+  "not_linked": 0,
+  "metres": 2400,
+  "seconds": 42.1148,
+  "changed_pct": 1.1739,
+  "changed_pct_95": [
+   1.0855,
+   1.2722
+  ],
+  "residents_60_pct": 0.048,
+  "residents_60_pct_p95_of_origins": 1.0219
+ },
+ "tables": {
+  "cases": [
+   {
+    "case": "last",
+    "origins": 400,
+    "changed_pct": 0.6058,
+    "changed_pct_95": [
+     0.5829,
+     0.6276
+    ],
+    "changed_pct_worst_5pct_of_origins": 0.8957,
+    "origins_with_a_change_pct": 98.0,
+    "changed_jobs_pct": 0.4088,
+    "newly_reached_pct": 0.0876,
+    "later_residents": 0.0,
+    "mean_minutes_saved_per_resident": 0.0138,
+    "of_changes_under_5_pct": 72.6477,
+    "of_changes_5_to_9_pct": 9.4527,
+    "of_changes_10_or_more_pct": 3.4352,
+    "of_changes_new_pct": 14.4644,
+    "residents_30_pct": 0.0006,
+    "jobs_30_pct": 0.0005,
+    "residents_45_pct": 0.0133,
+    "jobs_45_pct": 0.004,
+    "residents_60_pct": 0.0156,
+    "jobs_60_pct": 0.0075,
+    "residents_60_pct_95": [
+     0.0131,
+     0.0183
+    ],
+    "residents_60_pct_p95_of_origins": 0.6954,
+    "residents_60_pct_max": 3.1673,
+    "residents_60_mean_gain": 470.67,
+    "residents_90_pct": 0.0521,
+    "jobs_90_pct": 0.0316,
+    "reached_120_pct": 0.1093
+   },
+   {
+    "case": "change",
+    "origins": 400,
+    "changed_pct": 0.6159,
+    "changed_pct_95": [
+     0.5277,
+     0.7126
+    ],
+    "changed_pct_worst_5pct_of_origins": 2.4452,
+    "origins_with_a_change_pct": 96.75,
+    "changed_jobs_pct": 0.483,
+    "newly_reached_pct": 0.0211,
+    "later_residents": 46169.0,
+    "mean_minutes_saved_per_resident": 0.0117,
+    "of_changes_under_5_pct": 86.6226,
+    "of_changes_5_to_9_pct": 8.723,
+    "of_changes_10_or_more_pct": 1.0649,
+    "of_changes_new_pct": 3.4312,
+    "residents_30_pct": 0.005,
+    "jobs_30_pct": 0.0031,
+    "residents_45_pct": 0.0286,
+    "jobs_45_pct": 0.0138,
+    "residents_60_pct": 0.0339,
+    "jobs_60_pct": 0.0285,
+    "residents_60_pct_95": [
+     0.0265,
+     0.0419
+    ],
+    "residents_60_pct_p95_of_origins": 0.3687,
+    "residents_60_pct_max": 6.5434,
+    "residents_60_mean_gain": 1021.325,
+    "residents_90_pct": 0.0346,
+    "jobs_90_pct": 0.0165,
+    "reached_120_pct": 0.0264
+   },
+   {
+    "case": "last and change",
+    "origins": 400,
+    "changed_pct": 1.1739,
+    "changed_pct_95": [
+     1.0855,
+     1.2722
+    ],
+    "changed_pct_worst_5pct_of_origins": 2.96,
+    "origins_with_a_change_pct": 98.0,
+    "changed_jobs_pct": 0.867,
+    "newly_reached_pct": 0.1077,
+    "later_residents": 46067.0,
+    "mean_minutes_saved_per_resident": 0.0248,
+    "of_changes_under_5_pct": 79.0652,
+    "of_changes_5_to_9_pct": 9.358,
+    "of_changes_10_or_more_pct": 2.3236,
+    "of_changes_new_pct": 9.1704,
+    "residents_30_pct": 0.0055,
+    "jobs_30_pct": 0.0035,
+    "residents_45_pct": 0.0399,
+    "jobs_45_pct": 0.0172,
+    "residents_60_pct": 0.048,
+    "jobs_60_pct": 0.0353,
+    "residents_60_pct_95": [
+     0.0398,
+     0.0573
+    ],
+    "residents_60_pct_p95_of_origins": 1.0219,
+    "residents_60_pct_max": 7.9148,
+    "residents_60_mean_gain": 1448.395,
+    "residents_90_pct": 0.0847,
+    "jobs_90_pct": 0.0474,
+    "reached_120_pct": 0.1343
+   }
+  ]
+ },
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "clicks",
+   "--where",
+   "people",
+   "--origins",
+   "400",
+   "--metres",
+   "2400",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "734ea70-dirty",
+  "time": "2026-12-25T13:19:22"
+ }
+}

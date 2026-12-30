@@ -1,0 +1,361 @@
+line,station,wheelchair_lifts,other_lifts,level_platform,train,stairs,depth_class,floors,depth_min_m,depth_max_m,step_free,source,pdf_page
+13,Les Courtilles,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,3
+13,Les Agnettes,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,4
+13,Gabriel Péri,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,5
+13,Mairie de Clichy,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,6
+13,Porte de Clichy,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,7
+13,Brochant,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,8
+13,Saint-Denis– Université,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,9
+13,Basilique de Saint-Denis,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,10
+13,Saint-Denis–Porte de Paris,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,11
+13,Carrefour Pleyel,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,12
+13,Mairie de Saint-Ouen,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,13
+13,Garibaldi,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,14
+13,Porte de Saint-Ouen,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,15
+13,Guy Môquet,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,16
+13,La Fourche,False,False,False,,stairs,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,17
+13,Place de Clichy,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,18
+13,Liège,False,False,False,,stairs,deep,4.0,7.5,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,19
+13,Saint-Lazare,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,20
+13,Miromesnil,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,21
+13,Champs-Elysées– Clemenceau,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,22
+13,Invalides,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,23
+13,Varenne,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,24
+13,Saint-François-Xavier,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,25
+13,Duroc,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,26
+13,Montparnasse –Bienvenüe,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,27
+13,Gaîté,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,28
+13,Pernety,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,29
+13,Plaisance,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,30
+13,Porte de Vanves,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,31
+13,Malakoff–Plateau de Vanves,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,32
+13,Malakoff–Rue Étienne Dolet,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,33
+13,Châtillon–Montrouge,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf,34
+10,Boulogne–Pont de Saint-Cloud,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,4
+10,Boulogne–Jean Jaurès,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,5
+10,Michel-Ange – Molitor,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,6
+10,Chardon - Lagache,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,7
+10,Mirabeau,False,False,False,,stairs,deep,,7.5,,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,8
+10,Eglise d’Auteuil,False,False,False,,stairs,deep,,7.5,,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,9
+10,Michel-Ange – Auteuil,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,10
+10,Porte d’Auteuil,False,False,False,,stairs,deep,4.0,7.5,,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,11
+10,Javel –André Citroën,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,12
+10,Charles Michels,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,13
+10,Avenue Emile Zola,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,14
+10,La Motte-Picquet–Grenelle,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,15
+10,Ségur,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,16
+10,Duroc,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,17
+10,Vaneau,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,18
+10,Sèvres–Babylone,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,19
+10,Mabillon,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,20
+10,Odéon,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,21
+10,Cluny–La Sorbonne,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,22
+10,Maubert- Mutualité,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,23
+10,Cardinal Lemoine,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,24
+10,Jussieu,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,25
+10,Gare d’Austerlitz,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf,26
+11,Châtelet,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L11_Livret_Par_Station_Db_735253cbeb.pdf,4
+11,Hôtel de Ville,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L11_Livret_Par_Station_Db_735253cbeb.pdf,5
+11,Rambuteau,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L11_Livret_Par_Station_Db_735253cbeb.pdf,6
+11,Arts et Métiers,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L11_Livret_Par_Station_Db_735253cbeb.pdf,7
+11,République,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L11_Livret_Par_Station_Db_735253cbeb.pdf,8
+11,Goncourt,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L11_Livret_Par_Station_Db_735253cbeb.pdf,9
+11,Belleville,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L11_Livret_Par_Station_Db_735253cbeb.pdf,10
+11,Pyrénées,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L11_Livret_Par_Station_Db_735253cbeb.pdf,11
+11,Jourdain,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L11_Livret_Par_Station_Db_735253cbeb.pdf,12
+11,Place des Fêtes,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L11_Livret_Par_Station_Db_735253cbeb.pdf,13
+11,Télégraphe,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L11_Livret_Par_Station_Db_735253cbeb.pdf,14
+11,Porte des Lilas,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L11_Livret_Par_Station_Db_735253cbeb.pdf,15
+11,Mairie des Lilas,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L11_Livret_Par_Station_Db_735253cbeb.pdf,16
+12,Mairie d’Aubervilliers,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,4
+12,Aimé Césaire,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,5
+12,Front Populaire Aubervilliers,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,6
+12,Porte de la Chapelle,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,7
+12,Marx Dormoy,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,8
+12,Marcadet– Poissonniers,False,False,False,,stairs,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,9
+12,Jules Joffrin,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,10
+12,Lamarck– Caulaincourt,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,11
+12,Abbesses,False,True,False,,stairs,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,12
+12,Pigalle,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,13
+12,Saint-Georges,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,14
+12,Notre-Dame-de-Lorette,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,15
+12,Trinité – d’Estienne d’Orves,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,16
+12,Saint-Lazare,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,17
+12,Madeleine,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,18
+12,Concorde,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,19
+12,Assemblée Nationale,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,20
+12,Solférino,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,21
+12,Rue du Bac,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,22
+12,Sèvres–Babylone,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,23
+12,Rennes,False,False,False,,stairs,deep,,7.5,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,24
+12,Notre-Dame-des-Champs,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,25
+12,Montparnasse –Bienvenüe,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,26
+12,Falguière,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,27
+12,Pasteur,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,28
+12,Volontaires,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,29
+12,Vaugirard,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,30
+12,Convention,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,31
+12,Porte de Versailles,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,32
+12,Corentin Celton,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,33
+12,Mairie d’Issy,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf,34
+14,Mairie de Saint-Ouen,True,False,False,autonomous,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_L14_Livret_Par_Station_Db_1264c6ae94.pdf,4
+14,Saint-Ouen,True,False,False,autonomous,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_L14_Livret_Par_Station_Db_1264c6ae94.pdf,5
+14,Porte de Clichy,True,False,False,autonomous,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_L14_Livret_Par_Station_Db_1264c6ae94.pdf,6
+14,Pont Cardinet,True,False,False,autonomous,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_L14_Livret_Par_Station_Db_1264c6ae94.pdf,7
+14,Saint-Lazare,True,False,False,autonomous,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_L14_Livret_Par_Station_Db_1264c6ae94.pdf,8
+14,Madeleine,True,False,False,autonomous,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_L14_Livret_Par_Station_Db_1264c6ae94.pdf,9
+14,Pyramides,True,False,False,autonomous,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_L14_Livret_Par_Station_Db_1264c6ae94.pdf,10
+14,Châtelet,True,False,False,autonomous,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_L14_Livret_Par_Station_Db_1264c6ae94.pdf,11
+14,Gare de Lyon,True,False,False,autonomous,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_L14_Livret_Par_Station_Db_1264c6ae94.pdf,12
+14,Bercy,True,False,False,autonomous,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_L14_Livret_Par_Station_Db_1264c6ae94.pdf,13
+14,Cour Saint-Émilion,True,False,False,autonomous,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_L14_Livret_Par_Station_Db_1264c6ae94.pdf,14
+14,Bibliothèque François Mitterrand,True,False,False,autonomous,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_L14_Livret_Par_Station_Db_1264c6ae94.pdf,15
+14,Olympiades,True,False,False,autonomous,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_L14_Livret_Par_Station_Db_1264c6ae94.pdf,16
+1,La Défense,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,4
+1,Esplanade de la Défense,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,5
+1,Pont de Neuilly,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,6
+1,Les Sablons,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,7
+1,Porte Maillot,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,8
+1,Argentine,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,9
+1,Charles de Gaulle –Etoile,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,10
+1,George V,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,11
+1,Franklin D. Roosevelt,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,12
+1,Champs-Elysées– Clemenceau,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,13
+1,Concorde,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,14
+1,Tuileries,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,15
+1,Palais Royal–Musée du Louvre,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,16
+1,Louvre –Rivoli,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,17
+1,Châtelet,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,18
+1,Hôtel de Ville,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,19
+1,Saint-Paul,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,20
+1,Bastille,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,21
+1,Gare de Lyon,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,22
+1,Reuilly–Diderot,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,23
+1,Nation,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,24
+1,Porte de Vincennes,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,25
+1,Saint-Mandé,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,26
+1,Bérault,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,27
+1,Château de Vincennes,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf,28
+2,Porte Dauphine,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,4
+2,Victor Hugo,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,5
+2,Charles de Gaulle – Étoile,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,6
+2,Ternes,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,7
+2,Courcelles,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,8
+2,Monceau,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,9
+2,Villiers,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,10
+2,Rome,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,11
+2,Place de Clichy,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,12
+2,Blanche,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,13
+2,Pigalle,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,14
+2,Anvers,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,15
+2,Barbès–Rochechouart,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,16
+2,La Chapelle,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,17
+2,Stalingrad,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,18
+2,Jaurès,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,19
+2,Colonel Fabien,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,20
+2,Belleville,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,21
+2,Couronnes,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,22
+2,Ménilmontant,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,23
+2,Père Lachaise,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,24
+2,Philippe Auguste,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,25
+2,Alexandre Dumas,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,26
+2,Avron,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,27
+2,Nation,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf,28
+4,Porte de Clignancourt,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,4
+4,Simplon,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,5
+4,Marcadet–Poissonniers,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,6
+4,Château Rouge,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,7
+4,Barbès – Rochechouart,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,8
+4,Gare du Nord,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,9
+4,Gare de l’Est,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,10
+4,Château d’Eau,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,11
+4,Strasbourg –Saint-Denis,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,12
+4,Réaumur–Sébastopol,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,13
+4,Etienne Marcel,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,14
+4,Les Halles,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,15
+4,Châtelet,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,16
+4,Cité,False,True,False,,stairs,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,17
+4,Saint-Michel,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,18
+4,Odéon,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,19
+4,Saint-Germain-des-Prés,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,20
+4,Saint-Sulpice,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,21
+4,Saint-Placide,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,22
+4,Montparnasse –Bienvenüe,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,23
+4,Vavin,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,24
+4,Raspail,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,25
+4,Denfert-Rochereau,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,26
+4,Mouton -Duvernet,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,27
+4,Alésia,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,28
+4,Porte d’Orléans,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,29
+4,Mairie de Montrouge,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,30
+4,Barbara,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,31
+4,Bagneux—Lucie Aubrac,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf,32
+6,Charles de Gaulle–Étoile,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,4
+6,Kléber,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,5
+6,Boissière,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,6
+6,Trocadéro,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,7
+6,Passy,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,8
+6,Bir-Hakeim,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,9
+6,Dupleix,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,10
+6,La Motte-Picquet–Grenelle,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,11
+6,Cambronne,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,12
+6,Sèvres –Lecourbe,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,13
+6,Pasteur,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,14
+6,Montparnasse–Bienvenüe,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,15
+6,Edgar Quinet,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,16
+6,Raspail,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,17
+6,Denfert -Rochereau,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,18
+6,Saint-Jacques,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,19
+6,Glacière,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,20
+6,Corvisart,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,21
+6,Place d’Italie,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,22
+6,Nationale,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,23
+6,Chevaleret,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,24
+6,Quai de la Gare,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,25
+6,Bercy,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,26
+6,Dugommier,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,27
+6,Daumesnil,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,28
+6,Bel-Air,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,29
+6,Picpus,False,False,False,,stairs,shallow,,0.0,6.0,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,30
+6,Nation,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf,31
+8,Balard,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,4
+8,Lourmel,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,5
+8,Boucicaut,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,6
+8,Félix Faure,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,7
+8,Commerce,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,8
+8,La Motte-Picquet–Grenelle,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,9
+8,École Militaire,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,10
+8,La Tour-Maubourg,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,11
+8,Invalides,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,12
+8,Concorde,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,13
+8,Madeleine,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,14
+8,Opéra,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,15
+8,Richelieu–Drouot,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,16
+8,Grands Boulevards,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,17
+8,Bonne Nouvelle,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,18
+8,Strasbourg –Saint-Denis,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,19
+8,République,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,20
+8,Filles du Calvaire,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,21
+8,Saint-Sébastien–Froissart,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,22
+8,Chemin Vert,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,23
+8,Bastille,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,24
+8,Ledru-Rollin,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,25
+8,Faidherbe–Chaligny,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,26
+8,Reuilly-Diderot,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,27
+8,Montgallet,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,28
+8,Daumesnil,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,29
+8,Michel Bizot,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,30
+8,Porte Dorée,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,31
+8,Porte de Charenton,False,False,False,,stairs,deep,4.0,7.5,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,32
+8,Liberté,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,33
+8,Charenton–Écoles,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,34
+8,École Vétérinaire de Maisons-Alfort,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,35
+8,Maisons-Alfort–Stade,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,36
+8,Maisons-Alfort–Les Juilliottes,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,37
+8,Créteil– L’Échat Hôpital Henri Mondor,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,38
+8,Créteil– Université,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,39
+8,Créteil– Préfecture Hôtel de Ville,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,40
+8,Pointe du Lac,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf,41
+9,Pont de Sèvres,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,4
+9,Billancourt,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,5
+9,Marcel Sembat,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,6
+9,Porte de Saint-Cloud,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,7
+9,Exelmans,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,8
+9,Michel-Ange – Molitor,False,False,False,,stairs,deep,5.0,7.5,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,9
+9,Michel-Ange – Auteuil,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,10
+9,Jasmin,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,11
+9,Ranelagh,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,12
+9,La Muette,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,13
+9,Rue de la Pompe,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,14
+9,Trocadéro,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,15
+9,Iéna,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,16
+9,Alma–Marceau,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,17
+9,Franklin D. Roosevelt,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,18
+9,Saint-Philippe-du-Roule,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,19
+9,Miromesnil,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,20
+9,Saint-Augustin,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,21
+9,Havre – Caumartin,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,22
+9,Chaussée d’Antin–La Fayette,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,23
+9,Richelieu–Drouot,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,24
+9,Grands Boulevards,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,25
+9,Bonne Nouvelle,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,26
+9,Strasbourg –Saint-Denis,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,27
+9,République,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,28
+9,Oberkampf,False,False,False,,stairs,deep,,7.5,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,29
+9,Saint-Ambroise,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,30
+9,Voltaire,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,31
+9,Charonne,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,32
+9,Rue des Boulets,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,33
+9,Nation,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,34
+9,Buzenval,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,35
+9,Maraîchers,False,False,False,,stairs,medium,,6.0,7.5,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,36
+9,Porte de Montreuil,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,37
+9,Robespierre,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,38
+9,Croix de Chavaux,False,False,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,39
+9,Mairie de Montreuil,False,True,False,,escalators,,,,,False,https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf,40
+A,Saint-Germain-en-Laye Terminus Ouest - Ratp,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,15
+A,Le Vésinet– Le Pecq,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,16
+A,Le Vésinet– Centre,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,17
+A,Chatou– Croissy,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,18
+A,Rueil-Malmaison,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,19
+A,Nanterre –Ville,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,20
+A,Nanterre - Université,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,21
+A,Nanterre - Préfecture,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,22
+A,La Défense,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,23
+A,Charles de Gaulle –Étoile,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,24
+A,Auber,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,25
+A,Châtelet– Les Halles,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,26
+A,Gare de Lyon,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,27
+A,Nation,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,28
+A,Vincennes,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,29
+A,Fontenay-sous-Bois,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,30
+A,Nogent-sur-Marne,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,31
+A,Joinville-le-Pont,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,32
+A,Saint-Maur– Créteil,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,33
+A,Le Parc de Saint-Maur,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,34
+A,Champigny,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,35
+A,La Varenne–Chennevières,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,36
+A,Sucy–Bonneuil,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,37
+A,Boissy-Saint- Léger,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,38
+A,Val de Fontenay,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,39
+A,Neuilly-Plaisance,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,40
+A,Bry-sur-Marne,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,41
+A,Noisy-le-Grand–Mont d'Est,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,42
+A,Noisy–Champs,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,43
+A,Noisiel,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,44
+A,Lognes,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,45
+A,Torcy,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,46
+A,Bussy-Saint-Georges,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,47
+A,Val d'Europe,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,48
+A,Marne-la-Vallée – Chessy,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_A_Livret_Par_Station_Db_383e6d0a10.pdf,49
+B,Châtelet– Les Halles,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,20
+B,Saint-Michel–Notre-Dame,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,21
+B,Luxembourg,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,22
+B,Port-Royal,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,23
+B,Denfert-Rochereau,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,24
+B,Cité Universitaire,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,25
+B,Gentilly,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,26
+B,Laplace,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,27
+B,Arcueil– Cachan,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,28
+B,Bagneux,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,29
+B,Bourg-la-Reine,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,30
+B,Sceaux,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,31
+B,Fontenay-aux-Roses,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,32
+B,Robinson,False,False,True,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,33
+B,Parc de Sceaux,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,34
+B,La Croix de Berny,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,35
+B,Antony,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,36
+B,Fontaine – Michalon,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,37
+B,Les Baconnets,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,38
+B,Massy–Verrières,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,39
+B,Massy–Palaiseau,True,False,False,agent,escalators,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,40
+B,Palaiseau,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,41
+B,Palaiseau –Villebon,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,42
+B,Lozère,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,43
+B,Le Guichet,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,44
+B,Orsay–Ville,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,45
+B,Bures-sur-Yvette,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,46
+B,La Hacquinière,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,47
+B,Gif-sur-Yvette,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,48
+B,Courcelle-sur-Yvette,True,False,False,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,49
+B,Saint-Rémy-lès-Chevreuse,False,False,True,agent,stairs,,,,,True,https://assets-web.bonjour-ratp.fr/Site_RER_B_Livret_Par_Station_Db_704f0c3dc0.pdf,50

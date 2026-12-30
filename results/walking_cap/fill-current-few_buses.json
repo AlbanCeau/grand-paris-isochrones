@@ -1,0 +1,143 @@
+{
+ "name": "walking_cap/fill-current-few_buses",
+ "headline": {
+  "where": "few_buses",
+  "origins": 200,
+  "departure": "2026-12-22 08:00",
+  "unreached": 9251206.77,
+  "engine_reaches": 153161.5125,
+  "page_fills": 16518.8275,
+  "within_5": 1788.6875,
+  "page_sooner_by_over_5": 799.475,
+  "page_later_by_over_5": 150573.35,
+  "cells_unreached": 290068.515,
+  "cells_unreached_none": 286513.385,
+  "within_5_pct": 1.1678
+ },
+ "tables": {
+  "page": [
+   {
+    "case": "no_cap",
+    "minutes": 30,
+    "page_residents_pct": 1.158,
+    "p5_of_origins": -4.7916,
+    "p95_of_origins": 6.7082,
+    "max": 12.4715,
+    "origins_over_1_pct": 38.0
+   },
+   {
+    "case": "no_cap",
+    "minutes": 45,
+    "page_residents_pct": 7.2442,
+    "p5_of_origins": -0.0002,
+    "p95_of_origins": 157.9657,
+    "max": 720.8609,
+    "origins_over_1_pct": 90.5
+   },
+   {
+    "case": "no_cap",
+    "minutes": 60,
+    "page_residents_pct": 5.2588,
+    "p5_of_origins": 0.0063,
+    "p95_of_origins": 169.5467,
+    "max": 1130.5978,
+    "origins_over_1_pct": 89.5
+   },
+   {
+    "case": "no_cap",
+    "minutes": 90,
+    "page_residents_pct": 3.8005,
+    "p5_of_origins": 0.0001,
+    "p95_of_origins": 387.2755,
+    "max": 1186.3993,
+    "origins_over_1_pct": 68.5
+   },
+   {
+    "case": "all_60",
+    "minutes": 30,
+    "page_residents_pct": 1.3103,
+    "p5_of_origins": -3.8575,
+    "p95_of_origins": 6.7082,
+    "max": 12.4715,
+    "origins_over_1_pct": 36.5
+   },
+   {
+    "case": "all_60",
+    "minutes": 45,
+    "page_residents_pct": 7.3747,
+    "p5_of_origins": 0.0462,
+    "p95_of_origins": 157.9657,
+    "max": 720.8609,
+    "origins_over_1_pct": 91.0
+   },
+   {
+    "case": "all_60",
+    "minutes": 60,
+    "page_residents_pct": 5.3013,
+    "p5_of_origins": 0.2254,
+    "p95_of_origins": 167.332,
+    "max": 1138.173,
+    "origins_over_1_pct": 89.0
+   },
+   {
+    "case": "all_60",
+    "minutes": 90,
+    "page_residents_pct": 3.5307,
+    "p5_of_origins": 0.0017,
+    "p95_of_origins": 377.3564,
+    "max": 1177.1035,
+    "origins_over_1_pct": 64.5
+   },
+   {
+    "case": "all_the_way_60",
+    "minutes": 30,
+    "page_residents_pct": 1.3526,
+    "p5_of_origins": -3.8575,
+    "p95_of_origins": 6.7082,
+    "max": 12.4715,
+    "origins_over_1_pct": 36.5
+   },
+   {
+    "case": "all_the_way_60",
+    "minutes": 45,
+    "page_residents_pct": 6.6669,
+    "p5_of_origins": 0.0539,
+    "p95_of_origins": 154.4491,
+    "max": 720.8609,
+    "origins_over_1_pct": 89.5
+   },
+   {
+    "case": "all_the_way_60",
+    "minutes": 60,
+    "page_residents_pct": 2.9225,
+    "p5_of_origins": 0.0535,
+    "p95_of_origins": 107.51,
+    "max": 1095.7668,
+    "origins_over_1_pct": 84.5
+   },
+   {
+    "case": "all_the_way_60",
+    "minutes": 90,
+    "page_residents_pct": 0.2575,
+    "p5_of_origins": 0.0,
+    "p95_of_origins": 55.802,
+    "max": 168.6572,
+    "origins_over_1_pct": 47.5
+   }
+  ]
+ },
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "fill",
+   "--where",
+   "few_buses",
+   "--origins",
+   "200",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "734ea70-dirty",
+  "time": "2026-12-25T13:04:52"
+ }
+}

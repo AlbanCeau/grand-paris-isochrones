@@ -1,0 +1,25 @@
+{
+ "name": "walking_cap/city-current",
+ "headline": {
+  "city_cells": 4096,
+  "rows": 300,
+  "pairs_inside_over_60_with_the_cap": 0,
+  "pairs_to_outside_over_60": 19801546,
+  "of_them_within_60_without_a_cap": 8,
+  "outside_cells_that_lose_every_conflict": 0,
+  "their_residents": 0.0
+ },
+ "tables": {},
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "city",
+   "--origins",
+   "300",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "734ea70-dirty",
+  "time": "2026-12-25T13:05:30"
+ }
+}

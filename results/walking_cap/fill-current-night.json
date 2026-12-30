@@ -1,0 +1,143 @@
+{
+ "name": "walking_cap/fill-current-night",
+ "headline": {
+  "where": "night",
+  "origins": 200,
+  "departure": "2026-12-23 01:00",
+  "unreached": 8397961.6825,
+  "engine_reaches": 173685.05,
+  "page_fills": 124162.04,
+  "within_5": 15335.8775,
+  "page_sooner_by_over_5": 10109.6975,
+  "page_later_by_over_5": 148239.475,
+  "cells_unreached": 294447.615,
+  "cells_unreached_none": 292475.36,
+  "within_5_pct": 8.8297
+ },
+ "tables": {
+  "page": [
+   {
+    "case": "no_cap",
+    "minutes": 30,
+    "page_residents_pct": 1.7101,
+    "p5_of_origins": -0.772,
+    "p95_of_origins": 5.1028,
+    "max": 15.3844,
+    "origins_over_1_pct": 64.0
+   },
+   {
+    "case": "no_cap",
+    "minutes": 45,
+    "page_residents_pct": 8.4992,
+    "p5_of_origins": 0.3342,
+    "p95_of_origins": 99.8915,
+    "max": 251.2093,
+    "origins_over_1_pct": 92.0
+   },
+   {
+    "case": "no_cap",
+    "minutes": 60,
+    "page_residents_pct": 6.8629,
+    "p5_of_origins": 0.0964,
+    "p95_of_origins": 106.2201,
+    "max": 371.3299,
+    "origins_over_1_pct": 88.0
+   },
+   {
+    "case": "no_cap",
+    "minutes": 90,
+    "page_residents_pct": 4.6125,
+    "p5_of_origins": -0.1064,
+    "p95_of_origins": 80.9846,
+    "max": 209.42,
+    "origins_over_1_pct": 75.5
+   },
+   {
+    "case": "all_60",
+    "minutes": 30,
+    "page_residents_pct": 1.7126,
+    "p5_of_origins": -0.3921,
+    "p95_of_origins": 5.1028,
+    "max": 15.3844,
+    "origins_over_1_pct": 63.5
+   },
+   {
+    "case": "all_60",
+    "minutes": 45,
+    "page_residents_pct": 8.5383,
+    "p5_of_origins": 0.8139,
+    "p95_of_origins": 101.5027,
+    "max": 251.2093,
+    "origins_over_1_pct": 92.5
+   },
+   {
+    "case": "all_60",
+    "minutes": 60,
+    "page_residents_pct": 6.7879,
+    "p5_of_origins": 0.156,
+    "p95_of_origins": 106.2019,
+    "max": 374.222,
+    "origins_over_1_pct": 87.5
+   },
+   {
+    "case": "all_60",
+    "minutes": 90,
+    "page_residents_pct": 3.112,
+    "p5_of_origins": 0.0,
+    "p95_of_origins": 52.5675,
+    "max": 144.9903,
+    "origins_over_1_pct": 66.5
+   },
+   {
+    "case": "all_the_way_60",
+    "minutes": 30,
+    "page_residents_pct": 1.7126,
+    "p5_of_origins": -0.3921,
+    "p95_of_origins": 5.1028,
+    "max": 15.3844,
+    "origins_over_1_pct": 63.5
+   },
+   {
+    "case": "all_the_way_60",
+    "minutes": 45,
+    "page_residents_pct": 8.3888,
+    "p5_of_origins": 0.3705,
+    "p95_of_origins": 101.4974,
+    "max": 251.2093,
+    "origins_over_1_pct": 92.5
+   },
+   {
+    "case": "all_the_way_60",
+    "minutes": 60,
+    "page_residents_pct": 5.753,
+    "p5_of_origins": 0.0,
+    "p95_of_origins": 103.3713,
+    "max": 374.222,
+    "origins_over_1_pct": 84.5
+   },
+   {
+    "case": "all_the_way_60",
+    "minutes": 90,
+    "page_residents_pct": 0.7414,
+    "p5_of_origins": 0.0,
+    "p95_of_origins": 33.3689,
+    "max": 130.3316,
+    "origins_over_1_pct": 49.5
+   }
+  ]
+ },
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "fill",
+   "--where",
+   "night",
+   "--origins",
+   "200",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "734ea70-dirty",
+  "time": "2026-12-25T13:05:06"
+ }
+}

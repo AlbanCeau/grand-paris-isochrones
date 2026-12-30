@@ -1,0 +1,183 @@
+{
+ "name": "onehour/current-stepfree-45min",
+ "headline": {
+  "minutes": 45,
+  "residents": 803697.0,
+  "share": 0.0679,
+  "jobs": 1271285.5665,
+  "cells": 1076,
+  "cells_populated": 965,
+  "cells_jobs_only": 94,
+  "cells_empty_neighbours": 17,
+  "best_seed": "Châtelet - Les Halles",
+  "near_miss_residents": {
+   "1-1 min": 97250.5,
+   "2-5 min": 693353.5,
+   "6-15 min": 2079357.5
+  },
+  "network": "f091a6da3092e9fd"
+ },
+ "tables": {
+  "starts": [
+   {
+    "seed": "Châtelet - Les Halles",
+    "candidates": 9212,
+    "candidates_M": 4.8233,
+    "start": "peel",
+    "start_M": 0.6759,
+    "final_M": 0.8037,
+    "cells": 1059,
+    "ball_M": 0.3576,
+    "ball_feasible": true,
+    "seconds": 0
+   },
+   {
+    "seed": "Châtelet - Les Halles",
+    "candidates": 9212,
+    "candidates_M": 4.8233,
+    "start": "grow",
+    "start_M": 0.3576,
+    "final_M": 0.8005,
+    "cells": 1066,
+    "ball_M": 0.3576,
+    "ball_feasible": true,
+    "seconds": 0
+   },
+   {
+    "seed": "Rosa Parks",
+    "candidates": 6133,
+    "candidates_M": 3.5932,
+    "start": "peel",
+    "start_M": 0.6807,
+    "final_M": 0.7974,
+    "cells": 1060,
+    "ball_M": 0.2289,
+    "ball_feasible": true,
+    "seconds": 0
+   },
+   {
+    "seed": "Rosa Parks",
+    "candidates": 6133,
+    "candidates_M": 3.5932,
+    "start": "grow",
+    "start_M": 0.2289,
+    "final_M": 0.7994,
+    "cells": 1063,
+    "ball_M": 0.2289,
+    "ball_feasible": true,
+    "seconds": 0
+   },
+   {
+    "seed": "Nation",
+    "candidates": 6840,
+    "candidates_M": 3.7871,
+    "start": "peel",
+    "start_M": 0.6788,
+    "final_M": 0.8037,
+    "cells": 1059,
+    "ball_M": 0.3579,
+    "ball_feasible": true,
+    "seconds": 0
+   },
+   {
+    "seed": "Nation",
+    "candidates": 6840,
+    "candidates_M": 3.7871,
+    "start": "grow",
+    "start_M": 0.3579,
+    "final_M": 0.8025,
+    "cells": 1071,
+    "ball_M": 0.3579,
+    "ball_feasible": true,
+    "seconds": 0
+   },
+   {
+    "seed": "Neuilly - Porte Maillot",
+    "candidates": 6313,
+    "candidates_M": 3.6342,
+    "start": "peel",
+    "start_M": 0.6915,
+    "final_M": 0.8027,
+    "cells": 1060,
+    "ball_M": 0.2736,
+    "ball_feasible": true,
+    "seconds": 0
+   },
+   {
+    "seed": "Neuilly - Porte Maillot",
+    "candidates": 6313,
+    "candidates_M": 3.6342,
+    "start": "grow",
+    "start_M": 0.2736,
+    "final_M": 0.7996,
+    "cells": 1062,
+    "ball_M": 0.2736,
+    "ball_feasible": true,
+    "seconds": 0
+   },
+   {
+    "seed": "Porte de Clichy",
+    "candidates": 5748,
+    "candidates_M": 3.4009,
+    "start": "peel",
+    "start_M": 0.6991,
+    "final_M": 0.8027,
+    "cells": 1060,
+    "ball_M": 0.3874,
+    "ball_feasible": true,
+    "seconds": 0
+   },
+   {
+    "seed": "Porte de Clichy",
+    "candidates": 5748,
+    "candidates_M": 3.4009,
+    "start": "grow",
+    "start_M": 0.3874,
+    "final_M": 0.8033,
+    "cells": 1058,
+    "ball_M": 0.3874,
+    "ball_feasible": true,
+    "seconds": 0
+   },
+   {
+    "seed": "Denfert-Rochereau",
+    "candidates": 5471,
+    "candidates_M": 3.3292,
+    "start": "peel",
+    "start_M": 0.7039,
+    "final_M": 0.802,
+    "cells": 1062,
+    "ball_M": 0.3035,
+    "ball_feasible": true,
+    "seconds": 0
+   },
+   {
+    "seed": "Denfert-Rochereau",
+    "candidates": 5471,
+    "candidates_M": 3.3292,
+    "start": "grow",
+    "start_M": 0.3035,
+    "final_M": 0.7916,
+    "cells": 1063,
+    "ball_M": 0.3035,
+    "ball_feasible": true,
+    "seconds": 0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "one_hour_city.py",
+  "argv": [
+   "--scenario",
+   "current-stepfree",
+   "--minutes",
+   "45",
+   "60",
+   "75",
+   "90"
+  ],
+  "scenario": "current-stepfree",
+  "commit": "139f408",
+  "time": "2026-12-27T15:47:57"
+ }
+}

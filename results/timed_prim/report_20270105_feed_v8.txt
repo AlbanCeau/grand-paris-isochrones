@@ -1,0 +1,27 @@
+=== per request: 291 of 300 with a time on both sides
+turning up at random     model − PRIM: median -2.6 min, mean -5.1, mean |diff| 5.5, within ±3: 54%, ±5: 66%
+timed (trip caught)      model − PRIM: median -4.1 min, mean -5.2, mean |diff| 5.7, within ±3: 41%, ±5: 56%
+wait removed by timing   model − PRIM: median +0.0 min, mean +0.1, mean |diff| 3.3, within ±3: 67%, ±5: 77%
+wait removed: model median 4.0 min (mean 6.6), PRIM median 3.9 (mean 6.4); correlation 0.72
+
+=== per pair (the 5 requests' figures): 59 pairs
+all      n= 59 | random: model − PRIM median -4.1, |diff| 5.4 | timed: median -4.6, |diff| 5.8 | gain from timing: model 6.0, PRIM 5.1 (medians)
+gain>=5  n= 29 | random: model − PRIM median -4.7, |diff| 5.5 | timed: median -4.8, |diff| 7.1 | gain from timing: model 8.0, PRIM 5.5 (medians)
+random   n= 30 | random: model − PRIM median -4.1, |diff| 5.2 | timed: median -4.5, |diff| 4.6 | gain from timing: model 5.0, PRIM 4.8 (medians)
+model over the full hour (60 departures): gain from timing median 5.0 min, sampled requests 6.0
+largest timed gaps:
+ pair    kind  minute  model_untimed  prim_untimed  model_trip  prim_trip            prim_route
+   44 gain>=5      42           69.0          88.7        54.0       82.6         B > D > Tzen4
+   12 gain>=5      46           58.0          87.6        58.0       86.0              1102 > J
+   30 gain>=5      39           80.0         105.4        69.0       95.8               A > 432
+   44 gain>=5      54           57.0          88.7        54.0       79.6         B > D > Tzen4
+   44 gain>=5      18           63.0          79.7        54.0       78.0    6 > 14 > D > Tzen4
+   50 gain>=5      53           61.0          91.0        61.0       84.1         14 > A > 6516
+   44 gain>=5      30           81.0          82.7        54.0       77.0    6 > 14 > D > Tzen4
+   14 gain>=5      35           82.0         102.1        76.0       94.8          6411 > A > E
+   17  random      21           64.0          83.4        64.0       82.3 450 > TVM > 382 > 319
+   46 gain>=5      38           85.0          94.4        75.0       92.9         217 > D > T11
+
+→ outputs/validation/prim_timed_20270105.csv
+
+[exited with code 0]

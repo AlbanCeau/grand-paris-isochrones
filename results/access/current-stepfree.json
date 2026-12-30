@@ -1,0 +1,32 @@
+{
+ "name": "access/current-stepfree",
+ "headline": {
+  "network": "5db5c5dd8c755a4d",
+  "cells": 79722,
+  "residents": 11837816,
+  "residents_30min_median": 105420,
+  "residents_30min_mean": 165502,
+  "jobs_30min_median": 39999,
+  "jobs_30min_mean": 123863,
+  "residents_45min_median": 427570,
+  "residents_45min_mean": 653288,
+  "jobs_45min_median": 198409,
+  "jobs_45min_mean": 542785,
+  "residents_60min_median": 1497350,
+  "residents_60min_mean": 1909003,
+  "jobs_60min_median": 1174822,
+  "jobs_60min_mean": 1436786
+ },
+ "tables": {},
+ "stamp": {
+  "script": "access_summary.py",
+  "argv": [
+   "--scenario",
+   "current-stepfree"
+  ],
+  "scenario": "current-stepfree",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T00:36:26",
+  "matrix": "1017a83d3155d20d"
+ }
+}

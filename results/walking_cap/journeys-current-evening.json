@@ -1,0 +1,63 @@
+{
+ "name": "walking_cap/journeys-current-evening",
+ "headline": {
+  "where": "evening",
+  "departure": "2026-12-22 22:30",
+  "journeys": 800,
+  "longest_walk_median_min": 34.2667,
+  "saved_median_min": 2.0,
+  "minutes_median": 106.0
+ },
+ "tables": {
+  "longest_walk_pct": [
+   {
+    "band": "under 30",
+    "pct": 18.7416
+   },
+   {
+    "band": "30-35",
+    "pct": 32.5615
+   },
+   {
+    "band": "35-45",
+    "pct": 21.7202
+   },
+   {
+    "band": "45-60",
+    "pct": 15.9362
+   },
+   {
+    "band": "60 or more",
+    "pct": 11.0404
+   }
+  ],
+  "kind_pct": [
+   {
+    "kind": "all the way",
+    "pct": 9.2659
+   },
+   {
+    "kind": "to the first stop",
+    "pct": 71.885
+   },
+   {
+    "kind": "under 30 min, by another way",
+    "pct": 18.8491
+   }
+  ]
+ },
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "journeys",
+   "--where",
+   "evening",
+   "--show",
+   "14",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "3f075bf",
+  "time": "2026-12-25T12:41:06"
+ }
+}

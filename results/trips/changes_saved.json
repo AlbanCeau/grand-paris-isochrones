@@ -1,0 +1,110 @@
+{
+ "name": "trips/changes_saved",
+ "headline": {
+  "60min_three_changes_or_more": 0.1416,
+  "60min_two_changes": 0.3911,
+  "60min_vs_one_change_exists": 0.9933,
+  "60min_vs_one_change_longer_by_median": 6,
+  "60min_vs_one_change_longer_by_p90": 14,
+  "60min_vs_one_change_5_min_at_most": 0.4734,
+  "60min_vs_two_changes_exists": 1.0,
+  "60min_vs_two_changes_longer_by_median": 1,
+  "60min_vs_two_changes_longer_by_p90": 3,
+  "60min_vs_two_changes_5_min_at_most": 0.9784
+ },
+ "tables": {
+  "by_cap": [
+   {
+    "up_to_min": 45,
+    "three_changes_or_more": 0.0398,
+    "two_changes": 0.282,
+    "vs_one_change_exists": 1.0,
+    "vs_one_change_longer_by_median": 4,
+    "vs_one_change_longer_by_p90": 9,
+    "vs_one_change_5_min_at_most": 0.7128,
+    "vs_two_changes_exists": 1.0,
+    "vs_two_changes_longer_by_median": 1,
+    "vs_two_changes_longer_by_p90": 2,
+    "vs_two_changes_5_min_at_most": 0.9973
+   },
+   {
+    "up_to_min": 60,
+    "three_changes_or_more": 0.1416,
+    "two_changes": 0.3911,
+    "vs_one_change_exists": 0.9933,
+    "vs_one_change_longer_by_median": 6,
+    "vs_one_change_longer_by_p90": 14,
+    "vs_one_change_5_min_at_most": 0.4734,
+    "vs_two_changes_exists": 1.0,
+    "vs_two_changes_longer_by_median": 1,
+    "vs_two_changes_longer_by_p90": 3,
+    "vs_two_changes_5_min_at_most": 0.9784
+   },
+   {
+    "up_to_min": 90,
+    "three_changes_or_more": 0.3311,
+    "two_changes": 0.3902,
+    "vs_one_change_exists": 0.8085,
+    "vs_one_change_longer_by_median": 8,
+    "vs_one_change_longer_by_p90": 23,
+    "vs_one_change_5_min_at_most": 0.2409,
+    "vs_two_changes_exists": 0.9974,
+    "vs_two_changes_longer_by_median": 2,
+    "vs_two_changes_longer_by_p90": 6,
+    "vs_two_changes_5_min_at_most": 0.8665
+   },
+   {
+    "up_to_min": 120,
+    "three_changes_or_more": 0.4154,
+    "two_changes": 0.3622,
+    "vs_one_change_exists": 0.5808,
+    "vs_one_change_longer_by_median": 9,
+    "vs_one_change_longer_by_p90": 22,
+    "vs_one_change_5_min_at_most": 0.1693,
+    "vs_two_changes_exists": 0.9037,
+    "vs_two_changes_longer_by_median": 2,
+    "vs_two_changes_longer_by_p90": 8,
+    "vs_two_changes_5_min_at_most": 0.7414
+   }
+  ],
+  "60min_each_half": [
+   {
+    "up_to_min": 60,
+    "three_changes_or_more": 0.133,
+    "two_changes": 0.3908,
+    "vs_one_change_exists": 0.9929,
+    "vs_one_change_longer_by_median": 6,
+    "vs_one_change_longer_by_p90": 14,
+    "vs_one_change_5_min_at_most": 0.4789,
+    "vs_two_changes_exists": 1.0,
+    "vs_two_changes_longer_by_median": 1,
+    "vs_two_changes_longer_by_p90": 3,
+    "vs_two_changes_5_min_at_most": 0.9825
+   },
+   {
+    "up_to_min": 60,
+    "three_changes_or_more": 0.1513,
+    "two_changes": 0.3913,
+    "vs_one_change_exists": 0.9936,
+    "vs_one_change_longer_by_median": 6,
+    "vs_one_change_longer_by_p90": 14,
+    "vs_one_change_5_min_at_most": 0.4679,
+    "vs_two_changes_exists": 1.0,
+    "vs_two_changes_longer_by_median": 1,
+    "vs_two_changes_longer_by_p90": 3,
+    "vs_two_changes_5_min_at_most": 0.9742
+   }
+  ]
+ },
+ "stamp": {
+  "script": "changes_saved.py",
+  "argv": [
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "f610229",
+  "time": "2026-12-25T14:58:27",
+  "origins": 240,
+  "seed": 7
+ }
+}

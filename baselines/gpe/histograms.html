@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Grand Paris Express: travel times between places</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+.viz-root { color-scheme: light; --surface-1: #ffffff; --surface-2: #f6f6f4; --text-primary: #191919;
+  --text-secondary: #666666; --grid: #e6e6e6; --series-1: #257de0; --series-2: #f47230; }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .viz-root { color-scheme: dark;
+  --surface-1: #191919; --surface-2: #222220; --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #333333;
+  --series-1: #338ced; --series-2: #e76624; } }
+:root[data-theme="dark"] .viz-root { color-scheme: dark; --surface-1: #191919; --surface-2: #222220;
+  --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #333333; --series-1: #338ced; --series-2: #e76624; }
+body { margin: 0; }
+.viz-root { background: var(--surface-1); color: var(--text-primary); min-height: 100vh;
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding: 24px 28px 40px; box-sizing: border-box; }
+h1 { font-size: 20px; margin: 0 0 4px; } h2 { font-size: 15px; margin: 0 0 2px; }
+.sub { color: var(--text-secondary); max-width: 920px; margin: 0 0 14px; }
+.controls { display: flex; gap: 16px; align-items: center; margin: 0 0 18px; flex-wrap: wrap; }
+select, button { font: inherit; color: var(--text-primary); background: var(--surface-2); border: 1px solid var(--grid);
+  border-radius: 6px; padding: 4px 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 28px 36px; }
+.card { min-width: 0; }
+.tiles { display: flex; gap: 22px; margin: 6px 0 4px; flex-wrap: wrap; }
+.tile b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+.tile span { color: var(--text-secondary); font-size: 12px; }
+.legend { display: flex; gap: 16px; font-size: 12px; color: var(--text-secondary); margin: 6px 0 0; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -2px; margin-right: 5px; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { fill: var(--text-secondary); font-size: 11px; font-variant-numeric: tabular-nums; }
+.note { color: var(--text-secondary); font-size: 12px; margin-top: 4px; }
+#tip { position: fixed; pointer-events: none; background: var(--surface-1); color: var(--text-primary);
+  border: 1px solid var(--grid); border-radius: 6px; padding: 6px 9px; font-size: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.15);
+  display: none; font-variant-numeric: tabular-nums; white-space: nowrap; }
+table { border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 12px; margin-top: 8px; }
+th, td { padding: 3px 10px; text-align: right; border-bottom: 1px solid var(--grid); }
+th:first-child, td:first-child { text-align: left; }
+th { color: var(--text-secondary); font-weight: 500; }
+</style></head>
+<body><div class="viz-root">
+<h1>What the Grand Paris Express does for travel between places</h1>
+<p class="sub">Every ordered pair of 200 m cells with residents or jobs, weighted by the product of residents at both ends
+(people ↔ people) or by residents at the origin × jobs at the destination (home → work). Door-to-door transit and walking,
+median over departures 08:00–09:00 on a Tuesday; current network vs the complete Grand Paris Express (2031, L15 as a ring).
+Bars: share of weighted pairs in each 5-minute travel-time bin.</p>
+<div class="controls"><label>Area <select id="area"></select></label>
+<button id="toggle">Table view</button></div>
+<div id="charts" class="grid"></div>
+<div id="tables" style="display:none"></div>
+<div id="tip"></div>
+</div>
+<script>
+const DATA = {"paris_pc": {"cells": 15323, "residents": 6441638.0, "jobs": 4068893.53065498, "weights": {"pop_pop": {"bins": {"current": [0.05, 0.215, 0.535, 1.14, 2.009, 3.11, 4.547, 6.224, 7.897, 9.313, 10.197, 10.463, 10.071, 9.044, 7.599, 5.942, 4.318, 2.922, 1.868, 1.137, 0.65, 0.363, 0.19, 0.097], "gpe2031": [0.05, 0.215, 0.535, 1.144, 2.042, 3.268, 5.02, 7.206, 9.486, 11.401, 12.395, 12.172, 10.772, 8.615, 6.254, 4.072, 2.448, 1.375, 0.732, 0.39, 0.203, 0.105, 0.051, 0.024]}, "over": {"current": 0.099, "gpe2031": 0.024}, "gain": {"lt0": 0.0, "0": 60.061, "bins": [["1\u20134", 14.963], ["5\u20139", 9.72], ["10\u201314", 6.404], ["15\u201319", 4.072], ["20\u201329", 3.782], ["30+", 0.923]]}, "summary": {"current": {"mean_min_reached": 56.96, "median_min": 57, "share_unreached": 0.00099, "share_within_30": 0.0706, "share_within_45": 0.2573, "share_within_60": 0.557, "share_within_90": 0.9559}, "gpe2031": {"mean_min_reached": 53.37, "median_min": 53, "share_unreached": 0.00024, "share_within_30": 0.0725, "share_within_45": 0.2897, "share_within_60": 0.6493, "share_within_90": 0.9847, "share_faster": 0.3994, "share_slower": 0.0, "share_gain_5min_plus": 0.2498, "share_gain_10min_plus": 0.1526}}}, "pop_jobs": {"bins": {"current": [0.046, 0.22, 0.646, 1.568, 3.027, 4.84, 6.74, 8.461, 9.827, 10.594, 10.662, 10.037, 8.85, 7.296, 5.66, 4.131, 2.836, 1.852, 1.165, 0.69, 0.398, 0.223, 0.118, 0.058], "gpe2031": [0.046, 0.22, 0.646, 1.576, 3.077, 5.04, 7.256, 9.412, 11.178, 12.207, 12.118, 10.88, 8.889, 6.611, 4.508, 2.796, 1.629, 0.903, 0.482, 0.256, 0.134, 0.069, 0.035, 0.017]}, "over": {"current": 0.056, "gpe2031": 0.014}, "gain": {"lt0": 0.0, "0": 68.063, "bins": [["1\u20134", 13.33], ["5\u20139", 7.906], ["10\u201314", 4.784], ["15\u201319", 2.865], ["20\u201329", 2.449], ["30+", 0.562]]}, "summary": {"current": {"mean_min_reached": 52.18, "median_min": 51, "share_unreached": 0.00056, "share_within_30": 0.1035, "share_within_45": 0.3537, "share_within_60": 0.6667, "share_within_90": 0.9729}, "gpe2031": {"mean_min_reached": 49.57, "median_min": 49, "share_unreached": 0.00014, "share_within_30": 0.106, "share_within_45": 0.3845, "share_within_60": 0.7366, "share_within_90": 0.9899, "share_faster": 0.3194, "share_slower": 0.0, "share_gain_5min_plus": 0.1861, "share_gain_10min_plus": 0.107}}}}}, "pc_without_paris": {"cells": 13081, "residents": 4468002.0, "jobs": 2261178.82830754, "weights": {"pop_pop": {"bins": {"current": [0.046, 0.183, 0.352, 0.635, 1.041, 1.519, 2.074, 2.727, 3.561, 4.931, 7.04, 9.351, 11.154, 11.962, 11.537, 9.984, 7.781, 5.501, 3.608, 2.221, 1.285, 0.727, 0.384, 0.197], "gpe2031": [0.046, 0.183, 0.352, 0.643, 1.105, 1.799, 2.846, 4.284, 6.034, 8.234, 10.819, 12.722, 13.086, 11.932, 9.594, 6.739, 4.289, 2.496, 1.335, 0.705, 0.37, 0.197, 0.099, 0.046]}, "over": {"current": 0.2, "gpe2031": 0.043}, "gain": {"lt0": 0.0, "0": 37.745, "bins": [["1\u20134", 18.644], ["5\u20139", 14.905], ["10\u201314", 11.282], ["15\u201319", 7.771], ["20\u201329", 7.593], ["30+", 1.903]]}, "summary": {"current": {"mean_min_reached": 65.73, "median_min": 67, "share_unreached": 0.002, "share_within_30": 0.0378, "share_within_45": 0.1214, "share_within_60": 0.3346, "share_within_90": 0.9138}, "gpe2031": {"mean_min_reached": 59.26, "median_min": 60, "share_unreached": 0.00043, "share_within_30": 0.0413, "share_within_45": 0.1729, "share_within_60": 0.4907, "share_within_90": 0.972, "share_faster": 0.6225, "share_slower": 0.0, "share_gain_5min_plus": 0.4361, "share_gain_10min_plus": 0.2871}}}, "pop_jobs": {"bins": {"current": [0.042, 0.182, 0.386, 0.74, 1.237, 1.8, 2.426, 3.258, 4.548, 6.553, 9.048, 10.958, 11.867, 11.572, 10.317, 8.316, 6.118, 4.173, 2.716, 1.645, 0.967, 0.551, 0.294, 0.145], "gpe2031": [0.042, 0.182, 0.387, 0.76, 1.357, 2.231, 3.439, 5.043, 7.013, 9.537, 12.08, 13.246, 12.633, 10.797, 8.23, 5.517, 3.393, 1.918, 1.036, 0.556, 0.295, 0.158, 0.08, 0.038]}, "over": {"current": 0.141, "gpe2031": 0.033}, "gain": {"lt0": 0.0, "0": 42.304, "bins": [["1\u20134", 18.951], ["5\u20139", 14.317], ["10\u201314", 10.161], ["15\u201319", 6.646], ["20\u201329", 6.071], ["30+", 1.442]]}, "summary": {"current": {"mean_min_reached": 62.71, "median_min": 63, "share_unreached": 0.00141, "share_within_30": 0.0439, "share_within_45": 0.1462, "share_within_60": 0.4118, "share_within_90": 0.9354}, "gpe2031": {"mean_min_reached": 57.12, "median_min": 58, "share_unreached": 0.00033, "share_within_30": 0.0496, "share_within_45": 0.2045, "share_within_60": 0.5532, "share_within_90": 0.978, "share_faster": 0.577, "share_slower": 0.0, "share_gain_5min_plus": 0.3875, "share_gain_10min_plus": 0.2443}}}}}};
+const NAMES = { current: "Current network", gpe2031: "Grand Paris Express (2031)" };
+const WEIGHTS = { pop_pop: "Residents × residents", pop_jobs: "Residents × jobs (home → work)" };
+const AREAS = { paris_pc: "Paris + petite couronne (75, 92, 93, 94)", pc_without_paris: "Petite couronne without Paris (92, 93, 94)" };
+const sel = document.getElementById("area"), tip = document.getElementById("tip");
+for (const a of Object.keys(DATA)) sel.add(new Option(AREAS[a], a));
+const fmtM = n => (n / 1e6).toFixed(2) + " M";
+const pct = v => v.toFixed(1) + "%";
+function showTip(e, html) { tip.innerHTML = html; tip.style.display = "block";
+  tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = (e.clientY + 14) + "px"; }
+const hideTip = () => tip.style.display = "none";
+const NS = "http://www.w3.org/2000/svg";
+function el(tag, attrs, parent) { const x = document.createElementNS(NS, tag); for (const k in attrs) x.setAttribute(k, attrs[k]);
+  parent && parent.appendChild(x); return x; }
+// a rounded-top bar anchored to the baseline (4 px data end)
+function bar(g, x, y, w, h, fill) {
+  const r = Math.min(4, w / 2, h);
+  el("path", { d: `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`, fill }, g);
+}
+function axisY(svg, P, W, H, max, step) {
+  for (let v = 0; v <= max + 1e-9; v += step) {
+    const y = P.t + H - v / max * H;
+    el("line", { x1: P.l, x2: P.l + W, y1: y, y2: y, stroke: "var(--grid)", "stroke-width": 1 }, svg);
+    el("text", { x: P.l - 6, y: y + 4, "text-anchor": "end" }, svg).textContent = v + "%";
+  }
+}
+function niceMax(m) { const s = m > 12 ? 5 : m > 6 ? 2 : 1; return { max: Math.ceil(m / s) * s, step: s }; }
+function histogram(card, w) {
+  const vw = 560, vh = 250, P = { l: 40, r: 8, t: 10, b: 34 }, W = vw - P.l - P.r, H = vh - P.t - P.b;
+  const svg = el("svg", { viewBox: `0 0 ${vw} ${vh}`, role: "img", "aria-label": `${WEIGHTS[w.key]} travel-time histogram` }, card);
+  const cur = w.bins.current, gpe = w.bins.gpe2031, n = cur.length;
+  const { max, step } = niceMax(Math.max(...cur, ...gpe));
+  axisY(svg, P, W, H, max, step);
+  const slot = W / n, bw = (slot - 2 - 4) / 2;  // two bars per bin, 2 px gap between them, 4 px between bins
+  for (let i = 0; i < n; i++) {
+    const x0 = P.l + i * slot + 2;
+    const g = el("g", {}, svg);
+    [[cur[i], "var(--series-1)"], [gpe[i], "var(--series-2)"]].forEach(([v, c], k) =>
+      bar(g, x0 + k * (bw + 2), P.t + H - v / max * H, bw, v / max * H, c));
+    const hit = el("rect", { x: P.l + i * slot, y: P.t, width: slot, height: H, fill: "transparent" }, svg);
+    const lo = i * 5, d = gpe[i] - cur[i];
+    hit.addEventListener("mousemove", e => showTip(e, `<b>${lo}–${lo + 5} min</b><br>` +
+      `<span style="color:var(--series-1)">■</span> Current ${pct(cur[i])}<br>` +
+      `<span style="color:var(--series-2)">■</span> GPE 2031 ${pct(gpe[i])} (${d >= 0 ? "+" : "−"}${Math.abs(d).toFixed(1)} pts)`));
+    hit.addEventListener("mouseleave", hideTip);
+    if (i % 2 === 0) el("text", { x: P.l + i * slot, y: P.t + H + 14, "text-anchor": "middle" }, svg).textContent = lo;
+  }
+  el("text", { x: P.l + W, y: P.t + H + 14, "text-anchor": "middle" }, svg).textContent = 120;
+  el("line", { x1: P.l, x2: P.l + W, y1: P.t + H, y2: P.t + H, stroke: "var(--text-secondary)", "stroke-width": 1 }, svg);
+  el("text", { x: P.l + W / 2, y: vh - 4, "text-anchor": "middle" }, svg).textContent = "door-to-door travel time (minutes)";
+}
+function gainChart(card, w) {
+  const vw = 560, vh = 160, P = { l: 40, r: 8, t: 20, b: 32 }, W = vw - P.l - P.r, H = vh - P.t - P.b;
+  const svg = el("svg", { viewBox: `0 0 ${vw} ${vh}`, role: "img", "aria-label": "time gained histogram" }, card);
+  const items = [["no gain", w.gain["0"]], ...w.gain.bins];
+  const { max, step } = niceMax(Math.max(...items.map(x => x[1])));
+  axisY(svg, P, W, H, max, step * (max > 20 ? 2 : 1));
+  const slot = W / items.length, bw = slot - 6;
+  items.forEach(([label, v], i) => {
+    const x = P.l + i * slot + 3;
+    bar(svg, x, P.t + H - v / max * H, bw, v / max * H, i === 0 ? "var(--grid)" : "var(--series-2)");
+    el("text", { x: x + bw / 2, y: P.t + H - v / max * H - 4, "text-anchor": "middle" }, svg).textContent = pct(v);
+    el("text", { x: x + bw / 2, y: P.t + H + 14, "text-anchor": "middle" }, svg).textContent = label;
+    const hit = el("rect", { x: P.l + i * slot, y: P.t, width: slot, height: H, fill: "transparent" }, svg);
+    hit.addEventListener("mousemove", e => showTip(e, `<b>${i ? label + " min faster" : "Same time"}</b><br>${pct(v)} of weighted pairs`));
+    hit.addEventListener("mouseleave", hideTip);
+  });
+  el("line", { x1: P.l, x2: P.l + W, y1: P.t + H, y2: P.t + H, stroke: "var(--text-secondary)", "stroke-width": 1 }, svg);
+  el("text", { x: P.l + W / 2, y: vh - 2, "text-anchor": "middle" }, svg).textContent = "minutes gained with the GPE, per pair";
+}
+function render() {
+  const A = DATA[sel.value], charts = document.getElementById("charts"), tables = document.getElementById("tables");
+  charts.innerHTML = ""; tables.innerHTML = "";
+  for (const key of ["pop_pop", "pop_jobs"]) {
+    const w = { key, ...A.weights[key] }, s = w.summary, c = s.current, g = s.gpe2031;
+    const card = document.createElement("div"); card.className = "card"; charts.appendChild(card);
+    card.innerHTML = `<h2>${WEIGHTS[key]}</h2>
+      <div class="tiles">
+        <div class="tile"><b>${c.mean_min_reached.toFixed(1)} → ${g.mean_min_reached.toFixed(1)} min</b><span>weighted mean travel time (${(g.mean_min_reached - c.mean_min_reached).toFixed(1)} min)</span></div>
+        <div class="tile"><b>${Math.round(100 * c.share_within_60)}% → ${Math.round(100 * g.share_within_60)}%</b><span>of pairs within 60 min</span></div>
+        <div class="tile"><b>${Math.round(100 * g.share_faster)}%</b><span>of pairs faster · ${Math.round(100 * g.share_gain_10min_plus)}% by 10 min or more</span></div>
+      </div>
+      <div class="legend"><span><i style="background:var(--series-1)"></i>${NAMES.current}</span>
+        <span><i style="background:var(--series-2)"></i>${NAMES.gpe2031}</span></div>`;
+    histogram(card, w);
+    const note = document.createElement("div"); note.className = "note";
+    note.textContent = `Beyond 120 min or not reachable: ${pct(w.over.current)} now, ${pct(w.over.gpe2031)} with the GPE. Slower with the GPE: ${pct(w.gain.lt0)}.`;
+    card.appendChild(note);
+    gainChart(card, w);
+    // table view
+    const rows = w.bins.current.map((v, i) => `<tr><td>${i * 5}–${i * 5 + 5} min</td><td>${pct(v)}</td><td>${pct(w.bins.gpe2031[i])}</td></tr>`).join("");
+    const sum = k => `<tr><td>${k.replace(/_/g, " ")}</td><td>${c[k]}</td><td>${g[k]}</td></tr>`;
+    tables.innerHTML += `<h2 style="margin-top:16px">${WEIGHTS[key]}</h2><table><tr><th>Travel time</th><th>${NAMES.current}</th><th>${NAMES.gpe2031}</th></tr>${rows}
+      <tr><td>120+ / not reachable</td><td>${pct(w.over.current)}</td><td>${pct(w.over.gpe2031)}</td></tr>
+      ${["mean_min_reached", "median_min", "share_within_30", "share_within_45", "share_within_60", "share_within_90", "share_unreached"].map(sum).join("")}</table>
+      <table><tr><th>Minutes gained</th><th>Share of pairs</th></tr><tr><td>slower</td><td>${pct(w.gain.lt0)}</td></tr><tr><td>0</td><td>${pct(w.gain["0"])}</td></tr>
+      ${w.gain.bins.map(([l, v]) => `<tr><td>${l}</td><td>${pct(v)}</td></tr>`).join("")}</table>`;
+  }
+  const sub = document.createElement("p"); sub.className = "note"; sub.style.gridColumn = "1 / -1";
+  sub.textContent = `${A.cells.toLocaleString("en")} cells, ${fmtM(A.residents)} residents, ${fmtM(A.jobs)} jobs; pairs of a cell with itself left out.`;
+  charts.appendChild(sub);
+}
+sel.addEventListener("change", render);
+document.getElementById("toggle").addEventListener("click", e => {
+  const t = document.getElementById("tables"), c = document.getElementById("charts"), show = t.style.display === "none";
+  t.style.display = show ? "" : "none"; c.style.display = show ? "none" : ""; e.target.textContent = show ? "Chart view" : "Table view";
+});
+render();
+</script></body></html>

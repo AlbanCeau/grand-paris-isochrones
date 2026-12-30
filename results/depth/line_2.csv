@@ -1,0 +1,26 @@
+order,station,flights_best,direction,height_m,height_source,mezzanine,lift_drawn,structure,confidence,notes,wikipedia_oldid,drawing
+1,Porte Dauphine,2,down,,,no,no,vault under the avenue (terminal loop),medium,stairs to a hall then a flight to the platform,241250775,porte_dauphine.png
+2,Victor Hugo,2,down,,,no,no,vault under the square,medium,stairs to end halls with the gates then a short flight to each platform,236109256,victor_hugo.png
+3,Charles de Gaulle - Étoile,3,down,,,yes,no,under the square,medium,"line 2 below line 1: ring corridor, then the line 1 level, then line 2 (tagged deep: profunda)",236109236,etoile.png
+4,Ternes,1,down,,,no,no,vault under the boulevard,medium,stairs to an end hall at platform level,236109161,ternes.png
+5,Courcelles,1,down,,,no,no,vault under the boulevard,medium,stairs to an end hall at platform level; Wikipedia: two fixed stairs either side of the boulevard,235284301,courcelles.png
+6,Monceau,2,down,,,no,no,vault under the boulevard,medium,single access: stairs to an end hall then a short flight to each platform,234244278,monceau.png
+7,Villiers,1,down,,,no,no,vault under the boulevard (line 3 below),medium,west access straight to the line 2 platform end; Wikipedia: line 3 lowered 1.6 m to pass under line 2,241844542,villiers.png
+8,Rome,2,down,,,no,no,flush under the boulevard on a metal deck,high,"Wikipedia: flush under the roadway, the line crosses the Saint-Lazare railway cutting just west; end hall then a short flight to each platform",235754711,rome.png
+9,Place de Clichy,2,down,,,no,no,vault under the square (line 13 below),medium,stairs to end halls then a flight to each platform,236073775,place_de_clichy.png
+10,Blanche,2,down,,,no,no,vault under the boulevard,medium,single access: stairs to an end hall then a short flight to each platform,236073891,blanche.png
+11,Pigalle,2,down,,,no,no,vault under the boulevard (line 12 below),medium,stairs to an end hall then a short flight to the platform,236888353,pigalle.png
+12,Anvers,2,down,,,no,no,vault under the boulevard,medium,single access: stairs to an end hall then a short flight to each platform; last underground station before the viaduct,236898463,anvers.png
+13,Barbès - Rochechouart,1,up,8.8,BD TOPO (rail Z minus street Z),no,yes,viaduct,high,"Wikipedia: from the hall under the viaduct, fixed stairs, up escalators and lifts (1998) to the platforms",242370508,barbes.png
+14,La Chapelle,1,up,7.8,BD TOPO (rail Z minus street Z),no,no,viaduct,high,"Wikipedia: from the hall under the viaduct, fixed stairs or up escalators to the platforms",240103644,nord.png
+15,Stalingrad,1,up,9.6,BD TOPO (rail Z minus street Z),no,no,viaduct,medium,Wikipedia: from the underground ticket hall a series of fixed stairs doubled by an up escalator; footbridges under the deck,237265913,stalingrad.png
+16,Jaurès,1,up,10.8,BD TOPO (rail Z minus street Z),no,yes,viaduct,high,Wikipedia: fixed stairs or lifts (one per direction) from the hall under the viaduct,242052874,jaures.png
+17,Colonel Fabien,2,down,,,no,no,vault under the boulevard,medium,single access: stairs to an end hall then a short flight to each platform; first underground station after the viaduct,238334750,colonel_fabien.png
+18,Belleville,2,down,,,yes,no,vault under the boulevard (line 11 alongside),medium,stairs to a hall with the gates then a flight to the platform,236074290,belleville.png
+19,Couronnes,2,down,,,no,no,vault under the boulevard,medium,single access: stairs to an end hall then a short flight to each platform,241426821,couronnes.png
+20,Ménilmontant,2,down,,,no,no,vault under the boulevard,medium,single access: stairs to an end hall then a short flight to each platform,240838513,menilmontant.png
+21,Père Lachaise,2,down,,,no,no,vault under the boulevard (line 3 flush above),medium,"Wikipedia: line 2 deeper than line 3, which got the network's first escalator in 1909 for that reason",240602418,pere_lachaise.png
+22,Philippe Auguste,2,down,,,no,no,vault under the boulevard,medium,stairs to an end hall then a short flight to each platform,236075440,philippe_auguste.png
+23,Alexandre Dumas,2,down,,,no,no,vault under the boulevard,medium,single access: stairs to an end hall then a short flight to each platform,228346494,alexandre_dumas.png
+24,Avron,2,down,,,no,no,vault under the boulevard,medium,single access: stairs to an end hall then a short flight to each platform,241102988,avron.png
+25,Nation,2,down,,,yes,no,flush under the square on a metal deck,medium,Wikipedia: flush under the roadway; line 2 alongside line 1 at the top of the complex,241983686,nation.png

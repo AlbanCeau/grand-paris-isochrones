@@ -1,0 +1,570 @@
+{
+ "name": "access/imu-salat-bourdic",
+ "headline": {
+  "time": "08:00",
+  "jobs_total": 6029600.0882,
+  "text": [
+   {
+    "place": "Opéra",
+    "minutes": 20,
+    "theirs": 1000000,
+    "ours": 1087418.9368
+   },
+   {
+    "place": "Opéra",
+    "minutes": 30,
+    "theirs": 2150000,
+    "ours": 2459219.8723
+   },
+   {
+    "place": "Opéra",
+    "minutes": 45,
+    "theirs": 3220000,
+    "ours": 3707779.0748
+   }
+  ],
+  "stations": [
+   {
+    "station": "Saint-Denis Pleyel",
+    "line": "14",
+    "imu2015": 636993,
+    "imu2030": 1784372,
+    "current": 1019874.2988,
+    "gpe2031": 1463990.8217,
+    "lat": 48.9177,
+    "lon": 2.3466
+   },
+   {
+    "station": "Mairie de Saint-Ouen",
+    "line": "14",
+    "imu2015": 985163,
+    "imu2030": 1657765,
+    "current": 1361336.4485,
+    "gpe2031": 1614162.2086,
+    "lat": 48.9125,
+    "lon": 2.3343
+   },
+   {
+    "station": "Saint Ouen RER",
+    "line": "14",
+    "imu2015": 981207,
+    "imu2030": 1717112,
+    "current": 1354431.392,
+    "gpe2031": 1441702.6913,
+    "lat": 48.9041,
+    "lon": 2.3207
+   },
+   {
+    "station": "Porte de Clichy",
+    "line": "14",
+    "imu2015": 1368942,
+    "imu2030": 1768546,
+    "current": 1893670.3083,
+    "gpe2031": 1952197.4259,
+    "lat": 48.8945,
+    "lon": 2.3138
+   },
+   {
+    "station": "Pont Cardinet",
+    "line": "14",
+    "imu2015": 1558852,
+    "imu2030": 1887240,
+    "current": 1687377.8236,
+    "gpe2031": 1720315.6318,
+    "lat": 48.8881,
+    "lon": 2.3145
+   },
+   {
+    "station": "Maison Blanche - Paris XIIIe",
+    "line": "14",
+    "imu2015": 906034,
+    "imu2030": 1091988,
+    "current": 1259617.565,
+    "gpe2031": 1330764.4934,
+    "lat": 48.822,
+    "lon": 2.3587
+   },
+   {
+    "station": "Kremlin-Bicetre Hopital",
+    "line": "14",
+    "imu2015": 296736,
+    "imu2030": 961424,
+    "current": 943669.2143,
+    "gpe2031": 1076789.8113,
+    "lat": 48.8104,
+    "lon": 2.3501
+   },
+   {
+    "station": "Villejuif Institut G Roussy",
+    "line": "14",
+    "imu2015": 98912,
+    "imu2030": 1076162,
+    "current": 686033.9465,
+    "gpe2031": 987975.6764,
+    "lat": 48.793,
+    "lon": 2.3494
+   },
+   {
+    "station": "Chevilly Trois Communes",
+    "line": "14",
+    "imu2015": 83086,
+    "imu2030": 577646,
+    "current": 562261.5644,
+    "gpe2031": 734048.3815,
+    "lat": 48.7758,
+    "lon": 2.3536
+   },
+   {
+    "station": "M.I.N - Porte de Thiais",
+    "line": "14",
+    "imu2015": 94955,
+    "imu2030": 363996,
+    "current": 190230.9999,
+    "gpe2031": 193225.6646,
+    "lat": 48.7593,
+    "lon": 2.367
+   },
+   {
+    "station": "Pont de Rungis",
+    "line": "14",
+    "imu2015": 90999,
+    "imu2030": 292779,
+    "current": 306942.9466,
+    "gpe2031": 362235.5201,
+    "lat": 48.7473,
+    "lon": 2.3717
+   },
+   {
+    "station": "Pont de Sevres",
+    "line": "15",
+    "imu2015": 387735,
+    "imu2030": 1107814,
+    "current": 359093.6956,
+    "gpe2031": 827750.1634,
+    "lat": 48.8273,
+    "lon": 2.2305
+   },
+   {
+    "station": "Issy RER",
+    "line": "15",
+    "imu2015": 387735,
+    "imu2030": 771513,
+    "current": 367463.4968,
+    "gpe2031": 782836.0551,
+    "lat": 48.8211,
+    "lon": 2.2599
+   },
+   {
+    "station": "Fort d Issy Vanves Clamart",
+    "line": "15",
+    "imu2015": 636993,
+    "imu2030": 1012858,
+    "current": 259414.7899,
+    "gpe2031": 512087.4916,
+    "lat": 48.8141,
+    "lon": 2.2735
+   },
+   {
+    "station": "Chatillon Montrouge",
+    "line": "15",
+    "imu2015": 795252,
+    "imu2030": 1044510,
+    "current": 525799.3171,
+    "gpe2031": 923523.3582,
+    "lat": 48.8112,
+    "lon": 2.3024
+   },
+   {
+    "station": "Bagneux-M4",
+    "line": "15",
+    "imu2015": 237389,
+    "imu2030": 795252,
+    "current": 296340.1715,
+    "gpe2031": 739842.9966,
+    "lat": 48.8028,
+    "lon": 2.3187
+   },
+   {
+    "station": "Arcueil-Cachan",
+    "line": "15",
+    "imu2015": 838773,
+    "imu2030": 1044510,
+    "current": 180809.71,
+    "gpe2031": 697221.9963,
+    "lat": 48.7975,
+    "lon": 2.3283
+   },
+   {
+    "station": "Villejuif Louis Aragon",
+    "line": "15",
+    "imu2015": 324431,
+    "imu2030": 830861,
+    "current": 361751.6941,
+    "gpe2031": 680887.0941,
+    "lat": 48.7885,
+    "lon": 2.3672
+   },
+   {
+    "station": "Vitry Centre",
+    "line": "15",
+    "imu2015": 146390,
+    "imu2030": 712166,
+    "current": 125295.8394,
+    "gpe2031": 449252.8676,
+    "lat": 48.79,
+    "lon": 2.387
+   },
+   {
+    "station": "Les Ardoines",
+    "line": "15",
+    "imu2015": 280910,
+    "imu2030": 755687,
+    "current": 90413.5985,
+    "gpe2031": 136715.5902,
+    "lat": 48.7823,
+    "lon": 2.4088
+   },
+   {
+    "station": "Le Vert de Maisons",
+    "line": "15",
+    "imu2015": 122651,
+    "imu2030": 1234421,
+    "current": 436446.0584,
+    "gpe2031": 712490.84,
+    "lat": 48.7893,
+    "lon": 2.433
+   },
+   {
+    "station": "Creteil l Echat",
+    "line": "15",
+    "imu2015": 249258,
+    "imu2030": 597428,
+    "current": 200339.7978,
+    "gpe2031": 422686.7498,
+    "lat": 48.7954,
+    "lon": 2.4499
+   },
+   {
+    "station": "Saint-Maur Creteil",
+    "line": "15",
+    "imu2015": 272997,
+    "imu2030": 549950,
+    "current": 198182.5801,
+    "gpe2031": 394689.4691,
+    "lat": 48.8067,
+    "lon": 2.4726
+   },
+   {
+    "station": "Champigny centre",
+    "line": "15",
+    "imu2015": 39565,
+    "imu2030": 443126,
+    "current": 35583.9557,
+    "gpe2031": 343174.0115,
+    "lat": 48.8162,
+    "lon": 2.502
+   },
+   {
+    "station": "Bry Villiers Champigny",
+    "line": "15",
+    "imu2015": 23739,
+    "imu2030": 217606,
+    "current": 23876.5883,
+    "gpe2031": 183276.4446,
+    "lat": 48.824,
+    "lon": 2.5264
+   },
+   {
+    "station": "Noisy Champs",
+    "line": "15",
+    "imu2015": 94955,
+    "imu2030": 170129,
+    "current": 111679.3698,
+    "gpe2031": 199556.1556,
+    "lat": 48.8435,
+    "lon": 2.5808
+   },
+   {
+    "station": "Le Perreux-Nogent",
+    "line": "15",
+    "imu2015": 154303,
+    "imu2030": 510386,
+    "current": 80651.0809,
+    "gpe2031": 277793.1212,
+    "lat": 48.839,
+    "lon": 2.4947
+   },
+   {
+    "station": "Val de Fontenay",
+    "line": "15",
+    "imu2015": 1111770,
+    "imu2030": 1254204,
+    "current": 184046.3071,
+    "gpe2031": 450322.89,
+    "lat": 48.8559,
+    "lon": 2.4897
+   },
+   {
+    "station": "Rosny-Bois Perrier",
+    "line": "15",
+    "imu2015": 621167,
+    "imu2030": 941642,
+    "current": 334459.4293,
+    "gpe2031": 539900.8504,
+    "lat": 48.8827,
+    "lon": 2.4817
+   },
+   {
+    "station": "Bondy",
+    "line": "15",
+    "imu2015": 257171,
+    "imu2030": 447082,
+    "current": 240446.4148,
+    "gpe2031": 503346.362,
+    "lat": 48.8943,
+    "lon": 2.4802
+   },
+   {
+    "station": "Pont de Bondy",
+    "line": "15",
+    "imu2015": 154303,
+    "imu2030": 731949,
+    "current": 134106.451,
+    "gpe2031": 453039.657,
+    "lat": 48.9043,
+    "lon": 2.4697
+   },
+   {
+    "station": "Bobigny P Picasso",
+    "line": "15",
+    "imu2015": 332344,
+    "imu2030": 771513,
+    "current": 252559.6397,
+    "gpe2031": 523749.4458,
+    "lat": 48.9063,
+    "lon": 2.4501
+   },
+   {
+    "station": "Drancy-Bobigny",
+    "line": "15",
+    "imu2015": 146390,
+    "imu2030": 775470,
+    "current": 107063.7231,
+    "gpe2031": 534962.8715,
+    "lat": 48.9158,
+    "lon": 2.4271
+   },
+   {
+    "station": "Fort d'Aubervilliers",
+    "line": "15",
+    "imu2015": 522255,
+    "imu2030": 1016815,
+    "current": 444264.4381,
+    "gpe2031": 829412.2394,
+    "lat": 48.9142,
+    "lon": 2.4054
+   },
+   {
+    "station": "Mairie d'Aubervilliers",
+    "line": "15",
+    "imu2015": 229476,
+    "imu2030": 1273986,
+    "current": 306549.3836,
+    "gpe2031": 933860.652,
+    "lat": 48.9142,
+    "lon": 2.3818
+   },
+   {
+    "station": "Stade De France",
+    "line": "15",
+    "imu2015": 909990,
+    "imu2030": 1673591,
+    "current": 1044880.5387,
+    "gpe2031": 1464966.102,
+    "lat": 48.918,
+    "lon": 2.3634
+   },
+   {
+    "station": "Les Gresillons",
+    "line": "15",
+    "imu2015": 704253,
+    "imu2030": 1440158,
+    "current": 333760.8753,
+    "gpe2031": 952045.7022,
+    "lat": 48.92,
+    "lon": 2.313
+   },
+   {
+    "station": "Les Agnettes",
+    "line": "15",
+    "imu2015": 656775,
+    "imu2030": 1297725,
+    "current": 457629.0637,
+    "gpe2031": 1115525.4402,
+    "lat": 48.9225,
+    "lon": 2.2876
+   },
+   {
+    "station": "Bois-Colombes",
+    "line": "15",
+    "imu2015": 739861,
+    "imu2030": 1341246,
+    "current": 238033.1522,
+    "gpe2031": 984813.8022,
+    "lat": 48.915,
+    "lon": 2.272
+   },
+   {
+    "station": "Becon-les-Bruyeres",
+    "line": "15",
+    "imu2015": 1266073,
+    "imu2030": 1503462,
+    "current": 289728.5974,
+    "gpe2031": 986998.7406,
+    "lat": 48.9053,
+    "lon": 2.267
+   },
+   {
+    "station": "La Defense",
+    "line": "15",
+    "imu2015": 1475767,
+    "imu2030": 1713155,
+    "current": 1459204.3246,
+    "gpe2031": 1672407.2798,
+    "lat": 48.8909,
+    "lon": 2.2377
+   },
+   {
+    "station": "Nanterre",
+    "line": "15",
+    "imu2015": 193867,
+    "imu2030": 1277943,
+    "current": 794419.0409,
+    "gpe2031": 988465.5067,
+    "lat": 48.8982,
+    "lon": 2.2265
+   },
+   {
+    "station": "Nanterre La Boule",
+    "line": "15",
+    "imu2015": 356083,
+    "imu2030": 1163205,
+    "current": 249326.2291,
+    "gpe2031": 824986.8328,
+    "lat": 48.8878,
+    "lon": 2.2014
+   },
+   {
+    "station": "Rueil Suresnes Mont-Valerien",
+    "line": "15",
+    "imu2015": 233432,
+    "imu2030": 1012858,
+    "current": 61550.8983,
+    "gpe2031": 674980.8342,
+    "lat": 48.8725,
+    "lon": 2.2021
+   },
+   {
+    "station": "Saint-Cloud Transilien",
+    "line": "15",
+    "imu2015": 787339,
+    "imu2030": 1064293,
+    "current": 638309.9062,
+    "gpe2031": 836542.6394,
+    "lat": 48.8441,
+    "lon": 2.2171
+   },
+   {
+    "station": "Chelles",
+    "line": "16",
+    "imu2015": 43521,
+    "imu2030": 94955,
+    "current": 45039.7562,
+    "gpe2031": 171824.7308,
+    "lat": 48.8745,
+    "lon": 2.5858
+   },
+   {
+    "station": "Clichy-Montfermeil",
+    "line": "16",
+    "imu2015": 11869,
+    "imu2030": 39565,
+    "current": 33723.5976,
+    "gpe2031": 135680.363,
+    "lat": 48.9047,
+    "lon": 2.5566
+   },
+   {
+    "station": "Sevran-Livry",
+    "line": "16",
+    "imu2015": 35608,
+    "imu2030": 59347,
+    "current": 99473.5131,
+    "gpe2031": 183295.4868,
+    "lat": 48.9358,
+    "lon": 2.5353
+   },
+   {
+    "station": "Sevran-Beaudottes",
+    "line": "16",
+    "imu2015": 75173,
+    "imu2030": 166172,
+    "current": 64782.5445,
+    "gpe2031": 178886.4447,
+    "lat": 48.9472,
+    "lon": 2.5255
+   },
+   {
+    "station": "Aulnay",
+    "line": "16",
+    "imu2015": 11869,
+    "imu2030": 201780,
+    "current": 31638.7404,
+    "gpe2031": 202367.3186,
+    "lat": 48.9518,
+    "lon": 2.4879
+   },
+   {
+    "station": "Le Blanc-Mesnil",
+    "line": "16",
+    "imu2015": 19782,
+    "imu2030": 360040,
+    "current": 34603.9645,
+    "gpe2031": 255729.5266,
+    "lat": 48.9455,
+    "lon": 2.4627
+   },
+   {
+    "station": "Le Bourget RER B",
+    "line": "16",
+    "imu2015": 522255,
+    "imu2030": 862512,
+    "current": 307866.6024,
+    "gpe2031": 594734.5638,
+    "lat": 48.9306,
+    "lon": 2.4221
+   },
+   {
+    "station": "La Courneuve - Six routes",
+    "line": "16",
+    "imu2015": 193867,
+    "imu2030": 894164,
+    "current": 229862.3952,
+    "gpe2031": 676076.1179,
+    "lat": 48.9293,
+    "lon": 2.3845
+   }
+  ]
+ },
+ "tables": {},
+ "stamp": {
+  "script": "imu_compare.py",
+  "argv": [
+   "--record",
+   "imu-salat-bourdic"
+  ],
+  "scenario": "current",
+  "commit": "28024ef",
+  "time": "2026-12-15T18:07:31"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "name": "engine45/build-rust-current-stepfree",
+ "headline": {
+  "total_s": 32.9,
+  "build_s": 20.84,
+  "cells_s": 11.75,
+  "build_process_peak_gb": 2.73,
+  "cells_process_peak_gb": 2.14,
+  "bundle_identical_to_reference": true
+ },
+ "tables": {
+  "steps": [
+   {
+    "step": "imports",
+    "s": 0.16
+   },
+   {
+    "step": "timetable",
+    "s": 5.03
+   },
+   {
+    "step": "streets",
+    "s": 5.01
+   },
+   {
+    "step": "grid linked",
+    "s": 0.72
+   },
+   {
+    "step": "entrances and pathways",
+    "s": 0.41
+   },
+   {
+    "step": "timetable 12-08",
+    "s": 8.24
+   },
+   {
+    "step": "timetable 12-09",
+    "s": 1.26
+   },
+   {
+    "step": "lines",
+    "s": 0.01
+   },
+   {
+    "step": "process start (build)",
+    "s": 0.13
+   },
+   {
+    "step": "cell tables",
+    "s": 11.75
+   },
+   {
+    "step": "process start (cells)",
+    "s": 0.13
+   }
+  ]
+ },
+ "stamp": {
+  "script": "measure_build.py",
+  "argv": [
+   "--scenario",
+   "current-stepfree",
+   "--rust"
+  ],
+  "scenario": "current-stepfree",
+  "commit": "69cd2cc-dirty",
+  "time": "2026-12-19T16:45:24",
+  "power": "battery",
+  "differing": []
+ }
+}

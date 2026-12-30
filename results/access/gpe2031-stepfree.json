@@ -1,0 +1,32 @@
+{
+ "name": "access/gpe2031-stepfree",
+ "headline": {
+  "network": "3284aa18b70c6300",
+  "cells": 79722,
+  "residents": 11837816,
+  "residents_30min_median": 107352,
+  "residents_30min_mean": 169647,
+  "jobs_30min_median": 41588,
+  "jobs_30min_mean": 127255,
+  "residents_45min_median": 494078,
+  "residents_45min_mean": 746003,
+  "jobs_45min_median": 247509,
+  "jobs_45min_mean": 602314,
+  "residents_60min_median": 2058280,
+  "residents_60min_mean": 2300442,
+  "jobs_60min_median": 1552888,
+  "jobs_60min_mean": 1642427
+ },
+ "tables": {},
+ "stamp": {
+  "script": "access_summary.py",
+  "argv": [
+   "--scenario",
+   "gpe2031-stepfree"
+  ],
+  "scenario": "gpe2031-stepfree",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T00:36:27",
+  "matrix": "49eb9b6be0505f59"
+ }
+}

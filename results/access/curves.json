@@ -1,0 +1,933 @@
+{
+ "name": "access/curves",
+ "headline": {
+  "current|paris|30": {
+   "residents": 761064,
+   "jobs": 795638
+  },
+  "current|paris|45": {
+   "residents": 2821805,
+   "jobs": 2522120
+  },
+  "current|paris|60": {
+   "residents": 5584540,
+   "jobs": 3782680
+  },
+  "current|petite_couronne|30": {
+   "residents": 189414,
+   "jobs": 87069
+  },
+  "current|petite_couronne|45": {
+   "residents": 960264,
+   "jobs": 690325
+  },
+  "current|petite_couronne|60": {
+   "residents": 3163273,
+   "jobs": 2587186
+  },
+  "current|gpe800|30": {
+   "residents": 230933,
+   "jobs": 115723
+  },
+  "current|gpe800|45": {
+   "residents": 1106758,
+   "jobs": 911044
+  },
+  "current|gpe800|60": {
+   "residents": 3483300,
+   "jobs": 2792163
+  },
+  "gpe2031|paris|30": {
+   "residents": 761891,
+   "jobs": 795846
+  },
+  "gpe2031|paris|45": {
+   "residents": 2881674,
+   "jobs": 2548368
+  },
+  "gpe2031|paris|60": {
+   "residents": 5790577,
+   "jobs": 3860661
+  },
+  "gpe2031|petite_couronne|30": {
+   "residents": 200056,
+   "jobs": 93785
+  },
+  "gpe2031|petite_couronne|45": {
+   "residents": 1242606,
+   "jobs": 893508
+  },
+  "gpe2031|petite_couronne|60": {
+   "residents": 4166810,
+   "jobs": 3067080
+  },
+  "gpe2031|gpe800|30": {
+   "residents": 277156,
+   "jobs": 158190
+  },
+  "gpe2031|gpe800|45": {
+   "residents": 1806630,
+   "jobs": 1452397
+  },
+  "gpe2031|gpe800|60": {
+   "residents": 5075607,
+   "jobs": 3541290
+  },
+  "current-stepfree|paris|30": {
+   "residents": 451590,
+   "jobs": 368439
+  },
+  "current-stepfree|paris|45": {
+   "residents": 1569656,
+   "jobs": 1629403
+  },
+  "current-stepfree|paris|60": {
+   "residents": 4433038,
+   "jobs": 3281826
+  },
+  "current-stepfree|petite_couronne|30": {
+   "residents": 163700,
+   "jobs": 70445
+  },
+  "current-stepfree|petite_couronne|45": {
+   "residents": 670890,
+   "jobs": 420148
+  },
+  "current-stepfree|petite_couronne|60": {
+   "residents": 2220212,
+   "jobs": 1933465
+  },
+  "current-stepfree|gpe800|30": {
+   "residents": 176638,
+   "jobs": 82074
+  },
+  "current-stepfree|gpe800|45": {
+   "residents": 713460,
+   "jobs": 485509
+  },
+  "current-stepfree|gpe800|60": {
+   "residents": 2329480,
+   "jobs": 2035099
+  },
+  "gpe2031-stepfree|paris|30": {
+   "residents": 451590,
+   "jobs": 368439
+  },
+  "gpe2031-stepfree|paris|45": {
+   "residents": 1597270,
+   "jobs": 1651027
+  },
+  "gpe2031-stepfree|paris|60": {
+   "residents": 4702152,
+   "jobs": 3396503
+  },
+  "gpe2031-stepfree|petite_couronne|30": {
+   "residents": 171445,
+   "jobs": 76580
+  },
+  "gpe2031-stepfree|petite_couronne|45": {
+   "residents": 920980,
+   "jobs": 597189
+  },
+  "gpe2031-stepfree|petite_couronne|60": {
+   "residents": 3273661,
+   "jobs": 2517594
+  },
+  "gpe2031-stepfree|gpe800|30": {
+   "residents": 219408,
+   "jobs": 118122
+  },
+  "gpe2031-stepfree|gpe800|45": {
+   "residents": 1388264,
+   "jobs": 1020334
+  },
+  "gpe2031-stepfree|gpe800|60": {
+   "residents": 4392672,
+   "jobs": 3118756
+  }
+ },
+ "tables": {
+  "every_15_min": [
+   {
+    "scenario": "current",
+    "area": "paris",
+    "minutes": 15,
+    "residents_in_area": 1973636,
+    "residents": 85131,
+    "jobs": 57058
+   },
+   {
+    "scenario": "current",
+    "area": "paris",
+    "minutes": 30,
+    "residents_in_area": 1973636,
+    "residents": 761064,
+    "jobs": 795638
+   },
+   {
+    "scenario": "current",
+    "area": "paris",
+    "minutes": 45,
+    "residents_in_area": 1973636,
+    "residents": 2821805,
+    "jobs": 2522120
+   },
+   {
+    "scenario": "current",
+    "area": "paris",
+    "minutes": 60,
+    "residents_in_area": 1973636,
+    "residents": 5584540,
+    "jobs": 3782680
+   },
+   {
+    "scenario": "current",
+    "area": "paris",
+    "minutes": 75,
+    "residents_in_area": 1973636,
+    "residents": 8017973,
+    "jobs": 4647207
+   },
+   {
+    "scenario": "current",
+    "area": "paris",
+    "minutes": 90,
+    "residents_in_area": 1973636,
+    "residents": 9572938,
+    "jobs": 5294210
+   },
+   {
+    "scenario": "current",
+    "area": "paris",
+    "minutes": 105,
+    "residents_in_area": 1973636,
+    "residents": 10510104,
+    "jobs": 5663734
+   },
+   {
+    "scenario": "current",
+    "area": "paris",
+    "minutes": 120,
+    "residents_in_area": 1973636,
+    "residents": 10994262,
+    "jobs": 5823024
+   },
+   {
+    "scenario": "current",
+    "area": "petite_couronne",
+    "minutes": 15,
+    "residents_in_area": 4468002,
+    "residents": 24296,
+    "jobs": 7711
+   },
+   {
+    "scenario": "current",
+    "area": "petite_couronne",
+    "minutes": 30,
+    "residents_in_area": 4468002,
+    "residents": 189414,
+    "jobs": 87069
+   },
+   {
+    "scenario": "current",
+    "area": "petite_couronne",
+    "minutes": 45,
+    "residents_in_area": 4468002,
+    "residents": 960264,
+    "jobs": 690325
+   },
+   {
+    "scenario": "current",
+    "area": "petite_couronne",
+    "minutes": 60,
+    "residents_in_area": 4468002,
+    "residents": 3163273,
+    "jobs": 2587186
+   },
+   {
+    "scenario": "current",
+    "area": "petite_couronne",
+    "minutes": 75,
+    "residents_in_area": 4468002,
+    "residents": 5964479,
+    "jobs": 3916912
+   },
+   {
+    "scenario": "current",
+    "area": "petite_couronne",
+    "minutes": 90,
+    "residents_in_area": 4468002,
+    "residents": 8216606,
+    "jobs": 4738936
+   },
+   {
+    "scenario": "current",
+    "area": "petite_couronne",
+    "minutes": 105,
+    "residents_in_area": 4468002,
+    "residents": 9645000,
+    "jobs": 5316875
+   },
+   {
+    "scenario": "current",
+    "area": "petite_couronne",
+    "minutes": 120,
+    "residents_in_area": 4468002,
+    "residents": 10498380,
+    "jobs": 5655648
+   },
+   {
+    "scenario": "current",
+    "area": "gpe800",
+    "minutes": 15,
+    "residents_in_area": 901182,
+    "residents": 25489,
+    "jobs": 9643
+   },
+   {
+    "scenario": "current",
+    "area": "gpe800",
+    "minutes": 30,
+    "residents_in_area": 901182,
+    "residents": 230933,
+    "jobs": 115723
+   },
+   {
+    "scenario": "current",
+    "area": "gpe800",
+    "minutes": 45,
+    "residents_in_area": 901182,
+    "residents": 1106758,
+    "jobs": 911044
+   },
+   {
+    "scenario": "current",
+    "area": "gpe800",
+    "minutes": 60,
+    "residents_in_area": 901182,
+    "residents": 3483300,
+    "jobs": 2792163
+   },
+   {
+    "scenario": "current",
+    "area": "gpe800",
+    "minutes": 75,
+    "residents_in_area": 901182,
+    "residents": 6225425,
+    "jobs": 4002621
+   },
+   {
+    "scenario": "current",
+    "area": "gpe800",
+    "minutes": 90,
+    "residents_in_area": 901182,
+    "residents": 8366209,
+    "jobs": 4792712
+   },
+   {
+    "scenario": "current",
+    "area": "gpe800",
+    "minutes": 105,
+    "residents_in_area": 901182,
+    "residents": 9738321,
+    "jobs": 5355713
+   },
+   {
+    "scenario": "current",
+    "area": "gpe800",
+    "minutes": 120,
+    "residents_in_area": 901182,
+    "residents": 10569761,
+    "jobs": 5681063
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "paris",
+    "minutes": 15,
+    "residents_in_area": 1973636,
+    "residents": 85131,
+    "jobs": 57058
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "paris",
+    "minutes": 30,
+    "residents_in_area": 1973636,
+    "residents": 761891,
+    "jobs": 795846
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "paris",
+    "minutes": 45,
+    "residents_in_area": 1973636,
+    "residents": 2881674,
+    "jobs": 2548368
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "paris",
+    "minutes": 60,
+    "residents_in_area": 1973636,
+    "residents": 5790577,
+    "jobs": 3860661
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "paris",
+    "minutes": 75,
+    "residents_in_area": 1973636,
+    "residents": 8127150,
+    "jobs": 4705652
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "paris",
+    "minutes": 90,
+    "residents_in_area": 1973636,
+    "residents": 9608110,
+    "jobs": 5312793
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "paris",
+    "minutes": 105,
+    "residents_in_area": 1973636,
+    "residents": 10520472,
+    "jobs": 5667440
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "paris",
+    "minutes": 120,
+    "residents_in_area": 1973636,
+    "residents": 10995586,
+    "jobs": 5823737
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "petite_couronne",
+    "minutes": 15,
+    "residents_in_area": 4468002,
+    "residents": 24296,
+    "jobs": 7710
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "petite_couronne",
+    "minutes": 30,
+    "residents_in_area": 4468002,
+    "residents": 200056,
+    "jobs": 93785
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "petite_couronne",
+    "minutes": 45,
+    "residents_in_area": 4468002,
+    "residents": 1242606,
+    "jobs": 893508
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "petite_couronne",
+    "minutes": 60,
+    "residents_in_area": 4468002,
+    "residents": 4166810,
+    "jobs": 3067080
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "petite_couronne",
+    "minutes": 75,
+    "residents_in_area": 4468002,
+    "residents": 6976544,
+    "jobs": 4297554
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "petite_couronne",
+    "minutes": 90,
+    "residents_in_area": 4468002,
+    "residents": 8711286,
+    "jobs": 4963046
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "petite_couronne",
+    "minutes": 105,
+    "residents_in_area": 4468002,
+    "residents": 9909573,
+    "jobs": 5428228
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "petite_couronne",
+    "minutes": 120,
+    "residents_in_area": 4468002,
+    "residents": 10643884,
+    "jobs": 5708826
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "gpe800",
+    "minutes": 15,
+    "residents_in_area": 901182,
+    "residents": 25494,
+    "jobs": 9643
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "gpe800",
+    "minutes": 30,
+    "residents_in_area": 901182,
+    "residents": 277156,
+    "jobs": 158190
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "gpe800",
+    "minutes": 45,
+    "residents_in_area": 901182,
+    "residents": 1806630,
+    "jobs": 1452397
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "gpe800",
+    "minutes": 60,
+    "residents_in_area": 901182,
+    "residents": 5075607,
+    "jobs": 3541290
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "gpe800",
+    "minutes": 75,
+    "residents_in_area": 901182,
+    "residents": 7544586,
+    "jobs": 4516365
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "gpe800",
+    "minutes": 90,
+    "residents_in_area": 901182,
+    "residents": 9080130,
+    "jobs": 5109824
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "gpe800",
+    "minutes": 105,
+    "residents_in_area": 901182,
+    "residents": 10142431,
+    "jobs": 5519106
+   },
+   {
+    "scenario": "gpe2031",
+    "area": "gpe800",
+    "minutes": 120,
+    "residents_in_area": 901182,
+    "residents": 10777062,
+    "jobs": 5754376
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "paris",
+    "minutes": 15,
+    "residents_in_area": 1973636,
+    "residents": 74862,
+    "jobs": 47326
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "paris",
+    "minutes": 30,
+    "residents_in_area": 1973636,
+    "residents": 451590,
+    "jobs": 368439
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "paris",
+    "minutes": 45,
+    "residents_in_area": 1973636,
+    "residents": 1569656,
+    "jobs": 1629403
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "paris",
+    "minutes": 60,
+    "residents_in_area": 1973636,
+    "residents": 4433038,
+    "jobs": 3281826
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "paris",
+    "minutes": 75,
+    "residents_in_area": 1973636,
+    "residents": 7380670,
+    "jobs": 4391722
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "paris",
+    "minutes": 90,
+    "residents_in_area": 1973636,
+    "residents": 9082672,
+    "jobs": 5066258
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "paris",
+    "minutes": 105,
+    "residents_in_area": 1973636,
+    "residents": 10070050,
+    "jobs": 5492916
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "paris",
+    "minutes": 120,
+    "residents_in_area": 1973636,
+    "residents": 10650470,
+    "jobs": 5697078
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "petite_couronne",
+    "minutes": 15,
+    "residents_in_area": 4468002,
+    "residents": 23405,
+    "jobs": 7379
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "petite_couronne",
+    "minutes": 30,
+    "residents_in_area": 4468002,
+    "residents": 163700,
+    "jobs": 70445
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "petite_couronne",
+    "minutes": 45,
+    "residents_in_area": 4468002,
+    "residents": 670890,
+    "jobs": 420148
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "petite_couronne",
+    "minutes": 60,
+    "residents_in_area": 4468002,
+    "residents": 2220212,
+    "jobs": 1933465
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "petite_couronne",
+    "minutes": 75,
+    "residents_in_area": 4468002,
+    "residents": 5123039,
+    "jobs": 3563660
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "petite_couronne",
+    "minutes": 90,
+    "residents_in_area": 4468002,
+    "residents": 7773983,
+    "jobs": 4569046
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "petite_couronne",
+    "minutes": 105,
+    "residents_in_area": 4468002,
+    "residents": 9280028,
+    "jobs": 5154175
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "petite_couronne",
+    "minutes": 120,
+    "residents_in_area": 4468002,
+    "residents": 10144076,
+    "jobs": 5515111
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "gpe800",
+    "minutes": 15,
+    "residents_in_area": 901182,
+    "residents": 24584,
+    "jobs": 9305
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "gpe800",
+    "minutes": 30,
+    "residents_in_area": 901182,
+    "residents": 176638,
+    "jobs": 82074
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "gpe800",
+    "minutes": 45,
+    "residents_in_area": 901182,
+    "residents": 713460,
+    "jobs": 485509
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "gpe800",
+    "minutes": 60,
+    "residents_in_area": 901182,
+    "residents": 2329480,
+    "jobs": 2035099
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "gpe800",
+    "minutes": 75,
+    "residents_in_area": 901182,
+    "residents": 5404495,
+    "jobs": 3639717
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "gpe800",
+    "minutes": 90,
+    "residents_in_area": 901182,
+    "residents": 7909967,
+    "jobs": 4619540
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "gpe800",
+    "minutes": 105,
+    "residents_in_area": 901182,
+    "residents": 9345575,
+    "jobs": 5187341
+   },
+   {
+    "scenario": "current-stepfree",
+    "area": "gpe800",
+    "minutes": 120,
+    "residents_in_area": 901182,
+    "residents": 10202877,
+    "jobs": 5539938
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "paris",
+    "minutes": 15,
+    "residents_in_area": 1973636,
+    "residents": 74862,
+    "jobs": 47326
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "paris",
+    "minutes": 30,
+    "residents_in_area": 1973636,
+    "residents": 451590,
+    "jobs": 368439
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "paris",
+    "minutes": 45,
+    "residents_in_area": 1973636,
+    "residents": 1597270,
+    "jobs": 1651027
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "paris",
+    "minutes": 60,
+    "residents_in_area": 1973636,
+    "residents": 4702152,
+    "jobs": 3396503
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "paris",
+    "minutes": 75,
+    "residents_in_area": 1973636,
+    "residents": 7555541,
+    "jobs": 4489390
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "paris",
+    "minutes": 90,
+    "residents_in_area": 1973636,
+    "residents": 9165172,
+    "jobs": 5103220
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "paris",
+    "minutes": 105,
+    "residents_in_area": 1973636,
+    "residents": 10115676,
+    "jobs": 5509400
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "paris",
+    "minutes": 120,
+    "residents_in_area": 1973636,
+    "residents": 10662933,
+    "jobs": 5701141
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "petite_couronne",
+    "minutes": 15,
+    "residents_in_area": 4468002,
+    "residents": 23405,
+    "jobs": 7385
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "petite_couronne",
+    "minutes": 30,
+    "residents_in_area": 4468002,
+    "residents": 171445,
+    "jobs": 76580
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "petite_couronne",
+    "minutes": 45,
+    "residents_in_area": 4468002,
+    "residents": 920980,
+    "jobs": 597189
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "petite_couronne",
+    "minutes": 60,
+    "residents_in_area": 4468002,
+    "residents": 3273661,
+    "jobs": 2517594
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "petite_couronne",
+    "minutes": 75,
+    "residents_in_area": 4468002,
+    "residents": 6545110,
+    "jobs": 4125635
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "petite_couronne",
+    "minutes": 90,
+    "residents_in_area": 4468002,
+    "residents": 8457644,
+    "jobs": 4855724
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "petite_couronne",
+    "minutes": 105,
+    "residents_in_area": 4468002,
+    "residents": 9632174,
+    "jobs": 5306856
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "petite_couronne",
+    "minutes": 120,
+    "residents_in_area": 4468002,
+    "residents": 10364037,
+    "jobs": 5600304
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "gpe800",
+    "minutes": 15,
+    "residents_in_area": 901182,
+    "residents": 24601,
+    "jobs": 9305
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "gpe800",
+    "minutes": 30,
+    "residents_in_area": 901182,
+    "residents": 219408,
+    "jobs": 118122
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "gpe800",
+    "minutes": 45,
+    "residents_in_area": 901182,
+    "residents": 1388264,
+    "jobs": 1020334
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "gpe800",
+    "minutes": 60,
+    "residents_in_area": 901182,
+    "residents": 4392672,
+    "jobs": 3118756
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "gpe800",
+    "minutes": 75,
+    "residents_in_area": 901182,
+    "residents": 7310330,
+    "jobs": 4424579
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "gpe800",
+    "minutes": 90,
+    "residents_in_area": 901182,
+    "residents": 8875880,
+    "jobs": 5019998
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "gpe800",
+    "minutes": 105,
+    "residents_in_area": 901182,
+    "residents": 9914515,
+    "jobs": 5423660
+   },
+   {
+    "scenario": "gpe2031-stepfree",
+    "area": "gpe800",
+    "minutes": 120,
+    "residents_in_area": 901182,
+    "residents": 10520807,
+    "jobs": 5655793
+   }
+  ]
+ },
+ "stamp": {
+  "script": "access_curves.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T00:36:32",
+  "areas": {
+   "paris": 2033,
+   "petite_couronne": 11718,
+   "gpe800": 2017
+  }
+ }
+}

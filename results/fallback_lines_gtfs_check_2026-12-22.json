@@ -1,0 +1,1079 @@
+{
+ "name": "fallback_lines_gtfs_check_2026-12-22",
+ "headline": {
+  "feed": "gtfs_check_2026-12-22/IDFM-gtfs.zip sha1:dcee4b7543",
+  "day": "2027-01-05",
+  "weekdays": {
+   "2026-12-21": "other, 5007 trips, 28 lines",
+   "2026-12-22": "holiday, 133876 trips, 1445 lines",
+   "2026-12-23": "holiday, 134037 trips, 1448 lines",
+   "2026-12-24": "holiday, 134733 trips, 1448 lines",
+   "2026-12-25": "other, 67359 trips, 819 lines",
+   "2026-12-28": "holiday, 127899 trips, 1440 lines",
+   "2026-12-29": "holiday, 128046 trips, 1443 lines",
+   "2026-12-30": "holiday, 128030 trips, 1446 lines",
+   "2026-12-31": "holiday, 129279 trips, 1422 lines",
+   "2027-01-01": "other, 63947 trips, 800 lines",
+   "2027-01-04": "ordinary, 142781 trips, 1944 lines"
+  },
+  "lines_missing": 42,
+  "lines_with_rows": 40,
+  "rows": 123,
+  "trips_generated": 1795,
+  "source_days": {
+   "2026-12-31": 39,
+   "2026-12-30": 1
+  },
+  "lines_from_holidays": [
+   "3601",
+   "3602",
+   "3603",
+   "3604",
+   "3605",
+   "3606",
+   "3607",
+   "3608",
+   "3609",
+   "3610",
+   "3611",
+   "3612",
+   "3613",
+   "3630",
+   "3631",
+   "3632",
+   "3633",
+   "3634",
+   "6594",
+   "EOLIEN",
+   "Jaune",
+   "Soir",
+   "Soir",
+   "Soir",
+   "Soir",
+   "Soir",
+   "Soir",
+   "Soir",
+   "T12",
+   "T13",
+   "TàD",
+   "TàD",
+   "TàD",
+   "TàD",
+   "TàD",
+   "TàD",
+   "TàD",
+   "TàD",
+   "TàD",
+   "Verte"
+  ],
+  "lines_without_row": {
+   "Soir (IDFM:C02674)": "no weekday trip before the day",
+   "6538 (IDFM:C02875)": "only public holidays or days the feed partly covers"
+  },
+  "vs_source": {
+   "lines": 40,
+   "trips_gap_share_abs": {
+    "median": 0.0,
+    "p90": 0.0463,
+    "max": 0.1429
+   },
+   "first_gap_min_abs": {
+    "median": 0.0,
+    "p90": 0.0,
+    "max": 0.0
+   },
+   "last_gap_min_abs": {
+    "median": 0.0,
+    "p90": 0.0,
+    "max": 0.0
+   },
+   "run_gap_min_abs": {
+    "median": 0.2337,
+    "p90": 1.2937,
+    "max": 3.3448
+   },
+   "trips_in_another_hour": {
+    "median": 0.0625,
+    "p90": 0.1255,
+    "max": 0.2258
+   }
+  },
+  "named": {
+   "T13": {
+    "source_day": "2026-12-31",
+    "source_kind": "holiday",
+    "patterns": [
+     {
+      "direction_id": "0",
+      "pattern": "1",
+      "headsign": "Saint-Cyr",
+      "first": "06:20:00",
+      "last": "24:10:00",
+      "early_min": "13",
+      "am_peak_min": "16",
+      "midday_min": "20",
+      "pm_peak_min": "15",
+      "evening_min": "22",
+      "trips_counted": "60"
+     },
+     {
+      "direction_id": "0",
+      "pattern": "2",
+      "headsign": "Portes Saint-Cyr",
+      "first": "24:36:00",
+      "last": "24:36:00",
+      "early_min": null,
+      "am_peak_min": null,
+      "midday_min": null,
+      "pm_peak_min": null,
+      "evening_min": "1",
+      "trips_counted": "1"
+     },
+     {
+      "direction_id": "1",
+      "pattern": "1",
+      "headsign": "Saint-Germain",
+      "first": "06:00:00",
+      "last": "24:00:00",
+      "early_min": "20",
+      "am_peak_min": "16",
+      "midday_min": "20",
+      "pm_peak_min": "15",
+      "evening_min": "24",
+      "trips_counted": "59"
+     },
+     {
+      "direction_id": "1",
+      "pattern": "2",
+      "headsign": "Saint-Germain",
+      "first": "05:44:00",
+      "last": "05:57:00",
+      "early_min": "13",
+      "am_peak_min": null,
+      "midday_min": null,
+      "pm_peak_min": null,
+      "evening_min": null,
+      "trips_counted": "2"
+     }
+    ],
+    "vs_source": [
+     {
+      "line": "T13",
+      "trips_source": 122,
+      "trips_generated": 124,
+      "trips_gap": 2,
+      "first_gap_min": 0.0,
+      "last_gap_min": 0.0,
+      "run_min_source": 31.9508,
+      "run_gap_min": -0.0153,
+      "trips_in_another_hour": 0.0323
+     }
+    ]
+   },
+   "T12": {
+    "source_day": "2026-12-30",
+    "source_kind": "holiday",
+    "patterns": [
+     {
+      "direction_id": "0",
+      "pattern": "1",
+      "headsign": "Massy-Palaiseau",
+      "first": "05:04:00",
+      "last": "23:15:00",
+      "early_min": "29",
+      "am_peak_min": "10",
+      "midday_min": "15",
+      "pm_peak_min": "10",
+      "evening_min": "13",
+      "trips_counted": "86"
+     },
+     {
+      "direction_id": "0",
+      "pattern": "2",
+      "headsign": "Massy-Palaiseau",
+      "first": "06:48:00",
+      "last": "06:48:00",
+      "early_min": "1",
+      "am_peak_min": null,
+      "midday_min": null,
+      "pm_peak_min": null,
+      "evening_min": null,
+      "trips_counted": "1"
+     },
+     {
+      "direction_id": "0",
+      "pattern": "3",
+      "headsign": "Epinay Sur Orge",
+      "first": "23:37:00",
+      "last": "23:37:00",
+      "early_min": null,
+      "am_peak_min": null,
+      "midday_min": null,
+      "pm_peak_min": null,
+      "evening_min": "1",
+      "trips_counted": "1"
+     },
+     {
+      "direction_id": "0",
+      "pattern": "4",
+      "headsign": "Epinay Sur Orge",
+      "first": "24:07:00",
+      "last": "24:07:00",
+      "early_min": null,
+      "am_peak_min": null,
+      "midday_min": null,
+      "pm_peak_min": null,
+      "evening_min": "1",
+      "trips_counted": "1"
+     },
+     {
+      "direction_id": "1",
+      "pattern": "1",
+      "headsign": "Evry-Cour.",
+      "first": "05:39:00",
+      "last": "23:10:00",
+      "early_min": "12",
+      "am_peak_min": "11",
+      "midday_min": "14",
+      "pm_peak_min": "10",
+      "evening_min": "17",
+      "trips_counted": "85"
+     },
+     {
+      "direction_id": "1",
+      "pattern": "2",
+      "headsign": "Evry-Cou",
+      "first": "04:24:00",
+      "last": "04:24:00",
+      "early_min": "1",
+      "am_peak_min": null,
+      "midday_min": null,
+      "pm_peak_min": null,
+      "evening_min": null,
+      "trips_counted": "1"
+     },
+     {
+      "direction_id": "1",
+      "pattern": "3",
+      "headsign": "Evry-Cou",
+      "first": "04:59:00",
+      "last": "04:59:00",
+      "early_min": "1",
+      "am_peak_min": null,
+      "midday_min": null,
+      "pm_peak_min": null,
+      "evening_min": null,
+      "trips_counted": "1"
+     },
+     {
+      "direction_id": "1",
+      "pattern": "4",
+      "headsign": "Evry-Cou",
+      "first": "05:29:00",
+      "last": "05:29:00",
+      "early_min": "1",
+      "am_peak_min": null,
+      "midday_min": null,
+      "pm_peak_min": null,
+      "evening_min": null,
+      "trips_counted": "1"
+     },
+     {
+      "direction_id": "1",
+      "pattern": "5",
+      "headsign": "Evry-Cour.",
+      "first": "05:52:00",
+      "last": "05:52:00",
+      "early_min": "1",
+      "am_peak_min": null,
+      "midday_min": null,
+      "pm_peak_min": null,
+      "evening_min": null,
+      "trips_counted": "1"
+     },
+     {
+      "direction_id": "1",
+      "pattern": "6",
+      "headsign": "Epinay Sur Orge",
+      "first": "23:30:00",
+      "last": "23:30:00",
+      "early_min": null,
+      "am_peak_min": null,
+      "midday_min": null,
+      "pm_peak_min": null,
+      "evening_min": "1",
+      "trips_counted": "1"
+     }
+    ],
+    "vs_source": [
+     {
+      "line": "T12",
+      "trips_source": 179,
+      "trips_generated": 179,
+      "trips_gap": 0,
+      "first_gap_min": 0.0,
+      "last_gap_min": 0.0,
+      "run_min_source": 40.8994,
+      "run_gap_min": -0.0056,
+      "trips_in_another_hour": 0.0279
+     }
+    ]
+   }
+  },
+  "committed_table": {
+   "source": "gtfs/IDFM-gtfs.zip sha1:42bd58a374",
+   "lines_covered": 41,
+   "rows_usable": 129,
+   "rows_with_unknown_stops": [
+    "3605"
+   ],
+   "lines_not_in_it": [
+    "6538"
+   ],
+   "trips_gap_this_feed_vs_committed": {
+    "total": [
+     1795,
+     1845
+    ],
+    "median_share": 0.0
+   }
+  }
+ },
+ "tables": {
+  "lines": [
+   {
+    "line": "3633",
+    "route_id": "IDFM:C00801",
+    "trips_source": 13,
+    "trips_generated": 14,
+    "trips_gap": 1,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 22.4615,
+    "run_gap_min": -0.033,
+    "trips_in_another_hour": 0.0357
+   },
+   {
+    "line": "3604",
+    "route_id": "IDFM:C00875",
+    "trips_source": 109,
+    "trips_generated": 110,
+    "trips_gap": 1,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 54.5046,
+    "run_gap_min": 0.659,
+    "trips_in_another_hour": 0.0864
+   },
+   {
+    "line": "3609",
+    "route_id": "IDFM:C00876",
+    "trips_source": 71,
+    "trips_generated": 72,
+    "trips_gap": 1,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 56.2254,
+    "run_gap_min": 0.2608,
+    "trips_in_another_hour": 0.0625
+   },
+   {
+    "line": "3607",
+    "route_id": "IDFM:C00877",
+    "trips_source": 84,
+    "trips_generated": 84,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 50.0119,
+    "run_gap_min": -0.6667,
+    "trips_in_another_hour": 0.0952
+   },
+   {
+    "line": "3608",
+    "route_id": "IDFM:C00878",
+    "trips_source": 14,
+    "trips_generated": 16,
+    "trips_gap": 2,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 49.8571,
+    "run_gap_min": -0.1384,
+    "trips_in_another_hour": 0.125
+   },
+   {
+    "line": "3602",
+    "route_id": "IDFM:C00879",
+    "trips_source": 75,
+    "trips_generated": 75,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 42.8667,
+    "run_gap_min": -1.8667,
+    "trips_in_another_hour": 0.0267
+   },
+   {
+    "line": "3603",
+    "route_id": "IDFM:C00880",
+    "trips_source": 79,
+    "trips_generated": 81,
+    "trips_gap": 2,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 46.1772,
+    "run_gap_min": -0.1772,
+    "trips_in_another_hour": 0.037
+   },
+   {
+    "line": "3601",
+    "route_id": "IDFM:C00881",
+    "trips_source": 146,
+    "trips_generated": 148,
+    "trips_gap": 2,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 46.1986,
+    "run_gap_min": 0.9635,
+    "trips_in_another_hour": 0.1014
+   },
+   {
+    "line": "3605",
+    "route_id": "IDFM:C00882",
+    "trips_source": 121,
+    "trips_generated": 121,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 38.8264,
+    "run_gap_min": 0.9421,
+    "trips_in_another_hour": 0.0826
+   },
+   {
+    "line": "3606",
+    "route_id": "IDFM:C00883",
+    "trips_source": 24,
+    "trips_generated": 24,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 21.375,
+    "run_gap_min": 0.25,
+    "trips_in_another_hour": 0.0417
+   },
+   {
+    "line": "3610",
+    "route_id": "IDFM:C00885",
+    "trips_source": 27,
+    "trips_generated": 28,
+    "trips_gap": 1,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 34.8148,
+    "run_gap_min": -0.7434,
+    "trips_in_another_hour": 0.0893
+   },
+   {
+    "line": "3612",
+    "route_id": "IDFM:C00887",
+    "trips_source": 20,
+    "trips_generated": 20,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 48.5,
+    "run_gap_min": -1.0,
+    "trips_in_another_hour": 0.1
+   },
+   {
+    "line": "3611",
+    "route_id": "IDFM:C00891",
+    "trips_source": 45,
+    "trips_generated": 47,
+    "trips_gap": 2,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 36.2444,
+    "run_gap_min": 0.2875,
+    "trips_in_another_hour": 0.0851
+   },
+   {
+    "line": "3634",
+    "route_id": "IDFM:C00895",
+    "trips_source": 16,
+    "trips_generated": 17,
+    "trips_gap": 1,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 25.0,
+    "run_gap_min": 0.0,
+    "trips_in_another_hour": 0.0882
+   },
+   {
+    "line": "3630",
+    "route_id": "IDFM:C00897",
+    "trips_source": 45,
+    "trips_generated": 47,
+    "trips_gap": 2,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 39.2444,
+    "run_gap_min": -0.0317,
+    "trips_in_another_hour": 0.0638
+   },
+   {
+    "line": "EOLIEN",
+    "route_id": "IDFM:C01338",
+    "trips_source": 102,
+    "trips_generated": 104,
+    "trips_gap": 2,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 27.8333,
+    "run_gap_min": -0.3766,
+    "trips_in_another_hour": 0.0962
+   },
+   {
+    "line": "Jaune",
+    "route_id": "IDFM:C01354",
+    "trips_source": 54,
+    "trips_generated": 54,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 33.5556,
+    "run_gap_min": -0.5556,
+    "trips_in_another_hour": 0.0926
+   },
+   {
+    "line": "TàD",
+    "route_id": "IDFM:C01429",
+    "trips_source": 16,
+    "trips_generated": 16,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 32.75,
+    "run_gap_min": 1.25,
+    "trips_in_another_hour": 0.0625
+   },
+   {
+    "line": "TàD",
+    "route_id": "IDFM:C01431",
+    "trips_source": 23,
+    "trips_generated": 23,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 55.0435,
+    "run_gap_min": 0.2174,
+    "trips_in_another_hour": 0.1304
+   },
+   {
+    "line": "TàD",
+    "route_id": "IDFM:C01432",
+    "trips_source": 22,
+    "trips_generated": 22,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 39.4091,
+    "run_gap_min": 1.2727,
+    "trips_in_another_hour": 0.0909
+   },
+   {
+    "line": "TàD",
+    "route_id": "IDFM:C01433",
+    "trips_source": 31,
+    "trips_generated": 29,
+    "trips_gap": -2,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 42.0,
+    "run_gap_min": -1.4828,
+    "trips_in_another_hour": 0.2258
+   },
+   {
+    "line": "TàD",
+    "route_id": "IDFM:C01712",
+    "trips_source": 29,
+    "trips_generated": 28,
+    "trips_gap": -1,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 43.3448,
+    "run_gap_min": -3.3448,
+    "trips_in_another_hour": 0.1552
+   },
+   {
+    "line": "TàD",
+    "route_id": "IDFM:C01823",
+    "trips_source": 34,
+    "trips_generated": 34,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 50.1765,
+    "run_gap_min": -1.1765,
+    "trips_in_another_hour": 0.1765
+   },
+   {
+    "line": "Soir",
+    "route_id": "IDFM:C02030",
+    "trips_source": 7,
+    "trips_generated": 7,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 22.0,
+    "run_gap_min": 0.0,
+    "trips_in_another_hour": 0.0
+   },
+   {
+    "line": "TàD",
+    "route_id": "IDFM:C02060",
+    "trips_source": 87,
+    "trips_generated": 87,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 44.023,
+    "run_gap_min": -2.092,
+    "trips_in_another_hour": 0.1034
+   },
+   {
+    "line": "Soir",
+    "route_id": "IDFM:C02255",
+    "trips_source": 8,
+    "trips_generated": 8,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 20.0,
+    "run_gap_min": 0.0,
+    "trips_in_another_hour": 0.0
+   },
+   {
+    "line": "3631",
+    "route_id": "IDFM:C02276",
+    "trips_source": 6,
+    "trips_generated": 6,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 42.0,
+    "run_gap_min": 0.0,
+    "trips_in_another_hour": 0.0
+   },
+   {
+    "line": "3632",
+    "route_id": "IDFM:C02281",
+    "trips_source": 21,
+    "trips_generated": 21,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 23.619,
+    "run_gap_min": 0.0,
+    "trips_in_another_hour": 0.0
+   },
+   {
+    "line": "3613",
+    "route_id": "IDFM:C02282",
+    "trips_source": 27,
+    "trips_generated": 28,
+    "trips_gap": 1,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 26.037,
+    "run_gap_min": 0.1058,
+    "trips_in_another_hour": 0.0179
+   },
+   {
+    "line": "T13",
+    "route_id": "IDFM:C02344",
+    "trips_source": 122,
+    "trips_generated": 124,
+    "trips_gap": 2,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 31.9508,
+    "run_gap_min": -0.0153,
+    "trips_in_another_hour": 0.0323
+   },
+   {
+    "line": "TàD",
+    "route_id": "IDFM:C02493",
+    "trips_source": 54,
+    "trips_generated": 54,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 12.0,
+    "run_gap_min": 0.0,
+    "trips_in_another_hour": 0.0
+   },
+   {
+    "line": "Soir",
+    "route_id": "IDFM:C02513",
+    "trips_source": 7,
+    "trips_generated": 7,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 25.0,
+    "run_gap_min": 0.0,
+    "trips_in_another_hour": 0.0
+   },
+   {
+    "line": "T12",
+    "route_id": "IDFM:C02529",
+    "trips_source": 179,
+    "trips_generated": 179,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 40.8994,
+    "run_gap_min": -0.0056,
+    "trips_in_another_hour": 0.0279
+   },
+   {
+    "line": "6594",
+    "route_id": "IDFM:C02545",
+    "trips_source": 2,
+    "trips_generated": 2,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 18.0,
+    "run_gap_min": 0.0,
+    "trips_in_another_hour": 0.0
+   },
+   {
+    "line": "Soir",
+    "route_id": "IDFM:C02602",
+    "trips_source": 4,
+    "trips_generated": 4,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 18.0,
+    "run_gap_min": 0.0,
+    "trips_in_another_hour": 0.0
+   },
+   {
+    "line": "Soir",
+    "route_id": "IDFM:C02603",
+    "trips_source": 6,
+    "trips_generated": 6,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 25.0,
+    "run_gap_min": 0.0,
+    "trips_in_another_hour": 0.0
+   },
+   {
+    "line": "Soir",
+    "route_id": "IDFM:C02605",
+    "trips_source": 5,
+    "trips_generated": 5,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 17.0,
+    "run_gap_min": 0.0,
+    "trips_in_another_hour": 0.0
+   },
+   {
+    "line": "TàD",
+    "route_id": "IDFM:C02664",
+    "trips_source": 17,
+    "trips_generated": 17,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 29.4118,
+    "run_gap_min": 0.5882,
+    "trips_in_another_hour": 0.0588
+   },
+   {
+    "line": "Soir",
+    "route_id": "IDFM:C02675",
+    "trips_source": 9,
+    "trips_generated": 9,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 28.0,
+    "run_gap_min": 0.0,
+    "trips_in_another_hour": 0.1111
+   },
+   {
+    "line": "Verte",
+    "route_id": "IDFM:C02892",
+    "trips_source": 17,
+    "trips_generated": 17,
+    "trips_gap": 0,
+    "first_gap_min": 0.0,
+    "last_gap_min": 0.0,
+    "run_min_source": 38.1765,
+    "run_gap_min": -1.1765,
+    "trips_in_another_hour": 0.0
+   }
+  ],
+  "this_feed_vs_committed": [
+   {
+    "route_id": "IDFM:C00801",
+    "line": "3633",
+    "trips_from_this_feed": 14.0,
+    "trips_from_committed": 14.0
+   },
+   {
+    "route_id": "IDFM:C00875",
+    "line": "3604",
+    "trips_from_this_feed": 110.0,
+    "trips_from_committed": 110.0
+   },
+   {
+    "route_id": "IDFM:C00876",
+    "line": "3609",
+    "trips_from_this_feed": 72.0,
+    "trips_from_committed": 72.0
+   },
+   {
+    "route_id": "IDFM:C00877",
+    "line": "3607",
+    "trips_from_this_feed": 84.0,
+    "trips_from_committed": 85.0
+   },
+   {
+    "route_id": "IDFM:C00878",
+    "line": "3608",
+    "trips_from_this_feed": 16.0,
+    "trips_from_committed": 16.0
+   },
+   {
+    "route_id": "IDFM:C00879",
+    "line": "3602",
+    "trips_from_this_feed": 75.0,
+    "trips_from_committed": 75.0
+   },
+   {
+    "route_id": "IDFM:C00880",
+    "line": "3603",
+    "trips_from_this_feed": 81.0,
+    "trips_from_committed": 81.0
+   },
+   {
+    "route_id": "IDFM:C00881",
+    "line": "3601",
+    "trips_from_this_feed": 148.0,
+    "trips_from_committed": 148.0
+   },
+   {
+    "route_id": "IDFM:C00882",
+    "line": "3605",
+    "trips_from_this_feed": 121.0,
+    "trips_from_committed": 118.0
+   },
+   {
+    "route_id": "IDFM:C00883",
+    "line": "3606",
+    "trips_from_this_feed": 24.0,
+    "trips_from_committed": 24.0
+   },
+   {
+    "route_id": "IDFM:C00885",
+    "line": "3610",
+    "trips_from_this_feed": 28.0,
+    "trips_from_committed": 28.0
+   },
+   {
+    "route_id": "IDFM:C00887",
+    "line": "3612",
+    "trips_from_this_feed": 20.0,
+    "trips_from_committed": 20.0
+   },
+   {
+    "route_id": "IDFM:C00891",
+    "line": "3611",
+    "trips_from_this_feed": 47.0,
+    "trips_from_committed": 47.0
+   },
+   {
+    "route_id": "IDFM:C00895",
+    "line": "3634",
+    "trips_from_this_feed": 17.0,
+    "trips_from_committed": 17.0
+   },
+   {
+    "route_id": "IDFM:C00897",
+    "line": "3630",
+    "trips_from_this_feed": 47.0,
+    "trips_from_committed": 47.0
+   },
+   {
+    "route_id": "IDFM:C01338",
+    "line": "EOLIEN",
+    "trips_from_this_feed": 104.0,
+    "trips_from_committed": 104.0
+   },
+   {
+    "route_id": "IDFM:C01354",
+    "line": "Jaune",
+    "trips_from_this_feed": 54.0,
+    "trips_from_committed": 54.0
+   },
+   {
+    "route_id": "IDFM:C01429",
+    "line": "TàD",
+    "trips_from_this_feed": 16.0,
+    "trips_from_committed": 19.0
+   },
+   {
+    "route_id": "IDFM:C01431",
+    "line": "TàD",
+    "trips_from_this_feed": 23.0,
+    "trips_from_committed": 24.0
+   },
+   {
+    "route_id": "IDFM:C01432",
+    "line": "TàD",
+    "trips_from_this_feed": 22.0,
+    "trips_from_committed": 22.0
+   },
+   {
+    "route_id": "IDFM:C01433",
+    "line": "TàD",
+    "trips_from_this_feed": 29.0,
+    "trips_from_committed": 33.0
+   },
+   {
+    "route_id": "IDFM:C01712",
+    "line": "TàD",
+    "trips_from_this_feed": 28.0,
+    "trips_from_committed": 28.0
+   },
+   {
+    "route_id": "IDFM:C01823",
+    "line": "TàD",
+    "trips_from_this_feed": 34.0,
+    "trips_from_committed": 34.0
+   },
+   {
+    "route_id": "IDFM:C02030",
+    "line": "Soir",
+    "trips_from_this_feed": 7.0,
+    "trips_from_committed": 7.0
+   },
+   {
+    "route_id": "IDFM:C02060",
+    "line": "TàD",
+    "trips_from_this_feed": 87.0,
+    "trips_from_committed": 103.0
+   },
+   {
+    "route_id": "IDFM:C02255",
+    "line": "Soir",
+    "trips_from_this_feed": 8.0,
+    "trips_from_committed": 8.0
+   },
+   {
+    "route_id": "IDFM:C02276",
+    "line": "3631",
+    "trips_from_this_feed": 6.0,
+    "trips_from_committed": 7.0
+   },
+   {
+    "route_id": "IDFM:C02281",
+    "line": "3632",
+    "trips_from_this_feed": 21.0,
+    "trips_from_committed": 21.0
+   },
+   {
+    "route_id": "IDFM:C02282",
+    "line": "3613",
+    "trips_from_this_feed": 28.0,
+    "trips_from_committed": 28.0
+   },
+   {
+    "route_id": "IDFM:C02344",
+    "line": "T13",
+    "trips_from_this_feed": 124.0,
+    "trips_from_committed": 150.0
+   },
+   {
+    "route_id": "IDFM:C02493",
+    "line": "TàD",
+    "trips_from_this_feed": 54.0,
+    "trips_from_committed": 54.0
+   },
+   {
+    "route_id": "IDFM:C02513",
+    "line": "Soir",
+    "trips_from_this_feed": 7.0,
+    "trips_from_committed": 7.0
+   },
+   {
+    "route_id": "IDFM:C02529",
+    "line": "T12",
+    "trips_from_this_feed": 179.0,
+    "trips_from_committed": 179.0
+   },
+   {
+    "route_id": "IDFM:C02545",
+    "line": "6594",
+    "trips_from_this_feed": 2.0,
+    "trips_from_committed": 2.0
+   },
+   {
+    "route_id": "IDFM:C02602",
+    "line": "Soir",
+    "trips_from_this_feed": 4.0,
+    "trips_from_committed": 4.0
+   },
+   {
+    "route_id": "IDFM:C02603",
+    "line": "Soir",
+    "trips_from_this_feed": 6.0,
+    "trips_from_committed": 6.0
+   },
+   {
+    "route_id": "IDFM:C02605",
+    "line": "Soir",
+    "trips_from_this_feed": 5.0,
+    "trips_from_committed": 5.0
+   },
+   {
+    "route_id": "IDFM:C02664",
+    "line": "TàD",
+    "trips_from_this_feed": 17.0,
+    "trips_from_committed": 18.0
+   },
+   {
+    "route_id": "IDFM:C02675",
+    "line": "Soir",
+    "trips_from_this_feed": 9.0,
+    "trips_from_committed": 9.0
+   },
+   {
+    "route_id": "IDFM:C02892",
+    "line": "Verte",
+    "trips_from_this_feed": 17.0,
+    "trips_from_committed": 17.0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "fallback_lines.py",
+  "argv": [
+   "--feed",
+   "data/raw/gtfs_check_2026-12-22/IDFM-gtfs.zip"
+  ],
+  "scenario": "current",
+  "commit": "fc3fcff-dirty",
+  "time": "2026-12-22T19:14:04",
+  "table": "data/processed/full/fallback_lines-gtfs_check_2026-12-22.csv"
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "name": "engine45/build-current",
+ "headline": {
+  "total_s": 127.3,
+  "network_s": 101.5,
+  "of_which_once_per_extract_s": 30.38,
+  "of_which_once_per_feed_s": 41.57,
+  "bundle_s": 10.0,
+  "cells_s": 13.98,
+  "jvm_start_s": 1.31,
+  "build_process_peak_gb": 4.29,
+  "cells_process_peak_gb": 2.23,
+  "network_file_gb": 0.369,
+  "bundle_identical_to_reference": true
+ },
+ "tables": {
+  "steps": [
+   {
+    "step": "imports",
+    "s": 0.16,
+    "part": "startup"
+   },
+   {
+    "step": "JVM started",
+    "s": 1.31,
+    "part": "startup"
+   },
+   {
+    "step": "feed parsed",
+    "s": 41.57,
+    "part": "network"
+   },
+   {
+    "step": "streets",
+    "s": 30.38,
+    "part": "network"
+   },
+   {
+    "step": "timetables",
+    "s": 12.49,
+    "part": "network"
+   },
+   {
+    "step": "stops linked",
+    "s": 2.71,
+    "part": "network"
+   },
+   {
+    "step": "transfers",
+    "s": 11.82,
+    "part": "network"
+   },
+   {
+    "step": "written",
+    "s": 2.56,
+    "part": "network"
+   },
+   {
+    "step": "network loaded",
+    "s": 2.49,
+    "part": "bundle"
+   },
+   {
+    "step": "base transfers for step-free",
+    "s": 0.02,
+    "part": "bundle"
+   },
+   {
+    "step": "streets exported",
+    "s": 0.26,
+    "part": "bundle"
+   },
+   {
+    "step": "grid linked",
+    "s": 2.3,
+    "part": "bundle"
+   },
+   {
+    "step": "entrances and pathways",
+    "s": 0.5,
+    "part": "bundle"
+   },
+   {
+    "step": "timetable 12-08",
+    "s": 2.07,
+    "part": "bundle"
+   },
+   {
+    "step": "timetable 12-09",
+    "s": 2.12,
+    "part": "bundle"
+   },
+   {
+    "step": "lines",
+    "s": 0.23,
+    "part": "bundle"
+   },
+   {
+    "step": "process start (build)",
+    "s": 0.23,
+    "part": "startup"
+   },
+   {
+    "step": "cell tables",
+    "s": 13.98,
+    "part": "cells"
+   },
+   {
+    "step": "process start (cells)",
+    "s": 0.15,
+    "part": "cells"
+   }
+  ]
+ },
+ "stamp": {
+  "script": "measure_build.py",
+  "argv": [
+   "--scenario",
+   "current"
+  ],
+  "scenario": "current",
+  "commit": "05009ac-dirty",
+  "time": "2026-12-19T11:24:13",
+  "power": "battery",
+  "differing": []
+ }
+}

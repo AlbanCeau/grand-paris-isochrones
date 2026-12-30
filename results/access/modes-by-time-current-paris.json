@@ -1,0 +1,497 @@
+{
+ "name": "access/modes-by-time-current-paris",
+ "headline": {
+  "residents|Walking only|10": 0.9823,
+  "residents|Walking only|20": 0.4153,
+  "residents|Walking only|30": 0.1243,
+  "residents|Walking only|45": 0.0359,
+  "residents|Walking only|60": 0.0185,
+  "residents|Metro|10": 0.0127,
+  "residents|Metro|20": 0.4483,
+  "residents|Metro|30": 0.7022,
+  "residents|Metro|45": 0.7838,
+  "residents|Metro|60": 0.7499,
+  "residents|Bus|10": 0.0019,
+  "residents|Bus|20": 0.1005,
+  "residents|Bus|30": 0.1202,
+  "residents|Bus|45": 0.1122,
+  "residents|Bus|60": 0.1573,
+  "residents|RER / Transilien|10": 0.0,
+  "residents|RER / Transilien|20": 0.0049,
+  "residents|RER / Transilien|30": 0.0444,
+  "residents|RER / Transilien|45": 0.2191,
+  "residents|RER / Transilien|60": 0.4261,
+  "residents|Tram|10": 0.0031,
+  "residents|Tram|20": 0.0324,
+  "residents|Tram|30": 0.0509,
+  "residents|Tram|45": 0.0634,
+  "residents|Tram|60": 0.0778,
+  "residents|GPE|10": 0.0,
+  "residents|GPE|20": 0.0,
+  "residents|GPE|30": 0.0,
+  "residents|GPE|45": 0.0,
+  "residents|GPE|60": 0.0,
+  "jobs|Walking only|10": 0.9789,
+  "jobs|Walking only|20": 0.3583,
+  "jobs|Walking only|30": 0.0923,
+  "jobs|Walking only|45": 0.0317,
+  "jobs|Walking only|60": 0.0211,
+  "jobs|Metro|10": 0.0146,
+  "jobs|Metro|20": 0.5085,
+  "jobs|Metro|30": 0.7507,
+  "jobs|Metro|45": 0.8068,
+  "jobs|Metro|60": 0.7915,
+  "jobs|Bus|10": 0.0045,
+  "jobs|Bus|20": 0.1009,
+  "jobs|Bus|30": 0.102,
+  "jobs|Bus|45": 0.0975,
+  "jobs|Bus|60": 0.1287,
+  "jobs|RER / Transilien|10": 0.0001,
+  "jobs|RER / Transilien|20": 0.0117,
+  "jobs|RER / Transilien|30": 0.0717,
+  "jobs|RER / Transilien|45": 0.2254,
+  "jobs|RER / Transilien|60": 0.344,
+  "jobs|Tram|10": 0.0019,
+  "jobs|Tram|20": 0.0225,
+  "jobs|Tram|30": 0.0341,
+  "jobs|Tram|45": 0.0475,
+  "jobs|Tram|60": 0.0634,
+  "jobs|GPE|10": 0.0,
+  "jobs|GPE|20": 0.0,
+  "jobs|GPE|30": 0.0,
+  "jobs|GPE|45": 0.0,
+  "jobs|GPE|60": 0.0
+ },
+ "tables": {
+  "shares": [
+   {
+    "what": "residents",
+    "class": "Walking only",
+    "minutes": 10,
+    "reached": 30502,
+    "share": 0.9823
+   },
+   {
+    "what": "residents",
+    "class": "Walking only",
+    "minutes": 20,
+    "reached": 92292,
+    "share": 0.4153
+   },
+   {
+    "what": "residents",
+    "class": "Walking only",
+    "minutes": 30,
+    "reached": 103847,
+    "share": 0.1243
+   },
+   {
+    "what": "residents",
+    "class": "Walking only",
+    "minutes": 45,
+    "reached": 103880,
+    "share": 0.0359
+   },
+   {
+    "what": "residents",
+    "class": "Walking only",
+    "minutes": 60,
+    "reached": 103880,
+    "share": 0.0185
+   },
+   {
+    "what": "residents",
+    "class": "Metro",
+    "minutes": 10,
+    "reached": 394,
+    "share": 0.0127
+   },
+   {
+    "what": "residents",
+    "class": "Metro",
+    "minutes": 20,
+    "reached": 99629,
+    "share": 0.4483
+   },
+   {
+    "what": "residents",
+    "class": "Metro",
+    "minutes": 30,
+    "reached": 586820,
+    "share": 0.7022
+   },
+   {
+    "what": "residents",
+    "class": "Metro",
+    "minutes": 45,
+    "reached": 2268179,
+    "share": 0.7838
+   },
+   {
+    "what": "residents",
+    "class": "Metro",
+    "minutes": 60,
+    "reached": 4218317,
+    "share": 0.7499
+   },
+   {
+    "what": "residents",
+    "class": "Bus",
+    "minutes": 10,
+    "reached": 60,
+    "share": 0.0019
+   },
+   {
+    "what": "residents",
+    "class": "Bus",
+    "minutes": 20,
+    "reached": 22329,
+    "share": 0.1005
+   },
+   {
+    "what": "residents",
+    "class": "Bus",
+    "minutes": 30,
+    "reached": 100438,
+    "share": 0.1202
+   },
+   {
+    "what": "residents",
+    "class": "Bus",
+    "minutes": 45,
+    "reached": 324671,
+    "share": 0.1122
+   },
+   {
+    "what": "residents",
+    "class": "Bus",
+    "minutes": 60,
+    "reached": 885147,
+    "share": 0.1573
+   },
+   {
+    "what": "residents",
+    "class": "RER / Transilien",
+    "minutes": 10,
+    "reached": 0,
+    "share": 0.0
+   },
+   {
+    "what": "residents",
+    "class": "RER / Transilien",
+    "minutes": 20,
+    "reached": 1099,
+    "share": 0.0049
+   },
+   {
+    "what": "residents",
+    "class": "RER / Transilien",
+    "minutes": 30,
+    "reached": 37105,
+    "share": 0.0444
+   },
+   {
+    "what": "residents",
+    "class": "RER / Transilien",
+    "minutes": 45,
+    "reached": 634046,
+    "share": 0.2191
+   },
+   {
+    "what": "residents",
+    "class": "RER / Transilien",
+    "minutes": 60,
+    "reached": 2397171,
+    "share": 0.4261
+   },
+   {
+    "what": "residents",
+    "class": "Tram",
+    "minutes": 10,
+    "reached": 97,
+    "share": 0.0031
+   },
+   {
+    "what": "residents",
+    "class": "Tram",
+    "minutes": 20,
+    "reached": 7210,
+    "share": 0.0324
+   },
+   {
+    "what": "residents",
+    "class": "Tram",
+    "minutes": 30,
+    "reached": 42573,
+    "share": 0.0509
+   },
+   {
+    "what": "residents",
+    "class": "Tram",
+    "minutes": 45,
+    "reached": 183551,
+    "share": 0.0634
+   },
+   {
+    "what": "residents",
+    "class": "Tram",
+    "minutes": 60,
+    "reached": 437491,
+    "share": 0.0778
+   },
+   {
+    "what": "residents",
+    "class": "GPE",
+    "minutes": 10,
+    "reached": 0,
+    "share": 0.0
+   },
+   {
+    "what": "residents",
+    "class": "GPE",
+    "minutes": 20,
+    "reached": 0,
+    "share": 0.0
+   },
+   {
+    "what": "residents",
+    "class": "GPE",
+    "minutes": 30,
+    "reached": 0,
+    "share": 0.0
+   },
+   {
+    "what": "residents",
+    "class": "GPE",
+    "minutes": 45,
+    "reached": 0,
+    "share": 0.0
+   },
+   {
+    "what": "residents",
+    "class": "GPE",
+    "minutes": 60,
+    "reached": 0,
+    "share": 0.0
+   },
+   {
+    "what": "jobs",
+    "class": "Walking only",
+    "minutes": 10,
+    "reached": 22444,
+    "share": 0.9789
+   },
+   {
+    "what": "jobs",
+    "class": "Walking only",
+    "minutes": 20,
+    "reached": 71296,
+    "share": 0.3583
+   },
+   {
+    "what": "jobs",
+    "class": "Walking only",
+    "minutes": 30,
+    "reached": 80015,
+    "share": 0.0923
+   },
+   {
+    "what": "jobs",
+    "class": "Walking only",
+    "minutes": 45,
+    "reached": 80046,
+    "share": 0.0317
+   },
+   {
+    "what": "jobs",
+    "class": "Walking only",
+    "minutes": 60,
+    "reached": 80046,
+    "share": 0.0211
+   },
+   {
+    "what": "jobs",
+    "class": "Metro",
+    "minutes": 10,
+    "reached": 335,
+    "share": 0.0146
+   },
+   {
+    "what": "jobs",
+    "class": "Metro",
+    "minutes": 20,
+    "reached": 101177,
+    "share": 0.5085
+   },
+   {
+    "what": "jobs",
+    "class": "Metro",
+    "minutes": 30,
+    "reached": 650906,
+    "share": 0.7507
+   },
+   {
+    "what": "jobs",
+    "class": "Metro",
+    "minutes": 45,
+    "reached": 2034648,
+    "share": 0.8068
+   },
+   {
+    "what": "jobs",
+    "class": "Metro",
+    "minutes": 60,
+    "reached": 2996070,
+    "share": 0.7915
+   },
+   {
+    "what": "jobs",
+    "class": "Bus",
+    "minutes": 10,
+    "reached": 103,
+    "share": 0.0045
+   },
+   {
+    "what": "jobs",
+    "class": "Bus",
+    "minutes": 20,
+    "reached": 20079,
+    "share": 0.1009
+   },
+   {
+    "what": "jobs",
+    "class": "Bus",
+    "minutes": 30,
+    "reached": 88483,
+    "share": 0.102
+   },
+   {
+    "what": "jobs",
+    "class": "Bus",
+    "minutes": 45,
+    "reached": 245759,
+    "share": 0.0975
+   },
+   {
+    "what": "jobs",
+    "class": "Bus",
+    "minutes": 60,
+    "reached": 487100,
+    "share": 0.1287
+   },
+   {
+    "what": "jobs",
+    "class": "RER / Transilien",
+    "minutes": 10,
+    "reached": 2,
+    "share": 0.0001
+   },
+   {
+    "what": "jobs",
+    "class": "RER / Transilien",
+    "minutes": 20,
+    "reached": 2337,
+    "share": 0.0117
+   },
+   {
+    "what": "jobs",
+    "class": "RER / Transilien",
+    "minutes": 30,
+    "reached": 62178,
+    "share": 0.0717
+   },
+   {
+    "what": "jobs",
+    "class": "RER / Transilien",
+    "minutes": 45,
+    "reached": 568350,
+    "share": 0.2254
+   },
+   {
+    "what": "jobs",
+    "class": "RER / Transilien",
+    "minutes": 60,
+    "reached": 1301981,
+    "share": 0.344
+   },
+   {
+    "what": "jobs",
+    "class": "Tram",
+    "minutes": 10,
+    "reached": 43,
+    "share": 0.0019
+   },
+   {
+    "what": "jobs",
+    "class": "Tram",
+    "minutes": 20,
+    "reached": 4482,
+    "share": 0.0225
+   },
+   {
+    "what": "jobs",
+    "class": "Tram",
+    "minutes": 30,
+    "reached": 29525,
+    "share": 0.0341
+   },
+   {
+    "what": "jobs",
+    "class": "Tram",
+    "minutes": 45,
+    "reached": 119719,
+    "share": 0.0475
+   },
+   {
+    "what": "jobs",
+    "class": "Tram",
+    "minutes": 60,
+    "reached": 240101,
+    "share": 0.0634
+   },
+   {
+    "what": "jobs",
+    "class": "GPE",
+    "minutes": 10,
+    "reached": 0,
+    "share": 0.0
+   },
+   {
+    "what": "jobs",
+    "class": "GPE",
+    "minutes": 20,
+    "reached": 0,
+    "share": 0.0
+   },
+   {
+    "what": "jobs",
+    "class": "GPE",
+    "minutes": 30,
+    "reached": 0,
+    "share": 0.0
+   },
+   {
+    "what": "jobs",
+    "class": "GPE",
+    "minutes": 45,
+    "reached": 0,
+    "share": 0.0
+   },
+   {
+    "what": "jobs",
+    "class": "GPE",
+    "minutes": 60,
+    "reached": 0,
+    "share": 0.0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "modes_by_time.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T00:40:33",
+  "origins": 400
+ }
+}

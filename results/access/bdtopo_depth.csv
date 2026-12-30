@@ -1,0 +1,47 @@
+line,station,street_z,rail_segments,natures,positions,methods,rail_z_min,rail_z_max,street_minus_rail_max
+14,Aéroport d'Orly,,0,,,,,,
+14,Bercy,32.5,0,,,,,,
+14,Bibliothèque François Mitterrand,43.8,5,Voie de service/Voie ferrée principale,-1,BDTopo/Pas de Z/Z corrigé,34.3,35.3,8.6
+14,Chevilly-Larue (Marché International),,0,,,,,,
+14,Châtelet,35.6,1,Voie ferrée principale,-4,BDTopo,30.0,30.0,5.6
+14,Cour Saint-Emilion,33.3,0,,,,,,
+14,Gare de Lyon,33.9,8,Voie ferrée principale,-1/-2/0,BDTopo,30.0,36.0,-2.1
+14,Hôpital Bicêtre,66.4,0,,,,,,
+14,L'Haÿ-les-Roses,92.7,0,,,,,,
+14,Madeleine,34.8,0,,,,,,
+14,Mairie de Saint-Ouen,37.0,0,,,,,,
+14,Maison Blanche,55.9,2,Sans objet,-1/0,BDTopo,46.8,46.9,9.0
+14,Olympiades,54.0,0,,,,,,
+14,Pont Cardinet,37.2,0,,,,,,
+14,Porte de Clichy,30.9,0,,,,,,
+14,Pyramides,33.5,0,,,,,,
+14,Saint-Denis - Pleyel,35.5,0,,,,,,
+14,Saint-Lazare,32.2,1,Voie ferrée principale,-2,Pas de Z,,,
+14,Saint-Ouen,30.5,1,Voie ferrée principale,-1,BDTopo,31.8,32.1,-1.6
+14,Thiais - Orly (Pont de Rungis),,0,,,,,,
+14,Villejuif - Gustave Roussy,117.8,0,,,,,,
+2,Alexandre Dumas,57.4,0,,,,,,
+2,Anvers,67.6,0,,,,,,
+2,Avron,55.0,0,,,,,,
+2,Barbès - Rochechouart,58.7,3,Métro,0/1,BDTopo,67.2,67.5,-8.8
+2,Belleville,54.4,0,,,,,,
+2,Blanche,62.6,0,,,,,,
+2,Charles de Gaulle - Étoile,55.4,2,Voie ferrée principale,-1/-2,BDTopo/Pas de Z,30.0,30.0,25.4
+2,Colonel Fabien,55.4,0,,,,,,
+2,Courcelles,42.6,0,,,,,,
+2,Couronnes,54.7,0,,,,,,
+2,Jaurès,49.5,1,Métro,1,BDTopo,58.9,60.3,-10.8
+2,La Chapelle,53.8,3,Métro,0/1,BDTopo/Photogrammétrie,60.6,61.6,-7.8
+2,Monceau,44.4,0,,,,,,
+2,Ménilmontant,54.4,0,,,,,,
+2,Nation,52.0,1,Voie ferrée principale,-1,BDTopo,30.0,30.0,22.0
+2,Philippe Auguste,55.6,0,,,,,,
+2,Pigalle,63.0,0,,,,,,
+2,Place de Clichy,58.9,0,,,,,,
+2,Porte Dauphine,45.9,0,,,,,,
+2,Père Lachaise,59.8,0,,,,,,
+2,Rome,53.3,6,Voie de service/Voie ferrée principale,0,Photogrammétrie,37.0,38.2,15.1
+2,Stalingrad,49.8,1,Métro,1,BDTopo,59.3,59.4,-9.6
+2,Ternes,42.3,0,,,,,,
+2,Victor Hugo,57.8,0,,,,,,
+2,Villiers,50.6,0,,,,,,

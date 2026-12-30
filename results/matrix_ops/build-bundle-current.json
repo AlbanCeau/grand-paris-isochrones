@@ -1,0 +1,48 @@
+{
+ "name": "matrix_ops/build-bundle-current",
+ "headline": {
+  "s": 27.037,
+  "peak_gb": 3.0809
+ },
+ "tables": {
+  "stages": [
+   {
+    "stage": "scenario feed",
+    "s": 0.0,
+    "cpu_s": 0.0,
+    "load": 2.8398
+   },
+   {
+    "stage": "network",
+    "s": 13.6807,
+    "cpu_s": 26.6153,
+    "load": 2.6533
+   },
+   {
+    "stage": "bundle opened",
+    "s": 0.3175,
+    "cpu_s": 0.3057,
+    "load": 2.6533
+   },
+   {
+    "stage": "cells to stops",
+    "s": 13.0387,
+    "cpu_s": 84.4395,
+    "load": 3.6636
+   }
+  ]
+ },
+ "stamp": {
+  "script": "matrix_ops.py",
+  "argv": [
+   "build",
+   "bundle",
+   "--scenario",
+   "current",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "ca73e90-dirty",
+  "time": "2026-12-24T20:11:16"
+ }
+}

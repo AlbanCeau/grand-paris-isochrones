@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>/*NAME*/ underground</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1220);--ink:light-dark(#0b1540,#eef1fb);--soft:light-dark(#4c567d,#a9b3d6);--floor:light-dark(#d3daf0,#2a3559);--edge:light-dark(#8d9acb,#5a69a0);--stair:light-dark(#8fa0dc,#4d60a8);--field:light-dark(#0b1f8f,#142a9c);--route:light-dark(#e4003a,#ff4d74);--gap:light-dark(#d96a00,#ffa13d);--panel:light-dark(#eef1fb,#161d33);--hall:light-dark(#8fd0b4,#2f7d62);--pass:light-dark(#bcd9ee,#2c5575)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(16px,4vw)}.in{max-width:1240px;margin:auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;margin:0 0 10px;text-wrap:balance}h2{font-size:clamp(24px,3vw,32px);line-height:1.1;font-weight:800;margin:0 0 12px}p{max-width:68ch;margin:0 0 12px}
+.top{padding-bottom:16px}
+#stage{position:relative;background:var(--panel)}canvas{display:block;width:100%;height:min(62vh,640px);touch-action:none;cursor:grab}canvas:focus-visible,button:focus-visible,select:focus-visible,.dot:focus-visible{outline:3px solid var(--route);outline-offset:2px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:end;padding:12px max(16px,4vw);background:var(--field);color:#fff}
+label{font-size:14px;font-weight:600;display:grid;gap:4px;flex:1 1 210px;max-width:300px}
+select,button{font:600 16px system-ui,sans-serif;min-height:44px;border-radius:6px;border:0;padding:0 12px;background:#fff;color:#0b1540;cursor:pointer}select{width:100%}
+button[aria-pressed=false]{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #ffffff80}
+.zoom{position:absolute;right:12px;top:12px;display:grid;gap:6px}.zoom button{width:44px;padding:0;background:var(--bg);color:var(--ink)}
+.hint{position:absolute;left:16px;bottom:8px;margin:0;font-size:13px;color:var(--soft);pointer-events:none}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 48px}
+.big{font-size:44px;font-weight:800;line-height:1}.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;margin:0 0 12px}.row i{grid-column:1/-1;height:14px;background:var(--edge);border-radius:2px}.row.me i{background:var(--route)}
+ol{margin:0;padding-left:1.3em}li{margin:4px 0}
+.gap{background:var(--panel)}[data-see]{background:var(--field);color:#fff}
+svg{width:100%;height:auto;display:block;font:14px system-ui,sans-serif}svg text{fill:var(--soft)}.dot{cursor:pointer}
+small{font-size:14px;color:var(--soft)}a{color:inherit}
+</style></head><body>
+<header class="band top"><div class="in"><h1>Changing lines at /*NAME*/</h1>
+<p id="lead"></p></div></header>
+<div class="ctl"><label for="from">Get off<select id="from"></select></label><label for="to">Change to<select id="to"></select></label><label for="pos">Where you get off<select id="pos"><option value="0">Best spot</option><option value="1" selected>A typical spot</option><option value="2">Worst spot</option></select></label><button id="swap">Swap</button><button id="play">Pause walk</button></div>
+<div id="stage"><canvas id="c" tabindex="0" role="img" aria-label="Rough 3D map of /*NAME*/'s corridors, stairs and platforms, with the traced walk"></canvas>
+<div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="tp" aria-label="View from above">Top</button><button id="rs" aria-label="Reset the view">3D</button></div><p class="hint">Drag to turn, arrow keys too. Two fingers or shift-drag to move.</p></div>
+<div class="ctl" id="layers"></div>
+<section class="band"><div class="in cols"><div><h2 id="rt"></h2><p><span class="big" id="rm"></span><br><span id="rr"></span></p><div id="bars"></div><small id="note"></small></div><div><h2>Step by step</h2><ol id="steps"></ol></div></div></section>
+<section class="band gap"><div class="in"><h2>The rule against the traced walk, all /*N*/ changes</h2><p id="sum"></p><div id="plot"></div>
+<p id="split"></p></div></section>
+<section class="band gap"><div class="in"><h2>How to read this</h2><div class="cols"><p><b>Length.</b> The traced walk crosses the floors drawn in OpenStreetMap by the quickest way, averaged over every place you could get off along the drawn platform. It never uses a lift, a one-way escalator the wrong way or a ticket gate.</p>
+<p><b>Time.</b> Both the traced walk and the rule use 1.33 m/s, plus 4 s per metre climbed or descended. Stairs are assumed to rise 0.55 m per metre of run. Times are walking only: no waiting, crowds or boarding. They are approximate.</p>
+<p><b>Depth.</b> OpenStreetMap gives floors, not metres. The heights drawn are my estimates and are stretched so the floors can be told apart. The street and the stairs up to it are left out.</p>
+<p><b>Rule.</b> Half the arriving platform plus the straight line between platforms, times 1.41, plus at least 8 m of stairs, with the corrected platform positions.</p></div>
+<small>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL. Extract of 4 December 2026. PRIM's walk is Île-de-France Mobilités' declared change time less its 2 minute margin.</small></div></section>
+<script>
+{
+const D=/*DATA*/,$=i=>document.getElementById(i),LC={1:'#f2c100',2:'#2f7fc1',3:'#8d8a00',4:'#b8459b',5:'#f28e42',6:'#6ebf8b',7:'#f0a0b8',8:'#c48bd0',9:'#c3bd00',10:'#d9a72b',11:'#8a5a2b',12:'#0b8f5a',13:'#6fc3d6',14:'#6a2f93'};
+const nm=p=>`Line ${p[0]}, ${p[1]}`,cv=$('c'),x=cv.getContext('2d');
+const home=D.home,LV=D.levels;
+let S={...home,from:D.start[0],to:D.start[1],pos:1,lv:[...LV],play:!matchMedia('(prefers-reduced-motion:reduce)').matches},shut=false,see=null,t0=0,prog=0,W=0,H=0,raf=0,C={};
+const col=()=>{const s=getComputedStyle(document.documentElement),d=document.createElement('i');document.body.append(d);for(const k of['bg','ink','soft','floor','edge','stair','route','gap','hall','pass']){d.style.color=`var(--${k})`;C[k]=getComputedStyle(d).color}d.remove()};
+const P=p=>{const s=Math.min(W/D.span[0],H/D.span[1])*S.zoom,X=p[0]-S.cx,Y=p[1]-S.cy,c=Math.cos(S.yaw),n=Math.sin(S.yaw);return[W/2+(X*c-Y*n)*s,H/2-((X*n+Y*c)*Math.sin(S.tilt)+(p[2]+D.midz)*D.stretch*Math.cos(S.tilt))*s]};
+const poly=(q,f,st,w,dash,hs)=>{x.beginPath();for(const r of[q,...(hs||[])]){r.forEach((p,i)=>{const a=P(p);i?x.lineTo(...a):x.moveTo(...a)});x.closePath()}if(f){x.fillStyle=f;x.fill('evenodd')}if(st){x.strokeStyle=st;x.lineWidth=w||1;x.setLineDash(dash||[]);x.stroke();x.setLineDash([])}};
+const line=(q,st,w,dash)=>{x.beginPath();q.forEach((p,i)=>{const a=P(p);i?x.lineTo(...a):x.moveTo(...a)});x.strokeStyle=st;x.lineWidth=w;x.lineCap=x.lineJoin='round';x.setLineDash(dash||[]);x.stroke();x.setLineDash([])};
+const on=l=>S.lv.includes(Math.ceil(l)===0?-1:Math.ceil(l));
+const RT=()=>shut?D.shut:D.routes;const route=()=>RT().find(r=>r.a==S.from&&r.b==S.to);
+const low=[...D.areas].sort((a,b)=>(a.lo??a.lv)-(b.lo??b.lv)||(a.k=='s')-(b.k=='s'));
+function draw(){x.clearRect(0,0,W,H);const r=route();
+ for(const a of low){if(!on(a.lv)&&!(a.lo&&on(a.lo)))continue;const pl=a.k=='p';if(a.hall){x.globalAlpha=.9;poly(a.p,shut?null:C.hall,C.ink,1.5,shut?[6,5]:0,a.h);x.globalAlpha=1;continue}
+  x.globalAlpha=pl?.92:.82;poly(a.p,pl?LC[a.line]:a.k=='s'?C.stair:a.name?C.pass:C.floor,a.k=='s'&&!a.w?C.gap:pl?C.ink:C.edge,a.k=='s'&&!a.w?2:1,a.k=='s'&&!a.w?[5,3]:0,a.h);x.globalAlpha=1}
+ for(const l of D.lines)if(on(l[0][3]))line(l,C.edge,1.2);
+ for(const l of D.infer)line(l,C.gap,1.6,[4,4]);
+ for(const p of D.dang){const a=P(p);x.fillStyle=C.gap;x.beginPath();x.arc(...a,3.5,0,7);x.fill()}
+ if(r&&!see){const q=r.paths[S.pos].q;line(q,C.bg,9);for(let i=1;i<q.length;i++)line([q[i-1],q[i]],C.route,5,q[i][3]=='j'?[2,9]:0);
+  const L=q.map((p,i)=>i?Math.hypot(p[0]-q[i-1][0],p[1]-q[i-1][1],p[2]-q[i-1][2]):0),T=L.reduce((a,b)=>a+b,0);let d=prog*T,i=1;while(i<q.length-1&&d>L[i])d-=L[i++];const f=L[i]?Math.min(1,d/L[i]):0,m=[0,1,2].map(k=>q[i-1][k]+(q[i][k]-q[i-1][k])*f),a=P(m);
+  x.fillStyle=C.route;x.strokeStyle=C.bg;x.lineWidth=3;x.beginPath();x.arc(...a,9,0,7);x.fill();x.stroke();}
+ const used=[];for(const a of D.areas)if((a.k=='p'||a.name)&&on(a.lv)){const c=a.at||[0,1,2].map(k=>a.p.reduce((s,p)=>s+p[k],0)/a.p.length),b=P(c);const act=[S.from,S.to].some(i=>D.plats[i][0]==a.line&&D.plats[i][1]==a.to);x.font=`${act?800:600} 13px system-ui,sans-serif`;const s=a.name?a.name+(a.hall&&shut?', closed':''):W<600?a.line:`${a.line} ${a.to}`,w=x.measureText(s).width+12;let y=b[1];while(used.some(u=>Math.abs(u[1]-y)<21&&Math.abs(u[0]-b[0])<(u[2]+w)/2))y-=21;used.push([b[0],y,w]);x.fillStyle=act?C.ink:C.bg;x.globalAlpha=act?1:.86;x.fillRect(b[0]-w/2,y-10,w,20);x.globalAlpha=1;x.fillStyle=act?C.bg:C.ink;x.textAlign='center';x.textBaseline='middle';x.fillText(s,b[0],y+.5)}
+ if(r&&!see){const q=r.paths[S.pos].q;tag(P(q[0]),'Get off',C.route);tag(P(q[q.length-1]),'Board',C.route)}}
+function tag(p,s,c){x.font='800 13px system-ui,sans-serif';const w=x.measureText(s).width+12;x.fillStyle=c;x.fillRect(p[0]+10,p[1]-50,w,20);x.fillStyle=C.bg;x.textAlign='left';x.textBaseline='middle';x.fillText(s,p[0]+16,p[1]-39.5)}
+function loop(t){if(S.play&&!see){prog+=Math.min(60,t-t0)/7000;if(prog>1.12)prog=0}t0=t;draw();raf=S.play&&!see?requestAnimationFrame(loop):0}
+const go=()=>{cancelAnimationFrame(raf);t0=performance.now();raf=requestAnimationFrame(loop)};
+const mm=s=>s<60?`${s} s`:`${Math.floor(s/60)} min ${String(s%60).padStart(2,'0')}`;
+function info(){const r=route();if(!r)return;$('rt').textContent=`${nm(D.plats[S.from])} to ${nm(D.plats[S.to]).replace('Line','line')}`;$('rm').textContent=`${r.m} m`;$('rr').textContent=`on average, ${r.mn} to ${r.mx} m depending on where you get off`;
+ const M=Math.max(r.t,r.v9,r.prim||0);$('bars').innerHTML=[['Traced on the map',r.t,1],['Rule',r.v9],...(r.prim?[['PRIM, without its 2 min margin',r.prim]]:[])].map(([n,v,m])=>`<div class="row ${m?'me':''}"><span>${n}</span><b>${mm(v)}</b><i style="width:${v/M*100}%"></i></div>`).join('');
+ $('note').textContent=r.inf?'Dotted: stairs drawn as an area, with no walking line.':'';
+ const q=r.paths[S.pos].q,o=[];for(let i=1;i<q.length;i++){const[,,z,k,l]=q[i],dz=z-q[i-1][2],s='sej'.includes(k),n=s?(dz>.5?'up':dz<-.5?'down':'few'):k=='p'?'plat':'cor',e=o[o.length-1];e&&e.n==n&&!s?e.l+=l:o.push({n,l,k})}
+ const w={up:'Up the stairs',down:'Down the stairs',few:'A few steps',plat:'Along the platform',cor:'Along the corridor'};const f=o.filter(e=>e.l>=1.5);
+ $('steps').innerHTML=f.map(e=>`<li>${e.k=='e'?'Up the escalator':w[e.n]}, ${Math.round(e.l)} m</li>`).join('')+`<li><b>${nm(D.plats[S.to])}</b>, ${r.paths[S.pos].m} m and about ${mm(r.paths[S.pos].t)} in all</li>`;
+ document.querySelectorAll('.dot').forEach((d,i)=>{const h=RT()[i]===r;d.setAttribute('r',h?9:5.5);d.setAttribute('stroke-width',h?3:1)})}
+function opts(){$('from').innerHTML=D.plats.map((p,i)=>`<option value="${i}">${nm(p)}</option>`).join('');$('from').value=S.from;if(D.plats[S.to][0]==D.plats[S.from][0])S.to=D.plats.findIndex(p=>p[0]!=D.plats[S.from][0]);$('to').innerHTML=D.plats.map((p,i)=>p[0]==D.plats[S.from][0]?'':`<option value="${i}">${nm(p)}</option>`).join('');$('to').value=S.to;$('pos').value=S.pos}
+function pick(){see=null;prog=0;opts();info();go()}
+const med=a=>{a=[...a].sort((p,q)=>p-q);const n=a.length;return Math.round((a[(n-1)>>1]+a[n>>1])/2)};
+function words(){const R=RT(),d=R.map(r=>r.v9-r.t),L=R.reduce((a,b)=>b.m>a.m?b:a),p=i=>`line ${D.plats[i][0]} (${D.plats[i][1]})`,m=med(d),n=d.filter(v=>Math.abs(v)<=30).length,s=d.filter(v=>v<-30).length,g=d.filter(v=>v>30).length;
+ $('lead').textContent=`The longest, from ${p(L.a)} to ${p(L.b)}, averages ${L.m} m, and no walk exceeds ${Math.max(...R.map(r=>r.mx))} m. The engine's rule is a median ${Math.abs(m)} seconds ${m<0?'short of':'over'} the walk traced on this map.`;
+ $('sum').textContent=`Each dot is one change. On the diagonal, the rule and the traced walk agree. The rule is within 30 seconds on ${n} of ${R.length}, shorter by more than that on ${s}, and longer by more than that on ${g}. Click a dot to see its walk.`;
+ $('split').textContent=D.split}
+function plot(){words();const w=Math.max(300,$('plot').clientWidth),h=Math.min(460,w*.72),l=48,b=44,X=v=>l+(v-60)/(D.top-60)*(w-l-12),Y=v=>h-b-(v-60)/(D.top-60)*(h-b-12);let s=`<svg viewBox="0 0 ${w} ${h}" role="group" aria-label="Rule time against traced time">`;for(const v of[60,120,180,240,300,360].filter(v=>v<D.top))s+=`<line x1="${X(v)}" x2="${X(v)}" y1="12" y2="${h-b}" stroke="var(--floor)"/><line x1="${l}" x2="${w-12}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--floor)"/><text x="${X(v)}" y="${h-b+18}" text-anchor="middle">${v/60} min</text><text x="${l-8}" y="${Y(v)+5}" text-anchor="end">${v/60}</text>`;
+ s+=`<line x1="${X(60)}" y1="${Y(60)}" x2="${X(D.top)}" y2="${Y(D.top)}" stroke="var(--ink)" stroke-width="2"/><text x="${X(D.top*.8)}" y="${Y(D.top*.86)}" text-anchor="end">Rule and map agree</text><text x="${w-12}" y="${h-6}" text-anchor="end">Traced walk</text><text x="${l+6}" y="24">Rule, min</text>`;
+ s+=RT().map((r,i)=>`<circle class="dot" tabindex="0" role="button" data-i="${i}" cx="${X(r.t)}" cy="${Y(r.v9)}" r="5.5" fill="${LC[D.plats[r.a][0]]}" stroke="var(--ink)"><title>${nm(D.plats[r.a])} to ${nm(D.plats[r.b])}: traced ${r.t} s, rule ${r.v9} s</title></circle>`).join('');$('plot').innerHTML=s+'</svg><small>Dots are coloured by the line you get off.</small>';info()}
+function jump(e){const i=e.target.dataset?.i;if(i==null)return;S.from=D.routes[i].a;S.to=D.routes[i].b;pick();$('stage').scrollIntoView({block:'center',behavior:S.play?'smooth':'auto'})}
+$('plot').onclick=jump;$('plot').onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();jump(e)}};
+$('from').onchange=e=>{S.from=+e.target.value;pick()};$('to').onchange=e=>{S.to=+e.target.value;pick()};$('pos').onchange=e=>{S.pos=+e.target.value;pick()};
+$('swap').onclick=()=>{[S.from,S.to]=[S.to,S.from];pick()};
+const pl=()=>$('play').textContent=S.play?'Pause walk':'Play walk';$('play').onclick=()=>{S.play=!S.play;pl();go()};
+const lay=()=>{$('layers').innerHTML='<span style="align-self:center;font-weight:600">Floors</span>'+D.floors.map(([v,n])=>`<button data-l="${v}" aria-pressed="${S.lv.includes(v)}">${n}</button>`).join('')};
+$('layers').onclick=e=>{const v=+e.target.dataset?.l;if(!v)return;S.lv=S.lv.includes(v)?S.lv.filter(a=>a!=v):[...S.lv,v];lay();$('layers').querySelector(`[data-l="${v}"]`).focus();go()};
+const Zm=f=>{S.zoom=Math.max(.6,Math.min(8,S.zoom*f));go()};$('zi').onclick=()=>Zm(1.3);$('zo').onclick=()=>Zm(1/1.3);$('tp').onclick=()=>{S.tilt=Math.PI/2;S.yaw=0;go()};$('rs').onclick=()=>{Object.assign(S,home);see=null;go()};
+const pts=new Map();cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY])};cv.onpointerup=cv.onpointercancel=e=>pts.delete(e.pointerId);
+const pan=(dx,dy)=>{const s=Math.min(W/D.span[0],H/D.span[1])*S.zoom,c=Math.cos(S.yaw),n=Math.sin(S.yaw),u=-dx/s,v=dy/s/Math.max(.3,Math.sin(S.tilt));S.cx+=u*c+v*n;S.cy+=-u*n+v*c};
+cv.onpointermove=e=>{const o=pts.get(e.pointerId);if(!o)return;const dx=e.clientX-o[0],dy=e.clientY-o[1];if(pts.size==2){const q=[...pts].find(p=>p[0]!=e.pointerId)[1],a=Math.hypot(o[0]-q[0],o[1]-q[1]),b=Math.hypot(e.clientX-q[0],e.clientY-q[1]);if(a>10)S.zoom=Math.max(.6,Math.min(8,S.zoom*b/a));pan(dx/2,dy/2)}else if(e.shiftKey)pan(dx,dy);else{S.yaw-=dx*.008;S.tilt=Math.max(.2,Math.min(Math.PI/2,S.tilt+dy*.006))}pts.set(e.pointerId,[e.clientX,e.clientY]);go()};
+cv.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();Zm(Math.exp(-e.deltaY*.01))},{passive:false});
+cv.onkeydown=e=>{const k={ArrowLeft:()=>S.yaw+=.1,ArrowRight:()=>S.yaw-=.1,ArrowUp:()=>S.tilt=Math.min(1.57,S.tilt+.08),ArrowDown:()=>S.tilt=Math.max(.2,S.tilt-.08)}[e.key];if(k){e.preventDefault();k();go()}};
+function size(){const d=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0);col();go()}
+const ro=new ResizeObserver(size);ro.observe(cv);let pw=0;const rp=new ResizeObserver(()=>{const w=$('plot').clientWidth;if(w!=pw){pw=w;plot()}});rp.observe($('plot'));
+const mo=new MutationObserver(size);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',size);
+const start=d=>{if(d&&d.from!=null)S={...S,...d};lay();pl();opts();plot();size()};
+start();
+}
+</script></body></html>

@@ -1,0 +1,1 @@
+{"note":"parity.edge_of_no_length()","points":[[48.85002698,2.350683347],[48.85002698,2.395100896],[48.85002698,2.400567672]],"requests":[{"origins":[0,2],"date":"2026-12-22","time_s":28800,"window_min":60,"max_trip_min":120,"max_walk_min":60,"max_rides":8,"speed_kmh":3.6,"percentiles":[50],"modes":["TRANSIT"]}]}

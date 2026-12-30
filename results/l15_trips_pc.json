@@ -1,0 +1,31 @@
+{
+ "name": "l15_trips_pc",
+ "headline": {
+  "trips": 10000,
+  "drawn": 10002,
+  "reached": 9996,
+  "walk_only": 126,
+  "uses_l15": 4904,
+  "share_l15": 0.4904,
+  "median_minutes": 59.6917,
+  "median_minutes_l15": 60.4167,
+  "median_abs_vs_matrix": 1.0833
+ },
+ "tables": {},
+ "stamp": {
+  "script": "trip_details.py",
+  "argv": [
+   "--name",
+   "l15_trips_pc"
+  ],
+  "scenario": "gpe2031",
+  "commit": "b4c3aca",
+  "time": "2026-12-18T10:00:25",
+  "area": "petite_couronne",
+  "n": 10000,
+  "seed": 17,
+  "dep": "08:00",
+  "weights": "residents + jobs, both ends",
+  "points": "uniform within the cell"
+ }
+}

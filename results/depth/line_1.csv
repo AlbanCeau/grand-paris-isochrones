@@ -1,0 +1,26 @@
+order,station,flights_best,direction,height_m,height_source,mezzanine,lift_drawn,structure,confidence,notes,wikipedia_oldid,drawing
+1,Château de Vincennes,2,down,,,no,no,vault under the street,medium,stairs to an end hall with the gates then a short flight to each platform,238772397,chateau_de_vincennes.png
+2,Bérault,1,down,,,no,no,vault under the street,medium,east end: stairs to a hall at platform level,238772388,berault.png
+3,Saint-Mandé,1,down,,,no,no,vault under the street,medium,end halls at platform level,238773083,st_mande.png
+4,Porte de Vincennes,2,down,,,no,no,vault under the street (staggered platforms),medium,stairs to a corridor then a flight to each platform,241355533,pte_vincennes.png
+5,Nation,2,down,,,yes,no,under the square,medium,line 1 is the top level of a five-line complex (RER A far below),241983686,nation.png
+6,Reuilly - Diderot,1,down,,,no,no,vault under the boulevard,medium,west end: stairs to a hall at platform level; Wikipedia: each access a fixed stair onto boulevard Diderot,241717872,reuilly_diderot.png
+7,Gare de Lyon,2,down,,,yes,no,open cut under a metal deck carrying the roadway,high,"mezzanine with the gates over the platforms; Wikipedia: platforms built in open cut, covered by a 23.9 m wide metal deck",240492711,lyon.png
+8,Bastille,1,down,,,no,no,partly elevated over the canal Saint-Martin,low,platform at canal level about one storey below the square; long corridors to the accesses,240492696,bastille.png
+9,Saint-Paul (Le Marais),1,down,,,no,no,vault under the street,medium,stairs to an end hall; Wikipedia: exit escalator straight from the Vincennes-bound platform to the street,215345411,st_paul.png
+10,Hôtel de Ville,1,down,,,no,no,"under the street, platforms lengthened under a concrete slab",medium,east end: stairs to a hall at platform level,236109362,hotel_de_ville.png
+11,Châtelet,2,down,,,yes,no,under the street,low,line 1 platforms reached through the corridor network of the complex (line 14 below the La Défense-bound platform),240909342,chatelet_les_halles.png
+12,Louvre - Rivoli,2,down,,,no,no,under a metal deck,medium,single access: stairs to an end hall then a short flight to each platform,239843933,louvre_rivoli.png
+13,Palais Royal - Musée du Louvre,2,down,,,yes,no,under the street,medium,corridors and a footbridge above the platforms,242205873,palais_royal.png
+14,Tuileries,2,down,,,no,no,under the street,medium,stairs to an end hall then a short flight to each platform,241247001,tuileries.png
+15,Concorde,2,down,,,no,no,under a metal deck,medium,stairs to corridors then to the platform,236109103,concorde.png
+16,Champs-Élysées - Clemenceau,2,down,,,no,no,"under a metal deck, extended under a concrete slab",medium,stairs to a hall then to the platforms; line 13 below,240172929,champs_elysees_clemenceau.png
+17,Franklin D. Roosevelt,2,down,,,yes,no,under the avenue,medium,hall with the gates over the platforms,242219307,franklin_d_roosevelt.png
+18,George V,1,down,,,no,no,under the avenue,medium,stairs to halls at platform level,236071040,george_v.png
+19,Charles de Gaulle - Étoile,2,down,,,no,no,under the square,medium,"line 1 is the top level; ring corridor under the square, line 2 and RER A below (tagged deep: profunda)",236109236,etoile.png
+20,Argentine,2,down,,,no,no,vault under the avenue,medium,stairs to an end hall then a short flight to the platforms,236069913,argentine.png
+21,Porte Maillot,2,down,,,yes,yes,under the square (1937 extension),medium,"mezzanine over the platforms, lifts drawn; RER C and E further down",238627768,porte_maillot.png
+22,Les Sablons,2,down,,,no,no,vault under the avenue,medium,stairs to end halls then a short flight to the platforms,242278673,les_sablons.png
+23,Pont de Neuilly,2,down,,,no,no,vault under the avenue,medium,stairs to end halls then a short flight to the platforms,236109144,pont_de_neuilly.png
+24,Esplanade de la Défense,2,down,,,no,yes,under the esplanade (1992),medium,"end halls with the gates, a lift drawn at the east end",236109656,esplanade_de_la_defense.png
+25,La Défense,2,down,,,yes,yes,under the deck (dalle) of La Défense,medium,"Wikipedia: two island platforms at level -1, either side of the hall serving RER A at -2 (levels counted from the deck)",236809784,la_defense.png

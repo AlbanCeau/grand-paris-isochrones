@@ -1,0 +1,181 @@
+{
+ "name": "web/reach_load_tablet",
+ "headline": {
+  "device": "Samsung Galaxy Tab A 10.1 (SM-T510, 2 GB), Chromium, over USB, both sites alternated, Chromium closed between runs, Residents tab opened at 45 min, slider moved to 90 min after the first picture. A small device loads only the networks shown. Medians",
+  "current_before": {
+   "runs": 3,
+   "first_s": 4.02,
+   "slider_s": 1,
+   "whole_s": 5.13,
+   "mb": 64,
+   "available_mb_lowest": 371
+  },
+  "current_after": {
+   "runs": 3,
+   "first_s": 1.37,
+   "slider_s": 0.98,
+   "whole_s": 3.08,
+   "mb": 53,
+   "available_mb_lowest": 428
+  },
+  "gpe2031_before": {
+   "runs": 3,
+   "first_s": 6.23,
+   "slider_s": 0.33,
+   "whole_s": 6.63,
+   "mb": 96,
+   "available_mb_lowest": 369
+  },
+  "gpe2031_after": {
+   "runs": 3,
+   "first_s": 0.95,
+   "slider_s": 0.57,
+   "whole_s": 2.99,
+   "mb": 72,
+   "available_mb_lowest": 411
+  }
+ },
+ "tables": {
+  "runs": [
+   {
+    "network": "gpe2031",
+    "page": "before",
+    "first_s": 6.35,
+    "slider_s": 0.33,
+    "whole_s": 6.77,
+    "all_s": 6.78,
+    "mb_before_tab": 26,
+    "mb": 96,
+    "available_mb_lowest": 369
+   },
+   {
+    "network": "gpe2031",
+    "page": "after",
+    "first_s": 0.96,
+    "slider_s": 0.47,
+    "whole_s": 3.01,
+    "all_s": 3.07,
+    "mb_before_tab": 26,
+    "mb": 72,
+    "available_mb_lowest": 418
+   },
+   {
+    "network": "current",
+    "page": "before",
+    "first_s": 4.01,
+    "slider_s": 1,
+    "whole_s": 5.12,
+    "all_s": 5.13,
+    "mb_before_tab": 26,
+    "mb": 64,
+    "available_mb_lowest": 390
+   },
+   {
+    "network": "gpe2031",
+    "page": "before",
+    "first_s": 6.23,
+    "slider_s": 0.33,
+    "whole_s": 6.63,
+    "all_s": 6.66,
+    "mb_before_tab": 26,
+    "mb": 96,
+    "available_mb_lowest": 375
+   },
+   {
+    "network": "current",
+    "page": "after",
+    "first_s": 1.38,
+    "slider_s": 1.08,
+    "whole_s": 3.35,
+    "all_s": 3.35,
+    "mb_before_tab": 26,
+    "mb": 53,
+    "available_mb_lowest": 411
+   },
+   {
+    "network": "gpe2031",
+    "page": "after",
+    "first_s": 0.85,
+    "slider_s": 0.6,
+    "whole_s": 2.91,
+    "all_s": 2.92,
+    "mb_before_tab": 26,
+    "mb": 72,
+    "available_mb_lowest": 411
+   },
+   {
+    "network": "current",
+    "page": "before",
+    "first_s": 4.02,
+    "slider_s": 1.01,
+    "whole_s": 5.13,
+    "all_s": 5.13,
+    "mb_before_tab": 26,
+    "mb": 64,
+    "available_mb_lowest": 371
+   },
+   {
+    "network": "gpe2031",
+    "page": "before",
+    "first_s": 6.18,
+    "slider_s": 0.32,
+    "whole_s": 6.58,
+    "all_s": 6.59,
+    "mb_before_tab": 26,
+    "mb": 96,
+    "available_mb_lowest": 347
+   },
+   {
+    "network": "current",
+    "page": "after",
+    "first_s": 1.34,
+    "slider_s": 0.98,
+    "whole_s": 3.08,
+    "all_s": 3.09,
+    "mb_before_tab": 26,
+    "mb": 53,
+    "available_mb_lowest": 440
+   },
+   {
+    "network": "gpe2031",
+    "page": "after",
+    "first_s": 0.95,
+    "slider_s": 0.57,
+    "whole_s": 2.99,
+    "all_s": 3.03,
+    "mb_before_tab": 26,
+    "mb": 72,
+    "available_mb_lowest": 383
+   },
+   {
+    "network": "current",
+    "page": "before",
+    "first_s": 4.06,
+    "slider_s": 1,
+    "whole_s": 5.16,
+    "all_s": 5.16,
+    "mb_before_tab": 26,
+    "mb": 64,
+    "available_mb_lowest": 347
+   },
+   {
+    "network": "current",
+    "page": "after",
+    "first_s": 1.37,
+    "slider_s": 0.96,
+    "whole_s": 3.02,
+    "all_s": 3.06,
+    "mb_before_tab": 26,
+    "mb": 53,
+    "available_mb_lowest": 428
+   }
+  ]
+ },
+ "stamp": {
+  "script": "reach_load.mjs --tablet",
+  "argv": [],
+  "scenario": "current",
+  "commit": "475cd13",
+  "time": "2026-12-25T13:56:17"
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "name": "transfers/street_changes_half_platform",
+ "headline": {
+  "changes between stations whose time in the preview feed is another": 0,
+  "changes between stations": 98761,
+  "timed through the streets": 98687,
+  "of which not as the feed has them": 0,
+  "from a stop with a platform": 5282,
+  "of which already held by the cap": 2244,
+  "would move": 2998,
+  "by over 5 s": 2766,
+  "by over 60 s": 151,
+  "seconds added": {
+   "p25": 15,
+   "median": 24,
+   "p75": 40,
+   "max": 138
+  },
+  "of those that move, held by the cap then": 1784,
+  "would move, to a bus stop": 2569,
+  "would move, between two stations of the pages": 429,
+  "seconds added there": {
+   "p25": 24,
+   "median": 40,
+   "p75": 41,
+   "max": 138
+  },
+  "of those, held by the cap then": 98,
+  "engine: would move by over 5 s (the street floor hides the rest)": 2681,
+  "engine: seconds added on those": {
+   "p25": 17,
+   "median": 25,
+   "p75": 40,
+   "max": 138
+  },
+  "engine: of which between two stations of the pages": 399
+ },
+ "tables": {
+  "pages' pairs that would move most, medians": [
+   {
+    "from": "Stade de France Saint-Denis D",
+    "to": "Saint-Denis - Pleyel 14",
+    "now": 502.0,
+    "new": 640.0,
+    "added": 138.0,
+    "cap": 850.0,
+    "half": 138.0,
+    "changes": 2
+   },
+   {
+    "from": "Vincennes A",
+    "to": "Bérault 1",
+    "now": 314.0,
+    "new": 434.0,
+    "added": 119.0,
+    "cap": 610.0,
+    "half": 119.0,
+    "changes": 2
+   },
+   {
+    "from": "Pantin E/P",
+    "to": "Ella Fitzgerald T3b",
+    "now": 356.0,
+    "new": 474.0,
+    "added": 118.0,
+    "cap": 494.0,
+    "half": 119.0,
+    "changes": 2
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B",
+    "to": "Châtelet - Les Halles 4",
+    "now": 664.0,
+    "new": 776.0,
+    "added": 112.0,
+    "cap": 790.0,
+    "half": 111.0,
+    "changes": 2
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B",
+    "to": "Châtelet - Les Halles 7",
+    "now": 435.0,
+    "new": 547.0,
+    "added": 112.0,
+    "cap": 790.0,
+    "half": 111.0,
+    "changes": 2
+   },
+   {
+    "from": "La Croix de Berny B",
+    "to": "Antony ORLYVAL",
+    "now": 796.0,
+    "new": 908.0,
+    "added": 111.0,
+    "cap": 910.0,
+    "half": 111.0,
+    "changes": 2
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B",
+    "to": "Châtelet - Les Halles 1",
+    "now": 531.0,
+    "new": 642.0,
+    "added": 111.0,
+    "cap": 790.0,
+    "half": 111.0,
+    "changes": 2
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B",
+    "to": "Châtelet - Les Halles 11",
+    "now": 423.0,
+    "new": 534.0,
+    "added": 111.0,
+    "cap": 790.0,
+    "half": 111.0,
+    "changes": 2
+   },
+   {
+    "from": "Champ de Mars Tour Eiffel C",
+    "to": "Bir-Hakeim 6",
+    "now": 243.0,
+    "new": 353.0,
+    "added": 110.0,
+    "cap": 384.0,
+    "half": 110.0,
+    "changes": 1
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C",
+    "to": "Châtelet - Les Halles 4",
+    "now": 650.0,
+    "new": 760.0,
+    "added": 110.0,
+    "cap": 790.0,
+    "half": 110.0,
+    "changes": 2
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C",
+    "to": "Châtelet - Les Halles 7",
+    "now": 500.0,
+    "new": 610.0,
+    "added": 110.0,
+    "cap": 790.0,
+    "half": 110.0,
+    "changes": 2
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C",
+    "to": "Châtelet - Les Halles 1",
+    "now": 571.0,
+    "new": 680.0,
+    "added": 109.0,
+    "cap": 790.0,
+    "half": 110.0,
+    "changes": 2
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C",
+    "to": "Châtelet - Les Halles 11",
+    "now": 486.0,
+    "new": 595.0,
+    "added": 109.0,
+    "cap": 790.0,
+    "half": 110.0,
+    "changes": 2
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C",
+    "to": "Châtelet - Les Halles 14",
+    "now": 703.0,
+    "new": 790.0,
+    "added": 87.0,
+    "cap": 790.0,
+    "half": 110.0,
+    "changes": 2
+   },
+   {
+    "from": "Choisy-le-Roi C",
+    "to": "Rouget de Lisle T9",
+    "now": 404.0,
+    "new": 490.0,
+    "added": 86.0,
+    "cap": 490.0,
+    "half": 110.0,
+    "changes": 2
+   },
+   {
+    "from": "Saint-Lazare / Gare Saint-Lazare / Haussmann Saint-Lazare E",
+    "to": "Havre-Caumartin 9",
+    "now": 345.0,
+    "new": 430.0,
+    "added": 85.0,
+    "cap": 430.0,
+    "half": 119.0,
+    "changes": 2
+   },
+   {
+    "from": "Musée d'Orsay C",
+    "to": "Solférino 12",
+    "now": 352.0,
+    "new": 430.0,
+    "added": 78.0,
+    "cap": 430.0,
+    "half": 110.0,
+    "changes": 2
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B",
+    "to": "Châtelet - Les Halles 14",
+    "now": 724.0,
+    "new": 790.0,
+    "added": 66.0,
+    "cap": 790.0,
+    "half": 111.0,
+    "changes": 2
+   },
+   {
+    "from": "Aéroport d'Orly / Orly 1-2-3 14",
+    "to": "Aéroport d'Orly / Orly 4 T7",
+    "now": 572.0,
+    "new": 636.0,
+    "added": 64.0,
+    "cap": 790.0,
+    "half": 64.0,
+    "changes": 2
+   },
+   {
+    "from": "Chevilly-Larue (Marché International) 14",
+    "to": "La Belle Epine T7",
+    "now": 232.0,
+    "new": 296.0,
+    "added": 64.0,
+    "cap": 550.0,
+    "half": 64.0,
+    "changes": 4
+   },
+   {
+    "from": "Châtelet - Les Halles 14",
+    "to": "Saint-Michel Notre-Dame B",
+    "now": 724.0,
+    "new": 788.0,
+    "added": 64.0,
+    "cap": 790.0,
+    "half": 64.0,
+    "changes": 2
+   },
+   {
+    "from": "Châtelet - Les Halles 14",
+    "to": "Saint-Michel Notre-Dame C",
+    "now": 703.0,
+    "new": 767.0,
+    "added": 64.0,
+    "cap": 790.0,
+    "half": 64.0,
+    "changes": 2
+   },
+   {
+    "from": "Saint-Denis - Pleyel 14",
+    "to": "Carrefour Pleyel 13",
+    "now": 620.0,
+    "new": 684.0,
+    "added": 64.0,
+    "cap": 850.0,
+    "half": 64.0,
+    "changes": 2
+   },
+   {
+    "from": "Saint-Denis - Pleyel 14",
+    "to": "Stade de France Saint-Denis D",
+    "now": 502.0,
+    "new": 566.0,
+    "added": 64.0,
+    "cap": 850.0,
+    "half": 64.0,
+    "changes": 2
+   },
+   {
+    "from": "Maison Blanche 14",
+    "to": "Porte d'Italie T3a",
+    "now": 308.0,
+    "new": 366.0,
+    "added": 58.0,
+    "cap": 366.0,
+    "half": 64.0,
+    "changes": 4
+   }
+  ]
+ },
+ "stamp": {
+  "script": "street_changes_half_platform.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "09baff1-dirty",
+  "time": "2026-12-24T19:13:17",
+  "feed": "IDFM-corrected-v9-gtfs.zip"
+ }
+}

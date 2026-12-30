@@ -1,0 +1,1953 @@
+{
+ "name": "platforms/sp1",
+ "headline": {
+  "shared_stops": 62,
+  "split": 18,
+  "split_stations": [
+   "Asnières-sur-Seine (J | L)",
+   "Châtelet - Les Halles (B/D | A)",
+   "Conflans Fin d'Oise (A/L | J)",
+   "Ermont - Eaubonne (C/H | J)",
+   "Gare Saint-Lazare (J | L)",
+   "Gare de Lyon (R | A | D)",
+   "Gare du Nord (H/K | B/D)",
+   "Juvisy (C | D)",
+   "La Défense (A/U | E | L)",
+   "Mantes-la-Jolie (J | N)",
+   "Massy - Palaiseau (C/V | B)",
+   "Melun (D | R)",
+   "Nanterre Université (L | A)",
+   "Neuilly - Porte Maillot (C | E)",
+   "Pontoise (C/H | J)",
+   "Saint-Michel Notre-Dame (B | C)",
+   "Val de Fontenay (A | E)",
+   "Versailles Chantiers (C/N/U | V)"
+  ],
+  "split_m": 18.0,
+  "split_snap_m": 100.0,
+  "lines_moved": 21
+ },
+ "tables": {
+  "stops": [
+   {
+    "stop_id": "IDFM:monomodalStopPlace:47915",
+    "station": "Achères Grand Cormier",
+    "lines": "A/J",
+    "split": false,
+    "groups": "A/J",
+    "apart_m": {
+     "A/J": 13.1
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:46647",
+    "station": "Achères Ville",
+    "lines": "A/L",
+    "split": false,
+    "groups": "A/L",
+    "apart_m": {
+     "A/L": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43069",
+    "station": "Asnières-sur-Seine",
+    "lines": "J/L",
+    "split": true,
+    "groups": "J | L",
+    "apart_m": {
+     "J/L": 29.2
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43071",
+    "station": "Aulnay-sous-Bois",
+    "lines": "B/K",
+    "split": false,
+    "groups": "B/K",
+    "apart_m": {
+     "B/K": 12.9
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43096",
+    "station": "Bondy",
+    "lines": "E/P",
+    "split": false,
+    "groups": "E/P",
+    "apart_m": {
+     "E/P": 3.6
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:44559",
+    "station": "Cergy Préfecture",
+    "lines": "A/L",
+    "split": false,
+    "groups": "A/L",
+    "apart_m": {
+     "A/L": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:47897",
+    "station": "Cergy Saint-Christophe",
+    "lines": "A/L",
+    "split": false,
+    "groups": "A/L",
+    "apart_m": {
+     "A/L": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43104",
+    "station": "Cergy le Haut",
+    "lines": "A/L",
+    "split": false,
+    "groups": "A/L",
+    "apart_m": {},
+    "no_own_track": "A"
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43105",
+    "station": "Cernay",
+    "lines": "C/H",
+    "split": false,
+    "groups": "C/H",
+    "apart_m": {
+     "C/H": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43241",
+    "station": "Chaville Rive Droite",
+    "lines": "L/U",
+    "split": false,
+    "groups": "L/U",
+    "apart_m": {
+     "L/U": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:58879",
+    "station": "Chelles - Gournay",
+    "lines": "E/P",
+    "split": false,
+    "groups": "E/P",
+    "apart_m": {
+     "E/P": 15.6
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:45102",
+    "station": "Châtelet - Les Halles",
+    "lines": "A/B/D",
+    "split": true,
+    "groups": "B/D | A",
+    "apart_m": {
+     "A/B": 20.5,
+     "A/D": 25.0,
+     "B/D": 4.7
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43114",
+    "station": "Conflans Fin d'Oise",
+    "lines": "A/J/L",
+    "split": true,
+    "groups": "A/L | J",
+    "apart_m": {
+     "A/J": 114.7,
+     "A/L": 0.0,
+     "J/L": 114.7
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:411440",
+    "station": "Creil",
+    "lines": "D/H",
+    "split": false,
+    "groups": "D/H",
+    "apart_m": {},
+    "no_own_track": "D/H"
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:47898",
+    "station": "Ermont - Eaubonne",
+    "lines": "C/H/J",
+    "split": true,
+    "groups": "C/H | J",
+    "apart_m": {
+     "C/H": 16.2,
+     "C/J": 41.5,
+     "H/J": 56.8
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43126",
+    "station": "Franconville - Le Plessis-Bouchard",
+    "lines": "C/H",
+    "split": false,
+    "groups": "C/H",
+    "apart_m": {
+     "C/H": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43044",
+    "station": "Gagny",
+    "lines": "E/P",
+    "split": false,
+    "groups": "E/P",
+    "apart_m": {
+     "E/P": 4.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:58566",
+    "station": "Gare Saint-Lazare",
+    "lines": "J/L",
+    "split": true,
+    "groups": "J | L",
+    "apart_m": {
+     "J/L": 67.9
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:470195",
+    "station": "Gare de Lyon",
+    "lines": "A/D/R",
+    "split": true,
+    "groups": "R | A | D",
+    "apart_m": {
+     "A/D": 43.9,
+     "A/R": 32.8,
+     "D/R": 35.7
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:470519",
+    "station": "Gare de l'Est",
+    "lines": "E/P",
+    "split": false,
+    "groups": "E/P",
+    "apart_m": {},
+    "no_own_track": "E"
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:462394",
+    "station": "Gare du Nord",
+    "lines": "B/D/H/K",
+    "split": true,
+    "groups": "H/K | B/D",
+    "apart_m": {
+     "B/D": 20.8,
+     "B/H": 33.6,
+     "B/K": 14.0,
+     "D/H": 13.6,
+     "D/K": 7.1,
+     "H/K": 20.1
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43082",
+    "station": "Houilles - Carrières-sur-Seine",
+    "lines": "A/J/L",
+    "split": false,
+    "groups": "A/J/L",
+    "apart_m": {
+     "A/J": 4.3,
+     "A/L": 0.0,
+     "J/L": 4.3
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:45739",
+    "station": "Juvisy",
+    "lines": "C/D",
+    "split": true,
+    "groups": "C | D",
+    "apart_m": {
+     "C/D": 72.6
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:470549",
+    "station": "La Défense",
+    "lines": "A/E/L/U",
+    "split": true,
+    "groups": "A/U | E | L",
+    "apart_m": {
+     "A/E": 94.5,
+     "A/L": 128.7,
+     "E/L": 151.8
+    },
+    "no_own_track": "U"
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:47412",
+    "station": "La Garenne-Colombes",
+    "lines": "J/L",
+    "split": false,
+    "groups": "J/L",
+    "apart_m": {
+     "J/L": 13.2
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43147",
+    "station": "La Verrière",
+    "lines": "N/U",
+    "split": false,
+    "groups": "N/U",
+    "apart_m": {
+     "N/U": 12.3
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43127",
+    "station": "Le Chénay Gagny",
+    "lines": "E/P",
+    "split": false,
+    "groups": "E/P",
+    "apart_m": {
+     "E/P": 9.6
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:47901",
+    "station": "Le Raincy - Villemomble - Montfermeil",
+    "lines": "E/P",
+    "split": false,
+    "groups": "E/P",
+    "apart_m": {
+     "E/P": 10.6
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:473109",
+    "station": "Maisons-Laffitte",
+    "lines": "A/J/L",
+    "split": false,
+    "groups": "A/J/L",
+    "apart_m": {
+     "A/J": 3.0,
+     "A/L": 0.0,
+     "J/L": 3.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43157",
+    "station": "Mantes-la-Jolie",
+    "lines": "J/N",
+    "split": true,
+    "groups": "J | N",
+    "apart_m": {
+     "J/N": 29.3
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:58774",
+    "station": "Massy - Palaiseau",
+    "lines": "B/C/V",
+    "split": true,
+    "groups": "C/V | B",
+    "apart_m": {
+     "B/C": 148.6,
+     "B/V": 133.0,
+     "C/V": 14.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:47940",
+    "station": "Massy - Verrières",
+    "lines": "B/C",
+    "split": false,
+    "groups": "B/C",
+    "apart_m": {
+     "B/C": 10.2
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:47909",
+    "station": "Melun",
+    "lines": "D/R",
+    "split": true,
+    "groups": "D | R",
+    "apart_m": {
+     "D/R": 24.7
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43164",
+    "station": "Mitry - Claye",
+    "lines": "B/K",
+    "split": false,
+    "groups": "B/K",
+    "apart_m": {
+     "B/K": 10.1
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43166",
+    "station": "Montigny - Beauchamp",
+    "lines": "C/H",
+    "split": false,
+    "groups": "C/H",
+    "apart_m": {
+     "C/H": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43170",
+    "station": "Nanterre Université",
+    "lines": "A/L",
+    "split": true,
+    "groups": "L | A",
+    "apart_m": {
+     "A/L": 25.1
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:415093",
+    "station": "Neuilly - Porte Maillot",
+    "lines": "C/E",
+    "split": true,
+    "groups": "C | E",
+    "apart_m": {
+     "C/E": 163.4
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:47879",
+    "station": "Neuville - Université",
+    "lines": "A/L",
+    "split": false,
+    "groups": "A/L",
+    "apart_m": {
+     "A/L": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:44201",
+    "station": "Noisy-le-Sec",
+    "lines": "E/P",
+    "split": false,
+    "groups": "E/P",
+    "apart_m": {
+     "E/P": 10.4
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43176",
+    "station": "Pantin",
+    "lines": "E/P",
+    "split": false,
+    "groups": "E/P",
+    "apart_m": {
+     "E/P": 12.9
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43180",
+    "station": "Pierrelaye",
+    "lines": "C/H",
+    "split": false,
+    "groups": "C/H",
+    "apart_m": {
+     "C/H": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:47874",
+    "station": "Poissy",
+    "lines": "A/J",
+    "split": false,
+    "groups": "A/J",
+    "apart_m": {
+     "A/J": 10.1
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:44411",
+    "station": "Pontoise",
+    "lines": "C/H/J",
+    "split": true,
+    "groups": "C/H | J",
+    "apart_m": {
+     "C/H": 14.6,
+     "C/J": 26.4,
+     "H/J": 40.9
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43184",
+    "station": "Puteaux",
+    "lines": "L/U",
+    "split": false,
+    "groups": "L/U",
+    "apart_m": {
+     "L/U": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:58498",
+    "station": "Rosa Parks",
+    "lines": "E/P",
+    "split": false,
+    "groups": "E/P",
+    "apart_m": {
+     "E/P": 5.7
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43196",
+    "station": "Saint-Cloud",
+    "lines": "L/U",
+    "split": false,
+    "groups": "L/U",
+    "apart_m": {
+     "L/U": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:46990",
+    "station": "Saint-Cyr",
+    "lines": "C/N/U",
+    "split": false,
+    "groups": "C/N/U",
+    "apart_m": {
+     "C/N": 0.0,
+     "C/U": 0.0,
+     "N/U": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:412743",
+    "station": "Saint-Denis",
+    "lines": "D/H",
+    "split": false,
+    "groups": "D/H",
+    "apart_m": {
+     "D/H": 9.2
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:44877",
+    "station": "Saint-Michel Notre-Dame",
+    "lines": "B/C",
+    "split": true,
+    "groups": "B | C",
+    "apart_m": {
+     "B/C": 139.7
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:47599",
+    "station": "Saint-Ouen-l'Aumône",
+    "lines": "C/H",
+    "split": false,
+    "groups": "C/H",
+    "apart_m": {
+     "C/H": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43150",
+    "station": "Saint-Ouen-l'Aumône Liesse",
+    "lines": "C/H",
+    "split": false,
+    "groups": "C/H",
+    "apart_m": {
+     "C/H": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:461504",
+    "station": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux",
+    "lines": "C/N/U",
+    "split": false,
+    "groups": "C/N/U",
+    "apart_m": {
+     "N/U": 0.0
+    },
+    "no_own_track": "C"
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43191",
+    "station": "Sartrouville",
+    "lines": "A/J/L",
+    "split": false,
+    "groups": "A/J/L",
+    "apart_m": {
+     "A/J": 3.6,
+     "A/L": 0.0,
+     "J/L": 3.6
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43205",
+    "station": "Suresnes Mont Valérien",
+    "lines": "L/U",
+    "split": false,
+    "groups": "L/U",
+    "apart_m": {
+     "L/U": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:47767",
+    "station": "Sèvres - Ville-d'Avray",
+    "lines": "L/U",
+    "split": false,
+    "groups": "L/U",
+    "apart_m": {
+     "L/U": 0.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43208",
+    "station": "Tournan",
+    "lines": "E/P",
+    "split": false,
+    "groups": "E/P",
+    "apart_m": {
+     "E/P": 8.3
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43209",
+    "station": "Trappes",
+    "lines": "N/U",
+    "split": false,
+    "groups": "N/U",
+    "apart_m": {
+     "N/U": 10.6
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43211",
+    "station": "Vaires - Torcy",
+    "lines": "E/P",
+    "split": false,
+    "groups": "E/P",
+    "apart_m": {},
+    "no_own_track": "E"
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:47900",
+    "station": "Val de Fontenay",
+    "lines": "A/E",
+    "split": true,
+    "groups": "A | E",
+    "apart_m": {
+     "A/E": 100.0
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:43219",
+    "station": "Versailles Chantiers",
+    "lines": "C/N/U/V",
+    "split": true,
+    "groups": "C/N/U | V",
+    "apart_m": {
+     "C/N": 0.0,
+     "C/U": 0.0,
+     "C/V": 29.7,
+     "N/U": 0.0,
+     "N/V": 29.7,
+     "U/V": 29.7
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:462388",
+    "station": "Viroflay Rive Gauche",
+    "lines": "C/N",
+    "split": false,
+    "groups": "C/N",
+    "apart_m": {
+     "C/N": 9.7
+    },
+    "no_own_track": ""
+   },
+   {
+    "stop_id": "IDFM:monomodalStopPlace:47882",
+    "station": "Épône - Mézières",
+    "lines": "J/N",
+    "split": false,
+    "groups": "J/N",
+    "apart_m": {
+     "J/N": 4.4
+    },
+    "no_own_track": ""
+   }
+  ],
+  "access": [
+   {
+    "station": "Asnières-sur-Seine",
+    "line": "J",
+    "stop_after": "IDFM:monomodalStopPlace:43069",
+    "before_n": 5,
+    "before_min": 41,
+    "before_median": 72,
+    "before_max": 92,
+    "after_n": 5,
+    "after_min": 68,
+    "after_median": 91,
+    "after_max": 114,
+    "delta_n": 5,
+    "delta_min": 0,
+    "delta_median": 17,
+    "delta_max": 50
+   },
+   {
+    "station": "Asnières-sur-Seine",
+    "line": "L",
+    "stop_after": "IDFM:monomodalStopPlace:43069:SP:L",
+    "before_n": 5,
+    "before_min": 41,
+    "before_median": 72,
+    "before_max": 92,
+    "after_n": 5,
+    "after_min": 48,
+    "after_median": 54,
+    "after_max": 86,
+    "delta_n": 5,
+    "delta_min": -44,
+    "delta_median": -20,
+    "delta_max": 31
+   },
+   {
+    "station": "Châtelet - Les Halles",
+    "line": "A",
+    "stop_after": "IDFM:monomodalStopPlace:45102:SP:A",
+    "before_n": 8,
+    "before_min": 110,
+    "before_median": 174.0,
+    "before_max": 357,
+    "after_n": 8,
+    "after_min": 114,
+    "after_median": 168.0,
+    "after_max": 320,
+    "delta_n": 8,
+    "delta_min": -38,
+    "delta_median": -30.5,
+    "delta_max": 39
+   },
+   {
+    "station": "Châtelet - Les Halles",
+    "line": "B",
+    "stop_after": "IDFM:monomodalStopPlace:45102",
+    "before_n": 8,
+    "before_min": 110,
+    "before_median": 174.0,
+    "before_max": 357,
+    "after_n": 8,
+    "after_min": 122,
+    "after_median": 165.0,
+    "after_max": 345,
+    "delta_n": 8,
+    "delta_min": -12,
+    "delta_median": -12.0,
+    "delta_max": 12
+   },
+   {
+    "station": "Châtelet - Les Halles",
+    "line": "D",
+    "stop_after": "IDFM:monomodalStopPlace:45102",
+    "before_n": 8,
+    "before_min": 110,
+    "before_median": 174.0,
+    "before_max": 357,
+    "after_n": 8,
+    "after_min": 122,
+    "after_median": 165.0,
+    "after_max": 345,
+    "delta_n": 8,
+    "delta_min": -12,
+    "delta_median": -12.0,
+    "delta_max": 12
+   },
+   {
+    "station": "Conflans Fin d'Oise",
+    "line": "A",
+    "stop_after": "IDFM:monomodalStopPlace:43114",
+    "before_n": 5,
+    "before_min": 124,
+    "before_median": 231,
+    "before_max": 264,
+    "after_n": 5,
+    "after_min": 41,
+    "after_median": 136,
+    "after_max": 140,
+    "delta_n": 5,
+    "delta_min": -128,
+    "delta_median": -114,
+    "delta_max": 16
+   },
+   {
+    "station": "Conflans Fin d'Oise",
+    "line": "J",
+    "stop_after": "IDFM:monomodalStopPlace:43114:SP:J",
+    "before_n": 5,
+    "before_min": 124,
+    "before_median": 231,
+    "before_max": 264,
+    "after_n": 5,
+    "after_min": 23,
+    "after_median": 321,
+    "after_max": 350,
+    "delta_n": 5,
+    "delta_min": -101,
+    "delta_median": 86,
+    "delta_max": 91
+   },
+   {
+    "station": "Conflans Fin d'Oise",
+    "line": "L",
+    "stop_after": "IDFM:monomodalStopPlace:43114",
+    "before_n": 5,
+    "before_min": 124,
+    "before_median": 231,
+    "before_max": 264,
+    "after_n": 5,
+    "after_min": 41,
+    "after_median": 136,
+    "after_max": 140,
+    "delta_n": 5,
+    "delta_min": -128,
+    "delta_median": -114,
+    "delta_max": 16
+   },
+   {
+    "station": "Ermont - Eaubonne",
+    "line": "C",
+    "stop_after": "IDFM:monomodalStopPlace:47898",
+    "before_n": 6,
+    "before_min": 33,
+    "before_median": 51.5,
+    "before_max": 61,
+    "after_n": 6,
+    "after_min": 33,
+    "after_median": 51.5,
+    "after_max": 61,
+    "delta_n": 6,
+    "delta_min": 0,
+    "delta_median": 0.0,
+    "delta_max": 0
+   },
+   {
+    "station": "Ermont - Eaubonne",
+    "line": "H",
+    "stop_after": "IDFM:monomodalStopPlace:47898",
+    "before_n": 6,
+    "before_min": 33,
+    "before_median": 51.5,
+    "before_max": 61,
+    "after_n": 6,
+    "after_min": 33,
+    "after_median": 51.5,
+    "after_max": 61,
+    "delta_n": 6,
+    "delta_min": 0,
+    "delta_median": 0.0,
+    "delta_max": 0
+   },
+   {
+    "station": "Ermont - Eaubonne",
+    "line": "J",
+    "stop_after": "IDFM:monomodalStopPlace:47898:SP:J",
+    "before_n": 6,
+    "before_min": 33,
+    "before_median": 51.5,
+    "before_max": 61,
+    "after_n": 6,
+    "after_min": 36,
+    "after_median": 108.5,
+    "after_max": 134,
+    "delta_n": 6,
+    "delta_min": -17,
+    "delta_median": 59.0,
+    "delta_max": 99
+   },
+   {
+    "station": "Gare Saint-Lazare",
+    "line": "J",
+    "stop_after": "IDFM:monomodalStopPlace:58566",
+    "before_n": 6,
+    "before_min": 88,
+    "before_median": 145.5,
+    "before_max": 161,
+    "after_n": 6,
+    "after_min": 87,
+    "after_median": 146.0,
+    "after_max": 165,
+    "delta_n": 6,
+    "delta_min": -5,
+    "delta_median": 2.0,
+    "delta_max": 5
+   },
+   {
+    "station": "Gare Saint-Lazare",
+    "line": "L",
+    "stop_after": "IDFM:monomodalStopPlace:58566:SP:L",
+    "before_n": 6,
+    "before_min": 88,
+    "before_median": 145.5,
+    "before_max": 161,
+    "after_n": 6,
+    "after_min": 78,
+    "after_median": 131.0,
+    "after_max": 223,
+    "delta_n": 6,
+    "delta_min": -66,
+    "delta_median": 16.0,
+    "delta_max": 73
+   },
+   {
+    "station": "Gare de Lyon",
+    "line": "A",
+    "stop_after": "IDFM:monomodalStopPlace:470195:SP:A",
+    "before_n": 10,
+    "before_min": 99,
+    "before_median": 177.5,
+    "before_max": 288,
+    "after_n": 10,
+    "after_min": 70,
+    "after_median": 212.0,
+    "after_max": 334,
+    "delta_n": 10,
+    "delta_min": -33,
+    "delta_median": 33.0,
+    "delta_max": 46
+   },
+   {
+    "station": "Gare de Lyon",
+    "line": "D",
+    "stop_after": "IDFM:monomodalStopPlace:470195:SP:D",
+    "before_n": 10,
+    "before_min": 99,
+    "before_median": 177.5,
+    "before_max": 288,
+    "after_n": 10,
+    "after_min": 67,
+    "after_median": 199.0,
+    "after_max": 316,
+    "delta_n": 10,
+    "delta_min": -32,
+    "delta_median": 5.0,
+    "delta_max": 32
+   },
+   {
+    "station": "Gare de Lyon",
+    "line": "R",
+    "stop_after": "IDFM:monomodalStopPlace:470195",
+    "before_n": 10,
+    "before_min": 99,
+    "before_median": 177.5,
+    "before_max": 288,
+    "after_n": 10,
+    "after_min": 36,
+    "after_median": 145.0,
+    "after_max": 243,
+    "delta_n": 10,
+    "delta_min": -103,
+    "delta_median": -43.0,
+    "delta_max": -8
+   },
+   {
+    "station": "Gare du Nord",
+    "line": "B",
+    "stop_after": "IDFM:monomodalStopPlace:462394:SP:B-D",
+    "before_n": 7,
+    "before_min": 158,
+    "before_median": 222,
+    "before_max": 256,
+    "after_n": 7,
+    "after_min": 214,
+    "after_median": 235,
+    "after_max": 281,
+    "delta_n": 7,
+    "delta_min": -31,
+    "delta_median": 36,
+    "delta_max": 77
+   },
+   {
+    "station": "Gare du Nord",
+    "line": "D",
+    "stop_after": "IDFM:monomodalStopPlace:462394:SP:B-D",
+    "before_n": 7,
+    "before_min": 158,
+    "before_median": 222,
+    "before_max": 256,
+    "after_n": 7,
+    "after_min": 214,
+    "after_median": 235,
+    "after_max": 281,
+    "delta_n": 7,
+    "delta_min": -31,
+    "delta_median": 36,
+    "delta_max": 77
+   },
+   {
+    "station": "Gare du Nord",
+    "line": "H",
+    "stop_after": "IDFM:monomodalStopPlace:462394",
+    "before_n": 7,
+    "before_min": 158,
+    "before_median": 222,
+    "before_max": 256,
+    "after_n": 7,
+    "after_min": 191,
+    "after_median": 215,
+    "after_max": 254,
+    "delta_n": 7,
+    "delta_min": -49,
+    "delta_median": 9,
+    "delta_max": 57
+   },
+   {
+    "station": "Gare du Nord",
+    "line": "K",
+    "stop_after": "IDFM:monomodalStopPlace:462394",
+    "before_n": 7,
+    "before_min": 158,
+    "before_median": 222,
+    "before_max": 256,
+    "after_n": 7,
+    "after_min": 191,
+    "after_median": 215,
+    "after_max": 254,
+    "delta_n": 7,
+    "delta_min": -49,
+    "delta_median": 9,
+    "delta_max": 57
+   },
+   {
+    "station": "Juvisy",
+    "line": "C",
+    "stop_after": "IDFM:monomodalStopPlace:45739",
+    "before_n": 5,
+    "before_min": 48,
+    "before_median": 54,
+    "before_max": 198,
+    "after_n": 5,
+    "after_min": 44,
+    "after_median": 92,
+    "after_max": 182,
+    "delta_n": 5,
+    "delta_min": -36,
+    "delta_median": -4,
+    "delta_max": 38
+   },
+   {
+    "station": "Juvisy",
+    "line": "D",
+    "stop_after": "IDFM:monomodalStopPlace:45739:SP:D",
+    "before_n": 5,
+    "before_min": 48,
+    "before_median": 54,
+    "before_max": 198,
+    "after_n": 5,
+    "after_min": 36,
+    "after_median": 65,
+    "after_max": 216,
+    "delta_n": 5,
+    "delta_min": -17,
+    "delta_median": 17,
+    "delta_max": 18
+   },
+   {
+    "station": "La Défense",
+    "line": "A",
+    "stop_after": "IDFM:monomodalStopPlace:470549",
+    "before_n": 9,
+    "before_min": 36,
+    "before_median": 93,
+    "before_max": 260,
+    "after_n": 9,
+    "after_min": 29,
+    "after_median": 86,
+    "after_max": 253,
+    "delta_n": 9,
+    "delta_min": -7,
+    "delta_median": -7,
+    "delta_max": -7
+   },
+   {
+    "station": "La Défense",
+    "line": "E",
+    "stop_after": "IDFM:monomodalStopPlace:470549:SP:E",
+    "before_n": 9,
+    "before_min": 36,
+    "before_median": 93,
+    "before_max": 260,
+    "after_n": 9,
+    "after_min": 45,
+    "after_median": 158,
+    "after_max": 238,
+    "delta_n": 9,
+    "delta_min": -91,
+    "delta_median": 77,
+    "delta_max": 105
+   },
+   {
+    "station": "La Défense",
+    "line": "L",
+    "stop_after": "IDFM:monomodalStopPlace:470549:SP:L",
+    "before_n": 9,
+    "before_min": 36,
+    "before_median": 93,
+    "before_max": 260,
+    "after_n": 9,
+    "after_min": 33,
+    "after_median": 212,
+    "after_max": 419,
+    "delta_n": 9,
+    "delta_min": -103,
+    "delta_median": 132,
+    "delta_max": 204
+   },
+   {
+    "station": "La Défense",
+    "line": "U",
+    "stop_after": "IDFM:monomodalStopPlace:470549",
+    "before_n": 9,
+    "before_min": 36,
+    "before_median": 93,
+    "before_max": 260,
+    "after_n": 9,
+    "after_min": 29,
+    "after_median": 86,
+    "after_max": 253,
+    "delta_n": 9,
+    "delta_min": -7,
+    "delta_median": -7,
+    "delta_max": -7
+   },
+   {
+    "station": "Mantes-la-Jolie",
+    "line": "J",
+    "stop_after": "IDFM:monomodalStopPlace:43157",
+    "before_n": 4,
+    "before_min": 58,
+    "before_median": 67.5,
+    "before_max": 101,
+    "after_n": 4,
+    "after_min": 58,
+    "after_median": 69.0,
+    "after_max": 101,
+    "delta_n": 4,
+    "delta_min": 0,
+    "delta_median": 0.0,
+    "delta_max": 3
+   },
+   {
+    "station": "Mantes-la-Jolie",
+    "line": "N",
+    "stop_after": "IDFM:monomodalStopPlace:43157:SP:N",
+    "before_n": 4,
+    "before_min": 58,
+    "before_median": 67.5,
+    "before_max": 101,
+    "after_n": 4,
+    "after_min": 70,
+    "after_median": 93.0,
+    "after_max": 100,
+    "delta_n": 4,
+    "delta_min": -31,
+    "delta_median": 31.0,
+    "delta_max": 31
+   },
+   {
+    "station": "Massy - Palaiseau",
+    "line": "B",
+    "stop_after": "IDFM:monomodalStopPlace:58774:SP:B",
+    "before_n": 14,
+    "before_min": 35,
+    "before_median": 208.0,
+    "before_max": 233,
+    "after_n": 14,
+    "after_min": 57,
+    "after_median": 86.0,
+    "after_max": 236,
+    "delta_n": 14,
+    "delta_min": -143,
+    "delta_median": -139.0,
+    "delta_max": 141
+   },
+   {
+    "station": "Massy - Palaiseau",
+    "line": "C",
+    "stop_after": "IDFM:monomodalStopPlace:58774",
+    "before_n": 14,
+    "before_min": 35,
+    "before_median": 208.0,
+    "before_max": 233,
+    "after_n": 14,
+    "after_min": 40,
+    "after_median": 214.0,
+    "after_max": 239,
+    "delta_n": 14,
+    "delta_min": 5,
+    "delta_median": 6.0,
+    "delta_max": 6
+   },
+   {
+    "station": "Massy - Palaiseau",
+    "line": "V",
+    "stop_after": "IDFM:monomodalStopPlace:58774",
+    "before_n": 14,
+    "before_min": 35,
+    "before_median": 208.0,
+    "before_max": 233,
+    "after_n": 14,
+    "after_min": 40,
+    "after_median": 214.0,
+    "after_max": 239,
+    "delta_n": 14,
+    "delta_min": 5,
+    "delta_median": 6.0,
+    "delta_max": 6
+   },
+   {
+    "station": "Melun",
+    "line": "D",
+    "stop_after": "IDFM:monomodalStopPlace:47909",
+    "before_n": 4,
+    "before_min": 57,
+    "before_median": 66.0,
+    "before_max": 71,
+    "after_n": 4,
+    "after_min": 57,
+    "after_median": 66.0,
+    "after_max": 71,
+    "delta_n": 4,
+    "delta_min": 0,
+    "delta_median": 0.0,
+    "delta_max": 0
+   },
+   {
+    "station": "Melun",
+    "line": "R",
+    "stop_after": "IDFM:monomodalStopPlace:47909:SP:R",
+    "before_n": 4,
+    "before_min": 57,
+    "before_median": 66.0,
+    "before_max": 71,
+    "after_n": 4,
+    "after_min": 38,
+    "after_median": 49.0,
+    "after_max": 84,
+    "delta_n": 4,
+    "delta_min": -21,
+    "delta_median": -20.0,
+    "delta_max": 21
+   },
+   {
+    "station": "Nanterre Université",
+    "line": "A",
+    "stop_after": "IDFM:monomodalStopPlace:43170:SP:A",
+    "before_n": 5,
+    "before_min": 23,
+    "before_median": 41,
+    "before_max": 71,
+    "after_n": 5,
+    "after_min": 18,
+    "after_median": 50,
+    "after_max": 74,
+    "delta_n": 5,
+    "delta_min": -5,
+    "delta_median": 4,
+    "delta_max": 19
+   },
+   {
+    "station": "Nanterre Université",
+    "line": "L",
+    "stop_after": "IDFM:monomodalStopPlace:43170",
+    "before_n": 5,
+    "before_min": 23,
+    "before_median": 41,
+    "before_max": 71,
+    "after_n": 5,
+    "after_min": 29,
+    "after_median": 54,
+    "after_max": 90,
+    "delta_n": 5,
+    "delta_min": 6,
+    "delta_median": 6,
+    "delta_max": 19
+   },
+   {
+    "station": "Neuilly - Porte Maillot",
+    "line": "C",
+    "stop_after": "IDFM:monomodalStopPlace:415093",
+    "before_n": 2,
+    "before_min": 22,
+    "before_median": 93.0,
+    "before_max": 164,
+    "after_n": 2,
+    "after_min": 15,
+    "after_median": 90.5,
+    "after_max": 166,
+    "delta_n": 2,
+    "delta_min": -7,
+    "delta_median": -2.5,
+    "delta_max": 2
+   },
+   {
+    "station": "Neuilly - Porte Maillot",
+    "line": "E",
+    "stop_after": "IDFM:monomodalStopPlace:415093:SP:E",
+    "before_n": 2,
+    "before_min": 22,
+    "before_median": 93.0,
+    "before_max": 164,
+    "after_n": 2,
+    "after_min": 77,
+    "after_median": 207.0,
+    "after_max": 337,
+    "delta_n": 2,
+    "delta_min": 55,
+    "delta_median": 114.0,
+    "delta_max": 173
+   },
+   {
+    "station": "Pontoise",
+    "line": "C",
+    "stop_after": "IDFM:monomodalStopPlace:44411",
+    "before_n": 3,
+    "before_min": 46,
+    "before_median": 60,
+    "before_max": 159,
+    "after_n": 3,
+    "after_min": 50,
+    "after_median": 63,
+    "after_max": 155,
+    "delta_n": 3,
+    "delta_min": -4,
+    "delta_median": 3,
+    "delta_max": 4
+   },
+   {
+    "station": "Pontoise",
+    "line": "H",
+    "stop_after": "IDFM:monomodalStopPlace:44411",
+    "before_n": 3,
+    "before_min": 46,
+    "before_median": 60,
+    "before_max": 159,
+    "after_n": 3,
+    "after_min": 50,
+    "after_median": 63,
+    "after_max": 155,
+    "delta_n": 3,
+    "delta_min": -4,
+    "delta_median": 3,
+    "delta_max": 4
+   },
+   {
+    "station": "Pontoise",
+    "line": "J",
+    "stop_after": "IDFM:monomodalStopPlace:44411:SP:J",
+    "before_n": 3,
+    "before_min": 46,
+    "before_median": 60,
+    "before_max": 159,
+    "after_n": 3,
+    "after_min": 88,
+    "after_median": 91,
+    "after_max": 152,
+    "delta_n": 3,
+    "delta_min": -7,
+    "delta_median": 31,
+    "delta_max": 42
+   },
+   {
+    "station": "Saint-Michel Notre-Dame",
+    "line": "B",
+    "stop_after": "IDFM:monomodalStopPlace:44877",
+    "before_n": 5,
+    "before_min": 44,
+    "before_median": 149,
+    "before_max": 189,
+    "after_n": 5,
+    "after_min": 58,
+    "after_median": 77,
+    "after_max": 210,
+    "delta_n": 5,
+    "delta_min": -95,
+    "delta_median": 14,
+    "delta_max": 29
+   },
+   {
+    "station": "Saint-Michel Notre-Dame",
+    "line": "C",
+    "stop_after": "IDFM:monomodalStopPlace:44877:SP:C",
+    "before_n": 5,
+    "before_min": 44,
+    "before_median": 149,
+    "before_max": 189,
+    "after_n": 5,
+    "after_min": 19,
+    "after_median": 31,
+    "after_max": 160,
+    "delta_n": 5,
+    "delta_min": -162,
+    "delta_median": -58,
+    "delta_max": -5
+   },
+   {
+    "station": "Val de Fontenay",
+    "line": "A",
+    "stop_after": "IDFM:monomodalStopPlace:47900",
+    "before_n": 7,
+    "before_min": 5,
+    "before_median": 21,
+    "before_max": 46,
+    "after_n": 7,
+    "after_min": 5,
+    "after_median": 21,
+    "after_max": 46,
+    "delta_n": 7,
+    "delta_min": 0,
+    "delta_median": 0,
+    "delta_max": 0
+   },
+   {
+    "station": "Val de Fontenay",
+    "line": "E",
+    "stop_after": "IDFM:monomodalStopPlace:47900:SP:E",
+    "before_n": 7,
+    "before_min": 5,
+    "before_median": 21,
+    "before_max": 46,
+    "after_n": 7,
+    "after_min": 64,
+    "after_median": 110,
+    "after_max": 149,
+    "delta_n": 7,
+    "delta_min": 47,
+    "delta_median": 67,
+    "delta_max": 110
+   },
+   {
+    "station": "Versailles Chantiers",
+    "line": "C",
+    "stop_after": "IDFM:monomodalStopPlace:43219",
+    "before_n": 2,
+    "before_min": 77,
+    "before_median": 127.0,
+    "before_max": 177,
+    "after_n": 2,
+    "after_min": 77,
+    "after_median": 127.0,
+    "after_max": 177,
+    "delta_n": 2,
+    "delta_min": 0,
+    "delta_median": 0.0,
+    "delta_max": 0
+   },
+   {
+    "station": "Versailles Chantiers",
+    "line": "N",
+    "stop_after": "IDFM:monomodalStopPlace:43219",
+    "before_n": 2,
+    "before_min": 77,
+    "before_median": 127.0,
+    "before_max": 177,
+    "after_n": 2,
+    "after_min": 77,
+    "after_median": 127.0,
+    "after_max": 177,
+    "delta_n": 2,
+    "delta_min": 0,
+    "delta_median": 0.0,
+    "delta_max": 0
+   },
+   {
+    "station": "Versailles Chantiers",
+    "line": "U",
+    "stop_after": "IDFM:monomodalStopPlace:43219",
+    "before_n": 2,
+    "before_min": 77,
+    "before_median": 127.0,
+    "before_max": 177,
+    "after_n": 2,
+    "after_min": 77,
+    "after_median": 127.0,
+    "after_max": 177,
+    "delta_n": 2,
+    "delta_min": 0,
+    "delta_median": 0.0,
+    "delta_max": 0
+   },
+   {
+    "station": "Versailles Chantiers",
+    "line": "V",
+    "stop_after": "IDFM:monomodalStopPlace:43219:SP:V",
+    "before_n": 2,
+    "before_min": 77,
+    "before_median": 127.0,
+    "before_max": 177,
+    "after_n": 2,
+    "after_min": 109,
+    "after_median": 134.5,
+    "after_max": 160,
+    "delta_n": 2,
+    "delta_min": -17,
+    "delta_median": 7.5,
+    "delta_max": 32
+   }
+  ],
+  "saint_michel_transfers": [
+   {
+    "from": "Châtelet 14 (IDFM:21959)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "803",
+    "after_s": "709"
+   },
+   {
+    "from": "Châtelet 14 (IDFM:21959)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "797"
+   },
+   {
+    "from": "Châtelet 11 (IDFM:21966)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "585",
+    "after_s": "485"
+   },
+   {
+    "from": "Châtelet 11 (IDFM:21966)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "608"
+   },
+   {
+    "from": "Cluny - La Sorbonne 10 (IDFM:21983)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "220",
+    "after_s": "288"
+   },
+   {
+    "from": "Cluny - La Sorbonne 10 (IDFM:21983)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "364"
+   },
+   {
+    "from": "Châtelet 1 (IDFM:22087)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "693",
+    "after_s": "598"
+   },
+   {
+    "from": "Châtelet 1 (IDFM:22087)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "713"
+   },
+   {
+    "from": "Châtelet 4 (IDFM:22092)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "787",
+    "after_s": "705"
+   },
+   {
+    "from": "Châtelet 4 (IDFM:22092)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "775"
+   },
+   {
+    "from": "Saint-Michel 4 (IDFM:22137)",
+    "to": "Cité 4 (IDFM:463161)",
+    "before_s": "333",
+    "after_s": "333"
+   },
+   {
+    "from": "Saint-Michel 4 (IDFM:22137)",
+    "to": "Saint-Michel 4 (IDFM:463306)",
+    "before_s": "94",
+    "after_s": "94"
+   },
+   {
+    "from": "Saint-Michel 4 (IDFM:22137)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "198",
+    "after_s": "199"
+   },
+   {
+    "from": "Saint-Michel 4 (IDFM:22137)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "102"
+   },
+   {
+    "from": "Châtelet 7 (IDFM:22364)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "509",
+    "after_s": "414"
+   },
+   {
+    "from": "Châtelet 7 (IDFM:22364)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "532"
+   },
+   {
+    "from": "Cluny - La Sorbonne 10 (IDFM:462944)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "234",
+    "after_s": "289"
+   },
+   {
+    "from": "Cluny - La Sorbonne 10 (IDFM:462944)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "364"
+   },
+   {
+    "from": "Châtelet 7 (IDFM:463060)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "509",
+    "after_s": "414"
+   },
+   {
+    "from": "Châtelet 7 (IDFM:463060)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "532"
+   },
+   {
+    "from": "Châtelet 11 (IDFM:463079)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "582",
+    "after_s": "483"
+   },
+   {
+    "from": "Châtelet 11 (IDFM:463079)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "605"
+   },
+   {
+    "from": "Châtelet 4 (IDFM:463158)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "787",
+    "after_s": "704"
+   },
+   {
+    "from": "Châtelet 4 (IDFM:463158)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "776"
+   },
+   {
+    "from": "Châtelet 14 (IDFM:463159)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "802",
+    "after_s": "708"
+   },
+   {
+    "from": "Châtelet 14 (IDFM:463159)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "796"
+   },
+   {
+    "from": "Châtelet 1 (IDFM:463160)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "697",
+    "after_s": "601"
+   },
+   {
+    "from": "Châtelet 1 (IDFM:463160)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "717"
+   },
+   {
+    "from": "Cité 4 (IDFM:463161)",
+    "to": "Saint-Michel 4 (IDFM:22137)",
+    "before_s": "333",
+    "after_s": "333"
+   },
+   {
+    "from": "Cité 4 (IDFM:463161)",
+    "to": "Saint-Michel 4 (IDFM:463306)",
+    "before_s": "328",
+    "after_s": "328"
+   },
+   {
+    "from": "Saint-Michel 4 (IDFM:463306)",
+    "to": "Saint-Michel 4 (IDFM:22137)",
+    "before_s": "94",
+    "after_s": "94"
+   },
+   {
+    "from": "Saint-Michel 4 (IDFM:463306)",
+    "to": "Cité 4 (IDFM:463161)",
+    "before_s": "328",
+    "after_s": "328"
+   },
+   {
+    "from": "Saint-Michel 4 (IDFM:463306)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": "191",
+    "after_s": "193"
+   },
+   {
+    "from": "Saint-Michel 4 (IDFM:463306)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "100"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Châtelet 14 (IDFM:21959)",
+    "before_s": "851",
+    "after_s": "756"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Châtelet 11 (IDFM:21966)",
+    "before_s": "656",
+    "after_s": "557"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Cluny - La Sorbonne 10 (IDFM:21983)",
+    "before_s": "290",
+    "after_s": "358"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Châtelet 1 (IDFM:22087)",
+    "before_s": "757",
+    "after_s": "661"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Châtelet 4 (IDFM:22092)",
+    "before_s": "851",
+    "after_s": "769"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Saint-Michel 4 (IDFM:22137)",
+    "before_s": "261",
+    "after_s": "263"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Châtelet 7 (IDFM:22364)",
+    "before_s": "579",
+    "after_s": "484"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Cluny - La Sorbonne 10 (IDFM:462944)",
+    "before_s": "305",
+    "after_s": "360"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Châtelet 7 (IDFM:463060)",
+    "before_s": "579",
+    "after_s": "484"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Châtelet 11 (IDFM:463079)",
+    "before_s": "654",
+    "after_s": "555"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Châtelet 4 (IDFM:463158)",
+    "before_s": "850",
+    "after_s": "768"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Châtelet 14 (IDFM:463159)",
+    "before_s": "850",
+    "after_s": "755"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Châtelet 1 (IDFM:463160)",
+    "before_s": "760",
+    "after_s": "665"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Saint-Michel 4 (IDFM:463306)",
+    "before_s": "255",
+    "after_s": "256"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "to": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "before_s": null,
+    "after_s": "157"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Châtelet 14 (IDFM:21959)",
+    "before_s": null,
+    "after_s": "843"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Châtelet 11 (IDFM:21966)",
+    "before_s": null,
+    "after_s": "678"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Cluny - La Sorbonne 10 (IDFM:21983)",
+    "before_s": null,
+    "after_s": "432"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Châtelet 1 (IDFM:22087)",
+    "before_s": null,
+    "after_s": "775"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Châtelet 4 (IDFM:22092)",
+    "before_s": null,
+    "after_s": "837"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Saint-Michel 4 (IDFM:22137)",
+    "before_s": null,
+    "after_s": "164"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Châtelet 7 (IDFM:22364)",
+    "before_s": null,
+    "after_s": "601"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Cluny - La Sorbonne 10 (IDFM:462944)",
+    "before_s": null,
+    "after_s": "432"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Châtelet 7 (IDFM:463060)",
+    "before_s": null,
+    "after_s": "601"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Châtelet 11 (IDFM:463079)",
+    "before_s": null,
+    "after_s": "675"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Châtelet 4 (IDFM:463158)",
+    "before_s": null,
+    "after_s": "838"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Châtelet 14 (IDFM:463159)",
+    "before_s": null,
+    "after_s": "842"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Châtelet 1 (IDFM:463160)",
+    "before_s": null,
+    "after_s": "778"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Saint-Michel 4 (IDFM:463306)",
+    "before_s": null,
+    "after_s": "162"
+   },
+   {
+    "from": "Saint-Michel Notre-Dame C (IDFM:monomodalStopPlace:44877:SP:C)",
+    "to": "Saint-Michel Notre-Dame B (IDFM:monomodalStopPlace:44877)",
+    "before_s": null,
+    "after_s": "156"
+   }
+  ]
+ },
+ "stamp": {
+  "script": "sp1_platforms.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "c5a4b85-dirty",
+  "time": "2026-12-22T16:55:32",
+  "before": "IDFM-corrected-v9-preview-gtfs.zip",
+  "after": "IDFM-corrected-v9-sp1-preview-gtfs.zip"
+ }
+}

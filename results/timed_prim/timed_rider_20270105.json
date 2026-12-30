@@ -1,0 +1,555 @@
+{
+ "name": "timed_prim/timed_rider_20270105",
+ "headline": {
+  "requests": 300,
+  "with_transit": 289,
+  "replica_rides": 289,
+  "replica_exact_share": 0.9654,
+  "replica_within_2min_share": 0.9689,
+  "replica_median_gap_min": 0.0,
+  "pairs": 58,
+  "pairs_set_apart": 49,
+  "pairs_kept": 9,
+  "tr2_median_abs_gap_min": 2.0,
+  "tr2_median_gap_min": -0.1333,
+  "tr2": "wrong",
+  "set_apart_median_abs_gap_min": 1.4667,
+  "all_pairs_median_abs_gap_min": 1.55,
+  "request_median_gap_min": 0.4167
+ },
+ "tables": {
+  "pairs": [
+   {
+    "pair": 0,
+    "kind": "gain>=5",
+    "gap": -6.33,
+    "rider": 85.18,
+    "prim": 91.52,
+    "set_apart": false,
+    "route": "13 > L"
+   },
+   {
+    "pair": 1,
+    "kind": "random",
+    "gap": 2.32,
+    "rider": 36.43,
+    "prim": 34.12,
+    "set_apart": true,
+    "route": "5 > B"
+   },
+   {
+    "pair": 2,
+    "kind": "gain>=5",
+    "gap": -0.63,
+    "rider": 54.02,
+    "prim": 56.07,
+    "set_apart": true,
+    "route": "5 > E > C"
+   },
+   {
+    "pair": 3,
+    "kind": "random",
+    "gap": -1.47,
+    "rider": 81.3,
+    "prim": 82.77,
+    "set_apart": true,
+    "route": "4642 > C > C"
+   },
+   {
+    "pair": 4,
+    "kind": "gain>=5",
+    "gap": 4.27,
+    "rider": 58.2,
+    "prim": 53.93,
+    "set_apart": false,
+    "route": "E"
+   },
+   {
+    "pair": 5,
+    "kind": "random",
+    "gap": 4.85,
+    "rider": 80.77,
+    "prim": 75.92,
+    "set_apart": true,
+    "route": "H > 5 > 3"
+   },
+   {
+    "pair": 6,
+    "kind": "gain>=5",
+    "gap": 0.82,
+    "rider": 84.87,
+    "prim": 84.45,
+    "set_apart": true,
+    "route": "126 > C > B > D"
+   },
+   {
+    "pair": 7,
+    "kind": "random",
+    "gap": 1.2,
+    "rider": 86.22,
+    "prim": 82.02,
+    "set_apart": true,
+    "route": "4116 > C > B"
+   },
+   {
+    "pair": 8,
+    "kind": "gain>=5",
+    "gap": -0.13,
+    "rider": 63.03,
+    "prim": 63.17,
+    "set_apart": false,
+    "route": "J > 13"
+   },
+   {
+    "pair": 9,
+    "kind": "random",
+    "gap": 1.37,
+    "rider": 46.36,
+    "prim": 45.57,
+    "set_apart": true,
+    "route": "351 > 318"
+   },
+   {
+    "pair": 10,
+    "kind": "gain>=5",
+    "gap": 1.12,
+    "rider": 66.05,
+    "prim": 64.93,
+    "set_apart": true,
+    "route": "393 > 432"
+   },
+   {
+    "pair": 11,
+    "kind": "random",
+    "gap": -0.28,
+    "rider": 27.93,
+    "prim": 28.22,
+    "set_apart": false,
+    "route": "92"
+   },
+   {
+    "pair": 12,
+    "kind": "gain>=5",
+    "gap": -0.23,
+    "rider": 63.88,
+    "prim": 64.29,
+    "set_apart": true,
+    "route": "H > 1223"
+   },
+   {
+    "pair": 13,
+    "kind": "random",
+    "gap": -3.97,
+    "rider": 71.1,
+    "prim": 75.07,
+    "set_apart": true,
+    "route": "14 > 7 > 10"
+   },
+   {
+    "pair": 14,
+    "kind": "gain>=5",
+    "gap": -1.3,
+    "rider": 87.93,
+    "prim": 90.91,
+    "set_apart": true,
+    "route": "6411 > A > E > 623"
+   },
+   {
+    "pair": 15,
+    "kind": "random",
+    "gap": 4.92,
+    "rider": 80.53,
+    "prim": 75.62,
+    "set_apart": true,
+    "route": "2291 > 2129 > B > 15"
+   },
+   {
+    "pair": 16,
+    "kind": "gain>=5",
+    "gap": 3.43,
+    "rider": 81.76,
+    "prim": 76.31,
+    "set_apart": true,
+    "route": "207 > E > 1"
+   },
+   {
+    "pair": 17,
+    "kind": "random",
+    "gap": 2.58,
+    "rider": 79.15,
+    "prim": 75.22,
+    "set_apart": true,
+    "route": "450 > TVM > C"
+   },
+   {
+    "pair": 18,
+    "kind": "gain>=5",
+    "gap": 1.98,
+    "rider": 59.02,
+    "prim": 57.78,
+    "set_apart": true,
+    "route": "C > T3b"
+   },
+   {
+    "pair": 19,
+    "kind": "random",
+    "gap": -0.88,
+    "rider": 72.2,
+    "prim": 73.58,
+    "set_apart": true,
+    "route": "C > B > 148"
+   },
+   {
+    "pair": 20,
+    "kind": "gain>=5",
+    "gap": -2.95,
+    "rider": 67.29,
+    "prim": 70.24,
+    "set_apart": false,
+    "route": "7 > P"
+   },
+   {
+    "pair": 21,
+    "kind": "random",
+    "gap": 2.42,
+    "rider": 64.43,
+    "prim": 62.02,
+    "set_apart": true,
+    "route": "12 > E"
+   },
+   {
+    "pair": 22,
+    "kind": "gain>=5",
+    "gap": -0.13,
+    "rider": 52.28,
+    "prim": 52.42,
+    "set_apart": false,
+    "route": "6 > B"
+   },
+   {
+    "pair": 23,
+    "kind": "random",
+    "gap": -1.63,
+    "rider": 84.42,
+    "prim": 85.97,
+    "set_apart": true,
+    "route": "T6 > C > B > 5"
+   },
+   {
+    "pair": 25,
+    "kind": "random",
+    "gap": -0.95,
+    "rider": 69.88,
+    "prim": 70.83,
+    "set_apart": true,
+    "route": "B > C"
+   },
+   {
+    "pair": 26,
+    "kind": "gain>=5",
+    "gap": 0.25,
+    "rider": 55.04,
+    "prim": 54.79,
+    "set_apart": true,
+    "route": "7B > 5 > C"
+   },
+   {
+    "pair": 27,
+    "kind": "random",
+    "gap": -3.9,
+    "rider": 50.3,
+    "prim": 54.2,
+    "set_apart": true,
+    "route": "T2 > A"
+   },
+   {
+    "pair": 28,
+    "kind": "gain>=5",
+    "gap": 2.8,
+    "rider": 57.22,
+    "prim": 54.47,
+    "set_apart": true,
+    "route": "286 > B > 9103"
+   },
+   {
+    "pair": 29,
+    "kind": "random",
+    "gap": -4.9,
+    "rider": 44.73,
+    "prim": 49.47,
+    "set_apart": true,
+    "route": "J > 14 > 7"
+   },
+   {
+    "pair": 30,
+    "kind": "gain>=5",
+    "gap": 2.0,
+    "rider": 86.23,
+    "prim": 84.23,
+    "set_apart": true,
+    "route": "436 > 432 > 212"
+   },
+   {
+    "pair": 31,
+    "kind": "random",
+    "gap": -0.75,
+    "rider": 81.93,
+    "prim": 82.12,
+    "set_apart": true,
+    "route": "6301 > A > 9"
+   },
+   {
+    "pair": 32,
+    "kind": "gain>=5",
+    "gap": -2.45,
+    "rider": 55.9,
+    "prim": 58.35,
+    "set_apart": true,
+    "route": "2 > B"
+   },
+   {
+    "pair": 33,
+    "kind": "random",
+    "gap": 6.38,
+    "rider": 85.05,
+    "prim": 78.0,
+    "set_apart": true,
+    "route": "9 > A > 14 > T7"
+   },
+   {
+    "pair": 34,
+    "kind": "gain>=5",
+    "gap": 1.25,
+    "rider": 87.8,
+    "prim": 87.88,
+    "set_apart": true,
+    "route": "4 > D > 1611"
+   },
+   {
+    "pair": 35,
+    "kind": "random",
+    "gap": 2.43,
+    "rider": 70.88,
+    "prim": 71.95,
+    "set_apart": true,
+    "route": "V > B > 4"
+   },
+   {
+    "pair": 36,
+    "kind": "gain>=5",
+    "gap": 0.18,
+    "rider": 69.2,
+    "prim": 69.92,
+    "set_apart": true,
+    "route": "319 > 14"
+   },
+   {
+    "pair": 37,
+    "kind": "random",
+    "gap": 0.45,
+    "rider": 57.95,
+    "prim": 57.45,
+    "set_apart": true,
+    "route": "T4 > E > 5"
+   },
+   {
+    "pair": 38,
+    "kind": "gain>=5",
+    "gap": 2.42,
+    "rider": 55.92,
+    "prim": 53.5,
+    "set_apart": true,
+    "route": "5315 > 5214"
+   },
+   {
+    "pair": 40,
+    "kind": "gain>=5",
+    "gap": 2.43,
+    "rider": 71.57,
+    "prim": 70.07,
+    "set_apart": true,
+    "route": "B > 9105 > 9115"
+   },
+   {
+    "pair": 41,
+    "kind": "random",
+    "gap": -0.27,
+    "rider": 61.25,
+    "prim": 61.5,
+    "set_apart": true,
+    "route": "C > 3"
+   },
+   {
+    "pair": 42,
+    "kind": "gain>=5",
+    "gap": 0.73,
+    "rider": 82.78,
+    "prim": 82.3,
+    "set_apart": true,
+    "route": "A > U > 5151"
+   },
+   {
+    "pair": 43,
+    "kind": "random",
+    "gap": 0.2,
+    "rider": 62.5,
+    "prim": 62.3,
+    "set_apart": true,
+    "route": "T3b > 350"
+   },
+   {
+    "pair": 44,
+    "kind": "gain>=5",
+    "gap": 0.45,
+    "rider": 78.75,
+    "prim": 77.97,
+    "set_apart": true,
+    "route": "6 > 5 > C > D > Tzen4"
+   },
+   {
+    "pair": 45,
+    "kind": "random",
+    "gap": -1.28,
+    "rider": 86.75,
+    "prim": 87.65,
+    "set_apart": true,
+    "route": "T1 > H > B > 199"
+   },
+   {
+    "pair": 46,
+    "kind": "gain>=5",
+    "gap": -3.17,
+    "rider": 85.83,
+    "prim": 90.37,
+    "set_apart": true,
+    "route": "217 > D > T11"
+   },
+   {
+    "pair": 47,
+    "kind": "random",
+    "gap": -1.0,
+    "rider": 85.83,
+    "prim": 86.83,
+    "set_apart": false,
+    "route": "L > L > J"
+   },
+   {
+    "pair": 48,
+    "kind": "gain>=5",
+    "gap": 2.0,
+    "rider": 45.23,
+    "prim": 43.23,
+    "set_apart": false,
+    "route": "14 > B"
+   },
+   {
+    "pair": 49,
+    "kind": "random",
+    "gap": 1.15,
+    "rider": 63.45,
+    "prim": 63.12,
+    "set_apart": true,
+    "route": "H > H"
+   },
+   {
+    "pair": 50,
+    "kind": "gain>=5",
+    "gap": 1.28,
+    "rider": 68.88,
+    "prim": 68.62,
+    "set_apart": true,
+    "route": "14 > J > 6501"
+   },
+   {
+    "pair": 51,
+    "kind": "random",
+    "gap": 3.88,
+    "rider": 89.95,
+    "prim": 86.07,
+    "set_apart": true,
+    "route": "4231 > D > 14"
+   },
+   {
+    "pair": 52,
+    "kind": "gain>=5",
+    "gap": 1.47,
+    "rider": 50.72,
+    "prim": 49.25,
+    "set_apart": true,
+    "route": "E"
+   },
+   {
+    "pair": 53,
+    "kind": "random",
+    "gap": -2.28,
+    "rider": 57.83,
+    "prim": 60.12,
+    "set_apart": true,
+    "route": "191 > 13 > 3"
+   },
+   {
+    "pair": 54,
+    "kind": "gain>=5",
+    "gap": 4.56,
+    "rider": 79.1,
+    "prim": 72.59,
+    "set_apart": true,
+    "route": "1519 > H > E > L"
+   },
+   {
+    "pair": 55,
+    "kind": "random",
+    "gap": 3.4,
+    "rider": 40.23,
+    "prim": 36.83,
+    "set_apart": false,
+    "route": "4412"
+   },
+   {
+    "pair": 56,
+    "kind": "gain>=5",
+    "gap": 2.55,
+    "rider": 59.35,
+    "prim": 56.8,
+    "set_apart": true,
+    "route": "3304 > R"
+   },
+   {
+    "pair": 57,
+    "kind": "random",
+    "gap": 2.25,
+    "rider": 82.72,
+    "prim": 80.47,
+    "set_apart": true,
+    "route": "5307 > 9103 > 196"
+   },
+   {
+    "pair": 58,
+    "kind": "gain>=5",
+    "gap": 0.07,
+    "rider": 56.3,
+    "prim": 56.23,
+    "set_apart": true,
+    "route": "U > L"
+   },
+   {
+    "pair": 59,
+    "kind": "random",
+    "gap": -0.12,
+    "rider": 59.58,
+    "prim": 59.7,
+    "set_apart": true,
+    "route": "H > H"
+   }
+  ]
+ },
+ "stamp": {
+  "script": "timed_rider_prim.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "662e36d-dirty",
+  "time": "2026-12-21T20:19:34",
+  "date": "2027-01-05",
+  "seed": 21
+ }
+}

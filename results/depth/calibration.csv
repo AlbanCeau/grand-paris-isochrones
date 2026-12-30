@@ -1,0 +1,19 @@
+line,station,flights_best,direction,flights,depth_m,source,m_per_flight,conversion_m,error_m,vertical_error_pct,access_error_pct
+11,Montreuil - Hôpital,2,down,2.0,20.0,wikipedia 241286263,10.0,12.0,-8.0,-40.0,-27.0
+11,Romainville - Carnot,4,down,4.0,26.0,wikipedia 240697153,6.5,24.0,-2.0,-8.0,-6.0
+12,Abbesses,8,down,8.0,36.0,wikipedia 240745675,4.5,48.0,12.0,33.0,26.0
+12,Lamarck - Caulaincourt,5,down,5.0,25.0,wikipedia 242197724,5.0,30.0,5.0,20.0,14.0
+14,Mairie de Saint-Ouen,2,down,2.0,21.0,wikipedia 236116289,10.5,12.0,-9.0,-43.0,-29.0
+14,Maison Blanche,2,down,2.0,21.0,wikipedia 241908197,10.5,12.0,-9.0,-43.0,-29.0
+14,Pont Cardinet,2,down,2.0,20.0,wikipedia 241790235,10.0,12.0,-8.0,-40.0,-27.0
+14,Porte de Clichy,4,down,4.0,26.0,wikipedia 242380728,6.5,24.0,-2.0,-8.0,-6.0
+14,Saint-Denis - Pleyel,3,down,3.0,28.0,wikipedia 240065842,9.3,18.0,-10.0,-36.0,-26.0
+14,Saint-Ouen,2,down,2.0,18.3,wikipedia 236140584,9.2,12.0,-6.3,-34.0,-22.0
+14,Thiais - Orly (Pont de Rungis),3,down,3.0,26.0,wikipedia 238801916,8.7,18.0,-8.0,-31.0,-22.0
+14,Villejuif - Gustave Roussy,4,down,4.0,36.7,wikipedia 240719019,9.2,24.0,-12.7,-35.0,-27.0
+3B,Pelleport,8,down,8.0,22.0,wikipedia 237207000,2.8,48.0,26.0,118.0,81.0
+3B,Porte des Lilas,2,down,2.0,22.0,wikipedia 237207000,11.0,12.0,-10.0,-45.0,-31.0
+3B,Saint-Fargeau,8,down,8.0,22.0,wikipedia 237207000,2.8,48.0,26.0,118.0,81.0
+4,Barbara,4,down,4.0,25.0,wikipedia 241168896,6.2,24.0,-1.0,-4.0,-3.0
+7,Maison Blanche,2,down,2.0,14.0,wikipedia 241908197,7.0,12.0,-2.0,-14.0,-8.0
+E,Magenta,3,down,3.0,30.0,wikipedia 240301896,10.0,18.0,-12.0,-40.0,-30.0

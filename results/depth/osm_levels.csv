@@ -1,0 +1,107 @@
+line,station,depth,unit,osm_levels,osm_platforms,note,osm_level
+1,Château de Vincennes,2.0,flights,-2,2,,-2.0
+1,Bérault,1.0,flights,-2,2,,-2.0
+1,Saint-Mandé,1.0,flights,-2,5,,-2.0
+1,Porte de Vincennes,2.0,flights,-2,6,,-2.0
+1,Nation,2.0,flights,-2,2,,-2.0
+1,Reuilly - Diderot,1.0,flights,,2,,
+1,Gare de Lyon,2.0,flights,-2,3,,-2.0
+1,Bastille,1.0,flights,-1,3,,-1.0
+1,Saint-Paul (Le Marais),1.0,flights,,2,,
+1,Hôtel de Ville,1.0,flights,,0,,
+1,Châtelet,2.0,flights,,0,,
+1,Louvre - Rivoli,2.0,flights,-1,2,,-1.0
+1,Palais Royal - Musée du Louvre,2.0,flights,-1,2,,-1.0
+1,Tuileries,2.0,flights,,0,,
+1,Concorde,2.0,flights,,0,,
+1,Champs-Élysées - Clemenceau,2.0,flights,,2,,
+1,Franklin D. Roosevelt,2.0,flights,,2,,
+1,George V,1.0,flights,,2,,
+1,Charles de Gaulle - Étoile,2.0,flights,-2,3,,-2.0
+1,Argentine,2.0,flights,-2,4,,-2.0
+1,Porte Maillot,2.0,flights,-3,4,,-3.0
+1,Les Sablons,2.0,flights,,0,,
+1,Pont de Neuilly,2.0,flights,-2,3,,-2.0
+1,Esplanade de la Défense,2.0,flights,-3,1,,-3.0
+1,La Défense,2.0,flights,-3,3,,-3.0
+2,Porte Dauphine,2.0,flights,-2,2,,-2.0
+2,Victor Hugo,2.0,flights,,0,,
+2,Charles de Gaulle - Étoile,3.0,flights,-3,2,,-3.0
+2,Ternes,1.0,flights,,0,,
+2,Courcelles,1.0,flights,,0,,
+2,Monceau,2.0,flights,,0,,
+2,Villiers,1.0,flights,,0,,
+2,Rome,2.0,flights,,0,,
+2,Place de Clichy,2.0,flights,,0,,
+2,Blanche,2.0,flights,,0,,
+2,Pigalle,2.0,flights,-2,4,,-2.0
+2,Anvers,2.0,flights,,0,,
+2,Barbès - Rochechouart,-8.8,m,1,2,,1.0
+2,Barbès - Rochechouart,-1.0,flights,1,2,,1.0
+2,La Chapelle,-7.8,m,,0,,
+2,La Chapelle,-1.0,flights,,0,,
+2,Stalingrad,-9.6,m,,0,,
+2,Stalingrad,-1.0,flights,,0,,
+2,Jaurès,-10.8,m,,0,,
+2,Jaurès,-1.0,flights,,0,,
+2,Colonel Fabien,2.0,flights,,0,,
+2,Belleville,2.0,flights,,0,,
+2,Couronnes,2.0,flights,,0,,
+2,Ménilmontant,2.0,flights,,0,,
+2,Père Lachaise,2.0,flights,,1,,
+2,Philippe Auguste,2.0,flights,,0,,
+2,Alexandre Dumas,2.0,flights,,0,,
+2,Avron,2.0,flights,,0,,
+2,Nation,2.0,flights,-2,3,,-2.0
+14,Villejuif Institut Gustave Roussy,36.7,m,,0,,
+15,Arcueil - Cachan,25.0,m,,0,,
+15,Bagneux,33.0,m,,0,,
+15,Bobigny Pablo Picasso,26.0,m,,0,,
+15,Bois-Colombes,28.0,m,,0,,
+15,Bry - Villiers - Champigny,21.0,m,,0,,
+15,Bécon-les-Bruyères,35.0,m,,0,,
+15,Champigny Centre,21.0,m,,0,,
+15,Châtillon - Montrouge,32.0,m,,0,,
+15,Créteil L'Echat,21.0,m,,0,,
+15,Drancy - Bobigny,21.0,m,,0,,
+15,Fort d'Aubervilliers,25.0,m,,0,,
+15,Fort d'Issy - Vanves - Clamart,26.0,m,,0,,
+15,Issy RER,22.0,m,,0,,
+15,La Défense,30.0,m,,0,,
+15,Le Vert de Maisons,35.0,m,,0,,
+15,Les Agnettes,28.0,m,,0,,
+15,Les Ardoines,28.0,m,,0,,
+15,Les Grésillons,23.0,m,,0,,
+15,Mairie d'Aubervilliers,33.0,m,,0,,
+15,Nanterre La Boule,29.0,m,,0,,
+15,Nanterre La Folie,27.0,m,,0,,
+15,Nogent - Le Perreux,24.0,m,,0,,
+15,Noisy - Champs,13.5,m,,0,,
+15,Pont de Bondy,23.0,m,,0,,
+15,Pont de Sèvres,28.0,m,,0,,
+15,Rosny Bois-Perrier,25.0,m,,0,,
+15,Rueil - Suresnes Mont-Valérien,25.0,m,,0,,
+15,Saint-Cloud,48.0,m,,0,,
+15,Saint-Maur - Créteil,52.0,m,,0,,
+15,Val de Fontenay,19.0,m,,0,,
+15,Villejuif Institut Gustave Roussy,49.0,m,,0,,
+15,Villejuif Louis Aragon,29.0,m,,0,,
+15,Vitry Centre,25.0,m,,0,,
+16,Aulnay,20.0,m,,0,,
+16,Chelles,28.0,m,,0,,
+16,Clichy - Montfermeil,24.0,m,,0,,
+16,Le Blanc-Mesnil,21.0,m,,0,,
+16,Noisy - Champs,21.0,m,,0,,
+16,Sevran - Beaudottes,30.0,m,,0,,
+16,Sevran - Livry,20.0,m,,0,,
+17,Le Bourget Aéroport,20.0,m,,0,,
+17,Triangle de Gonesse,13.5,m,,0,,
+18,Antonypôle,20.1,m,,0,,
+18,CEA Saint-Aubin,-10.0,m,,0,,
+18,Massy - Palaiseau,22.0,m,,0,,
+18,Massy Opéra,20.1,m,,0,,
+18,Orsay - Gif,-10.0,m,,0,,
+18,Palaiseau,-10.0,m,,0,,
+18,Saint-Quentin Est,12.0,m,,0,,
+18,Satory,25.0,m,,0,,
+18,Versailles Chantiers,21.0,m,,0,,

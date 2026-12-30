@@ -1,0 +1,76 @@
+{
+ "name": "pc_worst_trips",
+ "headline": {
+  "p50_current": {
+   "median_resident": 67.0,
+   "worst_decile_resident": 80.0,
+   "best_decile_resident": 58.0,
+   "mean": 68.3
+  },
+  "p50_gpe2031": {
+   "median_resident": 60.0,
+   "worst_decile_resident": 71.0,
+   "best_decile_resident": 53.0,
+   "mean": 61.3
+  },
+  "p50_saved": {
+   "median_resident": 6.0,
+   "p10": 2.0,
+   "p90": 13.0,
+   "share_saving_10": 0.256
+  },
+  "p90_current": {
+   "median_resident": 83.0,
+   "worst_decile_resident": 97.0,
+   "best_decile_resident": 74.0,
+   "mean": 84.3
+  },
+  "p90_gpe2031": {
+   "median_resident": 75.0,
+   "worst_decile_resident": 86.0,
+   "best_decile_resident": 68.0,
+   "mean": 76.5
+  },
+  "p90_saved": {
+   "median_resident": 7.0,
+   "p10": 3.0,
+   "p90": 14.0,
+   "share_saving_10": 0.323
+  },
+  "p99_current": {
+   "median_resident": 97.0,
+   "worst_decile_resident": 111.0,
+   "best_decile_resident": 87.0,
+   "mean": 98.2
+  },
+  "p99_gpe2031": {
+   "median_resident": 89.0,
+   "worst_decile_resident": 100.0,
+   "best_decile_resident": 80.0,
+   "mean": 89.6
+  },
+  "p99_saved": {
+   "median_resident": 7.0,
+   "p10": 2.0,
+   "p90": 17.0,
+   "share_saving_10": 0.39
+  },
+  "residents_p99_over_90_min": {
+   "current": 3.52,
+   "gpe2031": 1.91
+  },
+  "residents_p90_over_90_min": {
+   "current": 1.01,
+   "gpe2031": 0.22
+  }
+ },
+ "tables": {},
+ "stamp": {
+  "script": "pc_worst_trips.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T00:44:28",
+  "cells": 11718
+ }
+}

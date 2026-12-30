@@ -1,0 +1,3852 @@
+{
+ "origin": {
+  "lat": 48.7965,
+  "lon": 2.4495,
+  "cell": 183935,
+  "cell_minutes": 6.0
+ },
+ "network": "gpe2031",
+ "reference": "current",
+ "departure_window": "08:00-09:00, median",
+ "T": {
+  "30": {
+   "reached": {
+    "cells": 1502,
+    "km2": 60.08,
+    "residents": 631240,
+    "jobs": 318585,
+    "server_reach_pop": 631240,
+    "server_reach_jobs": 318585
+   },
+   "reached_current": {
+    "cells": 1025,
+    "km2": 41.0,
+    "residents": 448173,
+    "jobs": 252713
+   },
+   "disc_radius_m": 7385,
+   "max_distance_m": 11310,
+   "envelopes": {
+    "disc": {
+     "all": {
+      "cells": 4282,
+      "km2": 171.28,
+      "residents": 1370586,
+      "jobs": 629928
+     },
+     "reached": {
+      "cells": 1423,
+      "km2": 56.92,
+      "residents": 568184,
+      "jobs": 262361
+     },
+     "unreached": {
+      "cells": 2859,
+      "km2": 114.36,
+      "residents": 802403,
+      "jobs": 367567
+     },
+     "unreached_empty": {
+      "cells": 495,
+      "km2": 19.8,
+      "residents": 0,
+      "jobs": 0
+     },
+     "unreached_jobs_only": {
+      "cells": 257,
+      "km2": 10.28,
+      "residents": 0,
+      "jobs": 56591
+     },
+     "unreached_populated": {
+      "cells": 2107,
+      "km2": 84.28,
+      "residents": 802403,
+      "jobs": 310976
+     },
+     "unreached_near_miss": {
+      "cells": 1064,
+      "km2": 42.56,
+      "residents": 357668,
+      "jobs": 194554
+     },
+     "unreached_near_miss_populated": {
+      "cells": 806,
+      "km2": 32.24,
+      "residents": 357668,
+      "jobs": 158499
+     },
+     "reached_only_with_gpe": {
+      "cells": 445,
+      "km2": 17.8,
+      "residents": 174326,
+      "jobs": 59571
+     },
+     "share_area_reached": 0.332,
+     "share_residents_reached": 0.415,
+     "share_unreached_area_empty": 0.173,
+     "unreached_empty_landuse_km2": {
+      "park or wood": 9.24,
+      "railway": 2.68,
+      "industry": 2.12,
+      "sports": 1.64,
+      "water": 1.48,
+      "cemetery": 1.16,
+      "none": 0.6,
+      "farmland": 0.28,
+      "commerce": 0.24,
+      "residential": 0.2,
+      "institution": 0.16
+     },
+     "unreached_empty_largest_named_km2": {
+      "Bois de Vincennes (park or wood)": 1.4,
+      "Gare de Triage de Villeneuve Saint-Georges (railway)": 1.32,
+      "Cimetière parisien de Thiais (cemetery)": 0.8,
+      "Bois du Petit-Val (park or wood)": 0.6,
+      "La Seine (water)": 0.36,
+      "Hippodrome de Vincennes (sports)": 0.28,
+      "Port de Bonneuil (industry)": 0.28,
+      "Parc Interdépartemental des Sports - Plaine Sud (park or wood)": 0.24,
+      "Ancienne centrale thermique de Vitry-sur-Seine (industry)": 0.2,
+      "Parc départemental des Lilas (park or wood)": 0.2,
+      "Usine de dépollution des eaux usées Seine Valenton (industry)": 0.2,
+      "Terminal de Valenton (railway)": 0.2,
+      "Parc de Détente et de Loisirs du Tremblay (park or wood)": 0.16,
+      "Cimetière de la Fontaine Saint-Martin (cemetery)": 0.16,
+      "Domaine départemental Adolphe Chérioux (park or wood)": 0.12
+     },
+     "causes": {
+      "far_rail": {
+       "cells": 139,
+       "residents": 107221,
+       "jobs": 73895,
+       "share_residents": 0.134
+      },
+      "bus_tram": {
+       "cells": 1238,
+       "residents": 415409,
+       "jobs": 128001,
+       "share_residents": 0.518
+      },
+      "last_mile_walk": {
+       "cells": 481,
+       "residents": 162960,
+       "jobs": 47073,
+       "share_residents": 0.203
+      },
+      "transfers": {
+       "cells": 21,
+       "residents": 9289,
+       "jobs": 8247,
+       "share_residents": 0.012
+      },
+      "other": {
+       "cells": 228,
+       "residents": 107524,
+       "jobs": 53760,
+       "share_residents": 0.134
+      },
+      "no_journey": {
+       "cells": 0,
+       "residents": 0,
+       "jobs": 0,
+       "share_residents": 0.0
+      }
+     },
+     "missed_flags_share_residents": {
+      "rail_ride_over_T-15": 0.134,
+      "rides_bus": 0.344,
+      "rides_tram": 0.184,
+      "rides_l15": 0.656,
+      "3_rides_or_more": 0.076,
+      "walk_end_over_10": 0.282,
+      "near_miss": 0.446
+     },
+     "missed_mean_minutes_by_part": {
+      "bus_tram": {
+       "tt": 37.2,
+       "walk_first": 5.7,
+       "wait_first": 0.7,
+       "l15": 4.2,
+       "gpe_other": 0.0,
+       "metro": 2.5,
+       "rer": 0.3,
+       "train": 0.0,
+       "tram": 2.9,
+       "bus": 6.2,
+       "transfers": 8.5,
+       "walk_end": 6.2
+      },
+      "far_rail": {
+       "tt": 38.5,
+       "walk_first": 2.8,
+       "wait_first": 1.0,
+       "l15": 1.2,
+       "gpe_other": 0.0,
+       "metro": 18.1,
+       "rer": 0.5,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 8.4,
+       "walk_end": 6.6
+      },
+      "last_mile_walk": {
+       "tt": 37.5,
+       "walk_first": 7.4,
+       "wait_first": 0.6,
+       "l15": 5.0,
+       "gpe_other": 0.0,
+       "metro": 1.2,
+       "rer": 3.2,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 4.0,
+       "walk_end": 16.1
+      },
+      "other": {
+       "tt": 34.6,
+       "walk_first": 8.0,
+       "wait_first": 0.6,
+       "l15": 5.9,
+       "gpe_other": 0.0,
+       "metro": 1.3,
+       "rer": 4.4,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 6.9,
+       "walk_end": 7.4
+      },
+      "transfers": {
+       "tt": 35.1,
+       "walk_first": 8.0,
+       "wait_first": 1.8,
+       "l15": 4.0,
+       "gpe_other": 0.0,
+       "metro": 0.1,
+       "rer": 7.0,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 6.4,
+       "walk_end": 7.9
+      }
+     },
+     "bus_of_missed": {
+      "residents": 276220,
+      "ride_min_mean": 9.3,
+      "ride_km_crowfly_mean": 2.0,
+      "ride_kmh_crowfly_median": 11.9,
+      "wait_before_bus_mean": 9.5,
+      "walk_end_mean": 5.6,
+      "share_bus_is_last_leg": 1.0,
+      "share_no_rail_at_all": 0.044
+     },
+     "counterfactual": {
+      "feeder": {
+       "missed_residents": 802403,
+       "within_T": 657414,
+       "share": 0.819,
+       "within_T_by_cause": {
+        "far_rail": 88032,
+        "bus_tram": 331846,
+        "last_mile_walk": 140498,
+        "transfers": 9289,
+        "other": 87749,
+        "no_journey": 0
+       }
+      },
+      "feeder_cautious": {
+       "missed_residents": 802403,
+       "within_T": 465536,
+       "share": 0.58,
+       "within_T_by_cause": {
+        "far_rail": 65453,
+        "bus_tram": 256174,
+        "last_mile_walk": 91802,
+        "transfers": 8729,
+        "other": 43377,
+        "no_journey": 0
+       }
+      },
+      "feeder_nearest": {
+       "missed_residents": 802403,
+       "within_T": 93043,
+       "share": 0.116,
+       "within_T_by_cause": {
+        "far_rail": 0,
+        "bus_tram": 60203,
+        "last_mile_walk": 26744,
+        "transfers": 0,
+        "other": 6096,
+        "no_journey": 0
+       }
+      },
+      "bike": {
+       "missed_residents": 802403,
+       "within_T": 545178,
+       "share": 0.679,
+       "within_T_by_cause": {
+        "far_rail": 78312,
+        "bus_tram": 289117,
+        "last_mile_walk": 108965,
+        "transfers": 8729,
+        "other": 60054,
+        "no_journey": 0
+       }
+      },
+      "bike_cautious": {
+       "missed_residents": 802403,
+       "within_T": 403281,
+       "share": 0.503,
+       "within_T_by_cause": {
+        "far_rail": 55034,
+        "bus_tram": 224687,
+        "last_mile_walk": 83138,
+        "transfers": 8729,
+        "other": 31692,
+        "no_journey": 0
+       }
+      },
+      "walkcf": {
+       "missed_residents": 802403,
+       "within_T": 38176,
+       "share": 0.048,
+       "within_T_by_cause": {
+        "far_rail": 2366,
+        "bus_tram": 8788,
+        "last_mile_walk": 14728,
+        "transfers": 64,
+        "other": 12232,
+        "no_journey": 0
+       }
+      }
+     },
+     "reached_how_residents": {
+      "walk only": 20279,
+      "rail then walk": 372409,
+      "with a bus or tram": 175496
+     },
+     "reached_only_with_gpe_how_residents": {
+      "rail then walk": 96948,
+      "with a bus or tram": 77378
+     },
+     "reached_only_with_gpe_rides_l15_residents": 171421,
+     "reached_walkcf_within_T_share": 0.832,
+     "near_miss_how_residents": {
+      "rail then walk": 174856,
+      "with a bus or tram": 182811
+     }
+    },
+    "hull": {
+     "all": {
+      "cells": 4980,
+      "km2": 199.2,
+      "residents": 1942094,
+      "jobs": 978115
+     },
+     "reached": {
+      "cells": 1502,
+      "km2": 60.08,
+      "residents": 631240,
+      "jobs": 318585
+     },
+     "unreached": {
+      "cells": 3478,
+      "km2": 139.12,
+      "residents": 1310854,
+      "jobs": 659529
+     },
+     "unreached_empty": {
+      "cells": 422,
+      "km2": 16.88,
+      "residents": 0,
+      "jobs": 0
+     },
+     "unreached_jobs_only": {
+      "cells": 275,
+      "km2": 11.0,
+      "residents": 0,
+      "jobs": 80422
+     },
+     "unreached_populated": {
+      "cells": 2781,
+      "km2": 111.24,
+      "residents": 1310854,
+      "jobs": 579108
+     },
+     "unreached_near_miss": {
+      "cells": 1139,
+      "km2": 45.56,
+      "residents": 433003,
+      "jobs": 276051
+     },
+     "unreached_near_miss_populated": {
+      "cells": 872,
+      "km2": 34.88,
+      "residents": 433003,
+      "jobs": 228309
+     },
+     "reached_only_with_gpe": {
+      "cells": 477,
+      "km2": 19.08,
+      "residents": 183067,
+      "jobs": 65873
+     },
+     "share_area_reached": 0.302,
+     "share_residents_reached": 0.325,
+     "share_unreached_area_empty": 0.121,
+     "unreached_empty_landuse_km2": {
+      "park or wood": 7.96,
+      "railway": 2.08,
+      "industry": 1.92,
+      "sports": 1.68,
+      "water": 1.2,
+      "institution": 0.64,
+      "none": 0.56,
+      "cemetery": 0.36,
+      "commerce": 0.24,
+      "residential": 0.2,
+      "farmland": 0.04
+     },
+     "unreached_empty_largest_named_km2": {
+      "Bois de Vincennes (park or wood)": 1.4,
+      "Gare de Triage de Villeneuve Saint-Georges (railway)": 0.96,
+      "Hippodrome de Vincennes (sports)": 0.28,
+      "La Seine (water)": 0.28,
+      "Port de Bonneuil (industry)": 0.28,
+      "Parc Interdépartemental des Sports - Plaine Sud (park or wood)": 0.24,
+      "Établissement Public de Santé de Ville-Evrard (institution)": 0.2,
+      "Ancienne centrale thermique de Vitry-sur-Seine (industry)": 0.2,
+      "Parc départemental des Lilas (park or wood)": 0.2,
+      "Usine de dépollution des eaux usées Seine Valenton (industry)": 0.2,
+      "Terminal de Valenton (railway)": 0.2,
+      "Cimetière du Père-Lachaise (cemetery)": 0.2,
+      "Hôpital Pitié-Salpêtrière (institution)": 0.16,
+      "Parc de Détente et de Loisirs du Tremblay (park or wood)": 0.16,
+      "Fort de Noisy (institution)": 0.12
+     },
+     "causes": {
+      "far_rail": {
+       "cells": 696,
+       "residents": 495048,
+       "jobs": 287665,
+       "share_residents": 0.378
+      },
+      "bus_tram": {
+       "cells": 1218,
+       "residents": 464225,
+       "jobs": 149920,
+       "share_residents": 0.354
+      },
+      "last_mile_walk": {
+       "cells": 632,
+       "residents": 228416,
+       "jobs": 64759,
+       "share_residents": 0.174
+      },
+      "transfers": {
+       "cells": 22,
+       "residents": 9540,
+       "jobs": 8323,
+       "share_residents": 0.007
+      },
+      "other": {
+       "cells": 213,
+       "residents": 113626,
+       "jobs": 68442,
+       "share_residents": 0.087
+      },
+      "no_journey": {
+       "cells": 0,
+       "residents": 0,
+       "jobs": 0,
+       "share_residents": 0.0
+      }
+     },
+     "missed_flags_share_residents": {
+      "rail_ride_over_T-15": 0.378,
+      "rides_bus": 0.289,
+      "rides_tram": 0.113,
+      "rides_l15": 0.628,
+      "3_rides_or_more": 0.092,
+      "walk_end_over_10": 0.306,
+      "near_miss": 0.33
+     },
+     "missed_mean_minutes_by_part": {
+      "bus_tram": {
+       "tt": 38.7,
+       "walk_first": 6.1,
+       "wait_first": 0.7,
+       "l15": 5.7,
+       "gpe_other": 0.0,
+       "metro": 2.8,
+       "rer": 0.1,
+       "train": 0.0,
+       "tram": 2.8,
+       "bus": 5.6,
+       "transfers": 9.0,
+       "walk_end": 5.9
+      },
+      "far_rail": {
+       "tt": 41.0,
+       "walk_first": 4.1,
+       "wait_first": 0.8,
+       "l15": 4.6,
+       "gpe_other": 0.0,
+       "metro": 15.5,
+       "rer": 0.4,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.9,
+       "transfers": 6.7,
+       "walk_end": 7.9
+      },
+      "last_mile_walk": {
+       "tt": 38.1,
+       "walk_first": 7.6,
+       "wait_first": 0.6,
+       "l15": 7.7,
+       "gpe_other": 0.0,
+       "metro": 1.0,
+       "rer": 1.8,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 2.8,
+       "walk_end": 16.6
+      },
+      "other": {
+       "tt": 34.2,
+       "walk_first": 8.0,
+       "wait_first": 0.5,
+       "l15": 8.0,
+       "gpe_other": 0.0,
+       "metro": 1.6,
+       "rer": 2.8,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 5.5,
+       "walk_end": 7.7
+      },
+      "transfers": {
+       "tt": 35.3,
+       "walk_first": 8.0,
+       "wait_first": 1.8,
+       "l15": 4.0,
+       "gpe_other": 0.0,
+       "metro": 0.1,
+       "rer": 7.0,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 6.6,
+       "walk_end": 7.8
+      }
+     },
+     "bus_of_missed": {
+      "residents": 318240,
+      "ride_min_mean": 8.2,
+      "ride_km_crowfly_mean": 1.48,
+      "ride_kmh_crowfly_median": 11.0,
+      "wait_before_bus_mean": 9.4,
+      "walk_end_mean": 5.6,
+      "share_bus_is_last_leg": 1.0,
+      "share_no_rail_at_all": 0.03
+     },
+     "counterfactual": {
+      "feeder": {
+       "missed_residents": 1310854,
+       "within_T": 686542,
+       "share": 0.524,
+       "within_T_by_cause": {
+        "far_rail": 181838,
+        "bus_tram": 277730,
+        "last_mile_walk": 140332,
+        "transfers": 9289,
+        "other": 77352,
+        "no_journey": 0
+       }
+      },
+      "feeder_cautious": {
+       "missed_residents": 1310854,
+       "within_T": 441460,
+       "share": 0.337,
+       "within_T_by_cause": {
+        "far_rail": 84333,
+        "bus_tram": 220729,
+        "last_mile_walk": 83717,
+        "transfers": 8729,
+        "other": 43952,
+        "no_journey": 0
+       }
+      },
+      "feeder_nearest": {
+       "missed_residents": 1310854,
+       "within_T": 99540,
+       "share": 0.076,
+       "within_T_by_cause": {
+        "far_rail": 0,
+        "bus_tram": 57078,
+        "last_mile_walk": 33984,
+        "transfers": 0,
+        "other": 8479,
+        "no_journey": 0
+       }
+      },
+      "bike": {
+       "missed_residents": 1310854,
+       "within_T": 610552,
+       "share": 0.466,
+       "within_T_by_cause": {
+        "far_rail": 170345,
+        "bus_tram": 255797,
+        "last_mile_walk": 113472,
+        "transfers": 8729,
+        "other": 62208,
+        "no_journey": 0
+       }
+      },
+      "bike_cautious": {
+       "missed_residents": 1310854,
+       "within_T": 425154,
+       "share": 0.324,
+       "within_T_by_cause": {
+        "far_rail": 96296,
+        "bus_tram": 200488,
+        "last_mile_walk": 86196,
+        "transfers": 8729,
+        "other": 33446,
+        "no_journey": 0
+       }
+      },
+      "walkcf": {
+       "missed_residents": 1310854,
+       "within_T": 50068,
+       "share": 0.038,
+       "within_T_by_cause": {
+        "far_rail": 10792,
+        "bus_tram": 8788,
+        "last_mile_walk": 15223,
+        "transfers": 64,
+        "other": 15202,
+        "no_journey": 0
+       }
+      }
+     },
+     "reached_how_residents": {
+      "walk only": 20279,
+      "rail then walk": 435464,
+      "with a bus or tram": 175498
+     },
+     "reached_only_with_gpe_how_residents": {
+      "rail then walk": 105686,
+      "with a bus or tram": 77380
+     },
+     "reached_only_with_gpe_rides_l15_residents": 178810,
+     "reached_walkcf_within_T_share": 0.847,
+     "near_miss_how_residents": {
+      "rail then walk": 263008,
+      "with a bus or tram": 169994
+     }
+    },
+    "local": {
+     "all": {
+      "cells": 3780,
+      "km2": 151.2,
+      "residents": 1135691,
+      "jobs": 463169
+     },
+     "reached": {
+      "cells": 1249,
+      "km2": 49.96,
+      "residents": 454164,
+      "jobs": 192834
+     },
+     "unreached": {
+      "cells": 2531,
+      "km2": 101.24,
+      "residents": 681528,
+      "jobs": 270335
+     },
+     "unreached_empty": {
+      "cells": 344,
+      "km2": 13.76,
+      "residents": 0,
+      "jobs": 0
+     },
+     "unreached_jobs_only": {
+      "cells": 217,
+      "km2": 8.68,
+      "residents": 0,
+      "jobs": 43674
+     },
+     "unreached_populated": {
+      "cells": 1970,
+      "km2": 78.8,
+      "residents": 681528,
+      "jobs": 226661
+     },
+     "unreached_near_miss": {
+      "cells": 882,
+      "km2": 35.28,
+      "residents": 273822,
+      "jobs": 118635
+     },
+     "unreached_near_miss_populated": {
+      "cells": 715,
+      "km2": 28.6,
+      "residents": 273822,
+      "jobs": 92941
+     },
+     "reached_only_with_gpe": {
+      "cells": 441,
+      "km2": 17.64,
+      "residents": 173508,
+      "jobs": 57925
+     },
+     "share_area_reached": 0.33,
+     "share_residents_reached": 0.4,
+     "share_unreached_area_empty": 0.136,
+     "unreached_empty_landuse_km2": {
+      "park or wood": 4.56,
+      "railway": 2.6,
+      "industry": 2.12,
+      "water": 1.24,
+      "cemetery": 1.16,
+      "sports": 0.6,
+      "none": 0.6,
+      "farmland": 0.28,
+      "commerce": 0.24,
+      "residential": 0.2,
+      "institution": 0.16
+     },
+     "unreached_empty_largest_named_km2": {
+      "Gare de Triage de Villeneuve Saint-Georges (railway)": 1.32,
+      "Cimetière parisien de Thiais (cemetery)": 0.8,
+      "Bois du Petit-Val (park or wood)": 0.6,
+      "La Seine (water)": 0.28,
+      "Port de Bonneuil (industry)": 0.28,
+      "Parc Interdépartemental des Sports - Plaine Sud (park or wood)": 0.24,
+      "Parc départemental des Lilas (park or wood)": 0.2,
+      "Ancienne centrale thermique de Vitry-sur-Seine (industry)": 0.2,
+      "Terminal de Valenton (railway)": 0.2,
+      "Usine de dépollution des eaux usées Seine Valenton (industry)": 0.2,
+      "Cimetière de la Fontaine Saint-Martin (cemetery)": 0.16,
+      "Parc de Détente et de Loisirs du Tremblay (park or wood)": 0.16,
+      "Atelier de Sucy-en-Brie MRF-RER (railway)": 0.12,
+      "Parc des Beaumonts (park or wood)": 0.12,
+      "Domaine départemental Adolphe Chérioux (park or wood)": 0.12
+     },
+     "causes": {
+      "far_rail": {
+       "cells": 91,
+       "residents": 52810,
+       "jobs": 39536,
+       "share_residents": 0.077
+      },
+      "bus_tram": {
+       "cells": 1180,
+       "residents": 371987,
+       "jobs": 89132,
+       "share_residents": 0.546
+      },
+      "last_mile_walk": {
+       "cells": 467,
+       "residents": 155532,
+       "jobs": 44167,
+       "share_residents": 0.228
+      },
+      "transfers": {
+       "cells": 20,
+       "residents": 8729,
+       "jobs": 7827,
+       "share_residents": 0.013
+      },
+      "other": {
+       "cells": 212,
+       "residents": 92470,
+       "jobs": 45998,
+       "share_residents": 0.136
+      },
+      "no_journey": {
+       "cells": 0,
+       "residents": 0,
+       "jobs": 0,
+       "share_residents": 0.0
+      }
+     },
+     "missed_flags_share_residents": {
+      "rail_ride_over_T-15": 0.077,
+      "rides_bus": 0.395,
+      "rides_tram": 0.162,
+      "rides_l15": 0.733,
+      "3_rides_or_more": 0.089,
+      "walk_end_over_10": 0.321,
+      "near_miss": 0.402
+     },
+     "missed_mean_minutes_by_part": {
+      "bus_tram": {
+       "tt": 37.6,
+       "walk_first": 6.1,
+       "wait_first": 0.7,
+       "l15": 4.6,
+       "gpe_other": 0.0,
+       "metro": 1.7,
+       "rer": 0.4,
+       "train": 0.0,
+       "tram": 2.4,
+       "bus": 6.8,
+       "transfers": 8.7,
+       "walk_end": 6.3
+      },
+      "far_rail": {
+       "tt": 41.4,
+       "walk_first": 2.7,
+       "wait_first": 1.0,
+       "l15": 0.8,
+       "gpe_other": 0.0,
+       "metro": 19.6,
+       "rer": 1.1,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 8.8,
+       "walk_end": 7.5
+      },
+      "last_mile_walk": {
+       "tt": 37.7,
+       "walk_first": 7.7,
+       "wait_first": 0.6,
+       "l15": 5.2,
+       "gpe_other": 0.0,
+       "metro": 0.7,
+       "rer": 3.3,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 4.2,
+       "walk_end": 16.1
+      },
+      "other": {
+       "tt": 34.7,
+       "walk_first": 8.0,
+       "wait_first": 0.6,
+       "l15": 5.6,
+       "gpe_other": 0.0,
+       "metro": 1.2,
+       "rer": 4.6,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 7.2,
+       "walk_end": 7.5
+      },
+      "transfers": {
+       "tt": 35.0,
+       "walk_first": 8.0,
+       "wait_first": 2.0,
+       "l15": 4.0,
+       "gpe_other": 0.0,
+       "metro": 0.0,
+       "rer": 7.2,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 6.0,
+       "walk_end": 7.9
+      }
+     },
+     "bus_of_missed": {
+      "residents": 269464,
+      "ride_min_mean": 9.3,
+      "ride_km_crowfly_mean": 2.02,
+      "ride_kmh_crowfly_median": 11.9,
+      "wait_before_bus_mean": 9.5,
+      "walk_end_mean": 5.7,
+      "share_bus_is_last_leg": 1.0,
+      "share_no_rail_at_all": 0.045
+     },
+     "counterfactual": {
+      "feeder": {
+       "missed_residents": 681528,
+       "within_T": 536538,
+       "share": 0.787,
+       "within_T_by_cause": {
+        "far_rail": 33621,
+        "bus_tram": 288424,
+        "last_mile_walk": 133070,
+        "transfers": 8729,
+        "other": 72695,
+        "no_journey": 0
+       }
+      },
+      "feeder_cautious": {
+       "missed_residents": 681528,
+       "within_T": 369042,
+       "share": 0.541,
+       "within_T_by_cause": {
+        "far_rail": 17736,
+        "bus_tram": 221554,
+        "last_mile_walk": 84374,
+        "transfers": 8729,
+        "other": 36649,
+        "no_journey": 0
+       }
+      },
+      "feeder_nearest": {
+       "missed_residents": 681528,
+       "within_T": 93005,
+       "share": 0.136,
+       "within_T_by_cause": {
+        "far_rail": 0,
+        "bus_tram": 60171,
+        "last_mile_walk": 26744,
+        "transfers": 0,
+        "other": 6090,
+        "no_journey": 0
+       }
+      },
+      "bike": {
+       "missed_residents": 681528,
+       "within_T": 439198,
+       "share": 0.644,
+       "within_T_by_cause": {
+        "far_rail": 23902,
+        "bus_tram": 251704,
+        "last_mile_walk": 101536,
+        "transfers": 8729,
+        "other": 53326,
+        "no_journey": 0
+       }
+      },
+      "bike_cautious": {
+       "missed_residents": 681528,
+       "within_T": 327571,
+       "share": 0.481,
+       "within_T_by_cause": {
+        "far_rail": 14954,
+        "bus_tram": 202998,
+        "last_mile_walk": 75864,
+        "transfers": 8729,
+        "other": 25026,
+        "no_journey": 0
+       }
+      },
+      "walkcf": {
+       "missed_residents": 681528,
+       "within_T": 29663,
+       "share": 0.044,
+       "within_T_by_cause": {
+        "far_rail": 584,
+        "bus_tram": 8772,
+        "last_mile_walk": 11441,
+        "transfers": 64,
+        "other": 8802,
+        "no_journey": 0
+       }
+      }
+     },
+     "reached_how_residents": {
+      "walk only": 20279,
+      "rail then walk": 276000,
+      "with a bus or tram": 157884
+     },
+     "reached_only_with_gpe_how_residents": {
+      "rail then walk": 96130,
+      "with a bus or tram": 77378
+     },
+     "reached_only_with_gpe_rides_l15_residents": 170603,
+     "reached_walkcf_within_T_share": 0.818,
+     "near_miss_how_residents": {
+      "rail then walk": 126667,
+      "with a bus or tram": 147154
+     }
+    }
+   },
+   "rings": [
+    {
+     "from_m": 0,
+     "to_m": 2000,
+     "residents": 113957,
+     "share_residents_reached": 1.0,
+     "share_residents_reached_current": 0.966
+    },
+    {
+     "from_m": 2000,
+     "to_m": 4000,
+     "residents": 230834,
+     "share_residents_reached": 0.753,
+     "share_residents_reached_current": 0.533
+    },
+    {
+     "from_m": 4000,
+     "to_m": 6000,
+     "residents": 469442,
+     "share_residents_reached": 0.397,
+     "share_residents_reached_current": 0.177
+    },
+    {
+     "from_m": 6000,
+     "to_m": 8000,
+     "residents": 782778,
+     "share_residents_reached": 0.156,
+     "share_residents_reached_current": 0.131
+    },
+    {
+     "from_m": 8000,
+     "to_m": 10000,
+     "residents": 901542,
+     "share_residents_reached": 0.034,
+     "share_residents_reached_current": 0.033
+    },
+    {
+     "from_m": 10000,
+     "to_m": 12000,
+     "residents": 1050994,
+     "share_residents_reached": 0.004,
+     "share_residents_reached_current": 0.0
+    }
+   ]
+  },
+  "35": {
+   "reached": {
+    "cells": 2860,
+    "km2": 114.4,
+    "residents": 1155825,
+    "jobs": 652541,
+    "server_reach_pop": 1155825,
+    "server_reach_jobs": 652541
+   },
+   "reached_current": {
+    "cells": 1596,
+    "km2": 63.84,
+    "residents": 714552,
+    "jobs": 468310
+   },
+   "disc_radius_m": 8827,
+   "max_distance_m": 15827,
+   "envelopes": {
+    "disc": {
+     "all": {
+      "cells": 6116,
+      "km2": 244.64,
+      "residents": 1927136,
+      "jobs": 965156
+     },
+     "reached": {
+      "cells": 2641,
+      "km2": 105.64,
+      "residents": 1040486,
+      "jobs": 573258
+     },
+     "unreached": {
+      "cells": 3475,
+      "km2": 139.0,
+      "residents": 886650,
+      "jobs": 391898
+     },
+     "unreached_empty": {
+      "cells": 758,
+      "km2": 30.32,
+      "residents": 0,
+      "jobs": 0
+     },
+     "unreached_jobs_only": {
+      "cells": 314,
+      "km2": 12.56,
+      "residents": 0,
+      "jobs": 60844
+     },
+     "unreached_populated": {
+      "cells": 2403,
+      "km2": 96.12,
+      "residents": 886650,
+      "jobs": 331054
+     },
+     "unreached_near_miss": {
+      "cells": 1244,
+      "km2": 49.76,
+      "residents": 414296,
+      "jobs": 195601
+     },
+     "unreached_near_miss_populated": {
+      "cells": 948,
+      "km2": 37.92,
+      "residents": 414296,
+      "jobs": 167640
+     },
+     "reached_only_with_gpe": {
+      "cells": 1093,
+      "km2": 43.72,
+      "residents": 378164,
+      "jobs": 155782
+     },
+     "share_area_reached": 0.432,
+     "share_residents_reached": 0.54,
+     "share_unreached_area_empty": 0.218,
+     "unreached_empty_landuse_km2": {
+      "park or wood": 14.68,
+      "sports": 3.2,
+      "airport": 2.72,
+      "farmland": 1.84,
+      "railway": 1.76,
+      "industry": 1.72,
+      "cemetery": 1.32,
+      "water": 1.04,
+      "none": 0.96,
+      "commerce": 0.6,
+      "residential": 0.32,
+      "institution": 0.16
+     },
+     "unreached_empty_largest_named_km2": {
+      "Aéroport de Paris-Orly (airport)": 2.72,
+      "Forêt domaniale de Notre-Dame (park or wood)": 1.4,
+      "Domaine de Grosbois (sports)": 1.2,
+      "Forêt régionale de Gros Bois (park or wood)": 1.12,
+      "Bois de Vincennes (park or wood)": 0.92,
+      "Gare de Triage de Villeneuve Saint-Georges (railway)": 0.88,
+      "Bois de la Grange (park or wood)": 0.84,
+      "Cimetière parisien de Thiais (cemetery)": 0.8,
+      "Bois du Petit-Val (park or wood)": 0.6,
+      "Golf d’Ormesson (sports)": 0.44,
+      "La Seine (water)": 0.32,
+      "Espace naturel de la Plaine des Bordes (park or wood)": 0.28,
+      "Marché international de Rungis (commerce)": 0.28,
+      "Parc Interdépartemental des Sports - Plaine Sud (park or wood)": 0.24,
+      "Parc Municipal des Sports (sports)": 0.24
+     },
+     "causes": {
+      "far_rail": {
+       "cells": 178,
+       "residents": 137456,
+       "jobs": 112447,
+       "share_residents": 0.155
+      },
+      "bus_tram": {
+       "cells": 1350,
+       "residents": 413984,
+       "jobs": 98419,
+       "share_residents": 0.467
+      },
+      "last_mile_walk": {
+       "cells": 634,
+       "residents": 199793,
+       "jobs": 58936,
+       "share_residents": 0.225
+      },
+      "transfers": {
+       "cells": 6,
+       "residents": 4284,
+       "jobs": 2819,
+       "share_residents": 0.005
+      },
+      "other": {
+       "cells": 235,
+       "residents": 131132,
+       "jobs": 58432,
+       "share_residents": 0.148
+      },
+      "no_journey": {
+       "cells": 0,
+       "residents": 0,
+       "jobs": 0,
+       "share_residents": 0.0
+      }
+     },
+     "missed_flags_share_residents": {
+      "rail_ride_over_T-15": 0.155,
+      "rides_bus": 0.375,
+      "rides_tram": 0.104,
+      "rides_l15": 0.621,
+      "3_rides_or_more": 0.154,
+      "walk_end_over_10": 0.326,
+      "near_miss": 0.467
+     },
+     "missed_mean_minutes_by_part": {
+      "bus_tram": {
+       "tt": 42.7,
+       "walk_first": 5.9,
+       "wait_first": 0.8,
+       "l15": 5.4,
+       "gpe_other": 0.0,
+       "metro": 2.9,
+       "rer": 0.5,
+       "train": 0.0,
+       "tram": 2.6,
+       "bus": 7.8,
+       "transfers": 10.7,
+       "walk_end": 6.1
+      },
+      "far_rail": {
+       "tt": 43.7,
+       "walk_first": 2.9,
+       "wait_first": 0.8,
+       "l15": 1.6,
+       "gpe_other": 0.0,
+       "metro": 22.2,
+       "rer": 0.0,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.1,
+       "transfers": 7.9,
+       "walk_end": 8.2
+      },
+      "last_mile_walk": {
+       "tt": 40.8,
+       "walk_first": 7.6,
+       "wait_first": 0.7,
+       "l15": 6.8,
+       "gpe_other": 0.0,
+       "metro": 1.7,
+       "rer": 3.3,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 4.4,
+       "walk_end": 16.3
+      },
+      "other": {
+       "tt": 38.1,
+       "walk_first": 5.5,
+       "wait_first": 0.9,
+       "l15": 4.6,
+       "gpe_other": 0.0,
+       "metro": 8.5,
+       "rer": 2.9,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 8.4,
+       "walk_end": 7.4
+      },
+      "transfers": {
+       "tt": 36.9,
+       "walk_first": 8.0,
+       "wait_first": 1.7,
+       "l15": 4.0,
+       "gpe_other": 0.0,
+       "metro": 0.1,
+       "rer": 7.3,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 6.8,
+       "walk_end": 9.0
+      }
+     },
+     "bus_of_missed": {
+      "residents": 331050,
+      "ride_min_mean": 9.8,
+      "ride_km_crowfly_mean": 1.93,
+      "ride_kmh_crowfly_median": 11.4,
+      "wait_before_bus_mean": 10.4,
+      "walk_end_mean": 5.8,
+      "share_bus_is_last_leg": 1.0,
+      "share_no_rail_at_all": 0.023
+     },
+     "counterfactual": {
+      "feeder": {
+       "missed_residents": 886650,
+       "within_T": 804337,
+       "share": 0.907,
+       "within_T_by_cause": {
+        "far_rail": 136376,
+        "bus_tram": 359136,
+        "last_mile_walk": 185610,
+        "transfers": 4284,
+        "other": 118932,
+        "no_journey": 0
+       }
+      },
+      "feeder_cautious": {
+       "missed_residents": 886650,
+       "within_T": 625705,
+       "share": 0.706,
+       "within_T_by_cause": {
+        "far_rail": 94068,
+        "bus_tram": 274064,
+        "last_mile_walk": 146465,
+        "transfers": 4284,
+        "other": 106824,
+        "no_journey": 0
+       }
+      },
+      "feeder_nearest": {
+       "missed_residents": 886650,
+       "within_T": 125482,
+       "share": 0.142,
+       "within_T_by_cause": {
+        "far_rail": 0,
+        "bus_tram": 46960,
+        "last_mile_walk": 51206,
+        "transfers": 1212,
+        "other": 26104,
+        "no_journey": 0
+       }
+      },
+      "bike": {
+       "missed_residents": 886650,
+       "within_T": 677157,
+       "share": 0.764,
+       "within_T_by_cause": {
+        "far_rail": 96035,
+        "bus_tram": 287202,
+        "last_mile_walk": 173074,
+        "transfers": 4284,
+        "other": 116561,
+        "no_journey": 0
+       }
+      },
+      "bike_cautious": {
+       "missed_residents": 886650,
+       "within_T": 489220,
+       "share": 0.552,
+       "within_T_by_cause": {
+        "far_rail": 46444,
+        "bus_tram": 207392,
+        "last_mile_walk": 130054,
+        "transfers": 4284,
+        "other": 101047,
+        "no_journey": 0
+       }
+      },
+      "walkcf": {
+       "missed_residents": 886650,
+       "within_T": 72876,
+       "share": 0.082,
+       "within_T_by_cause": {
+        "far_rail": 6723,
+        "bus_tram": 10546,
+        "last_mile_walk": 17671,
+        "transfers": 2512,
+        "other": 35424,
+        "no_journey": 0
+       }
+      }
+     },
+     "reached_how_residents": {
+      "walk only": 20279,
+      "rail then walk": 661901,
+      "with a bus or tram": 358306
+     },
+     "reached_only_with_gpe_how_residents": {
+      "rail then walk": 215174,
+      "with a bus or tram": 162990
+     },
+     "reached_only_with_gpe_rides_l15_residents": 374350,
+     "reached_walkcf_within_T_share": 0.849,
+     "near_miss_how_residents": {
+      "rail then walk": 254557,
+      "with a bus or tram": 159740
+     }
+    },
+    "hull": {
+     "all": {
+      "cells": 8200,
+      "km2": 328.0,
+      "residents": 3064462,
+      "jobs": 1596903
+     },
+     "reached": {
+      "cells": 2860,
+      "km2": 114.4,
+      "residents": 1155825,
+      "jobs": 652541
+     },
+     "unreached": {
+      "cells": 5340,
+      "km2": 213.6,
+      "residents": 1908637,
+      "jobs": 944362
+     },
+     "unreached_empty": {
+      "cells": 779,
+      "km2": 31.16,
+      "residents": 0,
+      "jobs": 0
+     },
+     "unreached_jobs_only": {
+      "cells": 384,
+      "km2": 15.36,
+      "residents": 0,
+      "jobs": 71686
+     },
+     "unreached_populated": {
+      "cells": 4177,
+      "km2": 167.08,
+      "residents": 1908637,
+      "jobs": 872675
+     },
+     "unreached_near_miss": {
+      "cells": 1708,
+      "km2": 68.32,
+      "residents": 679918,
+      "jobs": 391113
+     },
+     "unreached_near_miss_populated": {
+      "cells": 1376,
+      "km2": 55.04,
+      "residents": 679918,
+      "jobs": 353665
+     },
+     "reached_only_with_gpe": {
+      "cells": 1264,
+      "km2": 50.56,
+      "residents": 441273,
+      "jobs": 184231
+     },
+     "share_area_reached": 0.349,
+     "share_residents_reached": 0.377,
+     "share_unreached_area_empty": 0.146,
+     "unreached_empty_landuse_km2": {
+      "park or wood": 17.24,
+      "railway": 2.44,
+      "industry": 2.0,
+      "none": 1.96,
+      "sports": 1.72,
+      "cemetery": 1.64,
+      "water": 1.44,
+      "farmland": 0.92,
+      "institution": 0.72,
+      "airport": 0.4,
+      "commerce": 0.36,
+      "residential": 0.32
+     },
+     "unreached_empty_largest_named_km2": {
+      "bois du Luzard (park or wood)": 2.72,
+      "Bois de la Grange (park or wood)": 1.28,
+      "Forêt régionale de Célie (park or wood)": 1.04,
+      "Bois de Vincennes (park or wood)": 0.92,
+      "Gare de Triage de Villeneuve Saint-Georges (railway)": 0.88,
+      "Cimetière parisien de Thiais (cemetery)": 0.8,
+      "Golf d’Ormesson (sports)": 0.44,
+      "Bois de Grâce (park or wood)": 0.44,
+      "Zone de tranquillité pour la faune et la flore (park or wood)": 0.44,
+      "Z.A.E. Paris-Est (industry)": 0.4,
+      "Cimetière parisien de Bagneux (cemetery)": 0.4,
+      "Bois du Petit-Val (park or wood)": 0.36,
+      "Gare de triage et Technicentre de Noisy-le-Sec (railway)": 0.36,
+      "Établissement Public de Santé de Ville-Evrard (institution)": 0.36,
+      "Parc départemental de la Haute-Île (park or wood)": 0.36
+     },
+     "causes": {
+      "far_rail": {
+       "cells": 685,
+       "residents": 628392,
+       "jobs": 383070,
+       "share_residents": 0.329
+      },
+      "bus_tram": {
+       "cells": 1974,
+       "residents": 650922,
+       "jobs": 183964,
+       "share_residents": 0.341
+      },
+      "last_mile_walk": {
+       "cells": 992,
+       "residents": 343190,
+       "jobs": 105733,
+       "share_residents": 0.18
+      },
+      "transfers": {
+       "cells": 86,
+       "residents": 38452,
+       "jobs": 42073,
+       "share_residents": 0.02
+      },
+      "other": {
+       "cells": 440,
+       "residents": 247682,
+       "jobs": 157835,
+       "share_residents": 0.13
+      },
+      "no_journey": {
+       "cells": 0,
+       "residents": 0,
+       "jobs": 0,
+       "share_residents": 0.0
+      }
+     },
+     "missed_flags_share_residents": {
+      "rail_ride_over_T-15": 0.329,
+      "rides_bus": 0.289,
+      "rides_tram": 0.065,
+      "rides_l15": 0.691,
+      "3_rides_or_more": 0.143,
+      "walk_end_over_10": 0.28,
+      "near_miss": 0.356
+     },
+     "missed_mean_minutes_by_part": {
+      "bus_tram": {
+       "tt": 43.7,
+       "walk_first": 6.7,
+       "wait_first": 0.9,
+       "l15": 8.6,
+       "gpe_other": 0.1,
+       "metro": 2.0,
+       "rer": 0.4,
+       "train": 0.0,
+       "tram": 2.1,
+       "bus": 7.1,
+       "transfers": 10.1,
+       "walk_end": 5.6
+      },
+      "far_rail": {
+       "tt": 43.8,
+       "walk_first": 4.5,
+       "wait_first": 0.7,
+       "l15": 6.5,
+       "gpe_other": 0.0,
+       "metro": 17.9,
+       "rer": 0.2,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.2,
+       "transfers": 6.0,
+       "walk_end": 7.8
+      },
+      "last_mile_walk": {
+       "tt": 41.7,
+       "walk_first": 7.7,
+       "wait_first": 0.7,
+       "l15": 9.7,
+       "gpe_other": 0.1,
+       "metro": 1.5,
+       "rer": 2.5,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 4.0,
+       "walk_end": 15.5
+      },
+      "other": {
+       "tt": 38.9,
+       "walk_first": 6.6,
+       "wait_first": 0.8,
+       "l15": 8.4,
+       "gpe_other": 0.0,
+       "metro": 5.4,
+       "rer": 3.0,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 7.3,
+       "walk_end": 7.4
+      },
+      "transfers": {
+       "tt": 43.8,
+       "walk_first": 8.0,
+       "wait_first": 1.0,
+       "l15": 6.3,
+       "gpe_other": 1.2,
+       "metro": 0.3,
+       "rer": 9.5,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 10.4,
+       "walk_end": 7.1
+      }
+     },
+     "bus_of_missed": {
+      "residents": 534257,
+      "ride_min_mean": 8.7,
+      "ride_km_crowfly_mean": 1.59,
+      "ride_kmh_crowfly_median": 11.0,
+      "wait_before_bus_mean": 9.6,
+      "walk_end_mean": 5.4,
+      "share_bus_is_last_leg": 1.0,
+      "share_no_rail_at_all": 0.018
+     },
+     "counterfactual": {
+      "feeder": {
+       "missed_residents": 1908637,
+       "within_T": 1078401,
+       "share": 0.565,
+       "within_T_by_cause": {
+        "far_rail": 274884,
+        "bus_tram": 405015,
+        "last_mile_walk": 238651,
+        "transfers": 11330,
+        "other": 148522,
+        "no_journey": 0
+       }
+      },
+      "feeder_cautious": {
+       "missed_residents": 1908637,
+       "within_T": 705027,
+       "share": 0.369,
+       "within_T_by_cause": {
+        "far_rail": 130908,
+        "bus_tram": 281766,
+        "last_mile_walk": 179862,
+        "transfers": 4536,
+        "other": 107956,
+        "no_journey": 0
+       }
+      },
+      "feeder_nearest": {
+       "missed_residents": 1908637,
+       "within_T": 187942,
+       "share": 0.098,
+       "within_T_by_cause": {
+        "far_rail": 0,
+        "bus_tram": 72415,
+        "last_mile_walk": 81680,
+        "transfers": 1212,
+        "other": 32636,
+        "no_journey": 0
+       }
+      },
+      "bike": {
+       "missed_residents": 1908637,
+       "within_T": 980459,
+       "share": 0.514,
+       "within_T_by_cause": {
+        "far_rail": 224126,
+        "bus_tram": 348126,
+        "last_mile_walk": 240320,
+        "transfers": 7220,
+        "other": 160666,
+        "no_journey": 0
+       }
+      },
+      "bike_cautious": {
+       "missed_residents": 1908637,
+       "within_T": 620527,
+       "share": 0.325,
+       "within_T_by_cause": {
+        "far_rail": 98448,
+        "bus_tram": 236169,
+        "last_mile_walk": 168334,
+        "transfers": 4536,
+        "other": 113040,
+        "no_journey": 0
+       }
+      },
+      "walkcf": {
+       "missed_residents": 1908637,
+       "within_T": 112624,
+       "share": 0.059,
+       "within_T_by_cause": {
+        "far_rail": 15991,
+        "bus_tram": 14863,
+        "last_mile_walk": 26711,
+        "transfers": 2512,
+        "other": 52546,
+        "no_journey": 0
+       }
+      }
+     },
+     "reached_how_residents": {
+      "walk only": 20279,
+      "rail then walk": 773086,
+      "with a bus or tram": 362460
+     },
+     "reached_only_with_gpe_how_residents": {
+      "rail then walk": 274130,
+      "with a bus or tram": 167144
+     },
+     "reached_only_with_gpe_rides_l15_residents": 437459,
+     "reached_walkcf_within_T_share": 0.845,
+     "near_miss_how_residents": {
+      "rail then walk": 475498,
+      "with a bus or tram": 204420
+     }
+    },
+    "local": {
+     "all": {
+      "cells": 5335,
+      "km2": 213.4,
+      "residents": 1424157,
+      "jobs": 592364
+     },
+     "reached": {
+      "cells": 2194,
+      "km2": 87.76,
+      "residents": 742688,
+      "jobs": 326032
+     },
+     "unreached": {
+      "cells": 3141,
+      "km2": 125.64,
+      "residents": 681470,
+      "jobs": 266332
+     },
+     "unreached_empty": {
+      "cells": 659,
+      "km2": 26.36,
+      "residents": 0,
+      "jobs": 0
+     },
+     "unreached_jobs_only": {
+      "cells": 283,
+      "km2": 11.32,
+      "residents": 0,
+      "jobs": 51303
+     },
+     "unreached_populated": {
+      "cells": 2199,
+      "km2": 87.96,
+      "residents": 681470,
+      "jobs": 215029
+     },
+     "unreached_near_miss": {
+      "cells": 1034,
+      "km2": 41.36,
+      "residents": 290506,
+      "jobs": 113768
+     },
+     "unreached_near_miss_populated": {
+      "cells": 828,
+      "km2": 33.12,
+      "residents": 290506,
+      "jobs": 93045
+     },
+     "reached_only_with_gpe": {
+      "cells": 1050,
+      "km2": 42.0,
+      "residents": 362473,
+      "jobs": 149374
+     },
+     "share_area_reached": 0.411,
+     "share_residents_reached": 0.521,
+     "share_unreached_area_empty": 0.21,
+     "unreached_empty_landuse_km2": {
+      "park or wood": 12.0,
+      "airport": 2.72,
+      "sports": 2.4,
+      "farmland": 1.84,
+      "railway": 1.72,
+      "industry": 1.72,
+      "cemetery": 1.12,
+      "none": 0.96,
+      "water": 0.92,
+      "commerce": 0.6,
+      "residential": 0.28,
+      "institution": 0.08
+     },
+     "unreached_empty_largest_named_km2": {
+      "Aéroport de Paris-Orly (airport)": 2.72,
+      "Forêt domaniale de Notre-Dame (park or wood)": 1.4,
+      "Domaine de Grosbois (sports)": 1.2,
+      "Forêt régionale de Gros Bois (park or wood)": 1.12,
+      "Gare de Triage de Villeneuve Saint-Georges (railway)": 0.88,
+      "Bois de la Grange (park or wood)": 0.84,
+      "Cimetière parisien de Thiais (cemetery)": 0.8,
+      "Bois du Petit-Val (park or wood)": 0.6,
+      "Golf d’Ormesson (sports)": 0.44,
+      "Marché international de Rungis (commerce)": 0.28,
+      "Espace naturel de la Plaine des Bordes (park or wood)": 0.28,
+      "La Seine (water)": 0.24,
+      "Parc Interdépartemental des Sports - Plaine Sud (park or wood)": 0.24,
+      "Parc Municipal des Sports (sports)": 0.24,
+      "Cimetière de la Fontaine Saint-Martin (cemetery)": 0.2
+     },
+     "causes": {
+      "far_rail": {
+       "cells": 104,
+       "residents": 68970,
+       "jobs": 49064,
+       "share_residents": 0.101
+      },
+      "bus_tram": {
+       "cells": 1288,
+       "residents": 356900,
+       "jobs": 81082,
+       "share_residents": 0.524
+      },
+      "last_mile_walk": {
+       "cells": 619,
+       "residents": 186722,
+       "jobs": 52389,
+       "share_residents": 0.274
+      },
+      "transfers": {
+       "cells": 5,
+       "residents": 3724,
+       "jobs": 2399,
+       "share_residents": 0.005
+      },
+      "other": {
+       "cells": 183,
+       "residents": 65154,
+       "jobs": 30094,
+       "share_residents": 0.096
+      },
+      "no_journey": {
+       "cells": 0,
+       "residents": 0,
+       "jobs": 0,
+       "share_residents": 0.0
+      }
+     },
+     "missed_flags_share_residents": {
+      "rail_ride_over_T-15": 0.101,
+      "rides_bus": 0.463,
+      "rides_tram": 0.076,
+      "rides_l15": 0.766,
+      "3_rides_or_more": 0.172,
+      "walk_end_over_10": 0.393,
+      "near_miss": 0.426
+     },
+     "missed_mean_minutes_by_part": {
+      "bus_tram": {
+       "tt": 42.8,
+       "walk_first": 6.5,
+       "wait_first": 0.8,
+       "l15": 6.3,
+       "gpe_other": 0.0,
+       "metro": 1.6,
+       "rer": 0.6,
+       "train": 0.0,
+       "tram": 1.5,
+       "bus": 8.4,
+       "transfers": 10.7,
+       "walk_end": 6.3
+      },
+      "far_rail": {
+       "tt": 46.4,
+       "walk_first": 2.5,
+       "wait_first": 0.9,
+       "l15": 1.2,
+       "gpe_other": 0.0,
+       "metro": 22.7,
+       "rer": 0.0,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.2,
+       "transfers": 9.5,
+       "walk_end": 9.4
+      },
+      "last_mile_walk": {
+       "tt": 40.8,
+       "walk_first": 7.9,
+       "wait_first": 0.7,
+       "l15": 7.3,
+       "gpe_other": 0.0,
+       "metro": 0.6,
+       "rer": 3.5,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 4.5,
+       "walk_end": 16.4
+      },
+      "other": {
+       "tt": 38.5,
+       "walk_first": 7.9,
+       "wait_first": 0.8,
+       "l15": 7.3,
+       "gpe_other": 0.0,
+       "metro": 1.0,
+       "rer": 5.7,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 7.8,
+       "walk_end": 8.0
+      },
+      "transfers": {
+       "tt": 36.9,
+       "walk_first": 8.0,
+       "wait_first": 2.0,
+       "l15": 4.0,
+       "gpe_other": 0.0,
+       "metro": 0.0,
+       "rer": 7.8,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 6.0,
+       "walk_end": 9.2
+      }
+     },
+     "bus_of_missed": {
+      "residents": 314024,
+      "ride_min_mean": 9.5,
+      "ride_km_crowfly_mean": 1.92,
+      "ride_kmh_crowfly_median": 11.7,
+      "wait_before_bus_mean": 10.5,
+      "walk_end_mean": 5.9,
+      "share_bus_is_last_leg": 1.0,
+      "share_no_rail_at_all": 0.024
+     },
+     "counterfactual": {
+      "feeder": {
+       "missed_residents": 681470,
+       "within_T": 599196,
+       "share": 0.879,
+       "within_T_by_cause": {
+        "far_rail": 67888,
+        "bus_tram": 302090,
+        "last_mile_walk": 172539,
+        "transfers": 3724,
+        "other": 52954,
+        "no_journey": 0
+       }
+      },
+      "feeder_cautious": {
+       "missed_residents": 681470,
+       "within_T": 454276,
+       "share": 0.667,
+       "within_T_by_cause": {
+        "far_rail": 44763,
+        "bus_tram": 231548,
+        "last_mile_walk": 133394,
+        "transfers": 3724,
+        "other": 40846,
+        "no_journey": 0
+       }
+      },
+      "feeder_nearest": {
+       "missed_residents": 681470,
+       "within_T": 113465,
+       "share": 0.167,
+       "within_T_by_cause": {
+        "far_rail": 0,
+        "bus_tram": 43046,
+        "last_mile_walk": 51105,
+        "transfers": 1212,
+        "other": 18102,
+        "no_journey": 0
+       }
+      },
+      "bike": {
+       "missed_residents": 681470,
+       "within_T": 495805,
+       "share": 0.728,
+       "within_T_by_cause": {
+        "far_rail": 41017,
+        "bus_tram": 240478,
+        "last_mile_walk": 160003,
+        "transfers": 3724,
+        "other": 50584,
+        "no_journey": 0
+       }
+      },
+      "bike_cautious": {
+       "missed_residents": 681470,
+       "within_T": 362856,
+       "share": 0.532,
+       "within_T_by_cause": {
+        "far_rail": 22789,
+        "bus_tram": 182142,
+        "last_mile_walk": 118285,
+        "transfers": 3724,
+        "other": 35916,
+        "no_journey": 0
+       }
+      },
+      "walkcf": {
+       "missed_residents": 681470,
+       "within_T": 41318,
+       "share": 0.061,
+       "within_T_by_cause": {
+        "far_rail": 0,
+        "bus_tram": 7972,
+        "last_mile_walk": 16702,
+        "transfers": 2512,
+        "other": 14132,
+        "no_journey": 0
+       }
+      }
+     },
+     "reached_how_residents": {
+      "walk only": 20279,
+      "rail then walk": 417370,
+      "with a bus or tram": 305038
+     },
+     "reached_only_with_gpe_how_residents": {
+      "rail then walk": 201348,
+      "with a bus or tram": 161126
+     },
+     "reached_only_with_gpe_rides_l15_residents": 360472,
+     "reached_walkcf_within_T_share": 0.816,
+     "near_miss_how_residents": {
+      "rail then walk": 149043,
+      "with a bus or tram": 141464
+     }
+    }
+   },
+   "rings": [
+    {
+     "from_m": 0,
+     "to_m": 2000,
+     "residents": 113957,
+     "share_residents_reached": 1.0,
+     "share_residents_reached_current": 1.0
+    },
+    {
+     "from_m": 2000,
+     "to_m": 4000,
+     "residents": 230834,
+     "share_residents_reached": 0.951,
+     "share_residents_reached_current": 0.689
+    },
+    {
+     "from_m": 4000,
+     "to_m": 6000,
+     "residents": 469442,
+     "share_residents_reached": 0.699,
+     "share_residents_reached_current": 0.286
+    },
+    {
+     "from_m": 6000,
+     "to_m": 8000,
+     "residents": 782778,
+     "share_residents_reached": 0.42,
+     "share_residents_reached_current": 0.266
+    },
+    {
+     "from_m": 8000,
+     "to_m": 10000,
+     "residents": 901542,
+     "share_residents_reached": 0.121,
+     "share_residents_reached_current": 0.092
+    },
+    {
+     "from_m": 10000,
+     "to_m": 12000,
+     "residents": 1050994,
+     "share_residents_reached": 0.047,
+     "share_residents_reached_current": 0.016
+    }
+   ]
+  },
+  "40": {
+   "reached": {
+    "cells": 4791,
+    "km2": 191.64,
+    "residents": 1918146,
+    "jobs": 1179328,
+    "server_reach_pop": 1918146,
+    "server_reach_jobs": 1179328
+   },
+   "reached_current": {
+    "cells": 2413,
+    "km2": 96.52,
+    "residents": 1096654,
+    "jobs": 783826
+   },
+   "disc_radius_m": 10826,
+   "max_distance_m": 16686,
+   "envelopes": {
+    "disc": {
+     "all": {
+      "cells": 9207,
+      "km2": 368.28,
+      "residents": 2934647,
+      "jobs": 1513124
+     },
+     "reached": {
+      "cells": 4348,
+      "km2": 173.92,
+      "residents": 1727560,
+      "jobs": 983244
+     },
+     "unreached": {
+      "cells": 4859,
+      "km2": 194.36,
+      "residents": 1207088,
+      "jobs": 529879
+     },
+     "unreached_empty": {
+      "cells": 1293,
+      "km2": 51.72,
+      "residents": 0,
+      "jobs": 0
+     },
+     "unreached_jobs_only": {
+      "cells": 331,
+      "km2": 13.24,
+      "residents": 0,
+      "jobs": 60120
+     },
+     "unreached_populated": {
+      "cells": 3235,
+      "km2": 129.4,
+      "residents": 1207088,
+      "jobs": 469759
+     },
+     "unreached_near_miss": {
+      "cells": 1662,
+      "km2": 66.48,
+      "residents": 655352,
+      "jobs": 331742
+     },
+     "unreached_near_miss_populated": {
+      "cells": 1333,
+      "km2": 53.32,
+      "residents": 655352,
+      "jobs": 310493
+     },
+     "reached_only_with_gpe": {
+      "cells": 1971,
+      "km2": 78.84,
+      "residents": 657224,
+      "jobs": 290746
+     },
+     "share_area_reached": 0.472,
+     "share_residents_reached": 0.589,
+     "share_unreached_area_empty": 0.266,
+     "unreached_empty_landuse_km2": {
+      "park or wood": 24.6,
+      "airport": 8.68,
+      "sports": 5.08,
+      "farmland": 4.12,
+      "none": 2.2,
+      "cemetery": 1.56,
+      "water": 1.44,
+      "railway": 1.12,
+      "commerce": 0.88,
+      "industry": 0.88,
+      "institution": 0.64,
+      "residential": 0.52
+     },
+     "unreached_empty_largest_named_km2": {
+      "Aéroport de Paris-Orly (airport)": 8.68,
+      "Forêt domaniale de Notre-Dame (park or wood)": 7.28,
+      "Domaine de Grosbois (sports)": 3.24,
+      "bois du Luzard (park or wood)": 1.56,
+      "Forêt régionale de Gros Bois (park or wood)": 1.12,
+      "Bois de la Grange (park or wood)": 0.96,
+      "Bois du Petit-Val (park or wood)": 0.56,
+      "Cimetière parisien de Thiais (cemetery)": 0.56,
+      "Golf d’Ormesson (sports)": 0.44,
+      "La Seine (water)": 0.44,
+      "Zone de tranquillité pour la faune et la flore (park or wood)": 0.44,
+      "Cimetière parisien de Bagneux (cemetery)": 0.4,
+      "Gare de Triage de Villeneuve Saint-Georges (railway)": 0.4,
+      "Établissement Public de Santé de Ville-Evrard (institution)": 0.36,
+      "Centre horticole de la Ville de Paris (farmland)": 0.28
+     },
+     "causes": {
+      "far_rail": {
+       "cells": 151,
+       "residents": 172930,
+       "jobs": 83984,
+       "share_residents": 0.143
+      },
+      "bus_tram": {
+       "cells": 1860,
+       "residents": 504760,
+       "jobs": 131035,
+       "share_residents": 0.418
+      },
+      "last_mile_walk": {
+       "cells": 803,
+       "residents": 265755,
+       "jobs": 83076,
+       "share_residents": 0.22
+      },
+      "transfers": {
+       "cells": 38,
+       "residents": 23180,
+       "jobs": 33501,
+       "share_residents": 0.019
+      },
+      "other": {
+       "cells": 383,
+       "residents": 240464,
+       "jobs": 138163,
+       "share_residents": 0.199
+      },
+      "no_journey": {
+       "cells": 0,
+       "residents": 0,
+       "jobs": 0,
+       "share_residents": 0.0
+      }
+     },
+     "missed_flags_share_residents": {
+      "rail_ride_over_T-15": 0.143,
+      "rides_bus": 0.377,
+      "rides_tram": 0.048,
+      "rides_l15": 0.698,
+      "3_rides_or_more": 0.212,
+      "walk_end_over_10": 0.288,
+      "near_miss": 0.543
+     },
+     "missed_mean_minutes_by_part": {
+      "bus_tram": {
+       "tt": 47.9,
+       "walk_first": 6.5,
+       "wait_first": 0.9,
+       "l15": 7.8,
+       "gpe_other": 0.0,
+       "metro": 2.7,
+       "rer": 1.0,
+       "train": 0.0,
+       "tram": 1.7,
+       "bus": 9.5,
+       "transfers": 12.0,
+       "walk_end": 5.6
+      },
+      "far_rail": {
+       "tt": 45.8,
+       "walk_first": 3.9,
+       "wait_first": 0.6,
+       "l15": 5.3,
+       "gpe_other": 0.0,
+       "metro": 22.8,
+       "rer": 0.0,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 5.7,
+       "walk_end": 7.4
+      },
+      "last_mile_walk": {
+       "tt": 46.2,
+       "walk_first": 7.1,
+       "wait_first": 0.7,
+       "l15": 7.6,
+       "gpe_other": 0.0,
+       "metro": 4.6,
+       "rer": 4.5,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 6.0,
+       "walk_end": 15.7
+      },
+      "other": {
+       "tt": 43.3,
+       "walk_first": 6.0,
+       "wait_first": 0.7,
+       "l15": 8.1,
+       "gpe_other": 0.0,
+       "metro": 10.9,
+       "rer": 2.0,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 8.4,
+       "walk_end": 7.2
+      },
+      "transfers": {
+       "tt": 44.9,
+       "walk_first": 8.0,
+       "wait_first": 1.5,
+       "l15": 3.0,
+       "gpe_other": 0.1,
+       "metro": 2.2,
+       "rer": 14.3,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 9.8,
+       "walk_end": 6.0
+      }
+     },
+     "bus_of_missed": {
+      "residents": 454816,
+      "ride_min_mean": 10.6,
+      "ride_km_crowfly_mean": 1.9,
+      "ride_kmh_crowfly_median": 10.6,
+      "wait_before_bus_mean": 10.6,
+      "walk_end_mean": 5.6,
+      "share_bus_is_last_leg": 1.0,
+      "share_no_rail_at_all": 0.003
+     },
+     "counterfactual": {
+      "feeder": {
+       "missed_residents": 1207088,
+       "within_T": 1029616,
+       "share": 0.853,
+       "within_T_by_cause": {
+        "far_rail": 151686,
+        "bus_tram": 425142,
+        "last_mile_walk": 228912,
+        "transfers": 21934,
+        "other": 201942,
+        "no_journey": 0
+       }
+      },
+      "feeder_cautious": {
+       "missed_residents": 1207088,
+       "within_T": 815359,
+       "share": 0.675,
+       "within_T_by_cause": {
+        "far_rail": 119134,
+        "bus_tram": 345398,
+        "last_mile_walk": 193907,
+        "transfers": 15190,
+        "other": 141730,
+        "no_journey": 0
+       }
+      },
+      "feeder_nearest": {
+       "missed_residents": 1207088,
+       "within_T": 178578,
+       "share": 0.148,
+       "within_T_by_cause": {
+        "far_rail": 0,
+        "bus_tram": 86508,
+        "last_mile_walk": 68422,
+        "transfers": 0,
+        "other": 23648,
+        "no_journey": 0
+       }
+      },
+      "bike": {
+       "missed_residents": 1207088,
+       "within_T": 896516,
+       "share": 0.743,
+       "within_T_by_cause": {
+        "far_rail": 116076,
+        "bus_tram": 363746,
+        "last_mile_walk": 210676,
+        "transfers": 18509,
+        "other": 187510,
+        "no_journey": 0
+       }
+      },
+      "bike_cautious": {
+       "missed_residents": 1207088,
+       "within_T": 665970,
+       "share": 0.552,
+       "within_T_by_cause": {
+        "far_rail": 80159,
+        "bus_tram": 278624,
+        "last_mile_walk": 173780,
+        "transfers": 9515,
+        "other": 123892,
+        "no_journey": 0
+       }
+      },
+      "walkcf": {
+       "missed_residents": 1207088,
+       "within_T": 115738,
+       "share": 0.096,
+       "within_T_by_cause": {
+        "far_rail": 12660,
+        "bus_tram": 11990,
+        "last_mile_walk": 25478,
+        "transfers": 0,
+        "other": 65610,
+        "no_journey": 0
+       }
+      }
+     },
+     "reached_how_residents": {
+      "walk only": 20279,
+      "rail then walk": 1159765,
+      "with a bus or tram": 547516
+     },
+     "reached_only_with_gpe_how_residents": {
+      "rail then walk": 404190,
+      "with a bus or tram": 253034
+     },
+     "reached_only_with_gpe_rides_l15_residents": 650307,
+     "reached_walkcf_within_T_share": 0.861,
+     "near_miss_how_residents": {
+      "rail then walk": 447818,
+      "with a bus or tram": 207534
+     }
+    },
+    "hull": {
+     "all": {
+      "cells": 12184,
+      "km2": 487.36,
+      "residents": 4285754,
+      "jobs": 2540864
+     },
+     "reached": {
+      "cells": 4791,
+      "km2": 191.64,
+      "residents": 1918146,
+      "jobs": 1179328
+     },
+     "unreached": {
+      "cells": 7393,
+      "km2": 295.72,
+      "residents": 2367608,
+      "jobs": 1361536
+     },
+     "unreached_empty": {
+      "cells": 1421,
+      "km2": 56.84,
+      "residents": 0,
+      "jobs": 0
+     },
+     "unreached_jobs_only": {
+      "cells": 552,
+      "km2": 22.08,
+      "residents": 0,
+      "jobs": 144296
+     },
+     "unreached_populated": {
+      "cells": 5420,
+      "km2": 216.8,
+      "residents": 2367608,
+      "jobs": 1217240
+     },
+     "unreached_near_miss": {
+      "cells": 2430,
+      "km2": 97.2,
+      "residents": 997976,
+      "jobs": 624110
+     },
+     "unreached_near_miss_populated": {
+      "cells": 2000,
+      "km2": 80.0,
+      "residents": 997976,
+      "jobs": 588785
+     },
+     "reached_only_with_gpe": {
+      "cells": 2378,
+      "km2": 95.12,
+      "residents": 821491,
+      "jobs": 395502
+     },
+     "share_area_reached": 0.393,
+     "share_residents_reached": 0.448,
+     "share_unreached_area_empty": 0.192,
+     "unreached_empty_landuse_km2": {
+      "park or wood": 25.36,
+      "airport": 9.96,
+      "farmland": 3.64,
+      "water": 3.12,
+      "none": 3.12,
+      "railway": 3.08,
+      "cemetery": 2.32,
+      "industry": 2.04,
+      "sports": 1.64,
+      "residential": 0.96,
+      "commerce": 0.88,
+      "institution": 0.72
+     },
+     "unreached_empty_largest_named_km2": {
+      "Aéroport de Paris-Orly (airport)": 9.32,
+      "bois du Luzard (park or wood)": 2.56,
+      "Bois de la Grange (park or wood)": 1.84,
+      "Forêt régionale de Célie (park or wood)": 1.04,
+      "Cimetière parisien de Pantin (cemetery)": 0.72,
+      "La Seine (water)": 0.68,
+      "Forêt Régionale de Bondy (park or wood)": 0.64,
+      "Aérodrome de Lognes-Émerainville (airport)": 0.64,
+      "Cimetière parisien de Thiais (cemetery)": 0.56,
+      "Bois du Petit-Val (park or wood)": 0.56,
+      "Bassin de Champfleuri (water)": 0.56,
+      "Forêt domaniale de Notre-Dame (park or wood)": 0.52,
+      "Z.A.E. Paris-Est (industry)": 0.48,
+      "Golf d’Ormesson (sports)": 0.44,
+      "Zone de tranquillité pour la faune et la flore (park or wood)": 0.44
+     },
+     "causes": {
+      "far_rail": {
+       "cells": 599,
+       "residents": 614114,
+       "jobs": 481332,
+       "share_residents": 0.259
+      },
+      "bus_tram": {
+       "cells": 2884,
+       "residents": 902804,
+       "jobs": 269341,
+       "share_residents": 0.381
+      },
+      "last_mile_walk": {
+       "cells": 1254,
+       "residents": 436409,
+       "jobs": 167047,
+       "share_residents": 0.184
+      },
+      "transfers": {
+       "cells": 126,
+       "residents": 71116,
+       "jobs": 86375,
+       "share_residents": 0.03
+      },
+      "other": {
+       "cells": 557,
+       "residents": 343166,
+       "jobs": 213145,
+       "share_residents": 0.145
+      },
+      "no_journey": {
+       "cells": 0,
+       "residents": 0,
+       "jobs": 0,
+       "share_residents": 0.0
+      }
+     },
+     "missed_flags_share_residents": {
+      "rail_ride_over_T-15": 0.259,
+      "rides_bus": 0.312,
+      "rides_tram": 0.073,
+      "rides_l15": 0.74,
+      "3_rides_or_more": 0.205,
+      "walk_end_over_10": 0.251,
+      "near_miss": 0.422
+     },
+     "missed_mean_minutes_by_part": {
+      "bus_tram": {
+       "tt": 48.0,
+       "walk_first": 7.3,
+       "wait_first": 0.9,
+       "l15": 12.0,
+       "gpe_other": 0.6,
+       "metro": 1.5,
+       "rer": 0.7,
+       "train": 0.0,
+       "tram": 1.8,
+       "bus": 7.1,
+       "transfers": 10.6,
+       "walk_end": 5.4
+      },
+      "far_rail": {
+       "tt": 48.3,
+       "walk_first": 4.2,
+       "wait_first": 0.8,
+       "l15": 7.6,
+       "gpe_other": 0.0,
+       "metro": 22.7,
+       "rer": 0.7,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 5.2,
+       "walk_end": 7.0
+      },
+      "last_mile_walk": {
+       "tt": 46.7,
+       "walk_first": 7.4,
+       "wait_first": 0.8,
+       "l15": 10.9,
+       "gpe_other": 0.3,
+       "metro": 3.2,
+       "rer": 3.7,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 5.1,
+       "walk_end": 15.3
+      },
+      "other": {
+       "tt": 43.6,
+       "walk_first": 6.6,
+       "wait_first": 0.8,
+       "l15": 10.6,
+       "gpe_other": 0.1,
+       "metro": 8.1,
+       "rer": 2.5,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 7.5,
+       "walk_end": 7.4
+      },
+      "transfers": {
+       "tt": 46.2,
+       "walk_first": 7.8,
+       "wait_first": 0.9,
+       "l15": 4.5,
+       "gpe_other": 0.8,
+       "metro": 2.4,
+       "rer": 12.7,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 10.9,
+       "walk_end": 6.1
+      }
+     },
+     "bus_of_missed": {
+      "residents": 737540,
+      "ride_min_mean": 8.7,
+      "ride_km_crowfly_mean": 1.54,
+      "ride_kmh_crowfly_median": 10.9,
+      "wait_before_bus_mean": 9.4,
+      "walk_end_mean": 5.2,
+      "share_bus_is_last_leg": 1.0,
+      "share_no_rail_at_all": 0.005
+     },
+     "counterfactual": {
+      "feeder": {
+       "missed_residents": 2367608,
+       "within_T": 1418130,
+       "share": 0.599,
+       "within_T_by_cause": {
+        "far_rail": 218576,
+        "bus_tram": 631140,
+        "last_mile_walk": 297542,
+        "transfers": 32753,
+        "other": 238118,
+        "no_journey": 0
+       }
+      },
+      "feeder_cautious": {
+       "missed_residents": 2367608,
+       "within_T": 968530,
+       "share": 0.409,
+       "within_T_by_cause": {
+        "far_rail": 131186,
+        "bus_tram": 433372,
+        "last_mile_walk": 236234,
+        "transfers": 15190,
+        "other": 152547,
+        "no_journey": 0
+       }
+      },
+      "feeder_nearest": {
+       "missed_residents": 2367608,
+       "within_T": 355804,
+       "share": 0.15,
+       "within_T_by_cause": {
+        "far_rail": 1928,
+        "bus_tram": 199069,
+        "last_mile_walk": 115590,
+        "transfers": 620,
+        "other": 38597,
+        "no_journey": 0
+       }
+      },
+      "bike": {
+       "missed_residents": 2367608,
+       "within_T": 1355692,
+       "share": 0.573,
+       "within_T_by_cause": {
+        "far_rail": 191790,
+        "bus_tram": 597209,
+        "last_mile_walk": 295532,
+        "transfers": 27485,
+        "other": 243676,
+        "no_journey": 0
+       }
+      },
+      "bike_cautious": {
+       "missed_residents": 2367608,
+       "within_T": 918388,
+       "share": 0.388,
+       "within_T_by_cause": {
+        "far_rail": 110546,
+        "bus_tram": 411770,
+        "last_mile_walk": 237771,
+        "transfers": 11740,
+        "other": 146562,
+        "no_journey": 0
+       }
+      },
+      "walkcf": {
+       "missed_residents": 2367608,
+       "within_T": 177481,
+       "share": 0.075,
+       "within_T_by_cause": {
+        "far_rail": 23688,
+        "bus_tram": 17259,
+        "last_mile_walk": 43795,
+        "transfers": 4733,
+        "other": 88006,
+        "no_journey": 0
+       }
+      }
+     },
+     "reached_how_residents": {
+      "walk only": 20279,
+      "rail then walk": 1315790,
+      "with a bus or tram": 582077
+     },
+     "reached_only_with_gpe_how_residents": {
+      "rail then walk": 533895,
+      "with a bus or tram": 287596
+     },
+     "reached_only_with_gpe_rides_l15_residents": 813950,
+     "reached_walkcf_within_T_share": 0.86,
+     "near_miss_how_residents": {
+      "rail then walk": 677685,
+      "with a bus or tram": 320291
+     }
+    },
+    "local": {
+     "all": {
+      "cells": 7950,
+      "km2": 318.0,
+      "residents": 1957308,
+      "jobs": 785890
+     },
+     "reached": {
+      "cells": 3541,
+      "km2": 141.64,
+      "residents": 1157428,
+      "jobs": 493987
+     },
+     "unreached": {
+      "cells": 4409,
+      "km2": 176.36,
+      "residents": 799880,
+      "jobs": 291903
+     },
+     "unreached_empty": {
+      "cells": 1261,
+      "km2": 50.44,
+      "residents": 0,
+      "jobs": 0
+     },
+     "unreached_jobs_only": {
+      "cells": 311,
+      "km2": 12.44,
+      "residents": 0,
+      "jobs": 57261
+     },
+     "unreached_populated": {
+      "cells": 2837,
+      "km2": 113.48,
+      "residents": 799880,
+      "jobs": 234642
+     },
+     "unreached_near_miss": {
+      "cells": 1352,
+      "km2": 54.08,
+      "residents": 386251,
+      "jobs": 162052
+     },
+     "unreached_near_miss_populated": {
+      "cells": 1066,
+      "km2": 42.64,
+      "residents": 386251,
+      "jobs": 143127
+     },
+     "reached_only_with_gpe": {
+      "cells": 1898,
+      "km2": 75.92,
+      "residents": 632406,
+      "jobs": 250639
+     },
+     "share_area_reached": 0.445,
+     "share_residents_reached": 0.591,
+     "share_unreached_area_empty": 0.286,
+     "unreached_empty_landuse_km2": {
+      "park or wood": 23.8,
+      "airport": 8.68,
+      "sports": 4.92,
+      "farmland": 4.12,
+      "none": 2.2,
+      "water": 1.36,
+      "cemetery": 1.32,
+      "railway": 1.12,
+      "commerce": 0.88,
+      "industry": 0.88,
+      "institution": 0.64,
+      "residential": 0.52
+     },
+     "unreached_empty_largest_named_km2": {
+      "Aéroport de Paris-Orly (airport)": 8.68,
+      "Forêt domaniale de Notre-Dame (park or wood)": 7.28,
+      "Domaine de Grosbois (sports)": 3.24,
+      "bois du Luzard (park or wood)": 1.56,
+      "Forêt régionale de Gros Bois (park or wood)": 1.12,
+      "Bois de la Grange (park or wood)": 0.96,
+      "Cimetière parisien de Thiais (cemetery)": 0.56,
+      "Bois du Petit-Val (park or wood)": 0.56,
+      "Zone de tranquillité pour la faune et la flore (park or wood)": 0.44,
+      "Golf d’Ormesson (sports)": 0.44,
+      "Gare de Triage de Villeneuve Saint-Georges (railway)": 0.4,
+      "Cimetière parisien de Bagneux (cemetery)": 0.4,
+      "Établissement Public de Santé de Ville-Evrard (institution)": 0.36,
+      "La Seine (water)": 0.36,
+      "Espace naturel de la Plaine des Bordes (park or wood)": 0.28
+     },
+     "causes": {
+      "far_rail": {
+       "cells": 28,
+       "residents": 18164,
+       "jobs": 9409,
+       "share_residents": 0.023
+      },
+      "bus_tram": {
+       "cells": 1793,
+       "residents": 440020,
+       "jobs": 106383,
+       "share_residents": 0.55
+      },
+      "last_mile_walk": {
+       "cells": 757,
+       "residents": 225702,
+       "jobs": 61277,
+       "share_residents": 0.282
+      },
+      "transfers": {
+       "cells": 2,
+       "residents": 541,
+       "jobs": 129,
+       "share_residents": 0.001
+      },
+      "other": {
+       "cells": 257,
+       "residents": 115454,
+       "jobs": 57444,
+       "share_residents": 0.144
+      },
+      "no_journey": {
+       "cells": 0,
+       "residents": 0,
+       "jobs": 0,
+       "share_residents": 0.0
+      }
+     },
+     "missed_flags_share_residents": {
+      "rail_ride_over_T-15": 0.023,
+      "rides_bus": 0.537,
+      "rides_tram": 0.022,
+      "rides_l15": 0.85,
+      "3_rides_or_more": 0.253,
+      "walk_end_over_10": 0.361,
+      "near_miss": 0.483
+     },
+     "missed_mean_minutes_by_part": {
+      "bus_tram": {
+       "tt": 48.3,
+       "walk_first": 7.2,
+       "wait_first": 0.9,
+       "l15": 8.9,
+       "gpe_other": 0.0,
+       "metro": 1.3,
+       "rer": 1.2,
+       "train": 0.0,
+       "tram": 0.5,
+       "bus": 10.2,
+       "transfers": 12.2,
+       "walk_end": 5.9
+      },
+      "far_rail": {
+       "tt": 49.6,
+       "walk_first": 5.8,
+       "wait_first": 1.1,
+       "l15": 13.2,
+       "gpe_other": 0.0,
+       "metro": 16.1,
+       "rer": 0.0,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 3.9,
+       "walk_end": 9.5
+      },
+      "last_mile_walk": {
+       "tt": 46.4,
+       "walk_first": 7.6,
+       "wait_first": 0.7,
+       "l15": 8.1,
+       "gpe_other": 0.0,
+       "metro": 2.8,
+       "rer": 4.9,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 6.2,
+       "walk_end": 16.1
+      },
+      "other": {
+       "tt": 43.6,
+       "walk_first": 6.2,
+       "wait_first": 0.8,
+       "l15": 7.6,
+       "gpe_other": 0.0,
+       "metro": 8.7,
+       "rer": 3.4,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 9.3,
+       "walk_end": 7.6
+      },
+      "transfers": {
+       "tt": 48.0,
+       "walk_first": 8.0,
+       "wait_first": 0.0,
+       "l15": 12.0,
+       "gpe_other": 3.0,
+       "metro": 0.0,
+       "rer": 5.0,
+       "train": 0.0,
+       "tram": 0.0,
+       "bus": 0.0,
+       "transfers": 11.0,
+       "walk_end": 9.0
+      }
+     },
+     "bus_of_missed": {
+      "residents": 429854,
+      "ride_min_mean": 10.4,
+      "ride_km_crowfly_mean": 1.9,
+      "ride_kmh_crowfly_median": 10.8,
+      "wait_before_bus_mean": 10.8,
+      "walk_end_mean": 5.8,
+      "share_bus_is_last_leg": 1.0,
+      "share_no_rail_at_all": 0.003
+     },
+     "counterfactual": {
+      "feeder": {
+       "missed_residents": 799880,
+       "within_T": 663229,
+       "share": 0.829,
+       "within_T_by_cause": {
+        "far_rail": 6712,
+        "bus_tram": 367180,
+        "last_mile_walk": 191121,
+        "transfers": 0,
+        "other": 98216,
+        "no_journey": 0
+       }
+      },
+      "feeder_cautious": {
+       "missed_residents": 799880,
+       "within_T": 524409,
+       "share": 0.656,
+       "within_T_by_cause": {
+        "far_rail": 6712,
+        "bus_tram": 291704,
+        "last_mile_walk": 161400,
+        "transfers": 0,
+        "other": 64592,
+        "no_journey": 0
+       }
+      },
+      "feeder_nearest": {
+       "missed_residents": 799880,
+       "within_T": 166265,
+       "share": 0.208,
+       "within_T_by_cause": {
+        "far_rail": 0,
+        "bus_tram": 83246,
+        "last_mile_walk": 64656,
+        "transfers": 0,
+        "other": 18364,
+        "no_journey": 0
+       }
+      },
+      "bike": {
+       "missed_residents": 799880,
+       "within_T": 585572,
+       "share": 0.732,
+       "within_T_by_cause": {
+        "far_rail": 6712,
+        "bus_tram": 308092,
+        "last_mile_walk": 176894,
+        "transfers": 0,
+        "other": 93874,
+        "no_journey": 0
+       }
+      },
+      "bike_cautious": {
+       "missed_residents": 799880,
+       "within_T": 439446,
+       "share": 0.549,
+       "within_T_by_cause": {
+        "far_rail": 6712,
+        "bus_tram": 226362,
+        "last_mile_walk": 145904,
+        "transfers": 0,
+        "other": 60468,
+        "no_journey": 0
+       }
+      },
+      "walkcf": {
+       "missed_residents": 799880,
+       "within_T": 55628,
+       "share": 0.07,
+       "within_T_by_cause": {
+        "far_rail": 0,
+        "bus_tram": 10345,
+        "last_mile_walk": 20568,
+        "transfers": 0,
+        "other": 24716,
+        "no_journey": 0
+       }
+      }
+     },
+     "reached_how_residents": {
+      "walk only": 20279,
+      "rail then walk": 661177,
+      "with a bus or tram": 475972
+     },
+     "reached_only_with_gpe_how_residents": {
+      "rail then walk": 380989,
+      "with a bus or tram": 251416
+     },
+     "reached_only_with_gpe_rides_l15_residents": 628487,
+     "reached_walkcf_within_T_share": 0.806,
+     "near_miss_how_residents": {
+      "rail then walk": 212720,
+      "with a bus or tram": 173531
+     }
+    }
+   },
+   "rings": [
+    {
+     "from_m": 0,
+     "to_m": 2000,
+     "residents": 113957,
+     "share_residents_reached": 1.0,
+     "share_residents_reached_current": 1.0
+    },
+    {
+     "from_m": 2000,
+     "to_m": 4000,
+     "residents": 230834,
+     "share_residents_reached": 0.999,
+     "share_residents_reached_current": 0.822
+    },
+    {
+     "from_m": 4000,
+     "to_m": 6000,
+     "residents": 469442,
+     "share_residents_reached": 0.929,
+     "share_residents_reached_current": 0.462
+    },
+    {
+     "from_m": 6000,
+     "to_m": 8000,
+     "residents": 782778,
+     "share_residents_reached": 0.692,
+     "share_residents_reached_current": 0.41
+    },
+    {
+     "from_m": 8000,
+     "to_m": 10000,
+     "residents": 901542,
+     "share_residents_reached": 0.329,
+     "share_residents_reached_current": 0.198
+    },
+    {
+     "from_m": 10000,
+     "to_m": 12000,
+     "residents": 1050994,
+     "share_residents_reached": 0.199,
+     "share_residents_reached_current": 0.073
+    }
+   ]
+  },
+  "45": {
+   "reached": {
+    "cells": 7381,
+    "km2": 295.24,
+    "residents": 2965736,
+    "jobs": 1869665,
+    "server_reach_pop": 2965736,
+    "server_reach_jobs": 1869665
+   },
+   "reached_current": {
+    "cells": 3537,
+    "km2": 141.48,
+    "residents": 1584608,
+    "jobs": 1221053
+   },
+   "disc_radius_m": 12207,
+   "max_distance_m": 24430,
+   "envelopes": {
+    "disc": {
+     "all": {
+      "cells": 11705,
+      "km2": 468.2,
+      "residents": 3659369,
+      "jobs": 2082528
+     },
+     "reached": {
+      "cells": 6616,
+      "km2": 264.64,
+      "residents": 2670088,
+      "jobs": 1640498
+     },
+     "unreached": {
+      "cells": 5089,
+      "km2": 203.56,
+      "residents": 989280,
+      "jobs": 442030
+     },
+     "unreached_empty": {
+      "cells": 1586,
+      "km2": 63.44,
+      "residents": 0,
+      "jobs": 0
+     },
+     "unreached_jobs_only": {
+      "cells": 309,
+      "km2": 12.36,
+      "residents": 0,
+      "jobs": 53036
+     },
+     "unreached_populated": {
+      "cells": 3194,
+      "km2": 127.76,
+      "residents": 989280,
+      "jobs": 388994
+     },
+     "unreached_near_miss": {
+      "cells": 1728,
+      "km2": 69.12,
+      "residents": 589368,
+      "jobs": 324236
+     },
+     "unreached_near_miss_populated": {
+      "cells": 1367,
+      "km2": 54.68,
+      "residents": 589368,
+      "jobs": 292718
+     },
+     "reached_only_with_gpe": {
+      "cells": 3104,
+      "km2": 124.16,
+      "residents": 1095566,
+      "jobs": 472671
+     },
+     "share_area_reached": 0.565,
+     "share_residents_reached": 0.73,
+     "share_unreached_area_empty": 0.312,
+     "unreached_empty_landuse_km2": {
+      "park or wood": 34.52,
+      "airport": 8.56,
+      "farmland": 5.68,
+      "sports": 4.96,
+      "none": 2.76,
+      "railway": 1.64,
+      "water": 1.44,
+      "industry": 1.0,
+      "commerce": 1.0,
+      "residential": 0.68,
+      "cemetery": 0.64,
+      "institution": 0.56
+     },
+     "unreached_empty_largest_named_km2": {
+      "Forêt domaniale de Notre-Dame (park or wood)": 13.2,
+      "Aéroport de Paris-Orly (airport)": 8.56,
+      "Domaine de Grosbois (sports)": 3.04,
+      "bois du Luzard (park or wood)": 2.28,
+      "Bois de la Grange (park or wood)": 1.24,
+      "Forêt régionale de Gros Bois (park or wood)": 1.08,
+      "Forêt régionale de Célie (park or wood)": 1.04,
+      "Forêt domaniale de Sénart (park or wood)": 0.6,
+      "Bois du Petit-Val (park or wood)": 0.44,
+      "Zone de tranquillité pour la faune et la flore (park or wood)": 0.44,
+      "Golf d’Ormesson (sports)": 0.44,
+      "La Seine (water)": 0.4,
+      "Parc départemental de la Haute-Île (park or wood)": 0.36,
+      "Établissement Public de Santé de Ville-Evrard (institution)": 0.36,
+      "Parc de Sceaux (park or wood)": 0.32
+     }
+    },
+    "hull": {
+     "all": {
+      "cells": 18290,
+      "km2": 731.6,
+      "residents": 5616238,
+      "jobs": 3473309
+     },
+     "reached": {
+      "cells": 7381,
+      "km2": 295.24,
+      "residents": 2965736,
+      "jobs": 1869665
+     },
+     "unreached": {
+      "cells": 10909,
+      "km2": 436.36,
+      "residents": 2650502,
+      "jobs": 1603645
+     },
+     "unreached_empty": {
+      "cells": 3203,
+      "km2": 128.12,
+      "residents": 0,
+      "jobs": 0
+     },
+     "unreached_jobs_only": {
+      "cells": 766,
+      "km2": 30.64,
+      "residents": 0,
+      "jobs": 200893
+     },
+     "unreached_populated": {
+      "cells": 6940,
+      "km2": 277.6,
+      "residents": 2650502,
+      "jobs": 1402751
+     },
+     "unreached_near_miss": {
+      "cells": 2937,
+      "km2": 117.48,
+      "residents": 1091092,
+      "jobs": 774518
+     },
+     "unreached_near_miss_populated": {
+      "cells": 2403,
+      "km2": 96.12,
+      "residents": 1091092,
+      "jobs": 671567
+     },
+     "reached_only_with_gpe": {
+      "cells": 3844,
+      "km2": 153.76,
+      "residents": 1381128,
+      "jobs": 648612
+     },
+     "share_area_reached": 0.404,
+     "share_residents_reached": 0.528,
+     "share_unreached_area_empty": 0.294,
+     "unreached_empty_landuse_km2": {
+      "park or wood": 58.44,
+      "outside the OSM window": 22.16,
+      "farmland": 10.08,
+      "airport": 9.36,
+      "sports": 7.04,
+      "none": 5.92,
+      "water": 4.16,
+      "railway": 3.84,
+      "industry": 2.32,
+      "cemetery": 1.64,
+      "residential": 1.32,
+      "commerce": 1.24,
+      "institution": 0.6
+     },
+     "unreached_empty_largest_named_km2": {
+      "Forêt domaniale de Notre-Dame (park or wood)": 14.52,
+      "Aéroport de Paris-Orly (airport)": 8.52,
+      "Domaine de Grosbois (sports)": 3.04,
+      "bois du Luzard (park or wood)": 2.32,
+      "Forêt régionale de Ferrières (park or wood)": 2.24,
+      "Bois de la Grange (park or wood)": 1.92,
+      "Bois de Brou (park or wood)": 1.88,
+      "Forêt régionale de Gros Bois (park or wood)": 1.08,
+      "Forêt régionale de Célie (park or wood)": 1.04,
+      "Bois de Bernouille (park or wood)": 0.88,
+      "Bois de Boulogne (park or wood)": 0.84,
+      "Bassin de Champfleuri (water)": 0.8,
+      "Bois du Renard (park or wood)": 0.76,
+      "Z.A.E. Paris-Est (industry)": 0.76,
+      "Cimetière parisien de Pantin (cemetery)": 0.72
+     }
+    },
+    "local": {
+     "all": {
+      "cells": 10072,
+      "km2": 402.88,
+      "residents": 2357504,
+      "jobs": 948391
+     },
+     "reached": {
+      "cells": 5344,
+      "km2": 213.76,
+      "residents": 1713322,
+      "jobs": 745048
+     },
+     "unreached": {
+      "cells": 4728,
+      "km2": 189.12,
+      "residents": 644182,
+      "jobs": 203342
+     },
+     "unreached_empty": {
+      "cells": 1577,
+      "km2": 63.08,
+      "residents": 0,
+      "jobs": 0
+     },
+     "unreached_jobs_only": {
+      "cells": 292,
+      "km2": 11.68,
+      "residents": 0,
+      "jobs": 49172
+     },
+     "unreached_populated": {
+      "cells": 2859,
+      "km2": 114.36,
+      "residents": 644182,
+      "jobs": 154170
+     },
+     "unreached_near_miss": {
+      "cells": 1424,
+      "km2": 56.96,
+      "residents": 295694,
+      "jobs": 113806
+     },
+     "unreached_near_miss_populated": {
+      "cells": 1083,
+      "km2": 43.32,
+      "residents": 295694,
+      "jobs": 86002
+     },
+     "reached_only_with_gpe": {
+      "cells": 2953,
+      "km2": 118.12,
+      "residents": 972648,
+      "jobs": 384217
+     },
+     "share_area_reached": 0.531,
+     "share_residents_reached": 0.727,
+     "share_unreached_area_empty": 0.334,
+     "unreached_empty_landuse_km2": {
+      "park or wood": 34.32,
+      "airport": 8.56,
+      "farmland": 5.68,
+      "sports": 4.96,
+      "none": 2.76,
+      "railway": 1.6,
+      "water": 1.4,
+      "industry": 1.0,
+      "commerce": 1.0,
+      "cemetery": 0.64,
+      "residential": 0.6,
+      "institution": 0.56
+     },
+     "unreached_empty_largest_named_km2": {
+      "Forêt domaniale de Notre-Dame (park or wood)": 13.2,
+      "Aéroport de Paris-Orly (airport)": 8.56,
+      "Domaine de Grosbois (sports)": 3.04,
+      "bois du Luzard (park or wood)": 2.28,
+      "Bois de la Grange (park or wood)": 1.24,
+      "Forêt régionale de Gros Bois (park or wood)": 1.08,
+      "Forêt régionale de Célie (park or wood)": 1.04,
+      "Forêt domaniale de Sénart (park or wood)": 0.6,
+      "Bois du Petit-Val (park or wood)": 0.44,
+      "Golf d’Ormesson (sports)": 0.44,
+      "Zone de tranquillité pour la faune et la flore (park or wood)": 0.44,
+      "La Seine (water)": 0.4,
+      "Parc départemental de la Haute-Île (park or wood)": 0.36,
+      "Établissement Public de Santé de Ville-Evrard (institution)": 0.36,
+      "Parc de Sceaux (park or wood)": 0.32
+     }
+    }
+   },
+   "rings": [
+    {
+     "from_m": 0,
+     "to_m": 2000,
+     "residents": 113957,
+     "share_residents_reached": 1.0,
+     "share_residents_reached_current": 1.0
+    },
+    {
+     "from_m": 2000,
+     "to_m": 4000,
+     "residents": 230834,
+     "share_residents_reached": 1.0,
+     "share_residents_reached_current": 0.94
+    },
+    {
+     "from_m": 4000,
+     "to_m": 6000,
+     "residents": 469442,
+     "share_residents_reached": 0.991,
+     "share_residents_reached_current": 0.657
+    },
+    {
+     "from_m": 6000,
+     "to_m": 8000,
+     "residents": 782778,
+     "share_residents_reached": 0.884,
+     "share_residents_reached_current": 0.553
+    },
+    {
+     "from_m": 8000,
+     "to_m": 10000,
+     "residents": 901542,
+     "share_residents_reached": 0.704,
+     "share_residents_reached_current": 0.364
+    },
+    {
+     "from_m": 10000,
+     "to_m": 12000,
+     "residents": 1050994,
+     "share_residents_reached": 0.474,
+     "share_residents_reached_current": 0.161
+    }
+   ]
+  }
+ },
+ "first_stops": [
+  {
+   "first_stop": "Créteil L'Echat",
+   "cells": 7981,
+   "walk_min": 8.0
+  },
+  {
+   "first_stop": "Créteil - L'Échat",
+   "cells": 2508,
+   "walk_min": 2.0
+  },
+  {
+   "first_stop": "Hôpital Henri Mondor",
+   "cells": 53,
+   "walk_min": 6.0
+  },
+  {
+   "first_stop": "Henri Mondor - Laferrière",
+   "cells": 49,
+   "walk_min": 9.0
+  },
+  {
+   "first_stop": "Créteil - L'Échat / Edison",
+   "cells": 36,
+   "walk_min": 5.0
+  },
+  {
+   "first_stop": "Créteil - L'Échat (Hôpital Henri Mondor)",
+   "cells": 12,
+   "walk_min": 6.0
+  }
+ ],
+ "checks": {
+  "route_minutes_differ_from_tt_cells": 0,
+  "cells_routed": 10704
+ },
+ "walk_counterfactual_minus_model": {
+  "cells": 3549,
+  "p10": -1.5,
+  "p25": 0.2,
+  "p50": 1.3,
+  "p75": 2.3,
+  "p90": 3.2,
+  "note": "model minutes minus (platform + 1.3 x crow-fly walk), residents-weighted, cells reached by rail then walk within 45 min"
+ },
+ "counterfactual_margin_min": 2.3,
+ "window_effect": {
+  "shifted_windows": "medians of the 60-min windows starting 07:30 to 08:30 every 10 min",
+  "bundle_median_differs_from_server_cells": 0,
+  "30": {
+   "disc": {
+    "missed_residents": 802403,
+    "within_T_in_some_shifted_window": 14532,
+    "within_T_at_best_minute": 219700,
+    "within_T_at_q25": 79289,
+    "within_T_at_best_minute_by_cause": {
+     "far_rail": 6734,
+     "bus_tram": 129290,
+     "last_mile_walk": 29234,
+     "transfers": 7376,
+     "other": 47067,
+     "no_journey": 0
+    },
+    "missed_mean_median_minus_best": 3.5,
+    "mean_median_minus_best_bus_tram": 3.8,
+    "mean_worst_minus_best_bus_tram": 7.7,
+    "mean_median_minus_best_last_mile_walk": 3.3,
+    "mean_worst_minus_best_last_mile_walk": 6.5,
+    "mean_median_minus_best_far_rail": 2.1,
+    "mean_worst_minus_best_far_rail": 4.1,
+    "reached_residents_at_median": 568184,
+    "reached_at_median_but_not_at_worst_minute": 143575,
+    "reached_at_median_but_not_at_q75": 57846
+   },
+   "local": {
+    "missed_residents": 681528,
+    "within_T_in_some_shifted_window": 14532,
+    "within_T_at_best_minute": 183610,
+    "within_T_at_q25": 71744,
+    "within_T_at_best_minute_by_cause": {
+     "far_rail": 363,
+     "bus_tram": 111058,
+     "last_mile_walk": 23303,
+     "transfers": 7376,
+     "other": 41510,
+     "no_journey": 0
+    },
+    "missed_mean_median_minus_best": 3.7,
+    "mean_median_minus_best_bus_tram": 4.0,
+    "mean_worst_minus_best_bus_tram": 8.0,
+    "mean_median_minus_best_last_mile_walk": 3.3,
+    "mean_worst_minus_best_last_mile_walk": 6.7,
+    "mean_median_minus_best_far_rail": 2.0,
+    "mean_worst_minus_best_far_rail": 4.2,
+    "reached_residents_at_median": 454164,
+    "reached_at_median_but_not_at_worst_minute": 118558,
+    "reached_at_median_but_not_at_q75": 47596
+   }
+  },
+  "35": {
+   "disc": {
+    "missed_residents": 886650,
+    "within_T_in_some_shifted_window": 23834,
+    "within_T_at_best_minute": 288670,
+    "within_T_at_q25": 117546,
+    "within_T_at_best_minute_by_cause": {
+     "far_rail": 11284,
+     "bus_tram": 130859,
+     "last_mile_walk": 55658,
+     "transfers": 4284,
+     "other": 86586,
+     "no_journey": 0
+    },
+    "missed_mean_median_minus_best": 3.6,
+    "mean_median_minus_best_bus_tram": 4.2,
+    "mean_worst_minus_best_bus_tram": 8.5,
+    "mean_median_minus_best_last_mile_walk": 3.4,
+    "mean_worst_minus_best_last_mile_walk": 6.8,
+    "mean_median_minus_best_far_rail": 2.2,
+    "mean_worst_minus_best_far_rail": 4.1,
+    "reached_residents_at_median": 1040486,
+    "reached_at_median_but_not_at_worst_minute": 255719,
+    "reached_at_median_but_not_at_q75": 99193
+   },
+   "local": {
+    "missed_residents": 681470,
+    "within_T_in_some_shifted_window": 20712,
+    "within_T_at_best_minute": 225325,
+    "within_T_at_q25": 97402,
+    "within_T_at_best_minute_by_cause": {
+     "far_rail": 2658,
+     "bus_tram": 118276,
+     "last_mile_walk": 51808,
+     "transfers": 3724,
+     "other": 48859,
+     "no_journey": 0
+    },
+    "missed_mean_median_minus_best": 3.9,
+    "mean_median_minus_best_bus_tram": 4.4,
+    "mean_worst_minus_best_bus_tram": 9.0,
+    "mean_median_minus_best_last_mile_walk": 3.5,
+    "mean_worst_minus_best_last_mile_walk": 7.0,
+    "mean_median_minus_best_far_rail": 2.1,
+    "mean_worst_minus_best_far_rail": 3.9,
+    "reached_residents_at_median": 742688,
+    "reached_at_median_but_not_at_worst_minute": 192816,
+    "reached_at_median_but_not_at_q75": 76111
+   }
+  },
+  "40": {
+   "disc": {
+    "missed_residents": 1207088,
+    "within_T_in_some_shifted_window": 17334,
+    "within_T_at_best_minute": 434306,
+    "within_T_at_q25": 159806,
+    "within_T_at_best_minute_by_cause": {
+     "far_rail": 16102,
+     "bus_tram": 181914,
+     "last_mile_walk": 112622,
+     "transfers": 12712,
+     "other": 110956,
+     "no_journey": 0
+    },
+    "missed_mean_median_minus_best": 3.7,
+    "mean_median_minus_best_bus_tram": 4.7,
+    "mean_worst_minus_best_bus_tram": 9.5,
+    "mean_median_minus_best_last_mile_walk": 3.8,
+    "mean_worst_minus_best_last_mile_walk": 7.9,
+    "mean_median_minus_best_far_rail": 1.9,
+    "mean_worst_minus_best_far_rail": 3.5,
+    "reached_residents_at_median": 1727560,
+    "reached_at_median_but_not_at_worst_minute": 343066,
+    "reached_at_median_but_not_at_q75": 126476
+   },
+   "local": {
+    "missed_residents": 799880,
+    "within_T_in_some_shifted_window": 15865,
+    "within_T_at_best_minute": 319612,
+    "within_T_at_q25": 120726,
+    "within_T_at_best_minute_by_cause": {
+     "far_rail": 0,
+     "bus_tram": 163180,
+     "last_mile_walk": 99174,
+     "transfers": 0,
+     "other": 57258,
+     "no_journey": 0
+    },
+    "missed_mean_median_minus_best": 4.4,
+    "mean_median_minus_best_bus_tram": 4.9,
+    "mean_worst_minus_best_bus_tram": 10.1,
+    "mean_median_minus_best_last_mile_walk": 4.1,
+    "mean_worst_minus_best_last_mile_walk": 8.5,
+    "mean_median_minus_best_far_rail": 2.0,
+    "mean_worst_minus_best_far_rail": 3.9,
+    "reached_residents_at_median": 1157428,
+    "reached_at_median_but_not_at_worst_minute": 253778,
+    "reached_at_median_but_not_at_q75": 94386
+   }
+  }
+ },
+ "robustness": [
+  {
+   "lat": 48.795436,
+   "lon": 2.449883,
+   "m_from_main": 122,
+   "30": {
+    "reached_residents": 800532,
+    "disc_radius_m": 7509,
+    "disc_share_area_reached": 0.419,
+    "disc_share_residents_reached": 0.518,
+    "disc_share_unreached_area_empty": 0.203,
+    "local_share_area_reached": 0.432,
+    "local_share_residents_reached": 0.532,
+    "local_share_unreached_area_empty": 0.166,
+    "disc_causes_share": {
+     "far_rail": 0.153,
+     "bus_tram": 0.469,
+     "last_mile_walk": 0.258,
+     "transfers": 0.006,
+     "other": 0.115,
+     "no_journey": 0.0
+    },
+    "local_causes_share": {
+     "far_rail": 0.063,
+     "bus_tram": 0.519,
+     "last_mile_walk": 0.295,
+     "transfers": 0.0,
+     "other": 0.123,
+     "no_journey": 0.0
+    },
+    "disc_feeder_share": 0.801,
+    "local_feeder_share": 0.761
+   },
+   "35": {
+    "reached_residents": 1483930,
+    "disc_radius_m": 10577,
+    "disc_share_area_reached": 0.393,
+    "disc_share_residents_reached": 0.482,
+    "disc_share_unreached_area_empty": 0.258,
+    "local_share_area_reached": 0.389,
+    "local_share_residents_reached": 0.541,
+    "local_share_unreached_area_empty": 0.274,
+    "disc_causes_share": {
+     "far_rail": 0.3,
+     "bus_tram": 0.382,
+     "last_mile_walk": 0.191,
+     "transfers": 0.022,
+     "other": 0.106,
+     "no_journey": 0.0
+    },
+    "local_causes_share": {
+     "far_rail": 0.082,
+     "bus_tram": 0.582,
+     "last_mile_walk": 0.254,
+     "transfers": 0.001,
+     "other": 0.081,
+     "no_journey": 0.0
+    },
+    "disc_feeder_share": 0.627,
+    "local_feeder_share": 0.716
+   },
+   "40": {
+    "reached_residents": 2472402,
+    "disc_radius_m": 12074,
+    "disc_share_area_reached": 0.494,
+    "disc_share_residents_reached": 0.626,
+    "disc_share_unreached_area_empty": 0.291,
+    "local_share_area_reached": 0.476,
+    "local_share_residents_reached": 0.674,
+    "local_share_unreached_area_empty": 0.319,
+    "disc_causes_share": {
+     "far_rail": 0.19,
+     "bus_tram": 0.399,
+     "last_mile_walk": 0.223,
+     "transfers": 0.053,
+     "other": 0.135,
+     "no_journey": 0.0
+    },
+    "local_causes_share": {
+     "far_rail": 0.03,
+     "bus_tram": 0.621,
+     "last_mile_walk": 0.244,
+     "transfers": 0.008,
+     "other": 0.097,
+     "no_journey": 0.0
+    },
+    "disc_feeder_share": 0.724,
+    "local_feeder_share": 0.742
+   }
+  },
+  {
+   "lat": 48.799,
+   "lon": 2.453,
+   "m_from_main": 378,
+   "30": {
+    "reached_residents": 442908,
+    "disc_radius_m": 5953,
+    "disc_share_area_reached": 0.363,
+    "disc_share_residents_reached": 0.502,
+    "disc_share_unreached_area_empty": 0.227,
+    "local_share_area_reached": 0.384,
+    "local_share_residents_reached": 0.487,
+    "local_share_unreached_area_empty": 0.152,
+    "disc_causes_share": {
+     "far_rail": 0.012,
+     "bus_tram": 0.521,
+     "last_mile_walk": 0.299,
+     "transfers": 0.0,
+     "other": 0.168,
+     "no_journey": 0.0
+    },
+    "local_causes_share": {
+     "far_rail": 0.012,
+     "bus_tram": 0.526,
+     "last_mile_walk": 0.291,
+     "transfers": 0.0,
+     "other": 0.17,
+     "no_journey": 0.0
+    },
+    "disc_feeder_share": 0.699,
+    "local_feeder_share": 0.695
+   },
+   "35": {
+    "reached_residents": 830604,
+    "disc_radius_m": 7568,
+    "disc_share_area_reached": 0.442,
+    "disc_share_residents_reached": 0.509,
+    "disc_share_unreached_area_empty": 0.185,
+    "local_share_area_reached": 0.453,
+    "local_share_residents_reached": 0.518,
+    "local_share_unreached_area_empty": 0.144,
+    "disc_causes_share": {
+     "far_rail": 0.057,
+     "bus_tram": 0.473,
+     "last_mile_walk": 0.25,
+     "transfers": 0.004,
+     "other": 0.216,
+     "no_journey": 0.0
+    },
+    "local_causes_share": {
+     "far_rail": 0.068,
+     "bus_tram": 0.524,
+     "last_mile_walk": 0.281,
+     "transfers": 0.0,
+     "other": 0.127,
+     "no_journey": 0.0
+    },
+    "disc_feeder_share": 0.829,
+    "local_feeder_share": 0.787
+   },
+   "40": {
+    "reached_residents": 1492686,
+    "disc_radius_m": 10192,
+    "disc_share_area_reached": 0.431,
+    "disc_share_residents_reached": 0.516,
+    "disc_share_unreached_area_empty": 0.25,
+    "local_share_area_reached": 0.425,
+    "local_share_residents_reached": 0.563,
+    "local_share_unreached_area_empty": 0.265,
+    "disc_causes_share": {
+     "far_rail": 0.096,
+     "bus_tram": 0.403,
+     "last_mile_walk": 0.231,
+     "transfers": 0.026,
+     "other": 0.244,
+     "no_journey": 0.0
+    },
+    "local_causes_share": {
+     "far_rail": 0.004,
+     "bus_tram": 0.575,
+     "last_mile_walk": 0.294,
+     "transfers": 0.0,
+     "other": 0.126,
+     "no_journey": 0.0
+    },
+    "disc_feeder_share": 0.717,
+    "local_feeder_share": 0.77
+   }
+  },
+  {
+   "lat": 48.794,
+   "lon": 2.4455,
+   "m_from_main": 404,
+   "30": {
+    "reached_residents": 253320,
+    "disc_radius_m": 4913,
+    "disc_share_area_reached": 0.311,
+    "disc_share_residents_reached": 0.458,
+    "disc_share_unreached_area_empty": 0.265,
+    "local_share_area_reached": 0.339,
+    "local_share_residents_reached": 0.458,
+    "local_share_unreached_area_empty": 0.187,
+    "disc_causes_share": {
+     "far_rail": 0.0,
+     "bus_tram": 0.712,
+     "last_mile_walk": 0.142,
+     "transfers": 0.0,
+     "other": 0.146,
+     "no_journey": 0.0
+    },
+    "local_causes_share": {
+     "far_rail": 0.0,
+     "bus_tram": 0.715,
+     "last_mile_walk": 0.142,
+     "transfers": 0.0,
+     "other": 0.144,
+     "no_journey": 0.0
+    },
+    "disc_feeder_share": 0.892,
+    "local_feeder_share": 0.892
+   },
+   "35": {
+    "reached_residents": 510621,
+    "disc_radius_m": 6139,
+    "disc_share_area_reached": 0.407,
+    "disc_share_residents_reached": 0.539,
+    "disc_share_unreached_area_empty": 0.225,
+    "local_share_area_reached": 0.429,
+    "local_share_residents_reached": 0.526,
+    "local_share_unreached_area_empty": 0.153,
+    "disc_causes_share": {
+     "far_rail": 0.003,
+     "bus_tram": 0.626,
+     "last_mile_walk": 0.2,
+     "transfers": 0.0,
+     "other": 0.171,
+     "no_journey": 0.0
+    },
+    "local_causes_share": {
+     "far_rail": 0.003,
+     "bus_tram": 0.63,
+     "last_mile_walk": 0.194,
+     "transfers": 0.0,
+     "other": 0.173,
+     "no_journey": 0.0
+    },
+    "disc_feeder_share": 0.947,
+    "local_feeder_share": 0.945
+   },
+   "40": {
+    "reached_residents": 950394,
+    "disc_radius_m": 7911,
+    "disc_share_area_reached": 0.47,
+    "disc_share_residents_reached": 0.555,
+    "disc_share_unreached_area_empty": 0.205,
+    "local_share_area_reached": 0.473,
+    "local_share_residents_reached": 0.565,
+    "local_share_unreached_area_empty": 0.175,
+    "disc_causes_share": {
+     "far_rail": 0.0,
+     "bus_tram": 0.496,
+     "last_mile_walk": 0.253,
+     "transfers": 0.0,
+     "other": 0.251,
+     "no_journey": 0.0
+    },
+    "local_causes_share": {
+     "far_rail": 0.0,
+     "bus_tram": 0.552,
+     "last_mile_walk": 0.291,
+     "transfers": 0.0,
+     "other": 0.156,
+     "no_journey": 0.0
+    },
+    "disc_feeder_share": 0.922,
+    "local_feeder_share": 0.923
+   }
+  }
+ ],
+ "definitions": {
+  "disc": "disc round the origin, radius = 90th percentile of crow-fly distance of residents reached within T",
+  "hull": "convex hull of the centres of the cells reached within T",
+  "local": "the disc without Paris (département 75)",
+  "near_miss": "unreached at T, reached within T + 5",
+  "causes": "The main cause a populated cell is beyond T, in this order (the first that applies):\n    far_rail: the ride in metro, GPE, RER and trains alone is over T - 15 min (no local transit\n        can bring it within T: 15 min is the least the two ends cost);\n    bus_tram: the median journey rides a bus or a tram: local transit exists and is the best\n        there is, but the whole is still over T (slow or infrequent: see bus_kmh, bus_wait);\n    last_mile_walk: the journey ends at a rail stop followed by a walk of over 10 min: no bus\n        beats walking from the station;\n    transfers: three rides or more, all by rail;\n    other: a rail journey with at most one transfer and a short walk at the end: time lost at\n        the start and in the transfer.",
+  "counterfactual": {
+   "feeder": "min over rail stations (heavy rail, GPE) of platform time + 2.5 min wait + 1.3 x crow-fly at 20 km/h + 2.0 min walk",
+   "feeder_nearest": "the same from the nearest station only",
+   "cautious": "feeder or bike plus counterfactual_margin_min (the upper quartile of model minus walk counterfactual)",
+   "bike": "platform time + 2.0 min + 1.3 x crow-fly at 15 km/h",
+   "walkcf": "platform time + 1.3 x crow-fly at 4.8 km/h (consistency check)"
+  }
+ },
+ "stations_reached": {
+  "30": 89,
+  "35": 159,
+  "40": 244,
+  "45": 348
+ }
+}

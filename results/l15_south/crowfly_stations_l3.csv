@@ -1,0 +1,6 @@
+station,radius_m,unreached_current,kmh_current,kmh_ratio_current,min_current,entrance_to_platform_min,entrances,origins,pop
+Péreire Levallois,3000,0,5.99,5.95,18.7,1.4,3,155,507048
+Opéra,3000,0,7.0,6.96,18.3,2.5,3,164,593244
+Arts et Métiers,3000,0,6.77,6.7,17.6,2.9,5,162,659560
+Parmentier,3000,0,5.89,5.95,18.9,1.8,1,168,755384
+Gambetta,3000,0,5.78,5.77,19.7,3.2,5,168,730476

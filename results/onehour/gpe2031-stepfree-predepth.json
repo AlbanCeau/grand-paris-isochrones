@@ -1,0 +1,179 @@
+{
+ "name": "onehour/gpe2031-stepfree-predepth",
+ "headline": {
+  "minutes": 60,
+  "residents": 2055461.5,
+  "share": 0.1736,
+  "jobs": 2105808.6457,
+  "cells": 2918,
+  "cells_populated": 2634,
+  "cells_jobs_only": 223,
+  "cells_empty_neighbours": 61,
+  "best_seed": "Nation",
+  "near_miss_residents": {
+   "1-1 min": 186141.0,
+   "2-5 min": 866308.0,
+   "6-15 min": 2573736.5
+  },
+  "network": "84f1250dea7a0232"
+ },
+ "tables": {
+  "starts": [
+   {
+    "seed": "Châtelet - Les Halles",
+    "candidates": 20926,
+    "candidates_M": 7.8845,
+    "start": "peel",
+    "start_M": 1.9657,
+    "final_M": 2.0532,
+    "cells": 2856,
+    "ball_M": 1.5348,
+    "ball_feasible": false,
+    "seconds": 4
+   },
+   {
+    "seed": "Châtelet - Les Halles",
+    "candidates": 20926,
+    "candidates_M": 7.8845,
+    "start": "grow",
+    "start_M": 1.5296,
+    "final_M": 2.0487,
+    "cells": 2860,
+    "ball_M": 1.5348,
+    "ball_feasible": false,
+    "seconds": 4
+   },
+   {
+    "seed": "Nation",
+    "candidates": 17295,
+    "candidates_M": 7.0919,
+    "start": "peel",
+    "start_M": 1.9674,
+    "final_M": 2.0532,
+    "cells": 2856,
+    "ball_M": 0.8534,
+    "ball_feasible": true,
+    "seconds": 3
+   },
+   {
+    "seed": "Nation",
+    "candidates": 17295,
+    "candidates_M": 7.0919,
+    "start": "grow",
+    "start_M": 0.8534,
+    "final_M": 2.0555,
+    "cells": 2857,
+    "ball_M": 0.8534,
+    "ball_feasible": true,
+    "seconds": 3
+   },
+   {
+    "seed": "Charles de Gaulle - Étoile",
+    "candidates": 16823,
+    "candidates_M": 7.0003,
+    "start": "peel",
+    "start_M": 1.9694,
+    "final_M": 2.0532,
+    "cells": 2856,
+    "ball_M": 0.8705,
+    "ball_feasible": true,
+    "seconds": 3
+   },
+   {
+    "seed": "Charles de Gaulle - Étoile",
+    "candidates": 16823,
+    "candidates_M": 7.0003,
+    "start": "grow",
+    "start_M": 0.8705,
+    "final_M": 2.0553,
+    "cells": 2876,
+    "ball_M": 0.8705,
+    "ball_feasible": true,
+    "seconds": 3
+   },
+   {
+    "seed": "Rosa Parks",
+    "candidates": 14344,
+    "candidates_M": 6.3875,
+    "start": "peel",
+    "start_M": 1.9713,
+    "final_M": 2.0532,
+    "cells": 2856,
+    "ball_M": 0.6264,
+    "ball_feasible": true,
+    "seconds": 2
+   },
+   {
+    "seed": "Rosa Parks",
+    "candidates": 14344,
+    "candidates_M": 6.3875,
+    "start": "grow",
+    "start_M": 0.6264,
+    "final_M": 2.0379,
+    "cells": 2867,
+    "ball_M": 0.6264,
+    "ball_feasible": true,
+    "seconds": 2
+   },
+   {
+    "seed": "La Défense",
+    "candidates": 15340,
+    "candidates_M": 6.5767,
+    "start": "peel",
+    "start_M": 1.971,
+    "final_M": 2.0532,
+    "cells": 2856,
+    "ball_M": 0.7326,
+    "ball_feasible": true,
+    "seconds": 2
+   },
+   {
+    "seed": "La Défense",
+    "candidates": 15340,
+    "candidates_M": 6.5767,
+    "start": "grow",
+    "start_M": 0.7326,
+    "final_M": 2.0088,
+    "cells": 2873,
+    "ball_M": 0.7326,
+    "ball_feasible": true,
+    "seconds": 3
+   },
+   {
+    "seed": "Denfert-Rochereau",
+    "candidates": 15319,
+    "candidates_M": 6.5391,
+    "start": "peel",
+    "start_M": 1.971,
+    "final_M": 2.0532,
+    "cells": 2856,
+    "ball_M": 0.6709,
+    "ball_feasible": true,
+    "seconds": 3
+   },
+   {
+    "seed": "Denfert-Rochereau",
+    "candidates": 15319,
+    "candidates_M": 6.5391,
+    "start": "grow",
+    "start_M": 0.6709,
+    "final_M": 1.8788,
+    "cells": 2612,
+    "ball_M": 0.6709,
+    "ball_feasible": true,
+    "seconds": 3
+   }
+  ]
+ },
+ "stamp": {
+  "script": "run.py",
+  "argv": [
+   "--scenario",
+   "gpe2031-stepfree"
+  ],
+  "scenario": "gpe2031-stepfree",
+  "commit": "297fa8c-dirty",
+  "time": "2026-12-17T23:25:14",
+  "matrix": "f0540c93d3bfaea8"
+ }
+}

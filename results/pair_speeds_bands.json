@@ -1,0 +1,225 @@
+{
+ "name": "pair_speeds_bands",
+ "headline": {
+  "paris_inside_peripherique_current": {
+   "0.5-1 km": 3.84,
+   "1-2 km": 4.73,
+   "2-3 km": 6.12,
+   "3-4 km": 7.28,
+   "4-5 km": 8.23,
+   "5-6 km": 9.04,
+   "6-8 km": 10.14,
+   "8-10 km": 11.48,
+   "10-12 km": 12.13,
+   "12-15 km": 11.6,
+   "15-20 km": null,
+   "20-25 km": null,
+   "25-30 km": null
+  },
+  "petite_couronne_current": {
+   "0.5-1 km": 3.63,
+   "1-2 km": 4.17,
+   "2-3 km": 5.01,
+   "3-4 km": 5.75,
+   "4-5 km": 6.4,
+   "5-6 km": 7.0,
+   "6-8 km": 7.86,
+   "8-10 km": 9.02,
+   "10-12 km": 10.29,
+   "12-15 km": 11.93,
+   "15-20 km": 14.21,
+   "20-25 km": 16.63,
+   "25-30 km": 18.19
+  },
+  "petite_couronne_gpe2031": {
+   "0.5-1 km": 3.63,
+   "1-2 km": 4.18,
+   "2-3 km": 5.09,
+   "3-4 km": 5.96,
+   "4-5 km": 6.8,
+   "5-6 km": 7.62,
+   "6-8 km": 8.81,
+   "8-10 km": 10.34,
+   "10-12 km": 11.81,
+   "12-15 km": 13.46,
+   "15-20 km": 15.67,
+   "20-25 km": 17.8,
+   "25-30 km": 19.07
+  }
+ },
+ "tables": {
+  "bands": [
+   {
+    "band": "0.5-1 km",
+    "paris_inside_peripherique_current_kmh": 3.84,
+    "paris_inside_peripherique_current_pairs": 77856,
+    "paris_inside_peripherique_current_unreached_share": 0.0,
+    "petite_couronne_current_kmh": 3.63,
+    "petite_couronne_current_pairs": 437050,
+    "petite_couronne_current_unreached_share": 0.0,
+    "petite_couronne_gpe2031_kmh": 3.63,
+    "petite_couronne_gpe2031_pairs": 437050,
+    "petite_couronne_gpe2031_unreached_share": 0.0
+   },
+   {
+    "band": "1-2 km",
+    "paris_inside_peripherique_current_kmh": 4.73,
+    "paris_inside_peripherique_current_pairs": 338192,
+    "paris_inside_peripherique_current_unreached_share": 0.0,
+    "petite_couronne_current_kmh": 4.17,
+    "petite_couronne_current_pairs": 1924644,
+    "petite_couronne_current_unreached_share": 0.0,
+    "petite_couronne_gpe2031_kmh": 4.18,
+    "petite_couronne_gpe2031_pairs": 1924644,
+    "petite_couronne_gpe2031_unreached_share": 0.0
+   },
+   {
+    "band": "2-3 km",
+    "paris_inside_peripherique_current_kmh": 6.12,
+    "paris_inside_peripherique_current_pairs": 475902,
+    "paris_inside_peripherique_current_unreached_share": 0.0,
+    "petite_couronne_current_kmh": 5.01,
+    "petite_couronne_current_pairs": 2897299,
+    "petite_couronne_current_unreached_share": 0.0,
+    "petite_couronne_gpe2031_kmh": 5.09,
+    "petite_couronne_gpe2031_pairs": 2897299,
+    "petite_couronne_gpe2031_unreached_share": 0.0
+   },
+   {
+    "band": "3-4 km",
+    "paris_inside_peripherique_current_kmh": 7.28,
+    "paris_inside_peripherique_current_pairs": 552200,
+    "paris_inside_peripherique_current_unreached_share": 0.0,
+    "petite_couronne_current_kmh": 5.75,
+    "petite_couronne_current_pairs": 3692391,
+    "petite_couronne_current_unreached_share": 0.0,
+    "petite_couronne_gpe2031_kmh": 5.96,
+    "petite_couronne_gpe2031_pairs": 3692391,
+    "petite_couronne_gpe2031_unreached_share": 0.0
+   },
+   {
+    "band": "4-5 km",
+    "paris_inside_peripherique_current_kmh": 8.23,
+    "paris_inside_peripherique_current_pairs": 562432,
+    "paris_inside_peripherique_current_unreached_share": 0.0,
+    "petite_couronne_current_kmh": 6.4,
+    "petite_couronne_current_pairs": 4258346,
+    "petite_couronne_current_unreached_share": 0.0,
+    "petite_couronne_gpe2031_kmh": 6.8,
+    "petite_couronne_gpe2031_pairs": 4258347,
+    "petite_couronne_gpe2031_unreached_share": 0.0
+   },
+   {
+    "band": "5-6 km",
+    "paris_inside_peripherique_current_kmh": 9.04,
+    "paris_inside_peripherique_current_pairs": 535850,
+    "paris_inside_peripherique_current_unreached_share": 0.0,
+    "petite_couronne_current_kmh": 7.0,
+    "petite_couronne_current_pairs": 4811139,
+    "petite_couronne_current_unreached_share": 0.0,
+    "petite_couronne_gpe2031_kmh": 7.62,
+    "petite_couronne_gpe2031_pairs": 4811193,
+    "petite_couronne_gpe2031_unreached_share": 0.0
+   },
+   {
+    "band": "6-8 km",
+    "paris_inside_peripherique_current_kmh": 10.14,
+    "paris_inside_peripherique_current_pairs": 776070,
+    "paris_inside_peripherique_current_unreached_share": 0.0,
+    "petite_couronne_current_kmh": 7.86,
+    "petite_couronne_current_pairs": 10572745,
+    "petite_couronne_current_unreached_share": 0.0,
+    "petite_couronne_gpe2031_kmh": 8.81,
+    "petite_couronne_gpe2031_pairs": 10572871,
+    "petite_couronne_gpe2031_unreached_share": 0.0
+   },
+   {
+    "band": "8-10 km",
+    "paris_inside_peripherique_current_kmh": 11.48,
+    "paris_inside_peripherique_current_pairs": 273406,
+    "paris_inside_peripherique_current_unreached_share": 0.0,
+    "petite_couronne_current_kmh": 9.02,
+    "petite_couronne_current_pairs": 11276141,
+    "petite_couronne_current_unreached_share": 0.0,
+    "petite_couronne_gpe2031_kmh": 10.34,
+    "petite_couronne_gpe2031_pairs": 11276278,
+    "petite_couronne_gpe2031_unreached_share": 0.0
+   },
+   {
+    "band": "10-12 km",
+    "paris_inside_peripherique_current_kmh": 12.13,
+    "paris_inside_peripherique_current_pairs": 31072,
+    "paris_inside_peripherique_current_unreached_share": 0.0,
+    "petite_couronne_current_kmh": 10.29,
+    "petite_couronne_current_pairs": 12027239,
+    "petite_couronne_current_unreached_share": 0.0,
+    "petite_couronne_gpe2031_kmh": 11.81,
+    "petite_couronne_gpe2031_pairs": 12027706,
+    "petite_couronne_gpe2031_unreached_share": 0.0
+   },
+   {
+    "band": "12-15 km",
+    "paris_inside_peripherique_current_kmh": 11.6,
+    "paris_inside_peripherique_current_pairs": 4,
+    "paris_inside_peripherique_current_unreached_share": 0.0,
+    "petite_couronne_current_kmh": 11.93,
+    "petite_couronne_current_pairs": 19579794,
+    "petite_couronne_current_unreached_share": 0.0,
+    "petite_couronne_gpe2031_kmh": 13.46,
+    "petite_couronne_gpe2031_pairs": 19597049,
+    "petite_couronne_gpe2031_unreached_share": 0.0
+   },
+   {
+    "band": "15-20 km",
+    "paris_inside_peripherique_current_kmh": null,
+    "paris_inside_peripherique_current_pairs": 0,
+    "paris_inside_peripherique_current_unreached_share": 0.0,
+    "petite_couronne_current_kmh": 14.21,
+    "petite_couronne_current_pairs": 32338343,
+    "petite_couronne_current_unreached_share": 0.001,
+    "petite_couronne_gpe2031_kmh": 15.67,
+    "petite_couronne_gpe2031_pairs": 32597221,
+    "petite_couronne_gpe2031_unreached_share": 0.0
+   },
+   {
+    "band": "20-25 km",
+    "paris_inside_peripherique_current_kmh": null,
+    "paris_inside_peripherique_current_pairs": 0,
+    "paris_inside_peripherique_current_unreached_share": 0.0,
+    "petite_couronne_current_kmh": 16.63,
+    "petite_couronne_current_pairs": 21737854,
+    "petite_couronne_current_unreached_share": 0.007,
+    "petite_couronne_gpe2031_kmh": 17.8,
+    "petite_couronne_gpe2031_pairs": 22437516,
+    "petite_couronne_gpe2031_unreached_share": 0.001
+   },
+   {
+    "band": "25-30 km",
+    "paris_inside_peripherique_current_kmh": null,
+    "paris_inside_peripherique_current_pairs": 0,
+    "paris_inside_peripherique_current_unreached_share": 0.0,
+    "petite_couronne_current_kmh": 18.19,
+    "petite_couronne_current_pairs": 8432632,
+    "petite_couronne_current_unreached_share": 0.017,
+    "petite_couronne_gpe2031_kmh": 19.07,
+    "petite_couronne_gpe2031_pairs": 8784887,
+    "petite_couronne_gpe2031_unreached_share": 0.004
+   }
+  ]
+ },
+ "stamp": {
+  "script": "pair_speeds.py",
+  "argv": [
+   "--bands",
+   "current",
+   "gpe2031"
+  ],
+  "scenario": "current",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T00:44:01",
+  "matrices": {
+   "current": "ac0d644cea6e7a6e",
+   "gpe2031": "fbf253300052a541"
+  }
+ }
+}

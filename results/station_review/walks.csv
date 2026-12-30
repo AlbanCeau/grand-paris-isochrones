@@ -1,0 +1,98 @@
+order,slug,station,line,entrance,entrance_id,idfm_s,idfm_m,model_s,nearest_s,median_s,platforms,gaps,unreached,snap_m
+1,villejuif-gustave-roussy,Villejuif - Gustave Roussy,14,Institut Gustave Roussy,IDFM:StopPlaceEntrance:50210365,18.0,17.27,165.0,,,0,0,0,18.3
+1,villejuif-gustave-roussy,Villejuif - Gustave Roussy,14,Institut Gustave Roussy,IDFM:StopPlaceEntrance:50210366,40.0,38.55,187.0,,,0,0,0,7.1
+1,villejuif-gustave-roussy,Villejuif - Gustave Roussy,14,Parc des Hautes-Bruyères,IDFM:StopPlaceEntrance:50210367,64.0,61.14,211.0,,,0,0,0,3.4
+1,villejuif-gustave-roussy,Villejuif - Gustave Roussy,14,Parc des Hautes-Bruyères,IDFM:StopPlaceEntrance:50210368,66.0,62.98,213.0,,,0,0,0,1.1
+1,villejuif-gustave-roussy,Villejuif - Gustave Roussy,14,Chemin de la Redoute,IDFM:StopPlaceEntrance:50210369,44.0,42.19,191.0,,,0,0,0,2.9
+1,villejuif-gustave-roussy,Villejuif - Gustave Roussy,14,Chemin de la Redoute,IDFM:StopPlaceEntrance:50210370,17.0,16.67,164.0,,,0,0,0,4.6
+2,saint-mande,Saint-Mandé,1,pl. de la Prévoyance,IDFM:StopPlaceEntrance:50148004,121.0,114.58,145.0,24.0,28.0,3,0,2,1.5
+2,saint-mande,Saint-Mandé,1,r. du Parc,IDFM:StopPlaceEntrance:50148005,90.0,85.36,114.0,32.0,35.0,3,0,2,20.3
+2,saint-mande,Saint-Mandé,1,av. du Gén. de Gaulle,IDFM:StopPlaceEntrance:50148007,168.0,159.18,192.0,48.0,72.0,3,1,2,14.9
+2,saint-mande,Saint-Mandé,1,av. Joffre,IDFM:StopPlaceEntrance:50148008,176.0,166.64,200.0,57.0,82.0,3,1,2,9.7
+3,villejuif-paul-vaillant-couturier,Villejuif Paul Vaillant-Couturier,7,boulevard Maxime Gorki,IDFM:StopPlaceEntrance:50148148,16.0,16.01,64.0,,,0,0,0,7.6
+3,villejuif-paul-vaillant-couturier,Villejuif Paul Vaillant-Couturier,7,boulevard Maxime Gorki,IDFM:StopPlaceEntrance:50148149,15.0,15.03,63.0,,,0,0,0,26.6
+3,villejuif-paul-vaillant-couturier,Villejuif Paul Vaillant-Couturier,7,boulevard Maxime Gorki / côté des n° pairs,IDFM:StopPlaceEntrance:50148864,28.0,26.43,76.0,,,0,0,0,17.2
+4,daumesnil,Daumesnil,6,r. Claude Decaen,IDFM:StopPlaceEntrance:50148045,39.0,37.03,87.0,,,0,0,0,8.0
+4,daumesnil,Daumesnil,8,r. Claude Decaen,IDFM:StopPlaceEntrance:50148045,79.0,74.57,127.0,,,0,0,0,8.0
+4,daumesnil,Daumesnil,6,pl. Félix Éboué,IDFM:StopPlaceEntrance:50148046,66.0,62.99,114.0,,,0,0,0,8.9
+4,daumesnil,Daumesnil,8,pl. Félix Éboué,IDFM:StopPlaceEntrance:50148046,52.0,49.19,100.0,,,0,0,0,8.9
+4,daumesnil,Daumesnil,6,r. de Reuilly,IDFM:StopPlaceEntrance:50148047,153.0,144.72,201.0,,,0,0,0,7.3
+4,daumesnil,Daumesnil,8,r. de Reuilly,IDFM:StopPlaceEntrance:50148047,99.0,93.43,147.0,,,0,0,0,7.3
+4,daumesnil,Daumesnil,6,av. Daumesnil,IDFM:StopPlaceEntrance:50148048,29.0,28.17,77.0,,,0,0,0,7.4
+4,daumesnil,Daumesnil,8,av. Daumesnil,IDFM:StopPlaceEntrance:50148048,92.0,86.74,140.0,,,0,0,0,7.4
+5,sannois,Sannois,J,Esplanade de la Gare,IDFM:StopPlaceEntrance:50170286,97.0,91.72,97.0,19.0,103.0,2,0,0,0.6
+5,sannois,Sannois,J,Entrée / Sortie,IDFM:StopPlaceEntrance:50170360,97.0,92.21,97.0,2.0,40.0,2,0,0,2.9
+5,sannois,Sannois,J,pl. Salvador Allende,IDFM:StopPlaceEntrance:50170747,104.0,98.21,104.0,12.0,38.0,2,0,0,1.2
+5,sannois,Sannois,J,pl. Salvador Allende,IDFM:StopPlaceEntrance:50170748,70.0,66.87,70.0,8.0,46.0,2,0,0,5.6
+5,sannois,Sannois,J,r. du Maréchal Foch,IDFM:StopPlaceEntrance:50171183,181.0,171.04,181.0,43.0,90.0,2,0,0,10.4
+5,sannois,Sannois,J,r. du Maréchal Foch,IDFM:StopPlaceEntrance:50171184,109.0,103.36,109.0,70.0,104.0,2,0,0,1.8
+5,sannois,Sannois,J,r. du Maréchal Foch,IDFM:StopPlaceEntrance:50171185,119.0,112.31,119.0,11.0,46.0,2,0,0,15.1
+6,maisons-alfort-stade,Maisons-Alfort - Stade,8,avenue du Général Leclerc / côté des n° pairs,IDFM:StopPlaceEntrance:50148222,36.0,34.04,84.0,,,0,0,0,10.3
+6,maisons-alfort-stade,Maisons-Alfort - Stade,8,avenue du Général Leclerc / côté des n° impairs,IDFM:StopPlaceEntrance:50148223,36.0,34.19,84.0,,,0,0,0,9.5
+6,maisons-alfort-stade,Maisons-Alfort - Stade,8,avenue du Général Leclerc / côté des n° pairs,IDFM:StopPlaceEntrance:50210116,80.0,75.78,128.0,,,0,0,0,17.3
+7,monceau,Monceau,2,pl de la République-Dominicaine,IDFM:StopPlaceEntrance:50147937,30.0,28.82,78.0,,,0,0,0,3.7
+8,villeneuve-le-roi,Villeneuve-le-Roi,C,Chemin Latéral,IDFM:StopPlaceEntrance:50170266,31.0,29.31,31.0,16.0,44.0,2,0,0,9.0
+8,villeneuve-le-roi,Villeneuve-le-Roi,C,Chemin Latéral,IDFM:StopPlaceEntrance:50170267,31.0,29.48,31.0,31.0,41.0,2,0,0,3.4
+8,villeneuve-le-roi,Villeneuve-le-Roi,C,pl. de la Gare (pl. Lénine),IDFM:StopPlaceEntrance:50170618,37.0,35.05,37.0,12.0,49.0,2,0,0,8.4
+8,villeneuve-le-roi,Villeneuve-le-Roi,C,pl. Lénine,IDFM:StopPlaceEntrance:50170729,21.0,19.89,21.0,18.0,31.0,2,0,0,5.6
+9,saint-augustin,Saint-Augustin,9,bd Malesherbes,IDFM:StopPlaceEntrance:50148289,34.0,32.24,82.0,,,0,0,0,3.2
+9,saint-augustin,Saint-Augustin,9,bd Malesherbes,IDFM:StopPlaceEntrance:50210133,21.0,20.61,69.0,,,0,0,0,3.7
+9,saint-augustin,Saint-Augustin,9,bd Haussmann,IDFM:StopPlaceEntrance:50210134,27.0,25.85,75.0,,,0,0,0,1.1
+10,colombes,Colombes,J,av. Menelotte,IDFM:StopPlaceEntrance:50170209,55.0,52.59,55.0,13.0,13.0,1,1,0,0.7
+10,colombes,Colombes,J,r. Saint-Denis,IDFM:StopPlaceEntrance:50171282,85.0,80.99,85.0,35.0,35.0,1,0,0,3.8
+10,colombes,Colombes,J,r. Saint-Denis,IDFM:StopPlaceEntrance:50171283,14.0,13.85,14.0,47.0,47.0,1,0,0,2.2
+11,saint-sebastien-froissart,Saint-Sébastien - Froissart,8,r. Froissart,IDFM:StopPlaceEntrance:50148186,39.0,37.04,87.0,,,0,0,0,9.2
+11,saint-sebastien-froissart,Saint-Sébastien - Froissart,8,r. Saint-Sébastien,IDFM:StopPlaceEntrance:50148187,22.0,21.45,70.0,,,0,0,0,7.5
+12,falguiere,Falguière,12,pl. Camille-Claudel,IDFM:StopPlaceEntrance:50148439,21.0,20.61,69.0,,,0,0,2,2.8
+13,saint-cloud,Saint-Cloud,L,av. Pozzo di Borgo / r. Alexandre Coutureau / r. Armengaud,IDFM:StopPlaceEntrance:50170213,115.0,108.76,115.0,84.0,88.0,2,0,0,18.7
+13,saint-cloud,Saint-Cloud,U,av. Pozzo di Borgo / r. Alexandre Coutureau / r. Armengaud,IDFM:StopPlaceEntrance:50170213,115.0,108.76,115.0,84.0,88.0,2,0,0,18.7
+13,saint-cloud,Saint-Cloud,L,r. Dailly,IDFM:StopPlaceEntrance:50170781,159.0,150.41,159.0,121.0,126.0,2,0,0,7.3
+13,saint-cloud,Saint-Cloud,U,r. Dailly,IDFM:StopPlaceEntrance:50170781,159.0,150.41,159.0,121.0,126.0,2,0,0,7.3
+14,gare-du-nord,Gare du Nord,4,r. de Saint-Quentin,IDFM:StopPlaceEntrance:50147778,66.0,62.19,114.0,,,0,0,2,8.8
+14,gare-du-nord,Gare du Nord,5,r. de Saint-Quentin,IDFM:StopPlaceEntrance:50147778,107.0,101.37,155.0,,,0,0,2,8.8
+14,gare-du-nord,Gare du Nord,B,r. de Saint-Quentin,IDFM:StopPlaceEntrance:50147778,388.0,365.7,436.0,,,0,0,2,8.8
+14,gare-du-nord,Gare du Nord,D,r. de Saint-Quentin,IDFM:StopPlaceEntrance:50147778,388.0,365.7,436.0,,,0,0,2,8.8
+14,gare-du-nord,Gare du Nord,H,r. de Saint-Quentin,IDFM:StopPlaceEntrance:50147778,388.0,365.7,436.0,,,0,0,2,8.8
+14,gare-du-nord,Gare du Nord,K,r. de Saint-Quentin,IDFM:StopPlaceEntrance:50147778,388.0,365.7,436.0,,,0,0,2,8.8
+14,gare-du-nord,Gare du Nord,TER,r. de Saint-Quentin,IDFM:StopPlaceEntrance:50147778,306.0,288.83,306.0,,,0,0,3,8.8
+14,gare-du-nord,Gare du Nord,4,r. du Fbg Saint-Denis,IDFM:StopPlaceEntrance:50147779,18.0,17.17,66.0,,,0,0,2,11.2
+14,gare-du-nord,Gare du Nord,5,r. du Fbg Saint-Denis,IDFM:StopPlaceEntrance:50147779,55.0,52.04,103.0,,,0,0,2,11.2
+14,gare-du-nord,Gare du Nord,B,r. du Fbg Saint-Denis,IDFM:StopPlaceEntrance:50147779,412.0,388.91,460.0,,,0,0,2,11.2
+14,gare-du-nord,Gare du Nord,D,r. du Fbg Saint-Denis,IDFM:StopPlaceEntrance:50147779,412.0,388.91,460.0,,,0,0,2,11.2
+14,gare-du-nord,Gare du Nord,H,r. du Fbg Saint-Denis,IDFM:StopPlaceEntrance:50147779,412.0,388.91,460.0,,,0,0,2,11.2
+14,gare-du-nord,Gare du Nord,K,r. du Fbg Saint-Denis,IDFM:StopPlaceEntrance:50147779,412.0,388.91,460.0,,,0,0,2,11.2
+14,gare-du-nord,Gare du Nord,TER,r. du Fbg Saint-Denis,IDFM:StopPlaceEntrance:50147779,333.0,314.2,333.0,,,0,0,3,11.2
+14,gare-du-nord,Gare du Nord,4,bd de Denain,IDFM:StopPlaceEntrance:50147780,226.0,213.44,274.0,,,0,0,2,8.7
+14,gare-du-nord,Gare du Nord,5,bd de Denain,IDFM:StopPlaceEntrance:50147780,265.0,250.25,313.0,,,0,0,2,8.7
+14,gare-du-nord,Gare du Nord,B,bd de Denain,IDFM:StopPlaceEntrance:50147780,421.0,396.66,469.0,,,0,0,2,8.7
+14,gare-du-nord,Gare du Nord,D,bd de Denain,IDFM:StopPlaceEntrance:50147780,421.0,396.66,469.0,,,0,0,2,8.7
+14,gare-du-nord,Gare du Nord,H,bd de Denain,IDFM:StopPlaceEntrance:50147780,421.0,396.66,469.0,,,0,0,2,8.7
+14,gare-du-nord,Gare du Nord,K,bd de Denain,IDFM:StopPlaceEntrance:50147780,421.0,396.66,469.0,,,0,0,2,8.7
+14,gare-du-nord,Gare du Nord,TER,bd de Denain,IDFM:StopPlaceEntrance:50147780,345.0,325.84,345.0,,,0,0,3,8.7
+14,gare-du-nord,Gare du Nord,4,r. de Dunkerque,IDFM:StopPlaceEntrance:50147781,187.0,176.67,235.0,,,0,0,2,8.7
+14,gare-du-nord,Gare du Nord,5,r. de Dunkerque,IDFM:StopPlaceEntrance:50147781,227.0,214.17,275.0,,,0,0,2,8.7
+14,gare-du-nord,Gare du Nord,B,r. de Dunkerque,IDFM:StopPlaceEntrance:50147781,410.0,386.69,458.0,,,0,0,2,8.7
+14,gare-du-nord,Gare du Nord,D,r. de Dunkerque,IDFM:StopPlaceEntrance:50147781,410.0,386.69,458.0,,,0,0,2,8.7
+14,gare-du-nord,Gare du Nord,H,r. de Dunkerque,IDFM:StopPlaceEntrance:50147781,410.0,386.69,458.0,,,0,0,2,8.7
+14,gare-du-nord,Gare du Nord,K,r. de Dunkerque,IDFM:StopPlaceEntrance:50147781,410.0,386.69,458.0,,,0,0,2,8.7
+14,gare-du-nord,Gare du Nord,TER,r. de Dunkerque,IDFM:StopPlaceEntrance:50147781,332.0,313.24,332.0,,,0,0,3,8.7
+14,gare-du-nord,Gare du Nord,B,Cour des Taxis,IDFM:StopPlaceEntrance:50170276,357.0,336.37,405.0,238.0,262.0,2,0,0,7.8
+14,gare-du-nord,Gare du Nord,D,Cour des Taxis,IDFM:StopPlaceEntrance:50170276,357.0,336.37,405.0,238.0,262.0,2,0,0,7.8
+14,gare-du-nord,Gare du Nord,H,Cour des Taxis,IDFM:StopPlaceEntrance:50170276,357.0,336.37,405.0,238.0,262.0,2,0,0,7.8
+14,gare-du-nord,Gare du Nord,K,Cour des Taxis,IDFM:StopPlaceEntrance:50170276,357.0,336.37,405.0,238.0,262.0,2,0,0,7.8
+14,gare-du-nord,Gare du Nord,TER,Cour des Taxis,IDFM:StopPlaceEntrance:50170276,293.0,276.79,293.0,238.0,285.0,3,0,0,7.8
+14,gare-du-nord,Gare du Nord,B,Esplanade Napoléon III,IDFM:StopPlaceEntrance:50170424,358.0,338.02,406.0,196.0,218.0,2,0,0,6.1
+14,gare-du-nord,Gare du Nord,D,Esplanade Napoléon III,IDFM:StopPlaceEntrance:50170424,358.0,338.02,406.0,196.0,218.0,2,0,0,6.1
+14,gare-du-nord,Gare du Nord,H,Esplanade Napoléon III,IDFM:StopPlaceEntrance:50170424,358.0,338.02,406.0,196.0,218.0,2,0,0,6.1
+14,gare-du-nord,Gare du Nord,K,Esplanade Napoléon III,IDFM:StopPlaceEntrance:50170424,358.0,338.02,406.0,196.0,218.0,2,0,0,6.1
+14,gare-du-nord,Gare du Nord,TER,Esplanade Napoléon III,IDFM:StopPlaceEntrance:50170424,282.0,265.69,282.0,196.0,240.0,3,0,0,6.1
+14,gare-du-nord,Gare du Nord,B,r. de Maubeuge,IDFM:StopPlaceEntrance:50170864,192.0,180.91,240.0,206.0,218.0,2,0,0,2.5
+14,gare-du-nord,Gare du Nord,D,r. de Maubeuge,IDFM:StopPlaceEntrance:50170864,192.0,180.91,240.0,206.0,218.0,2,0,0,2.5
+14,gare-du-nord,Gare du Nord,H,r. de Maubeuge,IDFM:StopPlaceEntrance:50170864,192.0,180.91,240.0,206.0,218.0,2,0,0,2.5
+14,gare-du-nord,Gare du Nord,K,r. de Maubeuge,IDFM:StopPlaceEntrance:50170864,192.0,180.91,240.0,206.0,218.0,2,0,0,2.5
+14,gare-du-nord,Gare du Nord,TER,r. de Maubeuge,IDFM:StopPlaceEntrance:50170864,162.0,153.27,162.0,206.0,224.0,3,0,0,2.5
+15,bois-colombes,Bois-Colombes,J,r. des Bourguignons,IDFM:StopPlaceEntrance:50170904,111.0,105.07,111.0,32.0,35.0,2,0,0,0.9
+15,bois-colombes,Bois-Colombes,J,r. des Bourguignons,IDFM:StopPlaceEntrance:50170905,134.0,127.08,134.0,56.0,56.0,2,0,0,10.5
+15,bois-colombes,Bois-Colombes,J,r. d'Estienne D'orves (bâtiment voyageur secondaire),IDFM:StopPlaceEntrance:50171139,141.0,133.16,141.0,40.0,40.0,2,0,0,2.4
+15,bois-colombes,Bois-Colombes,J,r. du Général Leclerc,IDFM:StopPlaceEntrance:50171176,121.0,114.05,121.0,39.0,41.0,2,0,0,0.8
+15,bois-colombes,Bois-Colombes,J,r. du Général Leclerc,IDFM:StopPlaceEntrance:50171177,110.0,104.09,110.0,34.0,36.0,2,0,0,3.3

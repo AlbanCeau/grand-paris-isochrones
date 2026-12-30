@@ -1,0 +1,63 @@
+{
+ "name": "walking_cap/journeys-current-few_buses",
+ "headline": {
+  "where": "few_buses",
+  "departure": "2026-12-22 08:00",
+  "journeys": 800,
+  "longest_walk_median_min": 34.5333,
+  "saved_median_min": 2.0,
+  "minutes_median": 107.0
+ },
+ "tables": {
+  "longest_walk_pct": [
+   {
+    "band": "under 30",
+    "pct": 32.3186
+   },
+   {
+    "band": "30-35",
+    "pct": 20.8587
+   },
+   {
+    "band": "35-45",
+    "pct": 26.1496
+   },
+   {
+    "band": "45-60",
+    "pct": 16.0934
+   },
+   {
+    "band": "60 or more",
+    "pct": 4.5797
+   }
+  ],
+  "kind_pct": [
+   {
+    "kind": "all the way",
+    "pct": 2.7382
+   },
+   {
+    "kind": "to the first stop",
+    "pct": 64.9432
+   },
+   {
+    "kind": "under 30 min, by another way",
+    "pct": 32.3186
+   }
+  ]
+ },
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "journeys",
+   "--where",
+   "few_buses",
+   "--show",
+   "16",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "3f075bf",
+  "time": "2026-12-25T12:40:34"
+ }
+}

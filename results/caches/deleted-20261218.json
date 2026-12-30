@@ -1,0 +1,687 @@
+{
+ "deleted": "2026-12-18",
+ "why": "user: old caches, keep the hashes and the generation in the repo, delete the files",
+ "regenerate": "check out the commit the item was built at (commit_then; for matrices and networks pinned_in is the commit whose tests/test_cache_keys.py names them), then idf-transit --scenario <scenario> network / allpairs, which rebuild the same keys from the same inputs (the feed versions named in settings and feed fields). OSM and the IDFM GTFS download of 2026-12-04 are in data/raw (kept).",
+ "commit_then": "the last master commit before the item's modification time (an approximation: the code it was built with)",
+ "total_bytes": 29622915112,
+ "items": [
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/066084a1d85a3991",
+   "bytes": 711290880,
+   "modified": "2026-12-11T15:50:36",
+   "commit_then": "e40f233",
+   "key": "066084a1d85a3991",
+   "settings": {
+    "network": "94de385afcf1820748465384f1c646f0ca814de314c0fb767779945ecb646a7a.transport_network",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722
+   },
+   "scenario": "gpe2031",
+   "pinned_in": "77ff469"
+  },
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/09cad9d67e3d95e2",
+   "bytes": 670322688,
+   "modified": "2026-12-11T18:01:25",
+   "commit_then": "0606aca",
+   "key": "09cad9d67e3d95e2",
+   "settings": {
+    "network": "1ddbcc2c3d57dc569da24730233a657bd0b83c24e5ca7aff7037cf92feff8acd.transport_network",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722,
+    "cell_model": "stops"
+   },
+   "scenario": "l15s",
+   "pinned_in": "d6fe384"
+  },
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/3956bba120d504d9",
+   "bytes": 680230912,
+   "modified": "2026-12-11T18:38:02",
+   "commit_then": "0606aca",
+   "key": "3956bba120d504d9",
+   "settings": {
+    "network": "a65cf5248250ebe3c3d3fee65095bd205330049f156ad0307c5655043ed11910.transport_network",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722,
+    "cell_model": "stops"
+   },
+   "scenario": "gpe2029",
+   "pinned_in": "d6fe384"
+  },
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/5168a8c626a5e9a5",
+   "bytes": 583839744,
+   "modified": "2026-12-11T15:50:49",
+   "commit_then": "e40f233",
+   "key": "5168a8c626a5e9a5",
+   "settings": {
+    "network": "5f56708aaeec0aa82cc6a4420bcf583636b51c1c299aa0fb5325e721d274ed96.transport_network",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722,
+    "walks": "stepfree5"
+   },
+   "scenario": "a step-free network, 9 Dec (current-stepfree or gpe2031-stepfree, first version: not pinned in tests)",
+   "pinned_in": null
+  },
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/679445508821118b",
+   "bytes": 696975360,
+   "modified": "2026-12-11T15:51:06",
+   "commit_then": "e40f233",
+   "key": "679445508821118b",
+   "settings": {
+    "network": "ad0bb3a4b2fc502568db61ed351781045b351b4937ab6ed3a9056e4c4555a189.transport_network",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722
+   },
+   "scenario": "gpe2027",
+   "pinned_in": "77ff469"
+  },
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/68a4588f856eab27",
+   "bytes": 672030720,
+   "modified": "2026-12-11T18:19:37",
+   "commit_then": "0606aca",
+   "key": "68a4588f856eab27",
+   "settings": {
+    "network": "d0256693c4bc2dcb3c61fe9b71fa8c5c4f2f25984c53caabea068c712a0ac6b9.transport_network",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722,
+    "cell_model": "stops"
+   },
+   "scenario": "gpe2027",
+   "pinned_in": "d6fe384"
+  },
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/dbe4f244eb7ec535",
+   "bytes": 705413120,
+   "modified": "2026-12-11T15:51:23",
+   "commit_then": "e40f233",
+   "key": "dbe4f244eb7ec535",
+   "settings": {
+    "network": "18d95a38cf452b066395dfefb95ee565adec1fdaaceb902d99a1461e106ff323.transport_network",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722
+   },
+   "scenario": "gpe2029",
+   "pinned_in": "77ff469"
+  },
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/e24ead27d205bc8c",
+   "bytes": 688750592,
+   "modified": "2026-12-11T15:51:39",
+   "commit_then": "e40f233",
+   "key": "e24ead27d205bc8c",
+   "settings": {
+    "network": "61b0b1672c06333f6a0a41a324f89782f72cf3fc60263d2ee33eca232d298680.transport_network",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722
+   },
+   "scenario": "current",
+   "pinned_in": "77ff469"
+  },
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/e343c289976e753e",
+   "bytes": 604938240,
+   "modified": "2026-12-11T15:51:54",
+   "commit_then": "e40f233",
+   "key": "e343c289976e753e",
+   "settings": {
+    "network": "4792f84aec3098f349d578a81bdc66b6b2dde7596c99bcf449ffadc5e378ef50.transport_network",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722,
+    "walks": "stepfree5"
+   },
+   "scenario": "a step-free network, 9 Dec (current-stepfree or gpe2031-stepfree, first version: not pinned in tests)",
+   "pinned_in": null
+  },
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/fb2a35fd46ae4ea6",
+   "bytes": 695234560,
+   "modified": "2026-12-11T15:52:10",
+   "commit_then": "e40f233",
+   "key": "fb2a35fd46ae4ea6",
+   "settings": {
+    "network": "959efea9fb12e1720c223516d8013edb6e4dba7027e3e50e4783ee29d7f5a6aa.transport_network",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722
+   },
+   "scenario": "l15s",
+   "pinned_in": "77ff469"
+  },
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/b92ec5340123459b",
+   "bytes": 664133632,
+   "modified": "2026-12-11T17:43:02",
+   "commit_then": "0606aca",
+   "key": "b92ec5340123459b",
+   "settings": {
+    "network": "1e93b7ba27d3f075dbb01783cb7cdb42a4e17945ae13232cb41cfe27b7c92b04.transport_network",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722,
+    "cell_model": "stops"
+   },
+   "scenario": "current",
+   "pinned_in": "d6fe384"
+  },
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/c947fdc4bdcecac2",
+   "bytes": 685998080,
+   "modified": "2026-12-11T18:56:25",
+   "commit_then": "0606aca",
+   "key": "c947fdc4bdcecac2",
+   "settings": {
+    "network": "fd69737fc3520238f079c73141cd77dd1e1d5ab9dd38921b9b26500dfc37c4b1.transport_network",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722,
+    "cell_model": "stops"
+   },
+   "scenario": "gpe2031",
+   "pinned_in": "d6fe384"
+  },
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/6cd47727c603ceb6",
+   "bytes": 560963584,
+   "modified": "2026-12-11T19:09:53",
+   "commit_then": "0606aca",
+   "key": "6cd47727c603ceb6",
+   "settings": {
+    "network": "8533550225fd84fb(prefix; full digest lost 2026-12-17, restored from a listing)",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722,
+    "walks": "stepfree6",
+    "cell_model": "stops"
+   },
+   "scenario": "current-stepfree before the depth rule (access_rule_checks.py, D1-D4)",
+   "pinned_in": null
+  },
+  {
+   "kind": "allpairs matrix",
+   "path": "data/cache/allpairs/f0540c93d3bfaea8",
+   "bytes": 581234688,
+   "modified": "2026-12-11T19:23:42",
+   "commit_then": "0606aca",
+   "key": "f0540c93d3bfaea8",
+   "settings": {
+    "network": "84f1250dea7a0232(prefix; full digest lost 2026-12-17, restored from a listing)",
+    "departure": "2026-12-08T08:00:00",
+    "window_min": 60,
+    "percentile": 50,
+    "max_minutes": 120,
+    "max_walk_min": 30,
+    "walk_kmh": 4.7988,
+    "transfers": "idfm",
+    "service_days": "span",
+    "pathways": true,
+    "cells": 79722,
+    "walks": "stepfree6",
+    "cell_model": "stops"
+   },
+   "scenario": "gpe2031-stepfree before the depth rule (access_rule_checks.py, D1-D4)",
+   "pinned_in": null
+  },
+  {
+   "kind": "r5 network",
+   "path": "~/.cache/r5py/1ddbcc2c3d57dc569da24730233a657bd0b83c24e5ca7aff7037cf92feff8acd.transport_network",
+   "bytes": 2163560448,
+   "modified": "2026-12-11T14:54:50",
+   "commit_then": "e40f233",
+   "digest": "1ddbcc2c3d57dc569da24730233a657bd0b83c24e5ca7aff7037cf92feff8acd",
+   "scenario": "l15s",
+   "pinned_in": "d6fe384"
+  },
+  {
+   "kind": "r5 network warnings",
+   "path": "~/.cache/r5py/1ddbcc2c3d57dc569da24730233a657bd0b83c24e5ca7aff7037cf92feff8acd.warnings",
+   "bytes": 5
+  },
+  {
+   "kind": "r5 network",
+   "path": "~/.cache/r5py/a65cf5248250ebe3c3d3fee65095bd205330049f156ad0307c5655043ed11910.transport_network",
+   "bytes": 2167230464,
+   "modified": "2026-12-11T15:00:30",
+   "commit_then": "e40f233",
+   "digest": "a65cf5248250ebe3c3d3fee65095bd205330049f156ad0307c5655043ed11910",
+   "scenario": "gpe2029",
+   "pinned_in": "d6fe384"
+  },
+  {
+   "kind": "r5 network warnings",
+   "path": "~/.cache/r5py/a65cf5248250ebe3c3d3fee65095bd205330049f156ad0307c5655043ed11910.warnings",
+   "bytes": 5
+  },
+  {
+   "kind": "r5 network",
+   "path": "~/.cache/r5py/d0256693c4bc2dcb3c61fe9b71fa8c5c4f2f25984c53caabea068c712a0ac6b9.transport_network",
+   "bytes": 2166087680,
+   "modified": "2026-12-11T14:57:31",
+   "commit_then": "e40f233",
+   "digest": "d0256693c4bc2dcb3c61fe9b71fa8c5c4f2f25984c53caabea068c712a0ac6b9",
+   "scenario": "gpe2027",
+   "pinned_in": "d6fe384"
+  },
+  {
+   "kind": "r5 network warnings",
+   "path": "~/.cache/r5py/d0256693c4bc2dcb3c61fe9b71fa8c5c4f2f25984c53caabea068c712a0ac6b9.warnings",
+   "bytes": 5
+  },
+  {
+   "kind": "r5 network",
+   "path": "~/.cache/r5py/1e93b7ba27d3f075dbb01783cb7cdb42a4e17945ae13232cb41cfe27b7c92b04.transport_network",
+   "bytes": 360943616,
+   "modified": "2026-12-11T15:10:23",
+   "commit_then": "e40f233",
+   "digest": "1e93b7ba27d3f075dbb01783cb7cdb42a4e17945ae13232cb41cfe27b7c92b04",
+   "scenario": "current",
+   "pinned_in": "d6fe384"
+  },
+  {
+   "kind": "r5 network warnings",
+   "path": "~/.cache/r5py/1e93b7ba27d3f075dbb01783cb7cdb42a4e17945ae13232cb41cfe27b7c92b04.warnings",
+   "bytes": 5
+  },
+  {
+   "kind": "r5 network",
+   "path": "~/.cache/r5py/fd69737fc3520238f079c73141cd77dd1e1d5ab9dd38921b9b26500dfc37c4b1.transport_network",
+   "bytes": 2170327040,
+   "modified": "2026-12-11T14:52:44",
+   "commit_then": "e40f233",
+   "digest": "fd69737fc3520238f079c73141cd77dd1e1d5ab9dd38921b9b26500dfc37c4b1",
+   "scenario": "gpe2031",
+   "pinned_in": "d6fe384"
+  },
+  {
+   "kind": "r5 network warnings",
+   "path": "~/.cache/r5py/fd69737fc3520238f079c73141cd77dd1e1d5ab9dd38921b9b26500dfc37c4b1.warnings",
+   "bytes": 5
+  },
+  {
+   "kind": "r5 network",
+   "path": "~/.cache/r5py/8533550225fd84fb5dce791cf062a4a51a5370e86f10e43d75bb83e711869ae0.transport_network",
+   "bytes": 298446848,
+   "modified": "2026-12-11T15:12:03",
+   "commit_then": "e40f233",
+   "digest": "8533550225fd84fb5dce791cf062a4a51a5370e86f10e43d75bb83e711869ae0",
+   "scenario": "current-stepfree before the depth rule (access_rule_checks.py, D1-D4)",
+   "pinned_in": null
+  },
+  {
+   "kind": "r5 network warnings",
+   "path": "~/.cache/r5py/8533550225fd84fb5dce791cf062a4a51a5370e86f10e43d75bb83e711869ae0.warnings",
+   "bytes": 5
+  },
+  {
+   "kind": "r5 network",
+   "path": "~/.cache/r5py/84f1250dea7a023274713d0b29547dda4f08cd98e2580be6400aa411e1edfe96.transport_network",
+   "bytes": 1727135744,
+   "modified": "2026-12-11T14:50:42",
+   "commit_then": "e40f233",
+   "digest": "84f1250dea7a023274713d0b29547dda4f08cd98e2580be6400aa411e1edfe96",
+   "scenario": "gpe2031-stepfree before the depth rule (access_rule_checks.py, D1-D4)",
+   "pinned_in": null
+  },
+  {
+   "kind": "r5 network warnings",
+   "path": "~/.cache/r5py/84f1250dea7a023274713d0b29547dda4f08cd98e2580be6400aa411e1edfe96.warnings",
+   "bytes": 5
+  },
+  {
+   "kind": "r5 network",
+   "path": "~/.cache/r5py/0be1620c8ce44d1bf759671a9cbfb87bf675dfe8b70087bb76c1e59439c34030.transport_network",
+   "bytes": 389050368,
+   "modified": "2026-12-17T16:23:06",
+   "commit_then": "2edf71a",
+   "digest": "0be1620c8ce44d1bf759671a9cbfb87bf675dfe8b70087bb76c1e59439c34030",
+   "scenario": "validation network rebuilt from IDFM's 17 Dec feed (IDF_DATA_DIR=data/check-20261217 IDF_DAY=2026-12-17, NOTES.md 2026-12-17 PRIM)",
+   "pinned_in": null
+  },
+  {
+   "kind": "r5 network warnings",
+   "path": "~/.cache/r5py/0be1620c8ce44d1bf759671a9cbfb87bf675dfe8b70087bb76c1e59439c34030.warnings",
+   "bytes": 5
+  },
+  {
+   "kind": "parsed GTFS feed (R5 MapDB)",
+   "path": "data/cache/gtfs_feeds/current-stepfree-v0s1-gtfs-158897192-1796641857729855520",
+   "bytes": 555745280,
+   "modified": "2026-12-07T12:10:58",
+   "commit_then": "fc8e1ea",
+   "feed": "current-stepfree-v0s1-gtfs.zip"
+  },
+  {
+   "kind": "scenario GTFS feed",
+   "path": "data/processed/scenarios/current-stepfree-v0s1",
+   "bytes": 158900224,
+   "modified": "2026-12-07T12:10:57",
+   "commit_then": "fc8e1ea",
+   "feed": "current-stepfree-v0s1-gtfs.zip"
+  },
+  {
+   "kind": "r5py feed link",
+   "path": "~/.cache/r5py/current-stepfree-v0s1-gtfs.zip",
+   "bytes": 0
+  },
+  {
+   "kind": "r5py feed link",
+   "path": "~/.cache/r5py/current-stepfree-v0s1-gtfs.zip.lock",
+   "bytes": 0
+  },
+  {
+   "kind": "parsed GTFS feed (R5 MapDB)",
+   "path": "data/cache/gtfs_feeds/gpe2027-v3-gtfs-202618979-1796569554574602474",
+   "bytes": 710934528,
+   "modified": "2026-12-06T16:05:54",
+   "commit_then": "a3f7397",
+   "feed": "gpe2027-v3-gtfs.zip"
+  },
+  {
+   "kind": "scenario GTFS feed",
+   "path": "data/processed/scenarios/gpe2027-v3",
+   "bytes": 202620928,
+   "modified": "2026-12-06T16:05:54",
+   "commit_then": "a3f7397",
+   "feed": "gpe2027-v3-gtfs.zip"
+  },
+  {
+   "kind": "r5py feed link",
+   "path": "~/.cache/r5py/gpe2027-v3-gtfs.zip",
+   "bytes": 0
+  },
+  {
+   "kind": "r5py feed link",
+   "path": "~/.cache/r5py/gpe2027-v3-gtfs.zip.lock",
+   "bytes": 0
+  },
+  {
+   "kind": "parsed GTFS feed (R5 MapDB)",
+   "path": "data/cache/gtfs_feeds/gpe2029-v3-gtfs-202683789-1796569161978672614",
+   "bytes": 709885952,
+   "modified": "2026-12-06T16:03:26",
+   "commit_then": "c122a47",
+   "feed": "gpe2029-v3-gtfs.zip"
+  },
+  {
+   "kind": "scenario GTFS feed",
+   "path": "data/processed/scenarios/gpe2029-v3",
+   "bytes": 202686464,
+   "modified": "2026-12-06T15:59:21",
+   "commit_then": "c122a47",
+   "feed": "gpe2029-v3-gtfs.zip"
+  },
+  {
+   "kind": "r5py feed link",
+   "path": "~/.cache/r5py/gpe2029-v3-gtfs.zip",
+   "bytes": 0
+  },
+  {
+   "kind": "r5py feed link",
+   "path": "~/.cache/r5py/gpe2029-v3-gtfs.zip.lock",
+   "bytes": 0
+  },
+  {
+   "kind": "parsed GTFS feed (R5 MapDB)",
+   "path": "data/cache/gtfs_feeds/gpe2031-stepfree-v4s1-gtfs-159440851-1796642161007784424",
+   "bytes": 557842432,
+   "modified": "2026-12-07T12:16:01",
+   "commit_then": "fc8e1ea",
+   "feed": "gpe2031-stepfree-v4s1-gtfs.zip"
+  },
+  {
+   "kind": "scenario GTFS feed",
+   "path": "data/processed/scenarios/gpe2031-stepfree-v4s1",
+   "bytes": 159440896,
+   "modified": "2026-12-07T12:16:01",
+   "commit_then": "fc8e1ea",
+   "feed": "gpe2031-stepfree-v4s1-gtfs.zip"
+  },
+  {
+   "kind": "r5py feed link",
+   "path": "~/.cache/r5py/gpe2031-stepfree-v4s1-gtfs.zip",
+   "bytes": 0
+  },
+  {
+   "kind": "r5py feed link",
+   "path": "~/.cache/r5py/gpe2031-stepfree-v4s1-gtfs.zip.lock",
+   "bytes": 0
+  },
+  {
+   "kind": "parsed GTFS feed (R5 MapDB)",
+   "path": "data/cache/gtfs_feeds/gpe2031-v4-gtfs-203043123-1796571284461886858",
+   "bytes": 710934528,
+   "modified": "2026-12-06T16:35:39",
+   "commit_then": "a3f7397",
+   "feed": "gpe2031-v4-gtfs.zip"
+  },
+  {
+   "kind": "scenario GTFS feed",
+   "path": "data/processed/scenarios/gpe2031-v4",
+   "bytes": 203046912,
+   "modified": "2026-12-06T16:34:44",
+   "commit_then": "a3f7397",
+   "feed": "gpe2031-v4-gtfs.zip"
+  },
+  {
+   "kind": "r5py feed link",
+   "path": "~/.cache/r5py/gpe2031-v4-gtfs.zip",
+   "bytes": 0
+  },
+  {
+   "kind": "r5py feed link",
+   "path": "~/.cache/r5py/gpe2031-v4-gtfs.zip.lock",
+   "bytes": 0
+  },
+  {
+   "kind": "parsed GTFS feed (R5 MapDB)",
+   "path": "data/cache/gtfs_feeds/l15s-v3-gtfs-202591232-1796569686387301962",
+   "bytes": 709885952,
+   "modified": "2026-12-06T16:08:06",
+   "commit_then": "a3f7397",
+   "feed": "l15s-v3-gtfs.zip"
+  },
+  {
+   "kind": "scenario GTFS feed",
+   "path": "data/processed/scenarios/l15s-v3",
+   "bytes": 202592256,
+   "modified": "2026-12-06T16:08:06",
+   "commit_then": "a3f7397",
+   "feed": "l15s-v3-gtfs.zip"
+  },
+  {
+   "kind": "r5py feed link",
+   "path": "~/.cache/r5py/l15s-v3-gtfs.zip",
+   "bytes": 0
+  },
+  {
+   "kind": "r5py feed link",
+   "path": "~/.cache/r5py/l15s-v3-gtfs.zip.lock",
+   "bytes": 0
+  },
+  {
+   "kind": "parsed GTFS feed (R5 MapDB)",
+   "path": "data/cache/gtfs_feeds/IDFM-gtfs-154611350-1796399535073555924",
+   "bytes": 708837376,
+   "modified": "2026-12-05T15:57:40",
+   "commit_then": "695f991",
+   "feed": "IDFM-gtfs.zip"
+  },
+  {
+   "kind": "egress cache",
+   "path": "data/cache/egress/8533550225fd84fb-cba1bc89bce3babb-stepfree6-v2.npz",
+   "bytes": 72822784,
+   "modified": "2026-12-11T15:12:35",
+   "commit_then": "e40f233",
+   "network": "8533550225fd84fb"
+  },
+  {
+   "kind": "egress cache",
+   "path": "data/cache/egress/1e93b7ba27d3f075-cba1bc89bce3babb-v2.npz",
+   "bytes": 97353728,
+   "modified": "2026-12-11T15:10:57",
+   "commit_then": "e40f233",
+   "network": "1e93b7ba27d3f075"
+  },
+  {
+   "kind": "egress cache",
+   "path": "data/cache/egress/1e93b7ba27d3f075-dcbc520cca88cc8d-v2.npz",
+   "bytes": 6459392,
+   "modified": "2026-12-11T15:46:49",
+   "commit_then": "e40f233",
+   "network": "1e93b7ba27d3f075"
+  },
+  {
+   "kind": "validation data (17 Dec feed)",
+   "path": "data/check-20261217",
+   "bytes": 2922594304,
+   "modified": "2026-12-17T16:20:22",
+   "commit_then": "2edf71a",
+   "note": "validation network rebuilt from IDFM's 17 Dec feed (IDF_DATA_DIR=data/check-20261217 IDF_DAY=2026-12-17, NOTES.md 2026-12-17 PRIM)"
+  },
+  {
+   "kind": "old station images",
+   "path": "data/processed/station_images-old-20261218-0128",
+   "bytes": 32100352,
+   "modified": "2026-12-18T01:48:51",
+   "commit_then": "20ba7c3",
+   "note": "replaced by the re-shot images (scripts/rebuild_site.sh step 4)"
+  },
+  {
+   "kind": "pre-depth L15 South sideways cache",
+   "path": "outputs/l15_south_sideways-predepth-20261217",
+   "bytes": 15458304,
+   "modified": "2026-12-12T16:12:06",
+   "commit_then": "a6692ce"
+  },
+  {
+   "kind": "pre-depth Créteil isochrone cache",
+   "path": "data/cache/gaps_isochrone_creteil-predepth-20261217.npz",
+   "bytes": 118784,
+   "modified": "2026-12-12T17:50:42",
+   "commit_then": "a6692ce"
+  },
+  {
+   "kind": "17 Dec timetable moved out of the current bundle",
+   "path": "data/cache/prim-day-20261217",
+   "bytes": 38514688,
+   "modified": "2026-12-17T23:51:03",
+   "commit_then": "44ef3da"
+  }
+ ]
+}

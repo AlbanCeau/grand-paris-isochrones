@@ -1,0 +1,27 @@
+{
+ "name": "onehour/gpe2031-stepfree-firstmodel",
+ "headline": {
+  "minutes": 60,
+  "residents": 2004000.0,
+  "share": 0.169,
+  "jobs": 2090000.0,
+  "cells": 2885,
+  "cells_jobs_only": 218,
+  "cells_empty_neighbours": 91,
+  "best_seed": "Châtelet - Les Halles",
+  "near_miss_residents": {
+   "1-1 min": 181000.0,
+   "2-5 min": 854000.0,
+   "6-15 min": 2575000.0
+  }
+ },
+ "tables": {},
+ "stamp": {
+  "script": "-",
+  "argv": [],
+  "scenario": "current",
+  "commit": "649503e-dirty",
+  "time": "2026-12-07T14:28:54",
+  "source": "first step-free model (OSM without steps), commit 649503e; figures from the run log, rounded as printed"
+ }
+}

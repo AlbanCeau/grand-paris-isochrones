@@ -1,0 +1,25 @@
+{
+ "name": "walking_cap/tables-current-2400m",
+ "headline": {
+  "metres": 2400,
+  "cells_table_entries": 16046519,
+  "stored_entries": 11125669,
+  "cells_table_s": 204.5365,
+  "changes": 1961037,
+  "stored_changes": 685089,
+  "changes_s": 43.0251
+ },
+ "tables": {},
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "tables",
+   "--metres",
+   "2400",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "734ea70-dirty",
+  "time": "2026-12-25T13:14:26"
+ }
+}

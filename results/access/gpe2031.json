@@ -1,0 +1,32 @@
+{
+ "name": "access/gpe2031",
+ "headline": {
+  "network": "4625dbb67b207629",
+  "cells": 79722,
+  "residents": 11837816,
+  "residents_30min_median": 118718,
+  "residents_30min_mean": 248443,
+  "jobs_30min_median": 44943,
+  "jobs_30min_mean": 208854,
+  "residents_45min_median": 568394,
+  "residents_45min_mean": 1067729,
+  "jobs_45min_median": 299425,
+  "jobs_45min_mean": 856347,
+  "residents_60min_median": 2618018,
+  "residents_60min_mean": 2807348,
+  "jobs_60min_median": 1987102,
+  "jobs_60min_mean": 1933961
+ },
+ "tables": {},
+ "stamp": {
+  "script": "access_summary.py",
+  "argv": [
+   "--scenario",
+   "gpe2031"
+  ],
+  "scenario": "gpe2031",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T00:36:25",
+  "matrix": "fbf253300052a541"
+ }
+}

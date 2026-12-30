@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{NAME}} en 3D, LiDAR HD</title>
+<!-- Template of lidar_station.py (view), which fills in the points and the measures. WebGL2, no library. -->
+<style>
+:root { color-scheme: dark; --bg: #14171c; --panel: #1c2027ee; --line: #343b46; --ink: #e8ebf0; --dim: #a3acba; --hot: #ffb347; --path: #59d0ff; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--bg); color: var(--ink); font: 14px/1.4 system-ui, sans-serif; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+canvas.drag { cursor: grabbing; }
+#labels { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.lab { position: absolute; left: 0; top: 0; white-space: nowrap; font-size: 12px; padding: 1px 6px; border-radius: 4px; background: #14171ccc; border: 1px solid var(--line); }
+.lab.mark { color: var(--hot); } .dot { position: absolute; left: 0; top: 0; width: 18px; height: 18px; border-radius: 9px; background: #000; color: #fff; border: 2px solid #fff; font: 700 11px/14px system-ui, sans-serif; text-align: center; pointer-events: none; } .lab.platform { color: #ffe66d; } .lab.pick { color: #fff; border-color: #fff; }
+#panel { position: absolute; top: 12px; left: 12px; width: 312px; max-height: calc(100% - 24px); overflow: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+#panel.closed { width: auto; } #panel.closed > :not(header) { display: none; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+h1 { font-size: 16px; margin: 0; } h2 { font-size: 12px; font-weight: 600; color: var(--dim); margin: 14px 0 6px; }
+button, select { font: inherit; color: var(--ink); background: #272d37; border: 1px solid var(--line); border-radius: 6px; padding: 4px 9px; cursor: pointer; }
+button:hover { border-color: var(--dim); } button[aria-pressed=true] { background: var(--ink); color: var(--bg); }
+:focus-visible { outline: 2px solid var(--path); outline-offset: 1px; }
+.row { display: flex; flex-wrap: wrap; gap: 6px; } label { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; margin-right: 8px; }
+.slider { display: grid; grid-template-columns: 92px 1fr 48px; align-items: center; gap: 8px; margin-top: 6px; } .slider output { text-align: right; font-variant-numeric: tabular-nums; }
+input[type=range] { width: 100%; accent-color: var(--path); } input[type=checkbox] { accent-color: var(--path); }
+.list { display: grid; gap: 2px; } .list button { display: grid; grid-template-columns: 1fr auto; gap: 8px; text-align: left; background: none; border-color: transparent; padding: 3px 6px; }
+.list button:hover { background: #272d37; } .list button[aria-pressed=true] { background: #3a3222; color: var(--hot); border-color: var(--hot); }
+.list span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; }
+#ramp { height: 10px; border-radius: 3px; margin-top: 8px; } #scale { display: flex; justify-content: space-between; color: var(--dim); font-size: 12px; }
+#read { min-height: 40px; }
+#menu { position: absolute; z-index: 5; min-width: 220px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px; box-shadow: 0 6px 24px #0008; }
+#menu b { display: block; font-size: 12px; color: var(--dim); padding: 2px 8px 4px; } #menu button { display: block; width: 100%; text-align: left; border-color: transparent; background: none; padding: 5px 8px; }
+#menu button:hover, #menu button:focus-visible { background: #272d37; } .lab.pin { color: #ff7ad9; border-color: #ff7ad9; } .lab.under { color: #7ee0ff; border-color: #7ee0ff; } .dim { color: var(--dim); font-size: 12px; } #msg { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
+@media (max-width: 640px) { #panel { width: calc(100% - 24px); max-height: 45%; } }
+</style>
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="La gare en 3D, en points laser"></canvas>
+<div id="labels"></div>
+<div id="msg">Lecture des points…</div>
+<div id="menu" role="menu" hidden></div>
+<div id="panel">
+  <header><h1>{{NAME}}</h1><button id="fold" aria-expanded="true">Masquer</button></header>
+  <p class="dim" style="margin:6px 0 0">Glisser pour tourner et incliner. Molette ou pincement pour zoomer. Clic droit, ou Maj, et glisser pour se déplacer. Cliquer un point donne sa hauteur, un second la différence. Double-cliquer un point ou une étiquette centre la vue dessus.<span id="hint" hidden> Clic droit sur un point, sans bouger : « la hauteur du quai est ici ».</span></p>
+  <h2>Point cliqué</h2><div id="read" class="dim">Aucun.</div>
+  <h2>Vue</h2><div class="row" id="views"></div>
+  <h2>Couleur</h2><div class="row" id="modes"></div>
+  <div id="legend"><div id="ramp"></div><div id="scale"></div></div>
+  <h2>Afficher</h2><div id="layers"></div>
+  <div class="slider"><span>Taille</span><input id="size" type="range" min="0.1" max="0.8" step="0.05" value="0.4" aria-label="Taille des points"><output></output></div>
+  <div class="slider"><span>Relief</span><input id="vz" type="range" min="1" max="4" step="0.5" value="1" aria-label="Relief"><output></output></div>
+  <h2>Cheminements, de l'accès au quai</h2><div class="list" id="routes"></div>
+  <h2>Ponts et passages souterrains</h2><div class="list" id="marks"></div>
+  <p class="dim">Hauteurs en mètres. LiDAR HD et photographie aérienne : IGN. Chemins : © les contributeurs d'OpenStreetMap. Un trait pâle passe derrière ou sous ce que le laser a vu.</p>
+</div>
+<script id="pts" type="application/octet-stream">/*POINTS*/</script>
+<script>
+const D = /*DATA*/null;
+const $ = (id) => document.getElementById(id), cv = $("c"), TAU = Math.PI * 2;
+const gl = cv.getContext("webgl2", { antialias: false, alpha: false, preserveDrawingBuffer: false });
+const LAYERS = [["Sol", [2, 9], true], ["Bâtiments et abris", [6, 64, 67], true], ["Tabliers de pont", [17], true],
+                ["Végétation", [3, 4, 5], false], ["Non classé (voitures, câbles, mâts)", [1, 65, 66], true]];
+const Z0 = D.origin[2], mean = () => D.platforms.length ? D.platforms.reduce((s, p) => s + p.z, 0) / D.platforms.length : Z0;
+let ref = mean();
+const num = (v, k = 1) => Math.abs(v).toFixed(k).replace(".", ","), sgn = (v, k = 1) => (+Math.abs(v).toFixed(k) === 0 ? "" : v > 0 ? "+" : "−") + num(v, k), rel = (z) => sgn(z - ref);
+const S = { t: [D.size[0] / 2, D.size[1] / 2, ref - Z0], yaw: 0, pitch: 0.62, dist: 170, mode: 0, size: 0.3, vz: 1, show: LAYERS.map((l) => l[2]), lines: true, labels: true, route: -1, picks: [] };
+let P, lay, N = D.n, dirty = true, M = null;
+
+// Matrices, column-major. z is up and stretched by S.vz.
+const mul = (a, b) => { const r = new Float32Array(16); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { let s = 0; for (let k = 0; k < 4; k++) s += a[k * 4 + j] * b[i * 4 + k]; r[i * 4 + j] = s; } return r; };
+const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]], dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const FOV = 0.8;
+function basis() {
+  const cp = Math.cos(S.pitch), sp = Math.sin(S.pitch), cy = Math.cos(S.yaw), sy = Math.sin(S.yaw);
+  return { back: [cp * cy, cp * sy, sp], right: [-sy, cy, 0], up: [-sp * cy, -sp * sy, cp] };
+}
+function camera() {
+  const { back, right, up } = basis(), t = [S.t[0], S.t[1], S.t[2] * S.vz], eye = [0, 1, 2].map((i) => t[i] + back[i] * S.dist);
+  const near = Math.max(0.3, S.dist * 0.02), far = S.dist + 1200, f = 1 / Math.tan(FOV / 2), asp = cv.width / cv.height;
+  const V = new Float32Array([right[0], up[0], back[0], 0, right[1], up[1], back[1], 0, right[2], up[2], back[2], 0, -dot(right, eye), -dot(up, eye), -dot(back, eye), 1]);
+  const Pj = new Float32Array([f / asp, 0, 0, 0, 0, f, 0, 0, 0, 0, (far + near) / (near - far), -1, 0, 0, 2 * far * near / (near - far), 0]);
+  const Z = new Float32Array([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, S.vz, 0, 0, 0, 0, 1]);
+  return { m: mul(mul(Pj, V), Z), near, far };
+}
+function project(p) { const m = M.m, x = p[0], y = p[1], z = p[2], w = m[3] * x + m[7] * y + m[11] * z + m[15];
+  return [((m[0] * x + m[4] * y + m[8] * z + m[12]) / w + 1) / 2 * cv.clientWidth, (1 - (m[1] * x + m[5] * y + m[9] * z + m[13]) / w) / 2 * cv.clientHeight, w]; }
+
+function program(vs, fs) {
+  const p = gl.createProgram();
+  for (const [t, s] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) { const h = gl.createShader(t); gl.shaderSource(h, "#version 300 es\nprecision highp float;\n" + s); gl.compileShader(h); if (!gl.getShaderParameter(h, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(h)); gl.attachShader(p, h); }
+  gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw Error(gl.getProgramInfoLog(p));
+  const u = {}; for (let i = 0; i < gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS); i++) { const n = gl.getActiveUniform(p, i).name; u[n] = gl.getUniformLocation(p, n); }
+  return { p, u };
+}
+const RAMP = [[68, 1, 84], [65, 68, 135], [42, 120, 142], [34, 168, 132], [122, 209, 81], [253, 231, 37]];
+const CLASS_COL = [[176, 156, 122], [222, 92, 76], [92, 146, 255], [96, 160, 84], [150, 156, 166]];
+const vec = (c) => `vec3(${c.map((v) => (v / 255).toFixed(3)).join(",")})`;
+const points = program(`
+layout(location=0) in vec3 p; layout(location=1) in float layer; layout(location=2) in float grey;
+uniform mat4 m; uniform float px, size; uniform int mode, mask; uniform vec2 range, extent; uniform sampler2D photo; out vec3 col;
+const vec3 R[6] = vec3[6](${RAMP.map(vec).join(",")}); const vec3 K[5] = vec3[5](${CLASS_COL.map(vec).join(",")});
+void main() {
+  int l = int(layer + .5); vec3 q = p * .01;
+  if (((mask >> l) & 1) == 0) { gl_Position = vec4(2., 2., 2., 1.); gl_PointSize = 1.; return; }
+  gl_Position = m * vec4(q, 1.); gl_PointSize = clamp(size * px / gl_Position.w, 1.5, 40.);
+  if (mode == 0) col = texture(photo, vec2(q.x / extent.x, 1. - q.y / extent.y)).rgb; if (mode == 0) col = pow(col, vec3(.72)) * (.85 + .4 * grey);
+  else if (mode == 1) { float t = clamp((q.z - range.x) / (range.y - range.x), 0., 1.) * 5.; int i = min(int(t), 4); col = mix(R[i], R[i + 1], t - float(i)); }
+  else if (mode == 2) col = K[l] * (.65 + .45 * grey);
+  else col = vec3(.12 + .85 * grey);
+}`, `in vec3 col; out vec4 o; void main() { vec2 d = gl_PointCoord - .5; if (dot(d, d) > .25) discard; o = vec4(col, 1.); }`);
+const shade = program(`void main() { vec2 q = vec2((gl_VertexID << 1) & 2, gl_VertexID & 2); gl_Position = vec4(q * 2. - 1., 0., 1.); }`, `
+uniform sampler2D colour, depth; uniform float near, far, r; out vec4 o;
+float lin(ivec2 c) { float d = texelFetch(depth, clamp(c, ivec2(0), textureSize(depth, 0) - 1), 0).r; return d >= 1. ? 0. : log2(2. * near * far / (far + near - (2. * d - 1.) * (far - near))); }
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy); float d = lin(c);
+  if (d == 0.) { o = vec4(vec3(.078, .09, .11) + .05 * gl_FragCoord.y / float(textureSize(depth, 0).y), 1.); return; }
+  float s = 0.; int k = int(r);
+  for (int i = 0; i < 8; i++) { float a = float(i) * .7854; float e = lin(c + ivec2(round(vec2(cos(a), sin(a)) * float(k)))); s += e == 0. ? 0. : max(0., d - e); }
+  o = vec4(texelFetch(colour, c, 0).rgb * exp(-min(s / 8. * 28., 1.1)), 1.);
+}`);
+const strokes = program(`
+layout(location=0) in vec3 a; layout(location=1) in vec3 b; layout(location=2) in vec4 col; layout(location=3) in float width;
+uniform mat4 m; uniform vec2 view; uniform float near; out vec4 c;
+void main() {
+  vec4 p = m * vec4(a, 1.), q = m * vec4(b, 1.); c = col;
+  if (p.w < near && q.w < near) { gl_Position = vec4(2., 2., 2., 1.); return; }
+  if (p.w < near) p = mix(p, q, (near - p.w) / (q.w - p.w)); else if (q.w < near) q = mix(q, p, (near - q.w) / (p.w - q.w));
+  vec2 s = p.xy / p.w * view, e = q.xy / q.w * view, d = e - s; d = length(d) < 1e-3 ? vec2(1., 0.) : normalize(d);
+  float end = float(gl_VertexID & 1), side = float(gl_VertexID >> 1) * 2. - 1.; vec4 v = end < .5 ? p : q;
+  gl_Position = v + vec4((vec2(-d.y, d.x) * side + d * (end * 2. - 1.) * .5) * width / view * v.w, 0., 0.);
+}`, `in vec4 c; uniform sampler2D depth; out vec4 o;
+void main() { float d = texelFetch(depth, ivec2(gl_FragCoord.xy), 0).r; o = vec4(c.rgb, c.a * (gl_FragCoord.z > d + 2e-5 ? .38 : 1.)); }`);
+
+let fbo, tc, td, tp = gl.createTexture(), va, vl, lineBuf, nLines = 0, range = [0, 1];
+function target() {
+  const r = Math.min(devicePixelRatio || 1, 2), w = Math.max(1, Math.round(cv.clientWidth * r)), h = Math.max(1, Math.round(cv.clientHeight * r));
+  if (fbo && cv.width === w && cv.height === h) return;
+  cv.width = w; cv.height = h; if (fbo) { gl.deleteFramebuffer(fbo); gl.deleteTexture(tc); gl.deleteTexture(td); }
+  const tex = (i, f, t) => { const x = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, x); gl.texImage2D(gl.TEXTURE_2D, 0, i, w, h, 0, f, t, null); for (const k of [gl.TEXTURE_MIN_FILTER, gl.TEXTURE_MAG_FILTER]) gl.texParameteri(gl.TEXTURE_2D, k, gl.NEAREST); return x; };
+  gl.activeTexture(gl.TEXTURE1); tc = tex(gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE); td = tex(gl.DEPTH_COMPONENT24, gl.DEPTH_COMPONENT, gl.UNSIGNED_INT);
+  fbo = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+  gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tc, 0); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.TEXTURE_2D, td, 0);
+}
+function buildLines() {
+  const v = [], loc = (p, up = 0) => [p[0], p[1], p[2] - Z0 + up];
+  const seg = (a, b, c, w) => v.push(...a, ...b, ...c, w);
+  const poly = (pts, c, w, up) => { for (let i = 1; i < pts.length; i++) seg(loc(pts[i - 1], up), loc(pts[i], up), c, w); };
+  if (S.lines) {
+    for (const p of D.platforms) poly(p.pts, [1, .9, .43, p.roof ? .6 : 1], 4, 0.1);
+    D.routes.forEach((r, i) => { if (i !== S.route) poly(r.pts, [.35, .82, 1, S.route < 0 ? .95 : .35], 3, 0.25); });
+    for (const m of D.marks) seg([...m.p, m.low - Z0], [...m.p, m.high - Z0], [1, .7, .28, 1], 3);
+    for (const p of D.pins || []) seg([...p.p, p.z - Z0], [...p.p, p.z - Z0 + 3], p.under ? [.5, .88, 1, 1] : [1, .48, .85, 1], 4);
+    for (const e of D.entrances) if (e.q) { const a = [...e.q, (e.zq ?? e.z) - Z0 + .15], b = [...e.p, e.z - Z0 + .15];  // IDFM's point, to its footway
+      if (Math.hypot(a[0] - b[0], a[1] - b[1]) > .5) seg(a, b, [1, 1, 1, .85], 2); seg([...e.q, (e.zq ?? e.z) - Z0], [...e.q, (e.zq ?? e.z) - Z0 + 1.6], [1, 1, 1, 1], 2); }
+  }
+  if (S.route >= 0) poly(D.routes[S.route].pts, [1, .7, .28, 1], 6, 0.3);
+  if (S.picks.length === 2) { const [a, b] = S.picks, c = [b[0], b[1], a[2]]; seg(a, c, [1, 1, 1, .8], 2); seg(c, b, [1, 1, 1, 1], 4); }
+  nLines = v.length / 11; gl.bindBuffer(gl.ARRAY_BUFFER, lineBuf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(v), gl.DYNAMIC_DRAW); dirty = true;
+}
+function draw() {
+  target(); M = camera(); const r = cv.height / cv.clientHeight, bind = (u, t, tex) => { gl.activeTexture(gl.TEXTURE0 + u); gl.bindTexture(gl.TEXTURE_2D, tex); gl.uniform1i(t, u); };
+  gl.bindFramebuffer(gl.FRAMEBUFFER, fbo); gl.viewport(0, 0, cv.width, cv.height); gl.enable(gl.DEPTH_TEST); gl.disable(gl.BLEND); gl.clearColor(0, 0, 0, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  gl.useProgram(points.p); const u = points.u; gl.uniformMatrix4fv(u.m, false, M.m); gl.uniform1f(u.px, cv.height / (2 * Math.tan(FOV / 2))); gl.uniform1f(u.size, S.size);
+  gl.uniform1i(u.mode, S.mode); gl.uniform1i(u.mask, S.show.reduce((m, on, i) => m | (on ? 1 << i : 0), 0)); gl.uniform2f(u.range, ...range); gl.uniform2f(u.extent, ...D.size); bind(0, u.photo, tp);
+  gl.bindVertexArray(va); gl.drawArrays(gl.POINTS, 0, N);
+  gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.disable(gl.DEPTH_TEST); gl.useProgram(shade.p); bind(1, shade.u.colour, tc); bind(2, shade.u.depth, td);
+  gl.uniform1f(shade.u.near, M.near); gl.uniform1f(shade.u.far, M.far); gl.uniform1f(shade.u.r, Math.max(1, Math.round(r))); gl.bindVertexArray(null); gl.drawArrays(gl.TRIANGLES, 0, 3);
+  if (nLines) { gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.useProgram(strokes.p); gl.uniformMatrix4fv(strokes.u.m, false, M.m); gl.uniform2f(strokes.u.view, cv.width / r, cv.height / r); gl.uniform1f(strokes.u.near, M.near); bind(2, strokes.u.depth, td); gl.bindVertexArray(vl); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, nLines); }
+  placeLabels();
+}
+// Drawn only when something changed: a still view costs nothing.
+function loop() { if (dirty) { dirty = false; draw(); } requestAnimationFrame(loop); }
+
+let labs = [];
+function buildLabels() {
+  const L = $("labels"), add = (p, text, cls, at = p) => { const e = document.createElement("div"); e.className = "lab " + cls; e.textContent = text; L.append(e); labs.push({ p, e, at }); };
+  L.textContent = ""; labs = [];
+  if (S.labels) {
+    for (const p of D.platforms) { const c = p.pts[p.pts.length >> 1]; add([c[0], c[1], c[2] - Z0 + 1.5], `${p.label}${p.way ? " · " + p.way : ""} : ${num(p.range[0]) === num(p.range[1]) ? "" : num(p.range[0]) + " à "}${num(p.range[1])} m${p.roof ? " (sous un toit, d'après les rails)" : ""}`, "platform", [c[0], c[1], c[2] - Z0]); }
+    for (const e of D.entrances) {
+      const q = e.q ? [...e.q, (e.zq ?? e.z) - Z0] : [...e.p, e.z - Z0]; add([q[0], q[1], q[2] + 2.4], `${e.n}. ${e.name} : ${rel(e.z)} m`, "entrance", q);
+      const d = document.createElement("div"); d.className = "dot"; d.textContent = e.n; d.title = "accès " + e.n + ", à l'emplacement des données d'IDFM"; L.append(d); labs.push({ p: [q[0], q[1], q[2] + 1.6], e: d, dot: true, at: q }); }
+    for (const m of D.marks) add([...m.p, (m.low + m.high) / 2 - Z0], `${m.rough ? "≈ " : ""}${num(m.high - m.low)} m`, "mark");
+    for (const p of D.pins || []) add([...p.p, p.z - Z0 + 3.4], p.under ? `sol du passage souterrain : ${num(p.z, 2)} m` : `repère : ${p.label}`, p.under ? "pin under" : "pin", [...p.p, p.z - Z0]);
+  }
+  S.picks.forEach((q, i) => add([q[0], q[1], q[2]], i ? `${sgn(q[2] - S.picks[0][2], 2)} m` : `${num(q[2] + Z0, 2)} m`, "pick"));
+  if (M) placeLabels(); // placed now: a double click may look for them before the next frame
+  dirty = true;
+}
+function placeLabels() { for (const { p, e, dot } of labs) { const q = project(p); e.style.display = q[2] > M.near ? "" : "none"; e.style.transform = `translate(${q[0].toFixed(1)}px,${q[1].toFixed(1)}px) translate(-50%,${dot ? "-50%" : "-140%"})`; } }
+
+function nearest(mx, my) { // the point under the cursor, the front one (index into P), or -1
+  const m = M.m, W = cv.clientWidth / 2, H = cv.clientHeight / 2; let best = -1, bw = Infinity;
+  for (let i = 0, k = 0; i < N; i++, k += 3) {
+    if (!S.show[lay[i]]) continue; const x = P[k] * .01, y = P[k + 1] * .01, z = P[k + 2] * .01, w = m[3] * x + m[7] * y + m[11] * z + m[15];
+    if (w < M.near || w > bw + .3) continue; const dx = ((m[0] * x + m[4] * y + m[8] * z + m[12]) / w + 1) * W - mx, dy = (1 - (m[1] * x + m[5] * y + m[9] * z + m[13]) / w) * H - my;
+    const r = Math.max(3, S.size * H / Math.tan(FOV / 2) / w / 2); if (dx * dx + dy * dy < r * r && w < bw) { bw = w; best = k; }
+  }
+  return best;
+}
+function pick(mx, my) {
+  const best = nearest(mx, my);
+  if (best < 0) return; if (S.picks.length === 2) S.picks = []; S.picks.push([P[best] * .01, P[best + 1] * .01, P[best + 2] * .01]);
+  readout();
+}
+function readout() {
+  if (!S.picks.length) { $("read").textContent = "Aucun."; $("read").className = "dim"; buildLines(); buildLabels(); return; }
+  const [a, b] = S.picks, z = S.picks.at(-1)[2] + Z0; let t = `${num(z, 2)} m d'altitude${D.platforms.length ? `, ${rel(z)} m par rapport aux quais` : ""}.`;
+  if (b) t += ` Depuis le premier point : ${sgn(b[2] - a[2], 2)} m en hauteur, ${num(Math.hypot(b[0] - a[0], b[1] - a[1]))} m à plat.`;
+  $("read").textContent = t; $("read").className = ""; buildLines(); buildLabels();
+}
+// A double click (or tap): the view glides to centre on the label or point under it, its angle and distance kept
+function nodeAt(cx, cy) {
+  let best = null, bd = Infinity;
+  for (const l of labs) {
+    if (l.e.style.display === "none") continue; const r = l.e.getBoundingClientRect();
+    if (cx < r.left - 4 || cx > r.right + 4 || cy < r.top - 4 || cy > r.bottom + 4) continue;
+    const d = Math.hypot(cx - (r.left + r.right) / 2, cy - (r.top + r.bottom) / 2); if (d < bd) { bd = d; best = l.at; }
+  }
+  return best;
+}
+let glide = 0;
+function centre(to) {
+  cancelAnimationFrame(glide); const from = S.t.slice(), t0 = performance.now();
+  const step = (now) => { const k = Math.min(1, (now - t0) / 350), e = k * k * (3 - 2 * k); S.t = from.map((v, i) => v + (to[i] - v) * e); dirty = true; if (k < 1) glide = requestAnimationFrame(step); };
+  glide = requestAnimationFrame(step);
+}
+function recentre(cx, cy, x, y) {
+  const at = nodeAt(cx, cy); if (at) return centre(at);
+  const k = nearest(x, y); if (k >= 0) centre([P[k] * .01, P[k + 1] * .01, P[k + 2] * .01]);
+}
+let tap = null; // the last click: a second one soon after, on the same spot, is a double click
+
+// Mouse, touch, keys
+const clampPitch = () => { S.pitch = Math.max(-1.55, Math.min(1.55, S.pitch)); };
+const spin = (dx, dy) => { S.yaw -= dx * .006; S.pitch += dy * .006; clampPitch(); dirty = true; };
+const zoom = (f) => { S.dist = Math.max(4, Math.min(900, S.dist * f)); dirty = true; };
+function move(dx, dy) { const { right, up } = basis(), k = 2 * S.dist * Math.tan(FOV / 2) / cv.clientHeight; for (let i = 0; i < 3; i++) S.t[i] += (-right[i] * dx + up[i] * dy) * k / (i === 2 ? S.vz : 1); dirty = true; }
+const ptr = new Map(); let moved = 0;
+cv.addEventListener("pointerdown", (e) => { cv.setPointerCapture(e.pointerId); ptr.set(e.pointerId, [e.clientX, e.clientY]); if (ptr.size === 1) moved = 0; cv.classList.add("drag"); cv.focus({ preventScroll: true }); });
+cv.addEventListener("pointermove", (e) => {
+  const o = ptr.get(e.pointerId); if (!o) return; const n = [e.clientX, e.clientY], dx = n[0] - o[0], dy = n[1] - o[1]; moved += Math.abs(dx) + Math.abs(dy);
+  if (ptr.size === 1) (e.buttons & 6 || e.shiftKey ? move : spin)(dx, dy);
+  else { const q = [...ptr].find(([k]) => k !== e.pointerId)[1], a = [o[0] - q[0], o[1] - q[1]], b = [n[0] - q[0], n[1] - q[1]]; zoom(Math.hypot(...a) / Math.max(1, Math.hypot(...b))); S.yaw += Math.atan2(a[0] * b[1] - a[1] * b[0], a[0] * b[0] + a[1] * b[1]); move(dx / 2, dy / 2); }
+  ptr.set(e.pointerId, n);
+});
+const lift = (e) => { if (!ptr.delete(e.pointerId)) return; if (!ptr.size) { cv.classList.remove("drag");
+  if (e.type !== "pointerup" || moved >= 5) return; const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+  if (e.button === 2 || (e.button === 0 && e.ctrlKey)) return menu(x, y);
+  if (e.button !== 0) return; const now = performance.now();
+  if (tap && now - tap.t < 350 && Math.hypot(x - tap.x, y - tap.y) < 10) { S.picks = tap.picks; tap = null; readout(); recentre(e.clientX, e.clientY, x, y); return; }
+  tap = { t: now, x, y, picks: S.picks.slice() }; pick(x, y); } };
+// The right click, where the station's page opened the view: "the platform is here" (the page saves it and measures again)
+const host = () => { try { return window.parent !== window && typeof window.parent.l3Mark === "function" ? window.parent.l3Mark : null; } catch { return null; } };
+let all = [];
+function routesList() {
+  $("routes").textContent = ""; S.route = -1;
+  all = D.routes.map((r, i) => button($("routes"), [`${r.n}. ${r.from} → ${r.to}`, `↑ ${num(r.up)}  ↓ ${num(r.down)}`], () => {
+    S.route = S.route === i ? -1 : i; all.forEach((b, j) => b.setAttribute("aria-pressed", j === S.route)); buildLines();
+    if (S.route < 0) return; const c = [0, 1, 2].map((k) => (Math.min(...r.pts.map((p) => p[k])) + Math.max(...r.pts.map((p) => p[k]))) / 2), l = Math.max(...r.pts.map((p) => Math.hypot(p[0] - c[0], p[1] - c[1]))); fly({ t: [c[0], c[1], c[2] - Z0], dist: Math.max(35, l * 3.2) }); }));
+  if (!all.length) $("routes").textContent = "Aucun que le laser voie en entier.";
+}
+window.showRoute = (n, to) => { const i = D.routes.findIndex((r) => r.n === n && r.to === to); if (i >= 0 && S.route !== i) all[i].click(); }; // from the station page's table
+// From the station page: the platforms, ways and heights after a height given by hand (nothing measured again)
+window.update = (v) => { Object.assign(D, v); ref = mean(); routesList(); buildLines(); buildLabels(); };
+function closeMenu() { $("menu").hidden = true; }
+function menu(x, y) {
+  const send = host(), box = $("menu"); if (!send || !D.choices || !D.choices.length) return;
+  const k = nearest(x, y); box.textContent = ""; const at = k < 0 ? null : [P[k] * .01, P[k + 1] * .01, P[k + 2] * .01];
+  const item = (t, f) => { const b = document.createElement("button"); b.type = "button"; b.setAttribute("role", "menuitem"); b.textContent = t; b.onclick = () => { closeMenu(); f(); }; box.append(b); return b; };
+  const head = (t) => { const b = document.createElement("b"); b.textContent = t; box.append(b); };
+  // a height only: the platform stays where it is, along its track
+  if (at) { head(`La hauteur du quai est ici : ${num(at[2] + Z0, 2)} m${D.platforms.length ? `, ${rel(at[2] + Z0)} m par rapport aux quais` : ""}`);
+    for (const c of D.choices) item(`${c.label} (${c.z == null ? "hauteur inconnue" : num(c.z, 2) + " m"})`, () => send({ platform: c.id, x: at[0] + D.origin[0], y: at[1] + D.origin[1], z: at[2] + Z0 }));
+    const here = (D.choices || []).map((c) => [c, Math.min(...(c.edge || []).map((q) => Math.hypot(q[0] - at[0], q[1] - at[1])))]).filter(([c, d]) => d < 12 && (D.directions || []).some((o) => c.lines.includes(o.line))).sort((a, b) => a[1] - b[1])[0];
+    if (here) {  // which trains leave from this platform: as said here, else guessed from the side of the tracks
+      const c = here[0], own = D.directions.filter((o) => c.lines.includes(o.line)), put = (v) => send({ kind: "direction", platform: c.id, value: v, x: at[0] + D.origin[0], y: at[1] + D.origin[1], z: at[2] + Z0 });
+      head(`${c.label} : départs`);
+      for (const o of own) item(`${c.dirs.length === 1 && c.dirs[0] === o.key ? "✓ " : ""}${own.length > 2 ? o.line + " " : ""}trains ${o.label}`, () => put(o.key));
+      item(`${c.dirs.length > 1 ? "✓ " : ""}dans les deux sens`, () => put(own.map((o) => o.key).join(";")));
+      item("revenir à l'estimation", () => put("guess")); }
+    head("Passage sous les voies :");  // its floor: an access across the tracks goes down to it and up again
+    item(`Le sol du passage souterrain est ici (${num(at[2] + Z0, 2)} m)`, () => send({ kind: "underpass", x: at[0] + D.origin[0], y: at[1] + D.origin[1], z: at[2] + Z0 })); }
+  const pin = D.pins.map((p) => [p, project([p.p[0], p.p[1], p.z - Z0])]).filter(([, q]) => q[2] > 0 && Math.hypot(q[0] - x, q[1] - y) < 30).sort((a, b) => Math.hypot(a[1][0] - x, a[1][1] - y) - Math.hypot(b[1][0] - x, b[1][1] - y))[0];
+  if (pin) { head(pin[0].under ? "Passage souterrain marqué :" : `Hauteur donnée à la main (${pin[0].label}) :`); item(pin[0].under ? "Retirer ce passage" : "Retirer cette hauteur", () => send({ remove: [pin[0].p[0] + D.origin[0], pin[0].p[1] + D.origin[1]] })); }
+  if (!box.children.length) return; item("Annuler", () => {}).style.color = "var(--dim)";
+  box.hidden = false; const w = box.offsetWidth, h = box.offsetHeight; box.style.left = Math.min(x, innerWidth - w - 8) + "px"; box.style.top = Math.min(y, innerHeight - h - 8) + "px"; box.querySelector("button").focus();
+}
+addEventListener("keydown", (e) => { if (e.key === "Escape") closeMenu(); }); cv.addEventListener("pointerdown", closeMenu);
+cv.addEventListener("pointerup", lift); cv.addEventListener("pointercancel", lift); cv.addEventListener("contextmenu", (e) => e.preventDefault());
+cv.addEventListener("wheel", (e) => { e.preventDefault(); zoom(Math.exp(e.deltaY * (e.deltaMode ? 16 : 1) * (e.ctrlKey ? .01 : .0015))); }, { passive: false });
+cv.addEventListener("keydown", (e) => { const a = { ArrowLeft: [-20, 0], ArrowRight: [20, 0], ArrowUp: [0, -20], ArrowDown: [0, 20] }[e.key]; if (a) { (e.shiftKey ? move : spin)(...a); e.preventDefault(); } else if (e.key === "+" || e.key === "=") zoom(.85); else if (e.key === "-") zoom(1.18); });
+new ResizeObserver(() => { dirty = true; }).observe(cv);
+
+// Panel
+function button(box, text, on) { const b = document.createElement("button"); if (Array.isArray(text)) for (const t of text) { const s = document.createElement("span"); s.textContent = t; b.append(s); } else b.textContent = text; b.onclick = on; box.append(b); return b; }
+function fly(v) { Object.assign(S, v); clampPitch(); dirty = true; }
+const axis = (() => { const p = D.platforms[0]?.pts; if (!p) return 0; let a = 0, best = 0; for (let i = 0; i < p.length; i++) for (let j = 0; j < i; j++) { const l = Math.hypot(p[i][0] - p[j][0], p[i][1] - p[j][1]); if (l > best) { best = l; a = Math.atan2(p[i][1] - p[j][1], p[i][0] - p[j][0]); } } return a; })();
+let front = axis - Math.PI / 2; // the side the ground is lower on: nothing in front of the station
+const mid = () => [D.size[0] / 2, D.size[1] / 2, ref - Z0];
+function panel() {
+  for (const [n, v] of [["Toute la gare", () => ({ t: mid(), yaw: front, pitch: .5, dist: 170 })], ["De dessus", () => ({ t: mid(), yaw: -Math.PI / 2, pitch: 1.55, dist: 260 })], ["Le long des quais", () => ({ t: mid(), yaw: axis, pitch: .16, dist: 130 })], ["De côté", () => ({ t: mid(), yaw: front, pitch: .05, dist: 170 })]]) button($("views"), n, () => fly(v()));
+  const modes = ["Photo", "Hauteur", "Classe", "Laser"].map((n, i) => button($("modes"), n, () => { S.mode = i; paint(); }));
+  const css = (c) => `rgb(${c.join(",")})`;
+  function paint() {
+    modes.forEach((b, i) => b.setAttribute("aria-pressed", i === S.mode)); $("legend").style.display = S.mode === 1 || S.mode === 2 ? "" : "none"; $("scale").textContent = "";
+    if (S.mode === 1) { $("ramp").style.background = `linear-gradient(90deg,${RAMP.map(css).join(",")})`; for (const z of range) { const s = document.createElement("span"); s.textContent = `${(z + Z0).toFixed(0)} m (${rel(z + Z0)})`; $("scale").append(s); } }
+    if (S.mode === 2) { $("ramp").style.background = `linear-gradient(90deg,${CLASS_COL.map((c, i) => `${css(c)} ${i * 20}% ${i * 20 + 20}%`).join(",")})`; for (const n of ["Sol", "Bâti", "Pont", "Plantes", "Autre"]) { const s = document.createElement("span"); s.textContent = n; $("scale").append(s); } }
+    dirty = true;
+  }
+  if (!D.photo) { modes[0].remove(); S.mode = 1; } paint();
+  const check = (text, on, set) => { const l = document.createElement("label"), i = document.createElement("input"); i.type = "checkbox"; i.checked = on; i.onchange = () => set(i.checked); l.append(i, text); $("layers").append(l); };
+  LAYERS.forEach(([n], i) => check(n, S.show[i], (v) => { S.show[i] = v; dirty = true; }));
+  check("Chemins et mesures", true, (v) => { S.lines = v; buildLines(); }); check("Étiquettes", true, (v) => { S.labels = v; buildLabels(); });
+  for (const [id, k, f] of [["size", "size", (v) => `${Math.round(v * 100)} cm`], ["vz", "vz", (v) => `×${v}`]]) { const e = $(id), o = e.nextElementSibling, set = () => { S[k] = +e.value; o.textContent = f(S[k]); dirty = true; }; e.oninput = set; set(); }
+  routesList();
+  for (const m of D.marks) button($("marks"), [m.kind === "bridge" ? "Dessus du pont, depuis ce qui passe dessous" : "Sol du passage, sous les rails", `${m.rough ? "≈ " : ""}${num(m.high - m.low)}`], () => fly({ t: [...m.p, (m.low + m.high) / 2 - Z0], dist: 45, pitch: .3, yaw: Math.atan2(D.size[1] / 2 - m.p[1], D.size[0] / 2 - m.p[0]) }));
+  if (!D.marks.length) $("marks").textContent = "Aucun.";
+  $("fold").onclick = () => { const c = $("panel").classList.toggle("closed"); $("fold").textContent = c ? "Afficher les réglages" : "Masquer"; $("fold").setAttribute("aria-expanded", !c); };
+}
+
+async function start() {
+  if (!gl) throw Error("Ce navigateur n'a pas WebGL2.");
+  const b = await (await fetch("data:application/octet-stream;base64," + $("pts").textContent)).blob(); $("pts").remove();
+  const buf = await new Response(b.stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+  P = new Uint16Array(buf, 0, N * 3); const cls = new Uint8Array(buf, N * 6, N), grey = new Uint8Array(buf, N * 7, N), of = new Uint8Array(256).fill(4); LAYERS.forEach((l, i) => l[1].forEach((c) => { of[c] = i; })); lay = cls.map((c) => of[c]);
+  const h = new Uint32Array(65536); let g = 0; for (let i = 0; i < N; i++) if (lay[i] === 0) { h[P[i * 3 + 2]]++; g++; } let s = 0, lo = 0, hi = 0; for (let z = 0; z < 65536; z++) { s += h[z]; if (s < g * .01) lo = z; if (s < g * .99) hi = z; } range = [lo / 100, hi / 100];
+  const side = [0, 0], cnt = [1, 1], nx = -Math.sin(axis), ny = Math.cos(axis); for (let i = 0; i < N; i += 7) if (lay[i] === 0) { const k = +((P[i * 3] * .01 - D.size[0] / 2) * nx + (P[i * 3 + 1] * .01 - D.size[1] / 2) * ny > 0); side[k] += P[i * 3 + 2]; cnt[k]++; }
+  front = axis + (side[1] / cnt[1] < side[0] / cnt[0] ? 1 : -1) * Math.PI / 2; fly({ yaw: front, pitch: .5, dist: 170 });
+  gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1); gl.bindTexture(gl.TEXTURE_2D, tp); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, 1, 1, 0, gl.RGB, gl.UNSIGNED_BYTE, new Uint8Array([150, 150, 150]));
+  if (D.photo) { const i = new Image(); i.src = "data:image/jpeg;base64," + D.photo; await i.decode(); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, i); }
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); for (const k of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D, k, gl.CLAMP_TO_EDGE);
+  va = gl.createVertexArray(); gl.bindVertexArray(va); [[P, 3, gl.UNSIGNED_SHORT, false], [lay, 1, gl.UNSIGNED_BYTE, false], [grey, 1, gl.UNSIGNED_BYTE, true]].forEach(([d, k, t, n], i) => { gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, d, gl.STATIC_DRAW); gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, k, t, n, 0, 0); });
+  vl = gl.createVertexArray(); gl.bindVertexArray(vl); lineBuf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, lineBuf); [[3, 0], [3, 12], [4, 24], [1, 40]].forEach(([k, o], i) => { gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, k, gl.FLOAT, false, 44, o); gl.vertexAttribDivisor(i, 1); });
+  D.pins = D.pins || []; if (host() && D.choices) $("hint").hidden = false;
+  panel(); buildLines(); buildLabels(); $("msg").remove(); loop();
+}
+start().catch((e) => { $("msg").textContent = "La vue en 3D n'a pas démarré. " + e.message; });
+</script>
+</body>
+</html>

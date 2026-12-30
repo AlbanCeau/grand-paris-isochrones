@@ -1,0 +1,39 @@
+{
+ "name": "stepfree/dominance-current-firstmodel",
+ "headline": {
+  "cells_faster": 2498,
+  "Nation_cells": 1135,
+  "Créteil_cells": 779,
+  "Saint-Denis_cells": 584
+ },
+ "tables": {
+  "origins": [
+   {
+    "origin": "Nation",
+    "cells": 1135,
+    "residents": 145335,
+    "max_gain_min": 24
+   },
+   {
+    "origin": "Créteil",
+    "cells": 779,
+    "residents": 138742,
+    "max_gain_min": 25
+   },
+   {
+    "origin": "Saint-Denis",
+    "cells": 584,
+    "residents": 87477,
+    "max_gain_min": 31
+   }
+  ]
+ },
+ "stamp": {
+  "script": "-",
+  "argv": [],
+  "scenario": "current",
+  "commit": "649503e-dirty",
+  "time": "2026-12-07T14:29:15",
+  "source": "first step-free model, commit 649503e (scripts/check_stepfree_dominance.py docstring)"
+ }
+}

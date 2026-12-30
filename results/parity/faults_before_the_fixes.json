@@ -1,0 +1,1035 @@
+{
+ "name": "parity/faults_before_the_fixes",
+ "headline": {
+  "faults": 3350,
+  "reached": 2976,
+  "caught": 1933,
+  "only_by_never_ending": 26,
+  "sample": {
+   "faults": 240,
+   "today": 152,
+   "small": 145,
+   "both": 128,
+   "read": {
+    "same": 57,
+    "ours": 19,
+    "gap": 19
+   },
+   "can_change_a_minute": {
+    "faults": 164,
+    "today": 133,
+    "small": 145,
+    "both": 128,
+    "none": 14
+   }
+  }
+ },
+ "tables": {
+  "cases": [
+   {
+    "case": "limits",
+    "caught_so_far": 1320,
+    "tried": 2633,
+    "left": 2633
+   },
+   {
+    "case": "seed-001",
+    "caught_so_far": 1833,
+    "tried": 1594,
+    "left": 1594
+   },
+   {
+    "case": "seed-002",
+    "caught_so_far": 1891,
+    "tried": 1138,
+    "left": 1138
+   },
+   {
+    "case": "seed-101",
+    "caught_so_far": 1933,
+    "tried": 1082,
+    "left": 1082
+   }
+  ],
+  "checks": [
+   {
+    "check": "cargo",
+    "tried": 221,
+    "caught": 142
+   },
+   {
+    "check": "present",
+    "tried": 42,
+    "caught": 30
+   },
+   {
+    "check": "rebuild",
+    "tried": 26,
+    "caught": 21
+   }
+  ],
+  "files": [
+   {
+    "file": "raptor.rs",
+    "faults": 238,
+    "reached": 224,
+    "caught": 174
+   },
+   {
+    "file": "propagation.rs",
+    "faults": 151,
+    "reached": 142,
+    "caught": 86
+   },
+   {
+    "file": "streets.rs",
+    "faults": 209,
+    "reached": 161,
+    "caught": 108
+   },
+   {
+    "file": "snap.rs",
+    "faults": 440,
+    "reached": 406,
+    "caught": 266
+   },
+   {
+    "file": "prune.rs",
+    "faults": 107,
+    "reached": 106,
+    "caught": 55
+   },
+   {
+    "file": "fine.rs",
+    "faults": 756,
+    "reached": 626,
+    "caught": 307
+   },
+   {
+    "file": "query.rs",
+    "faults": 55,
+    "reached": 48,
+    "caught": 21
+   },
+   {
+    "file": "gpu.rs",
+    "faults": 173,
+    "reached": 158,
+    "caught": 71
+   },
+   {
+    "file": "gpu_raptor.rs",
+    "faults": 97,
+    "reached": 76,
+    "caught": 59
+   },
+   {
+    "file": "build/link.rs",
+    "faults": 39,
+    "reached": 39,
+    "caught": 36
+   },
+   {
+    "file": "build/transfers.rs",
+    "faults": 52,
+    "reached": 52,
+    "caught": 29
+   },
+   {
+    "file": "build/trove.rs",
+    "faults": 177,
+    "reached": 154,
+    "caught": 97
+   },
+   {
+    "file": "build/gtfs.rs",
+    "faults": 136,
+    "reached": 111,
+    "caught": 64
+   },
+   {
+    "file": "build/timetable.rs",
+    "faults": 187,
+    "reached": 166,
+    "caught": 139
+   },
+   {
+    "file": "build/osm.rs",
+    "faults": 430,
+    "reached": 416,
+    "caught": 345
+   },
+   {
+    "file": "build/pbf.rs",
+    "faults": 103,
+    "reached": 91,
+    "caught": 76
+   }
+  ],
+  "uncaught": [
+   {
+    "file": "raptor.rs",
+    "line": 557,
+    "change": "constant one more",
+    "text": "TAG_WALK",
+    "caught_by_todays": false,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "raptor.rs",
+    "line": 608,
+    "change": "statement forgotten",
+    "text": "on_tag = ride_tag(pattern_tag, input.best_tags[stop]);",
+    "caught_by_todays": true,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "raptor.rs",
+    "line": 659,
+    "change": "if never",
+    "text": "cfg!(target_arch = \"wasm32\")",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "raptor.rs",
+    "line": 663,
+    "change": "max as min",
+    "text": "n.max(1)",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "raptor.rs",
+    "line": 672,
+    "change": "statement forgotten",
+    "text": "f();",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "raptor.rs",
+    "line": 676,
+    "change": "one more",
+    "text": "0",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "propagation.rs",
+    "line": 186,
+    "change": "one more",
+    "text": "1",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "propagation.rs",
+    "line": 194,
+    "change": "one more",
+    "text": "1",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "propagation.rs",
+    "line": 469,
+    "change": "< as <=",
+    "text": "t < max_tt",
+    "caught_by_todays": true,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "propagation.rs",
+    "line": 490,
+    "change": "|| left only",
+    "text": "!useful[stop] || !table.member(k)",
+    "caught_by_todays": false,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "propagation.rs",
+    "line": 576,
+    "change": "one more",
+    "text": "0",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "propagation.rs",
+    "line": 642,
+    "change": "if always",
+    "text": "i >= lo",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "streets.rs",
+    "line": 52,
+    "change": "|| left only",
+    "text": "to.len() != pairs || lengths_mm.len() != pairs || flags.len() != 2 * pairs",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "streets.rs",
+    "line": 52,
+    "change": "|| left only",
+    "text": "to.len() != pairs || lengths_mm.len() != pairs",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "streets.rs",
+    "line": 256,
+    "change": "one more",
+    "text": "1",
+    "caught_by_todays": true,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "streets.rs",
+    "line": 259,
+    "change": "|| right only",
+    "text": "(link_before && next & 1 == 1) || masks.is_some_and(|(m, me)| (m[k] >> me) & 1 =",
+    "caught_by_todays": true,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "snap.rs",
+    "line": 79,
+    "change": "if always",
+    "text": "d > -f64::MIN_POSITIVE && d < f64::MIN_POSITIVE",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "snap.rs",
+    "line": 119,
+    "change": "cast one more",
+    "text": "((xa * 8.0) + 0.5) as i32",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "the last digits of a sine"
+   },
+   {
+    "file": "snap.rs",
+    "line": 420,
+    "change": "constant one more",
+    "text": "FIXED_FACTOR",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "a street at the edge of an index cell"
+   },
+   {
+    "file": "snap.rs",
+    "line": 421,
+    "change": "constant one more",
+    "text": "FIXED_FACTOR",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "a street at the edge of an index cell"
+   },
+   {
+    "file": "snap.rs",
+    "line": 675,
+    "change": "if always",
+    "text": "sc.gen == 0",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "snap.rs",
+    "line": 707,
+    "change": "one more",
+    "text": "0",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "a bound off by a unit"
+   },
+   {
+    "file": "snap.rs",
+    "line": 760,
+    "change": "statement forgotten",
+    "text": "d0 = 0;",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "prune.rs",
+    "line": 53,
+    "change": "range one short",
+    "text": "len",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "arrivals that overtake at the last stop only"
+   },
+   {
+    "file": "prune.rs",
+    "line": 96,
+    "change": ">= as >",
+    "text": "s >= t.n_stops",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 137,
+    "change": "|| right only",
+    "text": "(link_before && state & 1 == 1) || !g.allows(k)",
+    "caught_by_todays": true,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 203,
+    "change": "if always",
+    "text": "c < i32::MAX as i64",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 407,
+    "change": "range one short",
+    "text": "i1",
+    "caught_by_todays": true,
+    "read": "gap",
+    "why": "browser's bounds"
+   },
+   {
+    "file": "fine.rs",
+    "line": 438,
+    "change": "one more",
+    "text": "0",
+    "caught_by_todays": true,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 453,
+    "change": "statement forgotten",
+    "text": "*c = (*c).max(along as i64 + p.dte[q] as i64);",
+    "caught_by_todays": true,
+    "read": "gap",
+    "why": "browser's bounds"
+   },
+   {
+    "file": "fine.rs",
+    "line": 463,
+    "change": "one more",
+    "text": "1",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 477,
+    "change": "constant one more",
+    "text": "CELLS",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 494,
+    "change": "+ as -",
+    "text": "ends[3] + ex",
+    "caught_by_todays": true,
+    "read": "gap",
+    "why": "browser's bounds"
+   },
+   {
+    "file": "fine.rs",
+    "line": 504,
+    "change": "if always",
+    "text": "a.key + self.speed > b.key && st[a.origin as usize] > st[b.origin as usize]",
+    "caught_by_todays": true,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "fine.rs",
+    "line": 520,
+    "change": "&& right only",
+    "text": "env[0] * 1e7 < bx[0] && bx[1] < env[1] * 1e7 && env[2] * 1e7 < bx[2] && bx[3] < ",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "browser's bounds"
+   },
+   {
+    "file": "fine.rs",
+    "line": 520,
+    "change": "one more",
+    "text": "0",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 523,
+    "change": "&& right only",
+    "text": "b_stop && a.walk as i64 + e > b.walk as i64",
+    "caught_by_todays": false,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "fine.rs",
+    "line": 563,
+    "change": "+ as -",
+    "text": "dx * dx + dy * dy",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 634,
+    "change": "|| left only",
+    "text": "walk > limit_mm as i64 || key >= key_limit",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 778,
+    "change": "&& right only",
+    "text": "!which.is_empty() && !rows.advance(g, src, &sub.view(), stop_times, n_it, n_stop",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 820,
+    "change": "if never",
+    "text": "m == NO_MINUTE",
+    "caught_by_todays": false,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "fine.rs",
+    "line": 950,
+    "change": "statement forgotten",
+    "text": "on_edge.entry(edge).or_default().push(q as u32);",
+    "caught_by_todays": true,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "fine.rs",
+    "line": 953,
+    "change": "one more",
+    "text": "0",
+    "caught_by_todays": true,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "fine.rs",
+    "line": 983,
+    "change": "one more",
+    "text": "2",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 1015,
+    "change": "- as +",
+    "text": "n_it - 1",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 1051,
+    "change": "one more",
+    "text": "0",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "1 mm at the limit"
+   },
+   {
+    "file": "fine.rs",
+    "line": 1052,
+    "change": "if always",
+    "text": "fresh",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 1058,
+    "change": "if never",
+    "text": "e.edge[i] < 0",
+    "caught_by_todays": false,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "fine.rs",
+    "line": 1061,
+    "change": "one more",
+    "text": "1",
+    "caught_by_todays": true,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "fine.rs",
+    "line": 1095,
+    "change": "&& right only",
+    "text": "p.lat[q] < lat1 && p.lat[q] > lat0 && p.lon[q] < lon1 && p.lon[q] > lon0",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 1135,
+    "change": "> as >=",
+    "text": "l.walk as i64 + extra > r.limit_mm as i64",
+    "caught_by_todays": false,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "fine.rs",
+    "line": 1154,
+    "change": "if always",
+    "text": "s < r.max_travel_time_s as i64 && ((s / 60) as u8) < *x",
+    "caught_by_todays": true,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "fine.rs",
+    "line": 1154,
+    "change": "&& left only",
+    "text": "s < r.max_travel_time_s as i64 && ((s / 60) as u8) < *x",
+    "caught_by_todays": true,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "fine.rs",
+    "line": 1155,
+    "change": "one more",
+    "text": "60",
+    "caught_by_todays": true,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "fine.rs",
+    "line": 1185,
+    "change": "if never",
+    "text": "key_bound[q] == i64::MAX",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "fine.rs",
+    "line": 1396,
+    "change": "constant one more",
+    "text": "ENVELOPE_M",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "browser's box around a stop"
+   },
+   {
+    "file": "fine.rs",
+    "line": 1400,
+    "change": "- as +",
+    "text": "fx - dx",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "browser's box around a stop"
+   },
+   {
+    "file": "query.rs",
+    "line": 399,
+    "change": "statement forgotten",
+    "text": "(stops, secs) = access_through(&stops, &secs, &to_entrance, s.off_mm, limit, pw)",
+    "caught_by_todays": true,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "gpu.rs",
+    "line": 380,
+    "change": "one more",
+    "text": "64",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "gpu.rs",
+    "line": 408,
+    "change": "statement forgotten",
+    "text": "pass.set_pipeline(&pipeline);",
+    "caught_by_todays": true,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "gpu.rs",
+    "line": 410,
+    "change": "one more",
+    "text": "1",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "gpu.rs",
+    "line": 499,
+    "change": "one more",
+    "text": "0",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "no caller in the product"
+   },
+   {
+    "file": "gpu.rs",
+    "line": 641,
+    "change": "if always",
+    "text": "n_origins == 0",
+    "caught_by_todays": true,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "gpu.rs",
+    "line": 641,
+    "change": "one more",
+    "text": "0",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "gpu.rs",
+    "line": 646,
+    "change": "statement forgotten",
+    "text": "self.queue .write_buffer(&times, 0, bytemuck::cast_slice(stop_times));",
+    "caught_by_todays": true,
+    "read": "same",
+    "why": "no caller in the product"
+   },
+   {
+    "file": "gpu.rs",
+    "line": 693,
+    "change": "|| left only",
+    "text": "n_iterations == 0 || n_iterations > MAX_ITERATIONS",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "gpu.rs",
+    "line": 698,
+    "change": "|| left only",
+    "text": "percentiles.is_empty() || percentiles.len() > 4",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "gpu.rs",
+    "line": 767,
+    "change": "constant one more",
+    "text": "MAX_X",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "over 65,535 groups"
+   },
+   {
+    "file": "gpu.rs",
+    "line": 781,
+    "change": "constant one more",
+    "text": "MAX_X",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "over 65,535 groups"
+   },
+   {
+    "file": "gpu_raptor.rs",
+    "line": 351,
+    "change": "if never",
+    "text": "transit.gtfs_transfer_ok(a / 2 + j)",
+    "caught_by_todays": true,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "gpu_raptor.rs",
+    "line": 360,
+    "change": "&& left only",
+    "text": "pair[1] < max_walk_mm && transit.street_transfer_ok(a / 2 + j)",
+    "caught_by_todays": false,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "build/transfers.rs",
+    "line": 52,
+    "change": "min as max",
+    "text": "std::thread::available_parallelism().map_or(1, |n| n.get()).min(8)",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/transfers.rs",
+    "line": 52,
+    "change": "one more",
+    "text": "1",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/trove.rs",
+    "line": 183,
+    "change": "- as +",
+    "text": "-index - 1",
+    "caught_by_todays": true,
+    "read": "gap",
+    "why": "a key put twice in R5's map"
+   },
+   {
+    "file": "build/trove.rs",
+    "line": 201,
+    "change": "one more",
+    "text": "0",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/trove.rs",
+    "line": 214,
+    "change": "one more",
+    "text": "1",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/trove.rs",
+    "line": 215,
+    "change": "statement forgotten",
+    "text": "self.rehash(next_prime(wanted) as usize);",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/gtfs.rs",
+    "line": 166,
+    "change": "|| left only",
+    "text": "!(1..=12).contains(&m) || d < 1 || d > days_in_month(y, m)",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/gtfs.rs",
+    "line": 166,
+    "change": "|| right only",
+    "text": "!(1..=12).contains(&m) || d < 1",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/gtfs.rs",
+    "line": 167,
+    "change": "constant one more",
+    "text": "INT_MISSING",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/gtfs.rs",
+    "line": 190,
+    "change": "if never",
+    "text": "neg",
+    "caught_by_todays": true,
+    "read": "gap",
+    "why": "a negative number in the feed"
+   },
+   {
+    "file": "build/gtfs.rs",
+    "line": 198,
+    "change": "one more",
+    "text": "29",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "a 29 February"
+   },
+   {
+    "file": "build/timetable.rs",
+    "line": 98,
+    "change": "- as +",
+    "text": "i - b",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/timetable.rs",
+    "line": 185,
+    "change": "statement forgotten",
+    "text": "*skipped.entry(\"no stops\").or_default() += 1;",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/timetable.rs",
+    "line": 198,
+    "change": "if never",
+    "text": "st.iter().any(|s| s.stop == u32::MAX)",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/timetable.rs",
+    "line": 365,
+    "change": "one more",
+    "text": "0",
+    "caught_by_todays": false,
+    "read": "ours",
+    "why": "not R5's part"
+   },
+   {
+    "file": "build/osm.rs",
+    "line": 148,
+    "change": "&& left only",
+    "text": "routable && t.has(\"cycleway\")",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/osm.rs",
+    "line": 638,
+    "change": "if always",
+    "text": "t.is(\"highway\", \"traffic_signals\")",
+    "caught_by_todays": true,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/osm.rs",
+    "line": 835,
+    "change": "if always",
+    "text": "nodes.len() > 2",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/osm.rs",
+    "line": 1036,
+    "change": "statement forgotten",
+    "text": "explore.push(v as u32);",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "an island reached twice before it is closed"
+   },
+   {
+    "file": "build/osm.rs",
+    "line": 1088,
+    "change": ">= as >",
+    "text": "l >= p.ids[0]",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/osm.rs",
+    "line": 1118,
+    "change": "if never",
+    "text": "!seen_way",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/pbf.rs",
+    "line": 217,
+    "change": "< as <=",
+    "text": "(i as usize) < strings.len()",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   },
+   {
+    "file": "build/pbf.rs",
+    "line": 237,
+    "change": "statement forgotten",
+    "text": "tags.clear();",
+    "caught_by_todays": false,
+    "read": "gap",
+    "why": "streets whose nodes are not stored packed"
+   },
+   {
+    "file": "build/pbf.rs",
+    "line": 299,
+    "change": "if always",
+    "text": "!kv.is_empty()",
+    "caught_by_todays": false,
+    "read": "same",
+    "why": "a guard, a shortcut or the same value"
+   }
+  ]
+ },
+ "stamp": {
+  "script": "-",
+  "argv": [],
+  "scenario": "current",
+  "commit": "5f16d2b-dirty",
+  "time": "2026-12-25T13:51:55",
+  "note": "the engine before the two differences with R5 were fixed and without the backward pass. rebuild: part 1 of 4 only (26 of the 111 faults it reaches), so today's checks are a lower bound. cargo: 221 tried"
+ }
+}

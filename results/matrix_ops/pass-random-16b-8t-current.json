@@ -1,0 +1,144 @@
+{
+ "name": "matrix_ops/pass-random-16b-8t-current",
+ "headline": {
+  "threads": 8,
+  "group": "random",
+  "blocks": 16,
+  "blocks_in_all": 312,
+  "s_per_block": 0.1837,
+  "s_low": 0.1824,
+  "s_high": 0.1858,
+  "core_s_per_block": 1.3902,
+  "all_blocks_s": 57.3145,
+  "egress table_s": 0.6142,
+  "access rows_s": 0.0804,
+  "walks_s": 2.9874,
+  "boardings_s": 1.2171,
+  "pairs": 326541312,
+  "differ": 1444,
+  "unexplained": 0,
+  "set_aside_pairs": 109632,
+  "set_aside_origins": 1887,
+  "redo_s": 16.1959,
+  "redo_ms_per_origin": 8.5829,
+  "differ_after_redo": 0,
+  "reach_curves_checked": 128,
+  "reach_curves_same": 128,
+  "peak_gb": 7.4133,
+  "load": 2.8398
+ },
+ "tables": {
+  "operations": [
+   {
+    "operation": "mins",
+    "per_block": 3793696
+   },
+   {
+    "operation": "egress",
+    "per_block": 170624
+   },
+   {
+    "operation": "boards",
+    "per_block": 346606
+   },
+   {
+    "operation": "kept",
+    "per_block": 285175
+   },
+   {
+    "operation": "flagged",
+    "per_block": 12517
+   },
+   {
+    "operation": "combine",
+    "per_block": 25495868
+   },
+   {
+    "operation": "distinct",
+    "per_block": 3394486
+   },
+   {
+    "operation": "mins, share lowering a label (4 blocks)",
+    "pct": 9.9473
+   },
+   {
+    "operation": "combine, share lowering a label (4 blocks)",
+    "pct": 6.5575
+   },
+   {
+    "operation": "walks, vertices",
+    "per_origin": 2327
+   },
+   {
+    "operation": "walks, points",
+    "per_origin": 98
+   },
+   {
+    "operation": "rides",
+    "in_all": 507123
+   },
+   {
+    "operation": "trips",
+    "in_all": 28681
+   },
+   {
+    "operation": "boardings",
+    "in_all": 506956
+   },
+   {
+    "operation": "sources",
+    "in_all": 5524049
+   },
+   {
+    "operation": "sources_all",
+    "in_all": 8812319
+   },
+   {
+    "operation": "origins",
+    "in_all": 157239
+   },
+   {
+    "operation": "origin_boardings",
+    "in_all": 27677709
+   },
+   {
+    "operation": "origin_boardings_all",
+    "in_all": 42702784
+   }
+  ],
+  "set_aside_by_blocks": [
+   {
+    "blocks": 1,
+    "origins": 356.5
+   },
+   {
+    "blocks": 2,
+    "origins": 757.2
+   },
+   {
+    "blocks": 4,
+    "origins": 908.15
+   },
+   {
+    "blocks": 8,
+    "origins": 1392.65
+   },
+   {
+    "blocks": 16,
+    "origins": 1887.0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "matrix_ops.py",
+  "argv": [
+   "pass",
+   "--threads",
+   "8",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "ca73e90-dirty",
+  "time": "2026-12-24T20:10:48"
+ }
+}

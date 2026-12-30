@@ -1,0 +1,180 @@
+{
+ "name": "onehour/l15s-90min_delays",
+ "headline": {
+  "minutes": 90,
+  "residents": 5782888.5,
+  "share": 0.4885,
+  "jobs": 3842202.4913,
+  "cells": 12413,
+  "cells_populated": 10574,
+  "cells_jobs_only": 1008,
+  "cells_empty_neighbours": 831,
+  "best_seed": "La Motte-Picquet - Grenelle",
+  "near_miss_residents": {
+   "1-1 min": 130319.0,
+   "2-5 min": 622906.5,
+   "6-15 min": 1337504.0
+  },
+  "network": "0338a81768eb30b8"
+ },
+ "tables": {
+  "starts": [
+   {
+    "seed": "Gare de Lyon",
+    "candidates": 40625,
+    "candidates_M": 10.3865,
+    "start": "peel",
+    "start_M": 5.6675,
+    "final_M": 5.7799,
+    "cells": 11569,
+    "ball_M": 5.1804,
+    "ball_feasible": false,
+    "seconds": 9
+   },
+   {
+    "seed": "Gare de Lyon",
+    "candidates": 40625,
+    "candidates_M": 10.3865,
+    "start": "grow",
+    "start_M": 5.1625,
+    "final_M": 5.7091,
+    "cells": 11417,
+    "ball_M": 5.1804,
+    "ball_feasible": false,
+    "seconds": 10
+   },
+   {
+    "seed": "Opéra",
+    "candidates": 38619,
+    "candidates_M": 10.2566,
+    "start": "peel",
+    "start_M": 5.6669,
+    "final_M": 5.7799,
+    "cells": 11569,
+    "ball_M": 4.8313,
+    "ball_feasible": true,
+    "seconds": 9
+   },
+   {
+    "seed": "Opéra",
+    "candidates": 38619,
+    "candidates_M": 10.2566,
+    "start": "grow",
+    "start_M": 4.8313,
+    "final_M": 5.7604,
+    "cells": 11515,
+    "ball_M": 4.8313,
+    "ball_feasible": true,
+    "seconds": 9
+   },
+   {
+    "seed": "La Défense",
+    "candidates": 35839,
+    "candidates_M": 9.9424,
+    "start": "peel",
+    "start_M": 5.6675,
+    "final_M": 5.7799,
+    "cells": 11569,
+    "ball_M": 3.944,
+    "ball_feasible": false,
+    "seconds": 8
+   },
+   {
+    "seed": "La Défense",
+    "candidates": 35839,
+    "candidates_M": 9.9424,
+    "start": "grow",
+    "start_M": 3.9432,
+    "final_M": 5.2205,
+    "cells": 9934,
+    "ball_M": 3.944,
+    "ball_feasible": false,
+    "seconds": 8
+   },
+   {
+    "seed": "Denfert-Rochereau",
+    "candidates": 35979,
+    "candidates_M": 9.9606,
+    "start": "peel",
+    "start_M": 5.6677,
+    "final_M": 5.7799,
+    "cells": 11569,
+    "ball_M": 3.9511,
+    "ball_feasible": true,
+    "seconds": 8
+   },
+   {
+    "seed": "Denfert-Rochereau",
+    "candidates": 35979,
+    "candidates_M": 9.9606,
+    "start": "grow",
+    "start_M": 3.9511,
+    "final_M": 5.6674,
+    "cells": 11325,
+    "ball_M": 3.9511,
+    "ball_feasible": true,
+    "seconds": 8
+   },
+   {
+    "seed": "La Motte-Picquet - Grenelle",
+    "candidates": 34982,
+    "candidates_M": 9.8858,
+    "start": "peel",
+    "start_M": 5.6677,
+    "final_M": 5.7799,
+    "cells": 11569,
+    "ball_M": 3.9064,
+    "ball_feasible": true,
+    "seconds": 8
+   },
+   {
+    "seed": "La Motte-Picquet - Grenelle",
+    "candidates": 34982,
+    "candidates_M": 9.8858,
+    "start": "grow",
+    "start_M": 3.9064,
+    "final_M": 5.7829,
+    "cells": 11582,
+    "ball_M": 3.9064,
+    "ball_feasible": true,
+    "seconds": 8
+   },
+   {
+    "seed": "Rosa Parks",
+    "candidates": 34139,
+    "candidates_M": 9.7477,
+    "start": "peel",
+    "start_M": 5.6687,
+    "final_M": 5.7799,
+    "cells": 11569,
+    "ball_M": 3.7896,
+    "ball_feasible": true,
+    "seconds": 7
+   },
+   {
+    "seed": "Rosa Parks",
+    "candidates": 34139,
+    "candidates_M": 9.7477,
+    "start": "grow",
+    "start_M": 3.7896,
+    "final_M": 5.7785,
+    "cells": 11574,
+    "ball_M": 3.7896,
+    "ball_feasible": true,
+    "seconds": 7
+   }
+  ]
+ },
+ "stamp": {
+  "script": "one_hour_city.py",
+  "argv": [
+   "--scenario",
+   "l15s",
+   "--minutes",
+   "90"
+  ],
+  "scenario": "l15s",
+  "commit": "221d038-dirty",
+  "time": "2026-12-23T00:47:46"
+ }
+}

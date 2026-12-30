@@ -1,0 +1,59 @@
+{
+ "name": "symmetry/current-petite_couronne",
+ "headline": {
+  "points": 100,
+  "seed": 17,
+  "points_within_5pct_45": 57,
+  "abs_change_30": {
+   "median": 0.0345,
+   "p10": 0.0043,
+   "p90": 0.0883
+  },
+  "abs_change_45": {
+   "median": 0.0422,
+   "p10": 0.0091,
+   "p90": 0.1378
+  },
+  "abs_change_60": {
+   "median": 0.028,
+   "p10": 0.0053,
+   "p90": 0.1121
+  },
+  "to_minus_from_30_median": 0.003,
+  "to_minus_from_45_median": 0.0159,
+  "to_minus_from_60_median": 0.004,
+  "jaccard_45": {
+   "median": 0.8805,
+   "p10": 0.787,
+   "p90": 0.9301
+  },
+  "jaccard_60": {
+   "median": 0.9194,
+   "p10": 0.8367,
+   "p90": 0.9475
+  },
+  "median_abs_diff": {
+   "median": 2.0,
+   "p10": 1.0,
+   "p90": 2.0
+  },
+  "share_over_10": {
+   "median": 0.0154,
+   "p10": 0.0066,
+   "p90": 0.0542
+  },
+  "corr": {
+   "median": 0.9391,
+   "p10": 0.8381,
+   "p90": 0.976
+  }
+ },
+ "tables": {},
+ "stamp": {
+  "script": "isochrone_symmetry.py",
+  "argv": "--n 100 --seed 17 --area petite_couronne",
+  "scenario": "current",
+  "commit": "1f9c4e3-dirty",
+  "time": "2026-12-17T23:47:40"
+ }
+}

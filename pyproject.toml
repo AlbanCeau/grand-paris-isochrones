@@ -1,0 +1,62 @@
+[project]
+name = "idf-transit"
+version = "0.1.0"
+description = "Offline public-transport isochrones, population and jobs for Île-de-France"
+readme = "README.md"
+license = "MIT"
+authors = [
+    { name = "Alban Ceau" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "brotli>=1.2.1",
+    "contourpy>=1.4.0",
+    "duckdb>=2.0.1",
+    "folium>=1.0.0",
+    "geopandas>=1.2.1",
+    "idf-raptor",
+    "jpype1>=1.8.1",
+    "mapclassify>=2.11.0",
+    "matplotlib>=3.11.2",
+    "osmium>=4.3.2",
+    "pyarrow>=26.0.1",
+    "pyogrio>=0.13.0",
+    "pyproj>=3.8.0",
+    "r5py>=1.1.7",
+    "requests>=2.34.2",
+    "scipy>=1.18.1",
+    "shapely>=2.2.0",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+idf-transit = "idf_transit.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "laspy[lazrs]>=2.7.0",  # IGN's LiDAR HD point clouds (lidar.py)
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.7",
+    "networkx>=3.7",
+    "pytest>=9.2.0",
+]
+
+[tool.uv.workspace]
+members = [
+    "rust/idf_raptor",
+]
+
+[tool.uv.sources]
+idf-raptor = { workspace = true, editable = true }
+
+[tool.pytest.ini_options]
+# The JVM (r5py) relies on its own SIGSEGV handler; pytest's faulthandler replaces it.
+addopts = "-p no:faulthandler"
+# jvm: starts a JVM and loads an R5 network (~10 GB, minutes). One at a time (24 GB of RAM):
+# day to day run `uv run pytest -m "not jvm"`. data: reads data/ (read-only, no JVM); set by
+# @pytest.mark.needs(...) in tests/conftest.py, which skips when the data is absent.
+markers = ["jvm: needs a JVM with an R5 network loaded", "data: reads data/ or data/cache (read-only, no JVM)"]

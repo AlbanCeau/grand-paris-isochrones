@@ -1,0 +1,143 @@
+{
+ "name": "l15_ring_pairs",
+ "headline": {
+  "(0, 30]": {
+   "pairs": 178,
+   "km": 3.06,
+   "today": 31.0,
+   "gpe": 19.0,
+   "saved": 11.0,
+   "share_saving_5": 0.77,
+   "today_over_60": 0.0,
+   "gpe_over_60": 0.0
+  },
+  "(30, 60]": {
+   "pairs": 220,
+   "km": 7.26,
+   "today": 47.0,
+   "gpe": 25.0,
+   "saved": 22.0,
+   "share_saving_5": 0.95,
+   "today_over_60": 0.09,
+   "gpe_over_60": 0.0
+  },
+  "(60, 90]": {
+   "pairs": 214,
+   "km": 11.18,
+   "today": 57.0,
+   "gpe": 32.0,
+   "saved": 24.0,
+   "share_saving_5": 0.99,
+   "today_over_60": 0.36,
+   "gpe_over_60": 0.0
+  },
+  "(90, 120]": {
+   "pairs": 214,
+   "km": 14.04,
+   "today": 59.0,
+   "gpe": 38.0,
+   "saved": 20.0,
+   "share_saving_5": 0.91,
+   "today_over_60": 0.43,
+   "gpe_over_60": 0.04
+  },
+  "(120, 150]": {
+   "pairs": 220,
+   "km": 16.37,
+   "today": 61.0,
+   "gpe": 45.0,
+   "saved": 14.0,
+   "share_saving_5": 0.82,
+   "today_over_60": 0.52,
+   "gpe_over_60": 0.05
+  },
+  "(150, 180]": {
+   "pairs": 214,
+   "km": 18.27,
+   "today": 61.0,
+   "gpe": 50.0,
+   "saved": 9.0,
+   "share_saving_5": 0.68,
+   "today_over_60": 0.51,
+   "gpe_over_60": 0.07
+  }
+ },
+ "tables": {
+  "by_angle": [
+   {
+    "band": "(0, 30]",
+    "pairs": 178,
+    "km": 3.06,
+    "today": 31.0,
+    "gpe": 19.0,
+    "saved": 11.0,
+    "share_saving_5": 0.77,
+    "today_over_60": 0.0,
+    "gpe_over_60": 0.0
+   },
+   {
+    "band": "(30, 60]",
+    "pairs": 220,
+    "km": 7.26,
+    "today": 47.0,
+    "gpe": 25.0,
+    "saved": 22.0,
+    "share_saving_5": 0.95,
+    "today_over_60": 0.09,
+    "gpe_over_60": 0.0
+   },
+   {
+    "band": "(60, 90]",
+    "pairs": 214,
+    "km": 11.18,
+    "today": 57.0,
+    "gpe": 32.0,
+    "saved": 24.0,
+    "share_saving_5": 0.99,
+    "today_over_60": 0.36,
+    "gpe_over_60": 0.0
+   },
+   {
+    "band": "(90, 120]",
+    "pairs": 214,
+    "km": 14.04,
+    "today": 59.0,
+    "gpe": 38.0,
+    "saved": 20.0,
+    "share_saving_5": 0.91,
+    "today_over_60": 0.43,
+    "gpe_over_60": 0.04
+   },
+   {
+    "band": "(120, 150]",
+    "pairs": 220,
+    "km": 16.37,
+    "today": 61.0,
+    "gpe": 45.0,
+    "saved": 14.0,
+    "share_saving_5": 0.82,
+    "today_over_60": 0.52,
+    "gpe_over_60": 0.05
+   },
+   {
+    "band": "(150, 180]",
+    "pairs": 214,
+    "km": 18.27,
+    "today": 61.0,
+    "gpe": 50.0,
+    "saved": 9.0,
+    "share_saving_5": 0.68,
+    "today_over_60": 0.51,
+    "gpe_over_60": 0.07
+   }
+  ]
+ },
+ "stamp": {
+  "script": "l15_ring_pairs.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T00:43:39",
+  "stations": 36
+ }
+}

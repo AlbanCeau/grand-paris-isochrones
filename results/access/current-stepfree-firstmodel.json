@@ -1,0 +1,34 @@
+{
+ "name": "access/current-stepfree-firstmodel",
+ "headline": {
+  "network": "fa6ff5072cac5114",
+  "cells": 79722,
+  "residents": 11837816,
+  "residents_30min_median": 106925,
+  "residents_30min_mean": 173072,
+  "jobs_30min_median": 41490,
+  "jobs_30min_mean": 136839,
+  "residents_45min_median": 432694,
+  "residents_45min_mean": 681565,
+  "jobs_45min_median": 210084,
+  "jobs_45min_mean": 575205,
+  "residents_60min_median": 1545499,
+  "residents_60min_mean": 1935736,
+  "jobs_60min_median": 1258814,
+  "jobs_60min_mean": 1464827
+ },
+ "tables": {},
+ "stamp": {
+  "script": "access_summary.py",
+  "argv": [
+   "--matrix",
+   "data/cache/allpairs/761296d63fba119d",
+   "--label",
+   "current-stepfree-firstmodel"
+  ],
+  "scenario": "current",
+  "commit": "649503e-dirty",
+  "time": "2026-12-07T14:28:34",
+  "matrix": "761296d63fba119d"
+ }
+}

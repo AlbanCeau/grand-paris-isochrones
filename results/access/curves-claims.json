@@ -1,0 +1,70 @@
+{
+ "name": "access/curves-claims",
+ "headline": {
+  "R1_pc_90pct_of_paris_T_jobs": {
+   "current": 92,
+   "gpe2031": 71
+  },
+  "R1_pc_90pct_of_paris_T_residents": {
+   "current": 100,
+   "gpe2031": 89
+  },
+  "R1_gpe800_90pct_of_paris_T_jobs": {
+   "current": 90,
+   "gpe2031": 59
+  },
+  "R1_gpe800_90pct_of_paris_T_residents": {
+   "current": 97,
+   "gpe2031": 65
+  },
+  "R2_pc_gap_closed_max_T_le_50_pct": {
+   "jobs": 20,
+   "residents": 24
+  },
+  "R2_pc_gap_closed_at_45_pct": {
+   "jobs": 12,
+   "residents": 16
+  },
+  "R2_gpe800_gap_closed_at_45_pct": {
+   "jobs": 35,
+   "residents": 41
+  },
+  "R3_pc_gain_share_T_ge_60_pct": {
+   "jobs": 69,
+   "residents": 76
+  },
+  "R3_pc_gain_peak_T": {
+   "jobs": 63,
+   "residents": 67
+  },
+  "R3_gpe800_gain_share_T_ge_60_pct": {
+   "jobs": 59,
+   "residents": 69
+  },
+  "R3_gpe800_gain_peak_T": {
+   "jobs": 56,
+   "residents": 65
+  },
+  "pc_relative_gain_jobs_pct": {
+   "30": 10,
+   "45": 28,
+   "60": 18,
+   "90": 5
+  },
+  "pc_minutes_saved_jobs": {
+   "0.1M": 1,
+   "1M": 2,
+   "3M": 5,
+   "5M": 6
+  }
+ },
+ "tables": {},
+ "stamp": {
+  "script": "-",
+  "argv": [],
+  "scenario": "current",
+  "commit": "049c8fd-dirty",
+  "time": "2026-12-09T14:27:31",
+  "source": "outputs/access_curves/curves.csv"
+ }
+}

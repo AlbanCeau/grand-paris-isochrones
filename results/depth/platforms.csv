@@ -1,0 +1,1919 @@
+station,lines,network,stop_id,depth_m,source
+Argentine,1,current,IDFM:22088,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf p. 9"
+Argentine,1,current,IDFM:463121,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf p. 9"
+Bastille,1,current,IDFM:22089,3.5,flights (1 down) x 3.5 m
+Bastille,1,current,IDFM:463019,3.5,flights (1 down) x 3.5 m
+Bérault,1,current,IDFM:22105,3.5,flights (1 down) x 3.5 m
+Bérault,1,current,IDFM:463130,3.5,flights (1 down) x 3.5 m
+Champs-Élysées - Clemenceau,1,current,IDFM:22090,7,flights (2 down) x 3.5 m
+Champs-Élysées - Clemenceau,1,current,IDFM:463010,7,flights (2 down) x 3.5 m
+Charles de Gaulle - Étoile,1,current,IDFM:22086,7,"3D model etoile, anchor 6: line 6 flights x 3.5 m"
+Charles de Gaulle - Étoile,1,current,IDFM:463013,7,"3D model etoile, anchor 6: line 6 flights x 3.5 m"
+Château de Vincennes,1,current,IDFM:22104,7,flights (2 down) x 3.5 m
+Château de Vincennes,1,current,IDFM:463149,7,flights (2 down) x 3.5 m
+Châtelet - Les Halles,1,current,IDFM:22087,5.5,"3D model chatelet, anchor B: ae_2011_83_les_halles p. 4"
+Châtelet - Les Halles,1,current,IDFM:463160,5.5,"3D model chatelet, anchor B: ae_2011_83_les_halles p. 4"
+Concorde,1,current,IDFM:22085,7,flights (2 down) x 3.5 m
+Concorde,1,current,IDFM:463150,7,flights (2 down) x 3.5 m
+Esplanade de la Défense,1,current,IDFM:22102,7,flights (2 down) x 3.5 m
+Esplanade de la Défense,1,current,IDFM:463170,7,flights (2 down) x 3.5 m
+Franklin D. Roosevelt,1,current,IDFM:22082,7,flights (2 down) x 3.5 m
+Franklin D. Roosevelt,1,current,IDFM:463181,7,flights (2 down) x 3.5 m
+Gare de Lyon,1,current,IDFM:22083,7,flights (2 down) x 3.5 m
+Gare de Lyon,1,current,IDFM:463197,7,flights (2 down) x 3.5 m
+George V,1,current,IDFM:22084,3.5,flights (1 down) x 3.5 m
+George V,1,current,IDFM:463185,3.5,flights (1 down) x 3.5 m
+Hôtel de Ville,1,current,IDFM:22091,3.5,flights (1 down) x 3.5 m
+Hôtel de Ville,1,current,IDFM:463080,3.5,flights (1 down) x 3.5 m
+La Défense,1,current,IDFM:22101,7,flights (2 down) x 3.5 m
+La Défense,1,current,IDFM:463193,7,flights (2 down) x 3.5 m
+Les Sablons,1,current,IDFM:22100,7,flights (2 down) x 3.5 m
+Les Sablons,1,current,IDFM:463217,7,flights (2 down) x 3.5 m
+Louvre - Rivoli,1,current,IDFM:22081,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf p. 17"
+Louvre - Rivoli,1,current,IDFM:463218,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf p. 17"
+Nation,1,current,IDFM:22080,7,"3D model nation, anchor 6: line 6 flights x 3.5 m"
+Nation,1,current,IDFM:462943,7,"3D model nation, anchor 6: line 6 flights x 3.5 m"
+Neuilly - Porte Maillot / Porte Maillot - Palais des Congrès,1,current,IDFM:22078,7,flights (2 down) x 3.5 m
+Neuilly - Porte Maillot / Porte Maillot - Palais des Congrès,1,current,IDFM:463257,7,flights (2 down) x 3.5 m
+Palais Royal - Musée du Louvre,1,current,IDFM:22079,7,flights (2 down) x 3.5 m
+Palais Royal - Musée du Louvre,1,current,IDFM:463227,7,flights (2 down) x 3.5 m
+Pont de Neuilly,1,current,IDFM:22099,7,flights (2 down) x 3.5 m
+Pont de Neuilly,1,current,IDFM:463044,7,flights (2 down) x 3.5 m
+Porte de Vincennes,1,current,IDFM:22077,7,flights (2 down) x 3.5 m
+Porte de Vincennes,1,current,IDFM:463012,7,flights (2 down) x 3.5 m
+Reuilly - Diderot,1,current,IDFM:22076,3.5,flights (1 down) x 3.5 m
+Reuilly - Diderot,1,current,IDFM:463294,3.5,flights (1 down) x 3.5 m
+Saint-Mandé,1,current,IDFM:22103,3.5,flights (1 down) x 3.5 m
+Saint-Mandé,1,current,IDFM:463040,3.5,flights (1 down) x 3.5 m
+Saint-Paul (Le Marais),1,current,IDFM:22074,3.5,flights (1 down) x 3.5 m
+Saint-Paul (Le Marais),1,current,IDFM:463307,3.5,flights (1 down) x 3.5 m
+Tuileries,1,current,IDFM:22075,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf p. 15"
+Tuileries,1,current,IDFM:463041,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L1_Livret_Par_Station_Db_49c280e09a.pdf p. 15"
+Alexandre Dumas,2,current,IDFM:22122,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 26"
+Alexandre Dumas,2,current,IDFM:463117,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 26"
+Anvers,2,current,IDFM:22123,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 15"
+Anvers,2,current,IDFM:463120,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 15"
+Avron,2,current,IDFM:22124,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 27"
+Avron,2,current,IDFM:463125,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 27"
+Barbès - Rochechouart,2,current,IDFM:22127,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Barbès - Rochechouart,2,current,IDFM:463094,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Belleville,2,current,IDFM:22128,7,flights (2 down) x 3.5 m
+Belleville,2,current,IDFM:463111,7,flights (2 down) x 3.5 m
+Blanche,2,current,IDFM:22125,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 13"
+Blanche,2,current,IDFM:463113,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 13"
+Charles de Gaulle - Étoile,2,current,IDFM:22094,15,"3D model etoile, anchor 6: line 6 flights x 3.5 m"
+Charles de Gaulle - Étoile,2,current,IDFM:463043,15,"3D model etoile, anchor 6: line 6 flights x 3.5 m"
+Colonel Fabien,2,current,IDFM:22120,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 20"
+Colonel Fabien,2,current,IDFM:462984,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 20"
+Courcelles,2,current,IDFM:22121,3.5,flights (1 down) x 3.5 m
+Courcelles,2,current,IDFM:463154,3.5,flights (1 down) x 3.5 m
+Couronnes,2,current,IDFM:22126,7,flights (2 down) x 3.5 m
+Couronnes,2,current,IDFM:462983,7,flights (2 down) x 3.5 m
+Jaurès,2,current,IDFM:22118,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Jaurès,2,current,IDFM:462981,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+La Chapelle,2,current,IDFM:22119,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+La Chapelle,2,current,IDFM:462982,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Ménilmontant,2,current,IDFM:22116,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 23"
+Ménilmontant,2,current,IDFM:463243,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 23"
+Monceau,2,current,IDFM:22117,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 9"
+Monceau,2,current,IDFM:463240,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 9"
+Nation,2,current,IDFM:22072,7,"3D model nation, anchor 6: line 6 flights x 3.5 m"
+Nation,2,current,IDFM:463067,7,"3D model nation, anchor 6: line 6 flights x 3.5 m"
+Père Lachaise,2,current,IDFM:22112,7,flights (2 down) x 3.5 m
+Père Lachaise,2,current,IDFM:463285,7,flights (2 down) x 3.5 m
+Philippe Auguste,2,current,IDFM:22113,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 25"
+Philippe Auguste,2,current,IDFM:463230,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 25"
+Pigalle,2,current,IDFM:22114,7,flights (2 down) x 3.5 m
+Pigalle,2,current,IDFM:463088,7,flights (2 down) x 3.5 m
+Place de Clichy,2,current,IDFM:22115,7,flights (2 down) x 3.5 m
+Place de Clichy,2,current,IDFM:463252,7,flights (2 down) x 3.5 m
+Porte Dauphine (Avenue Foch),2,current,IDFM:22111,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 4"
+Porte Dauphine (Avenue Foch),2,current,IDFM:463256,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 4"
+Rome,2,current,IDFM:22110,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 11"
+Rome,2,current,IDFM:463296,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L2_Livret_Par_Station_Db_1dd8cf11e1.pdf p. 11"
+Stalingrad,2,current,IDFM:22107,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Stalingrad,2,current,IDFM:463009,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Ternes,2,current,IDFM:22108,3.5,flights (1 down) x 3.5 m
+Ternes,2,current,IDFM:463266,3.5,flights (1 down) x 3.5 m
+Victor Hugo,2,current,IDFM:22109,7,flights (2 down) x 3.5 m
+Victor Hugo,2,current,IDFM:463322,7,flights (2 down) x 3.5 m
+Villiers,2,current,IDFM:22106,7,"estimate (estimates.csv): deux niveaux de 3,5 m : la salle des billets un niveau sous la rue, les quais un niveau plus bas, d'après l'auteur"
+Villiers,2,current,IDFM:462988,7,"estimate (estimates.csv): deux niveaux de 3,5 m : la salle des billets un niveau sous la rue, les quais un niveau plus bas, d'après l'auteur"
+Anatole France,3,current,IDFM:22036,7,flights (2 down) x 3.5 m
+Anatole France,3,current,IDFM:463119,7,flights (2 down) x 3.5 m
+Arts et Métiers,3,current,IDFM:21994,7,flights (2 down) x 3.5 m
+Arts et Métiers,3,current,IDFM:463122,7,flights (2 down) x 3.5 m
+Bourse,3,current,IDFM:22033,7,flights (2 down) x 3.5 m
+Bourse,3,current,IDFM:463090,7,flights (2 down) x 3.5 m
+Europe,3,current,IDFM:22032,10.5,flights (3 down) x 3.5 m
+Europe,3,current,IDFM:463069,10.5,flights (3 down) x 3.5 m
+Gallieni,3,current,IDFM:22037,3.5,flights (1 down) x 3.5 m
+Gallieni,3,current,IDFM:463174,3.5,flights (1 down) x 3.5 m
+Gambetta,3,current,IDFM:21950,7,flights (2 down) x 3.5 m
+Gambetta,3,current,IDFM:462991,7,flights (2 down) x 3.5 m
+Havre-Caumartin,3,current,IDFM:21906,3.5,"3D model auber, anchor 3: line 3 flights x 3.5 m"
+Havre-Caumartin,3,current,IDFM:463189,3.5,"3D model auber, anchor 3: line 3 flights x 3.5 m"
+Louise Michel,3,current,IDFM:22034,7,flights (2 down) x 3.5 m
+Louise Michel,3,current,IDFM:463210,7,flights (2 down) x 3.5 m
+Malesherbes,3,current,IDFM:22031,7,flights (2 down) x 3.5 m
+Malesherbes,3,current,IDFM:463068,7,flights (2 down) x 3.5 m
+Opéra,3,current,IDFM:22030,3.5,"3D model auber, anchor 3: line 3 flights x 3.5 m"
+Opéra,3,current,IDFM:463246,3.5,"3D model auber, anchor 3: line 3 flights x 3.5 m"
+Parmentier,3,current,IDFM:22019,10.5,flights (3 down) x 3.5 m
+Parmentier,3,current,IDFM:463250,10.5,flights (3 down) x 3.5 m
+Père Lachaise,3,current,IDFM:22020,3.5,flights (1 down) x 3.5 m
+Père Lachaise,3,current,IDFM:463286,3.5,flights (1 down) x 3.5 m
+Péreire Levallois,3,current,IDFM:22021,7,flights (2 down) x 3.5 m
+Péreire Levallois,3,current,IDFM:463228,7,flights (2 down) x 3.5 m
+Pont de Levallois - Bécon,3,current,IDFM:22035,7,flights (2 down) x 3.5 m
+Pont de Levallois - Bécon,3,current,IDFM:462985,7,flights (2 down) x 3.5 m
+Porte de Bagnolet,3,current,IDFM:22022,7,flights (2 down) x 3.5 m
+Porte de Bagnolet,3,current,IDFM:463276,7,flights (2 down) x 3.5 m
+Porte de Champerret,3,current,IDFM:22023,7,flights (2 down) x 3.5 m
+Porte de Champerret,3,current,IDFM:463258,7,flights (2 down) x 3.5 m
+Quatre Septembre,3,current,IDFM:22024,7,flights (2 down) x 3.5 m
+Quatre Septembre,3,current,IDFM:462989,7,flights (2 down) x 3.5 m
+Réaumur - Sébastopol,3,current,IDFM:22018,7.5,"3D model reaumur_sebastopol, anchor 4: line 4 flights x 3.5 m"
+Réaumur - Sébastopol,3,current,IDFM:463091,7.5,"3D model reaumur_sebastopol, anchor 4: line 4 flights x 3.5 m"
+République,3,current,IDFM:21902,15.5,"3D model republique, anchor 5: line 5 flights x 3.5 m"
+République,3,current,IDFM:462946,15.5,"3D model republique, anchor 5: line 5 flights x 3.5 m"
+Rue Saint-Maur,3,current,IDFM:22025,7,flights (2 down) x 3.5 m
+Rue Saint-Maur,3,current,IDFM:463297,7,flights (2 down) x 3.5 m
+Saint-Lazare / Gare Saint-Lazare / Haussmann Saint-Lazare,3,current,IDFM:21963,3.5,"3D model auber, anchor 3: line 3 flights x 3.5 m"
+Saint-Lazare / Gare Saint-Lazare / Haussmann Saint-Lazare,3,current,IDFM:462971,3.5,"3D model auber, anchor 3: line 3 flights x 3.5 m"
+Sentier,3,current,IDFM:22029,7,flights (2 down) x 3.5 m
+Sentier,3,current,IDFM:462986,7,flights (2 down) x 3.5 m
+Temple,3,current,IDFM:22026,7,flights (2 down) x 3.5 m
+Temple,3,current,IDFM:463316,7,flights (2 down) x 3.5 m
+Villiers,3,current,IDFM:22027,8.6,"estimate (estimates.csv): 1,6 m sous les quais de la ligne 2, eux-mêmes à 7 m, d'après l'auteur et Wikipédia"
+Villiers,3,current,IDFM:462987,8.6,"estimate (estimates.csv): 1,6 m sous les quais de la ligne 2, eux-mêmes à 7 m, d'après l'auteur et Wikipédia"
+Wagram,3,current,IDFM:22028,7,flights (2 down) x 3.5 m
+Wagram,3,current,IDFM:463070,7,flights (2 down) x 3.5 m
+Gambetta,3B,current,IDFM:21945,7,flights (2 down) x 3.5 m
+Gambetta,3B,current,IDFM:462997,7,flights (2 down) x 3.5 m
+Pelleport,3B,current,IDFM:21948,22,document: wikipedia 237207000
+Pelleport,3B,current,IDFM:462990,22,document: wikipedia 237207000
+Porte des Lilas,3B,current,IDFM:21947,22,document: wikipedia 237207000
+Porte des Lilas,3B,current,IDFM:463262,22,document: wikipedia 237207000
+Saint-Fargeau,3B,current,IDFM:21946,22,document: wikipedia 237207000
+Saint-Fargeau,3B,current,IDFM:463071,22,document: wikipedia 237207000
+Alésia,4,current,IDFM:22154,7,flights (2 down) x 3.5 m
+Alésia,4,current,IDFM:463118,7,flights (2 down) x 3.5 m
+Bagneux - Lucie Aubrac,4,current,IDFM:483314,3.5,flights (1 down) x 3.5 m
+Bagneux - Lucie Aubrac,4,current,IDFM:483423,3.5,flights (1 down) x 3.5 m
+Barbara,4,current,IDFM:483277,25,document: wikipedia 241168896
+Barbara,4,current,IDFM:483313,25,document: wikipedia 241168896
+Barbès - Rochechouart,4,current,IDFM:22130,7,flights (2 down) x 3.5 m
+Barbès - Rochechouart,4,current,IDFM:463093,7,flights (2 down) x 3.5 m
+Château d'Eau,4,current,IDFM:22153,7,flights (2 down) x 3.5 m
+Château d'Eau,4,current,IDFM:462979,7,flights (2 down) x 3.5 m
+Château Rouge,4,current,IDFM:22152,7,flights (2 down) x 3.5 m
+Château Rouge,4,current,IDFM:463148,7,flights (2 down) x 3.5 m
+Châtelet - Les Halles,4,current,IDFM:22092,9.5,"3D model chatelet, anchor B: ae_2011_83_les_halles p. 4"
+Châtelet - Les Halles,4,current,IDFM:22146,9.5,"3D model chatelet, anchor B: ae_2011_83_les_halles p. 4"
+Châtelet - Les Halles,4,current,IDFM:463158,9.5,"3D model chatelet, anchor B: ae_2011_83_les_halles p. 4"
+Châtelet - Les Halles,4,current,IDFM:463208,9.5,"3D model chatelet, anchor B: ae_2011_83_les_halles p. 4"
+Cité,4,current,IDFM:22150,14,flights (4 down) x 3.5 m
+Cité,4,current,IDFM:463161,14,flights (4 down) x 3.5 m
+Denfert-Rochereau,4,current,IDFM:22151,7,"3D model denfert, anchor 4: line 4 flights x 3.5 m"
+Denfert-Rochereau,4,current,IDFM:463104,7,"3D model denfert, anchor 4: line 4 flights x 3.5 m"
+Étienne Marcel,4,current,IDFM:22147,6,"flights (3 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf p. 14"
+Étienne Marcel,4,current,IDFM:463171,6,"flights (3 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L4_Livret_Par_Station_Db_a57f489711.pdf p. 14"
+Gare de l'Est,4,current,IDFM:22148,10.5,flights (3 down) x 3.5 m
+Gare de l'Est,4,current,IDFM:463022,10.5,flights (3 down) x 3.5 m
+Gare du Nord,4,current,IDFM:22149,7,flights (2 down) x 3.5 m
+Gare du Nord,4,current,IDFM:463183,7,flights (2 down) x 3.5 m
+Mairie de Montrouge,4,current,IDFM:26602,10.5,flights (3 down) x 3.5 m
+Mairie de Montrouge,4,current,IDFM:463222,10.5,flights (3 down) x 3.5 m
+Marcadet - Poissonniers,4,current,IDFM:22132,7,flights (2 down) x 3.5 m
+Marcadet - Poissonniers,4,current,IDFM:462974,7,flights (2 down) x 3.5 m
+Montparnasse Bienvenue / Gare Montparnasse,4,current,IDFM:22143,10.5,"3D model montparnasse, anchor 6: line 6 flights x 3.5 m"
+Montparnasse Bienvenue / Gare Montparnasse,4,current,IDFM:462996,10.5,"3D model montparnasse, anchor 6: line 6 flights x 3.5 m"
+Mouton-Duvernet,4,current,IDFM:22144,7,flights (2 down) x 3.5 m
+Mouton-Duvernet,4,current,IDFM:463242,7,flights (2 down) x 3.5 m
+Odéon,4,current,IDFM:22145,7,flights (2 down) x 3.5 m
+Odéon,4,current,IDFM:462995,7,flights (2 down) x 3.5 m
+Porte d'Orléans,4,current,IDFM:22140,3.5,flights (1 down) x 3.5 m
+Porte d'Orléans,4,current,IDFM:463092,3.5,flights (1 down) x 3.5 m
+Porte de Clignancourt,4,current,IDFM:22141,7,flights (2 down) x 3.5 m
+Porte de Clignancourt,4,current,IDFM:463073,7,flights (2 down) x 3.5 m
+Raspail,4,current,IDFM:22131,7,flights (2 down) x 3.5 m
+Raspail,4,current,IDFM:463291,7,flights (2 down) x 3.5 m
+Réaumur - Sébastopol,4,current,IDFM:22142,3.5,"3D model reaumur_sebastopol, anchor 4: line 4 flights x 3.5 m"
+Réaumur - Sébastopol,4,current,IDFM:463072,3.5,"3D model reaumur_sebastopol, anchor 4: line 4 flights x 3.5 m"
+Saint-Germain-des-Prés,4,current,IDFM:22136,7,flights (2 down) x 3.5 m
+Saint-Germain-des-Prés,4,current,IDFM:462993,7,flights (2 down) x 3.5 m
+Saint-Michel Notre-Dame,4,current,IDFM:22137,13.5,"estimate (estimates.csv): quai à environ 13,5 m sous la rue, à peu près au niveau du RER B d'après l'auteur, qui connaît la station : la ligne 4 passe sous la Seine"
+Saint-Michel Notre-Dame,4,current,IDFM:463306,13.5,"estimate (estimates.csv): quai à environ 13,5 m sous la rue, à peu près au niveau du RER B d'après l'auteur, qui connaît la station : la ligne 4 passe sous la Seine"
+Saint-Placide,4,current,IDFM:22138,3.5,flights (1 down) x 3.5 m
+Saint-Placide,4,current,IDFM:463308,3.5,flights (1 down) x 3.5 m
+Saint-Sulpice,4,current,IDFM:22139,7,flights (2 down) x 3.5 m
+Saint-Sulpice,4,current,IDFM:462992,7,flights (2 down) x 3.5 m
+Simplon,4,current,IDFM:22133,7,flights (2 down) x 3.5 m
+Simplon,4,current,IDFM:463310,7,flights (2 down) x 3.5 m
+Strasbourg - Saint-Denis,4,current,IDFM:22134,3.5,"3D model strasbourg_st_denis, anchor 4: line 4 flights x 3.5 m"
+Strasbourg - Saint-Denis,4,current,IDFM:463313,3.5,"3D model strasbourg_st_denis, anchor 4: line 4 flights x 3.5 m"
+Vavin,4,current,IDFM:22135,7,flights (2 down) x 3.5 m
+Vavin,4,current,IDFM:463016,7,flights (2 down) x 3.5 m
+Bastille,5,current,IDFM:22010,7,flights (2 down) x 3.5 m
+Bastille,5,current,IDFM:463018,7,flights (2 down) x 3.5 m
+Bobigny - Pablo Picasso,5,current,IDFM:22015,7,flights (2 down) x 3.5 m
+Bobigny - Pablo Picasso,5,current,IDFM:463131,7,flights (2 down) x 3.5 m
+Bobigny-Pantin - Raymond Queneau,5,current,IDFM:22014,7,flights (2 down) x 3.5 m
+Bobigny-Pantin - Raymond Queneau,5,current,IDFM:463002,7,flights (2 down) x 3.5 m
+Bréguet-Sabin,5,current,IDFM:22008,7,flights (2 down) x 3.5 m
+Bréguet-Sabin,5,current,IDFM:463138,7,flights (2 down) x 3.5 m
+Campo-Formio,5,current,IDFM:22009,7,flights (2 down) x 3.5 m
+Campo-Formio,5,current,IDFM:463020,7,flights (2 down) x 3.5 m
+Église de Pantin,5,current,IDFM:22016,7,flights (2 down) x 3.5 m
+Église de Pantin,5,current,IDFM:463178,7,flights (2 down) x 3.5 m
+Gare d'Austerlitz,5,current,IDFM:21981,-7,flights (2 up) x 3.5 m
+Gare d'Austerlitz,5,current,IDFM:463023,-7,flights (2 up) x 3.5 m
+Gare de l'Est,5,current,IDFM:22013,7,flights (2 down) x 3.5 m
+Gare de l'Est,5,current,IDFM:463021,7,flights (2 down) x 3.5 m
+Gare du Nord,5,current,IDFM:22007,7,flights (2 down) x 3.5 m
+Gare du Nord,5,current,IDFM:463182,7,flights (2 down) x 3.5 m
+Hoche,5,current,IDFM:22017,7,flights (2 down) x 3.5 m
+Hoche,5,current,IDFM:463017,7,flights (2 down) x 3.5 m
+Jacques Bonsergent,5,current,IDFM:22011,7,flights (2 down) x 3.5 m
+Jacques Bonsergent,5,current,IDFM:463191,7,flights (2 down) x 3.5 m
+Jaurès,5,current,IDFM:21952,7,flights (2 down) x 3.5 m
+Jaurès,5,current,IDFM:463095,7,flights (2 down) x 3.5 m
+Laumière,5,current,IDFM:22012,7,flights (2 down) x 3.5 m
+Laumière,5,current,IDFM:462999,7,flights (2 down) x 3.5 m
+Oberkampf,5,current,IDFM:21905,3.5,flights (1 down) x 3.5 m
+Oberkampf,5,current,IDFM:463059,3.5,flights (1 down) x 3.5 m
+Ourcq,5,current,IDFM:22005,7,flights (2 down) x 3.5 m
+Ourcq,5,current,IDFM:463027,7,flights (2 down) x 3.5 m
+Place d'Italie,5,current,IDFM:22006,7,flights (2 down) x 3.5 m
+Place d'Italie,5,current,IDFM:463025,7,flights (2 down) x 3.5 m
+Porte de Pantin - Parc de la Villette,5,current,IDFM:22003,7,flights (2 down) x 3.5 m
+Porte de Pantin - Parc de la Villette,5,current,IDFM:463280,7,flights (2 down) x 3.5 m
+Quai de la Rapée,5,current,IDFM:22004,3.5,flights (1 down) x 3.5 m
+Quai de la Rapée,5,current,IDFM:463289,3.5,flights (1 down) x 3.5 m
+République,5,current,IDFM:21903,7,"3D model republique, anchor 5: line 5 flights x 3.5 m"
+République,5,current,IDFM:462961,7,"3D model republique, anchor 5: line 5 flights x 3.5 m"
+Richard-Lenoir,5,current,IDFM:22002,7,flights (2 down) x 3.5 m
+Richard-Lenoir,5,current,IDFM:463096,7,flights (2 down) x 3.5 m
+Saint-Marcel,5,current,IDFM:22000,7,flights (2 down) x 3.5 m
+Saint-Marcel,5,current,IDFM:463097,7,flights (2 down) x 3.5 m
+Stalingrad,5,current,IDFM:22001,7,flights (2 down) x 3.5 m
+Stalingrad,5,current,IDFM:463032,7,flights (2 down) x 3.5 m
+Bel-Air,6,current,IDFM:22177,0,flights (0 level) x 3.5 m
+Bel-Air,6,current,IDFM:463127,0,flights (0 level) x 3.5 m
+Bercy,6,current,IDFM:22178,7,flights (2 down) x 3.5 m
+Bercy,6,current,IDFM:463128,7,flights (2 down) x 3.5 m
+Bir-Hakeim,6,current,IDFM:22179,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Bir-Hakeim,6,current,IDFM:463005,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Boissière,6,current,IDFM:22180,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf p. 6"
+Boissière,6,current,IDFM:463114,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf p. 6"
+Cambronne,6,current,IDFM:22176,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Cambronne,6,current,IDFM:463140,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Charles de Gaulle - Étoile,6,current,IDFM:22095,7,"3D model etoile, anchor 6: line 6 flights x 3.5 m"
+Charles de Gaulle - Étoile,6,current,IDFM:463042,7,"3D model etoile, anchor 6: line 6 flights x 3.5 m"
+Chevaleret,6,current,IDFM:22174,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Chevaleret,6,current,IDFM:463147,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Corvisart,6,current,IDFM:22175,-6,"viaduct, lines 2 and 6: 7 m (Street View clearances), held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf p. 21"
+Corvisart,6,current,IDFM:463105,-6,"viaduct, lines 2 and 6: 7 m (Street View clearances), held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf p. 21"
+Daumesnil,6,current,IDFM:22181,7,flights (2 down) x 3.5 m
+Daumesnil,6,current,IDFM:463169,7,flights (2 down) x 3.5 m
+Denfert-Rochereau,6,current,IDFM:22158,13.5,"3D model denfert, anchor 4: line 4 flights x 3.5 m"
+Denfert-Rochereau,6,current,IDFM:463103,13.5,"3D model denfert, anchor 4: line 4 flights x 3.5 m"
+Dugommier,6,current,IDFM:22182,7,flights (2 down) x 3.5 m
+Dugommier,6,current,IDFM:463075,7,flights (2 down) x 3.5 m
+Dupleix,6,current,IDFM:22171,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Dupleix,6,current,IDFM:463099,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Edgar Quinet,6,current,IDFM:22172,7,flights (2 down) x 3.5 m
+Edgar Quinet,6,current,IDFM:463100,7,flights (2 down) x 3.5 m
+Glacière,6,current,IDFM:22173,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Glacière,6,current,IDFM:463186,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Kléber,6,current,IDFM:22170,7,flights (2 down) x 3.5 m
+Kléber,6,current,IDFM:463102,7,flights (2 down) x 3.5 m
+La Motte-Picquet - Grenelle,6,current,IDFM:22162,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+La Motte-Picquet - Grenelle,6,current,IDFM:463194,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Montparnasse Bienvenue / Gare Montparnasse,6,current,IDFM:22156,7,"3D model montparnasse, anchor 6: line 6 flights x 3.5 m"
+Montparnasse Bienvenue / Gare Montparnasse,6,current,IDFM:462955,7,"3D model montparnasse, anchor 6: line 6 flights x 3.5 m"
+Nation,6,current,IDFM:22073,7,"3D model nation, anchor 6: line 6 flights x 3.5 m"
+Nation,6,current,IDFM:463028,7,"3D model nation, anchor 6: line 6 flights x 3.5 m"
+Nationale,6,current,IDFM:22169,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Nationale,6,current,IDFM:463004,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Passy,6,current,IDFM:22165,0,flights (0 level) x 3.5 m
+Passy,6,current,IDFM:463101,0,flights (0 level) x 3.5 m
+Pasteur,6,current,IDFM:22166,6,"3D model pasteur, anchor 6: line 6 flights x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf p. 14"
+Pasteur,6,current,IDFM:462948,6,"3D model pasteur, anchor 6: line 6 flights x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf p. 14"
+Picpus,6,current,IDFM:22167,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf p. 30"
+Picpus,6,current,IDFM:463098,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf p. 30"
+Place d'Italie,6,current,IDFM:22168,7,flights (2 down) x 3.5 m
+Place d'Italie,6,current,IDFM:463003,7,flights (2 down) x 3.5 m
+Quai de la Gare,6,current,IDFM:22161,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Quai de la Gare,6,current,IDFM:463288,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Raspail,6,current,IDFM:22155,7,flights (2 down) x 3.5 m
+Raspail,6,current,IDFM:463292,7,flights (2 down) x 3.5 m
+Saint-Jacques,6,current,IDFM:22160,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf p. 19"
+Saint-Jacques,6,current,IDFM:463305,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L6_Livret_Par_Station_Db_0c6da94593.pdf p. 19"
+Sèvres-Lecourbe,6,current,IDFM:22163,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Sèvres-Lecourbe,6,current,IDFM:463314,-7,"viaduct, lines 2 and 6: 7 m (Street View clearances)"
+Trocadéro,6,current,IDFM:22164,7,"3D model trocadero, anchor 6: line 6 flights x 3.5 m"
+Trocadéro,6,current,IDFM:463268,7,"3D model trocadero, anchor 6: line 6 flights x 3.5 m"
+Aubervilliers - Pantin - Quatre Chemins,7,current,IDFM:22394,7,flights (2 down) x 3.5 m
+Aubervilliers - Pantin - Quatre Chemins,7,current,IDFM:463031,7,flights (2 down) x 3.5 m
+Cadet,7,current,IDFM:22390,7,flights (2 down) x 3.5 m
+Cadet,7,current,IDFM:463139,7,flights (2 down) x 3.5 m
+Censier - Daubenton,7,current,IDFM:22391,10.5,flights (3 down) x 3.5 m
+Censier - Daubenton,7,current,IDFM:463157,10.5,flights (3 down) x 3.5 m
+Château Landon,7,current,IDFM:22367,10.5,flights (3 down) x 3.5 m
+Château Landon,7,current,IDFM:463006,10.5,flights (3 down) x 3.5 m
+Châtelet - Les Halles,7,current,IDFM:22364,3.5,"3D model chatelet, anchor B: ae_2011_83_les_halles p. 4"
+Châtelet - Les Halles,7,current,IDFM:463060,3.5,"3D model chatelet, anchor B: ae_2011_83_les_halles p. 4"
+Chaussée d'Antin - La Fayette,7,current,IDFM:22388,7,flights (2 down) x 3.5 m
+Chaussée d'Antin - La Fayette,7,current,IDFM:463145,7,flights (2 down) x 3.5 m
+Corentin Cariou,7,current,IDFM:22389,7,flights (2 down) x 3.5 m
+Corentin Cariou,7,current,IDFM:463152,7,flights (2 down) x 3.5 m
+Crimée,7,current,IDFM:22392,7,flights (2 down) x 3.5 m
+Crimée,7,current,IDFM:463155,7,flights (2 down) x 3.5 m
+Fort d'Aubervilliers,7,current,IDFM:22393,7,flights (2 down) x 3.5 m
+Fort d'Aubervilliers,7,current,IDFM:463179,7,flights (2 down) x 3.5 m
+Gare de l'Est,7,current,IDFM:22387,7,flights (2 down) x 3.5 m
+Gare de l'Est,7,current,IDFM:463001,7,flights (2 down) x 3.5 m
+Jussieu,7,current,IDFM:22386,7,flights (2 down) x 3.5 m
+Jussieu,7,current,IDFM:463078,7,flights (2 down) x 3.5 m
+La Courneuve - 8 Mai 1945,7,current,IDFM:22395,7,flights (2 down) x 3.5 m
+La Courneuve - 8 Mai 1945,7,current,IDFM:463200,7,flights (2 down) x 3.5 m
+Le Kremlin-Bicêtre,7,current,IDFM:22398,7,flights (2 down) x 3.5 m
+Le Kremlin-Bicêtre,7,current,IDFM:463107,7,flights (2 down) x 3.5 m
+Le Peletier,7,current,IDFM:22382,7,flights (2 down) x 3.5 m
+Le Peletier,7,current,IDFM:463206,7,flights (2 down) x 3.5 m
+Les Gobelins,7,current,IDFM:22383,7,flights (2 down) x 3.5 m
+Les Gobelins,7,current,IDFM:463216,7,flights (2 down) x 3.5 m
+Louis Blanc,7,current,IDFM:22384,7,flights (2 down) x 3.5 m
+Louis Blanc,7,current,IDFM:463033,7,flights (2 down) x 3.5 m
+Mairie d'Ivry,7,current,IDFM:22396,3.5,flights (1 down) x 3.5 m
+Mairie d'Ivry,7,current,IDFM:463220,3.5,flights (1 down) x 3.5 m
+Maison Blanche,7,current,IDFM:22385,14,document: wikipedia 241908197
+Maison Blanche,7,current,IDFM:463224,14,document: wikipedia 241908197
+Opéra,7,current,IDFM:22381,7,flights (2 down) x 3.5 m
+Opéra,7,current,IDFM:463245,7,flights (2 down) x 3.5 m
+Palais Royal - Musée du Louvre,7,current,IDFM:22376,7,flights (2 down) x 3.5 m
+Palais Royal - Musée du Louvre,7,current,IDFM:463249,7,flights (2 down) x 3.5 m
+Pierre et Marie Curie,7,current,IDFM:22397,7,flights (2 down) x 3.5 m
+Pierre et Marie Curie,7,current,IDFM:463251,7,flights (2 down) x 3.5 m
+Place d'Italie,7,current,IDFM:22365,10.5,"estimate (estimates.csv): une volée sous les lignes 5 et 6 (7 m, 2 volées sur le dessin d'Albert Guillaumes), la ligne 7 étant sous les deux d'après le dessin"
+Place d'Italie,7,current,IDFM:463026,10.5,"estimate (estimates.csv): une volée sous les lignes 5 et 6 (7 m, 2 volées sur le dessin d'Albert Guillaumes), la ligne 7 étant sous les deux d'après le dessin"
+Place Monge,7,current,IDFM:22366,10.5,flights (3 down) x 3.5 m
+Place Monge,7,current,IDFM:463106,10.5,flights (3 down) x 3.5 m
+Poissonnière,7,current,IDFM:22377,7,flights (2 down) x 3.5 m
+Poissonnière,7,current,IDFM:463255,7,flights (2 down) x 3.5 m
+Pont Marie (Cité des Arts),7,current,IDFM:22378,10.5,flights (3 down) x 3.5 m
+Pont Marie (Cité des Arts),7,current,IDFM:463231,10.5,flights (3 down) x 3.5 m
+Pont Neuf,7,current,IDFM:22379,7,flights (2 down) x 3.5 m
+Pont Neuf,7,current,IDFM:463232,7,flights (2 down) x 3.5 m
+Porte d'Italie,7,current,IDFM:22380,7,flights (2 down) x 3.5 m
+Porte d'Italie,7,current,IDFM:463235,7,flights (2 down) x 3.5 m
+Porte d'Ivry,7,current,IDFM:22372,7,flights (2 down) x 3.5 m
+Porte d'Ivry,7,current,IDFM:463029,7,flights (2 down) x 3.5 m
+Porte de Choisy,7,current,IDFM:22373,7,flights (2 down) x 3.5 m
+Porte de Choisy,7,current,IDFM:463030,7,flights (2 down) x 3.5 m
+Porte de la Villette (Cité des Sciences et de l'industrie),7,current,IDFM:22374,7,flights (2 down) x 3.5 m
+Porte de la Villette (Cité des Sciences et de l'industrie),7,current,IDFM:463007,7,flights (2 down) x 3.5 m
+Pyramides,7,current,IDFM:22375,7,flights (2 down) x 3.5 m
+Pyramides,7,current,IDFM:463283,7,flights (2 down) x 3.5 m
+Riquet,7,current,IDFM:22371,7,flights (2 down) x 3.5 m
+Riquet,7,current,IDFM:463295,7,flights (2 down) x 3.5 m
+Stalingrad,7,current,IDFM:22368,7,flights (2 down) x 3.5 m
+Stalingrad,7,current,IDFM:463008,7,flights (2 down) x 3.5 m
+Sully - Morland,7,current,IDFM:22369,7,flights (2 down) x 3.5 m
+Sully - Morland,7,current,IDFM:463265,7,flights (2 down) x 3.5 m
+Tolbiac,7,current,IDFM:22370,7,flights (2 down) x 3.5 m
+Tolbiac,7,current,IDFM:463267,7,flights (2 down) x 3.5 m
+Villejuif Léo Lagrange,7,current,IDFM:22399,7,flights (2 down) x 3.5 m
+Villejuif Léo Lagrange,7,current,IDFM:463323,7,flights (2 down) x 3.5 m
+Villejuif - Louis Aragon,7,current,IDFM:22400,7,flights (2 down) x 3.5 m
+Villejuif - Louis Aragon,7,current,IDFM:463269,7,flights (2 down) x 3.5 m
+Villejuif Paul Vaillant-Couturier,7,current,IDFM:22401,7,flights (2 down) x 3.5 m
+Villejuif Paul Vaillant-Couturier,7,current,IDFM:463324,7,flights (2 down) x 3.5 m
+Bolivar,7B,current,IDFM:24685,10.5,flights (3 down) x 3.5 m
+Bolivar,7B,current,IDFM:463132,10.5,flights (3 down) x 3.5 m
+Botzaris,7B,current,IDFM:24686,10.5,flights (3 down) x 3.5 m
+Botzaris,7B,current,IDFM:463134,10.5,flights (3 down) x 3.5 m
+Buttes Chaumont,7B,current,IDFM:24683,14,flights (4 down) x 3.5 m
+Buttes Chaumont,7B,current,IDFM:463156,14,flights (4 down) x 3.5 m
+Danube,7B,current,IDFM:24687,10.5,flights (3 down) x 3.5 m
+Jaurès,7B,current,IDFM:24680,7,flights (2 down) x 3.5 m
+Jaurès,7B,current,IDFM:463074,7,flights (2 down) x 3.5 m
+Louis Blanc,7B,current,IDFM:24681,7,flights (2 down) x 3.5 m
+Louis Blanc,7B,current,IDFM:463034,7,flights (2 down) x 3.5 m
+Place des Fêtes,7B,current,IDFM:24682,30.5,"estimate (estimates.csv): 27 m d'escaliers mécaniques (256 marches) jusqu'à la salle des billets d'après Wikipédia et la RATP, puis une volée de 3,5 m jusqu'au quai"
+Pré-Saint-Gervais,7B,current,IDFM:463282,14,flights (4 down) x 3.5 m
+Balard,8,current,IDFM:22186,7,flights (2 down) x 3.5 m
+Balard,8,current,IDFM:463051,7,flights (2 down) x 3.5 m
+Bastille,8,current,IDFM:22097,7,flights (2 down) x 3.5 m
+Bastille,8,current,IDFM:463000,7,flights (2 down) x 3.5 m
+Bonne Nouvelle,8,current,IDFM:22198,7,flights (2 down) x 3.5 m
+Bonne Nouvelle,8,current,IDFM:463115,7,flights (2 down) x 3.5 m
+Boucicaut,8,current,IDFM:22188,7,flights (2 down) x 3.5 m
+Boucicaut,8,current,IDFM:463135,7,flights (2 down) x 3.5 m
+Charenton - Écoles,8,current,IDFM:22210,7,flights (2 down) x 3.5 m
+Charenton - Écoles,8,current,IDFM:463142,7,flights (2 down) x 3.5 m
+Chemin Vert,8,current,IDFM:22202,7,flights (2 down) x 3.5 m
+Chemin Vert,8,current,IDFM:463146,7,flights (2 down) x 3.5 m
+Commerce,8,current,IDFM:22190,7,flights (2 down) x 3.5 m
+Commerce,8,current,IDFM:463162,7,flights (2 down) x 3.5 m
+Concorde,8,current,IDFM:22096,7,flights (2 down) x 3.5 m
+Concorde,8,current,IDFM:463151,7,flights (2 down) x 3.5 m
+Créteil - L'Échat,8,current,IDFM:22211,-3.5,flights (1 up) x 3.5 m
+Créteil - L'Échat,8,current,IDFM:463166,-3.5,flights (1 up) x 3.5 m
+Créteil - Préfecture,8,current,IDFM:22213,3.5,flights (1 down) x 3.5 m
+Créteil - Préfecture,8,current,IDFM:463056,3.5,flights (1 down) x 3.5 m
+Créteil - Université,8,current,IDFM:22212,3.5,flights (1 down) x 3.5 m
+Créteil - Université,8,current,IDFM:463167,3.5,flights (1 down) x 3.5 m
+Daumesnil,8,current,IDFM:22184,7,flights (2 down) x 3.5 m
+Daumesnil,8,current,IDFM:463168,7,flights (2 down) x 3.5 m
+École Militaire,8,current,IDFM:22191,7,flights (2 down) x 3.5 m
+École Militaire,8,current,IDFM:463177,7,flights (2 down) x 3.5 m
+École Vétérinaire de Maisons-Alfort,8,current,IDFM:22214,7,flights (2 down) x 3.5 m
+École Vétérinaire de Maisons-Alfort,8,current,IDFM:463047,7,flights (2 down) x 3.5 m
+Faidherbe - Chaligny,8,current,IDFM:22204,7,flights (2 down) x 3.5 m
+Faidherbe - Chaligny,8,current,IDFM:463172,7,flights (2 down) x 3.5 m
+Félix Faure,8,current,IDFM:22189,7,flights (2 down) x 3.5 m
+Félix Faure,8,current,IDFM:463163,7,flights (2 down) x 3.5 m
+Filles du Calvaire,8,current,IDFM:22200,7,flights (2 down) x 3.5 m
+Filles du Calvaire,8,current,IDFM:463048,7,flights (2 down) x 3.5 m
+Grands Boulevards,8,current,IDFM:22197,7,flights (2 down) x 3.5 m
+Grands Boulevards,8,current,IDFM:463058,7,flights (2 down) x 3.5 m
+Invalides,8,current,IDFM:22193,7,flights (2 down) x 3.5 m
+Invalides,8,current,IDFM:463199,7,flights (2 down) x 3.5 m
+La Motte-Picquet - Grenelle,8,current,IDFM:22183,7,flights (2 down) x 3.5 m
+La Motte-Picquet - Grenelle,8,current,IDFM:463201,7,flights (2 down) x 3.5 m
+La Tour-Maubourg,8,current,IDFM:22192,7,flights (2 down) x 3.5 m
+La Tour-Maubourg,8,current,IDFM:463204,7,flights (2 down) x 3.5 m
+Ledru-Rollin,8,current,IDFM:22203,7,flights (2 down) x 3.5 m
+Ledru-Rollin,8,current,IDFM:463195,7,flights (2 down) x 3.5 m
+Liberté,8,current,IDFM:22209,7,flights (2 down) x 3.5 m
+Liberté,8,current,IDFM:463209,7,flights (2 down) x 3.5 m
+Lourmel,8,current,IDFM:22187,7,flights (2 down) x 3.5 m
+Lourmel,8,current,IDFM:463211,7,flights (2 down) x 3.5 m
+Madeleine,8,current,IDFM:22194,7,flights (2 down) x 3.5 m
+Madeleine,8,current,IDFM:463063,7,flights (2 down) x 3.5 m
+Maisons-Alfort - Les Juilliottes,8,current,IDFM:22216,7,flights (2 down) x 3.5 m
+Maisons-Alfort - Les Juilliottes,8,current,IDFM:463015,7,flights (2 down) x 3.5 m
+Maisons-Alfort - Stade,8,current,IDFM:22215,7,flights (2 down) x 3.5 m
+Maisons-Alfort - Stade,8,current,IDFM:463225,7,flights (2 down) x 3.5 m
+Michel Bizot,8,current,IDFM:22206,7,flights (2 down) x 3.5 m
+Michel Bizot,8,current,IDFM:463226,7,flights (2 down) x 3.5 m
+Montgallet,8,current,IDFM:22205,7,flights (2 down) x 3.5 m
+Montgallet,8,current,IDFM:463241,7,flights (2 down) x 3.5 m
+Opéra,8,current,IDFM:22195,10.5,flights (3 down) x 3.5 m
+Opéra,8,current,IDFM:463244,10.5,flights (3 down) x 3.5 m
+Pointe du Lac,8,current,IDFM:21784,3.5,flights (1 down) x 3.5 m
+Pointe du Lac,8,current,IDFM:463057,3.5,flights (1 down) x 3.5 m
+Porte de Charenton,8,current,IDFM:22208,12,"flights (2 down) x 3.5 m, 12 m: 4 floors x 3 m in the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf p. 32"
+Porte de Charenton,8,current,IDFM:463277,12,"flights (2 down) x 3.5 m, 12 m: 4 floors x 3 m in the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L8_Livret_Par_Station_Db_073e505434.pdf p. 32"
+Porte Dorée,8,current,IDFM:22207,7,flights (2 down) x 3.5 m
+Porte Dorée,8,current,IDFM:463050,7,flights (2 down) x 3.5 m
+République,8,current,IDFM:22199,8.5,"3D model republique, anchor 5: line 5 flights x 3.5 m"
+République,8,current,IDFM:462962,8.5,"3D model republique, anchor 5: line 5 flights x 3.5 m"
+Reuilly - Diderot,8,current,IDFM:22098,7,flights (2 down) x 3.5 m
+Reuilly - Diderot,8,current,IDFM:463293,7,flights (2 down) x 3.5 m
+Richelieu - Drouot,8,current,IDFM:22196,7,flights (2 down) x 3.5 m
+Richelieu - Drouot,8,current,IDFM:463037,7,flights (2 down) x 3.5 m
+Saint-Sébastien - Froissart,8,current,IDFM:22201,7,flights (2 down) x 3.5 m
+Saint-Sébastien - Froissart,8,current,IDFM:463309,7,flights (2 down) x 3.5 m
+Strasbourg - Saint-Denis,8,current,IDFM:22159,9.5,"3D model strasbourg_st_denis, anchor 4: line 4 flights x 3.5 m"
+Strasbourg - Saint-Denis,8,current,IDFM:463312,9.5,"3D model strasbourg_st_denis, anchor 4: line 4 flights x 3.5 m"
+Alma - Marceau,9,current,IDFM:21935,7,flights (2 down) x 3.5 m
+Alma - Marceau,9,current,IDFM:463052,7,flights (2 down) x 3.5 m
+Billancourt,9,current,IDFM:21939,7,flights (2 down) x 3.5 m
+Billancourt,9,current,IDFM:463035,7,flights (2 down) x 3.5 m
+Bonne Nouvelle,9,current,IDFM:21933,7,flights (2 down) x 3.5 m
+Bonne Nouvelle,9,current,IDFM:463133,7,flights (2 down) x 3.5 m
+Buzenval,9,current,IDFM:25084,7,flights (2 down) x 3.5 m
+Buzenval,9,current,IDFM:463039,7,flights (2 down) x 3.5 m
+Charonne,9,current,IDFM:21934,7,flights (2 down) x 3.5 m
+Charonne,9,current,IDFM:463143,7,flights (2 down) x 3.5 m
+Chaussée d'Antin - La Fayette,9,current,IDFM:21932,7,flights (2 down) x 3.5 m
+Chaussée d'Antin - La Fayette,9,current,IDFM:463144,7,flights (2 down) x 3.5 m
+Croix de Chavaux,9,current,IDFM:21943,7,flights (2 down) x 3.5 m
+Croix de Chavaux,9,current,IDFM:463176,7,flights (2 down) x 3.5 m
+Exelmans,9,current,IDFM:21930,7,flights (2 down) x 3.5 m
+Exelmans,9,current,IDFM:462956,7,flights (2 down) x 3.5 m
+Franklin D. Roosevelt,9,current,IDFM:21931,7,flights (2 down) x 3.5 m
+Franklin D. Roosevelt,9,current,IDFM:463180,7,flights (2 down) x 3.5 m
+Grands Boulevards,9,current,IDFM:21909,7,flights (2 down) x 3.5 m
+Grands Boulevards,9,current,IDFM:463049,7,flights (2 down) x 3.5 m
+Havre-Caumartin,9,current,IDFM:21926,10.5,flights (3 down) x 3.5 m
+Havre-Caumartin,9,current,IDFM:463188,10.5,flights (3 down) x 3.5 m
+Iéna,9,current,IDFM:21927,7,flights (2 down) x 3.5 m
+Iéna,9,current,IDFM:463190,7,flights (2 down) x 3.5 m
+Jasmin,9,current,IDFM:21928,7,flights (2 down) x 3.5 m
+Jasmin,9,current,IDFM:463038,7,flights (2 down) x 3.5 m
+La Muette,9,current,IDFM:21929,7,flights (2 down) x 3.5 m
+La Muette,9,current,IDFM:463203,7,flights (2 down) x 3.5 m
+Mairie de Montreuil,9,current,IDFM:21941,7,flights (2 down) x 3.5 m
+Mairie de Montreuil,9,current,IDFM:463221,7,flights (2 down) x 3.5 m
+Maraîchers,9,current,IDFM:21936,7,flights (2 down) x 3.5 m
+Maraîchers,9,current,IDFM:463215,7,flights (2 down) x 3.5 m
+Marcel Sembat,9,current,IDFM:21940,7,flights (2 down) x 3.5 m
+Marcel Sembat,9,current,IDFM:462914,7,flights (2 down) x 3.5 m
+Michel-Ange - Auteuil,9,current,IDFM:21922,7,flights (2 down) x 3.5 m
+Michel-Ange - Auteuil,9,current,IDFM:463238,7,flights (2 down) x 3.5 m
+Michel-Ange - Molitor,9,current,IDFM:21923,15,"flights (2 down) x 3.5 m, 15 m: 5 floors x 3 m in the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf p. 9"
+Michel-Ange - Molitor,9,current,IDFM:463239,15,"flights (2 down) x 3.5 m, 15 m: 5 floors x 3 m in the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf p. 9"
+Miromesnil,9,current,IDFM:21924,7,flights (2 down) x 3.5 m
+Miromesnil,9,current,IDFM:462957,7,flights (2 down) x 3.5 m
+Nation,9,current,IDFM:21919,14,"3D model nation, anchor 6: line 6 flights x 3.5 m"
+Nation,9,current,IDFM:462942,14,"3D model nation, anchor 6: line 6 flights x 3.5 m"
+Oberkampf,9,current,IDFM:21925,7.5,"flights (2 down) x 3.5 m, held to 7.5 m by the deep class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf p. 29"
+Oberkampf,9,current,IDFM:463054,7.5,"flights (2 down) x 3.5 m, held to 7.5 m by the deep class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L9_Livret_Par_Station_Db_fd75ba4284.pdf p. 29"
+Pont de Sèvres,9,current,IDFM:21938,7,flights (2 down) x 3.5 m
+Pont de Sèvres,9,current,IDFM:463233,7,flights (2 down) x 3.5 m
+Porte de Montreuil,9,current,IDFM:21913,7,flights (2 down) x 3.5 m
+Porte de Montreuil,9,current,IDFM:463279,7,flights (2 down) x 3.5 m
+Porte de Saint-Cloud,9,current,IDFM:21914,7,flights (2 down) x 3.5 m
+Porte de Saint-Cloud,9,current,IDFM:463259,7,flights (2 down) x 3.5 m
+Ranelagh,9,current,IDFM:21915,7,flights (2 down) x 3.5 m
+Ranelagh,9,current,IDFM:463290,7,flights (2 down) x 3.5 m
+République,9,current,IDFM:21918,7,flights (2 down) x 3.5 m
+République,9,current,IDFM:462963,7,flights (2 down) x 3.5 m
+Richelieu - Drouot,9,current,IDFM:21921,7,flights (2 down) x 3.5 m
+Richelieu - Drouot,9,current,IDFM:463036,7,flights (2 down) x 3.5 m
+Robespierre,9,current,IDFM:21942,7,flights (2 down) x 3.5 m
+Robespierre,9,current,IDFM:463053,7,flights (2 down) x 3.5 m
+Rue de la Pompe,9,current,IDFM:21908,7,flights (2 down) x 3.5 m
+Rue de la Pompe,9,current,IDFM:463055,7,flights (2 down) x 3.5 m
+Rue des Boulets,9,current,IDFM:22442,7,flights (2 down) x 3.5 m
+Rue des Boulets,9,current,IDFM:463298,7,flights (2 down) x 3.5 m
+Saint-Ambroise,9,current,IDFM:21910,7,flights (2 down) x 3.5 m
+Saint-Ambroise,9,current,IDFM:463299,7,flights (2 down) x 3.5 m
+Saint-Augustin,9,current,IDFM:21911,7,flights (2 down) x 3.5 m
+Saint-Augustin,9,current,IDFM:463300,7,flights (2 down) x 3.5 m
+Saint-Philippe-du-Roule,9,current,IDFM:21912,7,flights (2 down) x 3.5 m
+Saint-Philippe-du-Roule,9,current,IDFM:462915,7,flights (2 down) x 3.5 m
+Strasbourg - Saint-Denis,9,current,IDFM:21920,10.5,flights (3 down) x 3.5 m
+Strasbourg - Saint-Denis,9,current,IDFM:463264,10.5,flights (3 down) x 3.5 m
+Trocadéro,9,current,IDFM:21917,19,"3D model trocadero, anchor 6: line 6 flights x 3.5 m"
+Trocadéro,9,current,IDFM:463318,19,"3D model trocadero, anchor 6: line 6 flights x 3.5 m"
+Voltaire,9,current,IDFM:21916,7,flights (2 down) x 3.5 m
+Voltaire,9,current,IDFM:463325,7,flights (2 down) x 3.5 m
+Avenue Émile Zola,10,current,IDFM:21987,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf p. 14"
+Avenue Émile Zola,10,current,IDFM:463124,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf p. 14"
+Boulogne Jean Jaurès,10,current,IDFM:21988,7,flights (2 down) x 3.5 m
+Boulogne Jean Jaurès,10,current,IDFM:463137,7,flights (2 down) x 3.5 m
+Boulogne Pont de Saint-Cloud,10,current,IDFM:21989,7,flights (2 down) x 3.5 m
+Boulogne Pont de Saint-Cloud,10,current,IDFM:463136,7,flights (2 down) x 3.5 m
+Cardinal Lemoine,10,current,IDFM:21984,7,flights (2 down) x 3.5 m
+Cardinal Lemoine,10,current,IDFM:463141,7,flights (2 down) x 3.5 m
+Chardon Lagache,10,current,IDFM:21985,3.5,flights (1 down) x 3.5 m
+Charles Michels,10,current,IDFM:21986,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf p. 13"
+Charles Michels,10,current,IDFM:463076,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf p. 13"
+Cluny - La Sorbonne,10,current,IDFM:21983,7,flights (2 down) x 3.5 m
+Cluny - La Sorbonne,10,current,IDFM:462944,7,flights (2 down) x 3.5 m
+Duroc,10,current,IDFM:21970,10.5,flights (3 down) x 3.5 m
+Duroc,10,current,IDFM:463084,10.5,flights (3 down) x 3.5 m
+Église d'Auteuil,10,current,IDFM:21971,10.5,flights (3 down) x 3.5 m
+Gare d'Austerlitz,10,current,IDFM:21967,10.5,flights (3 down) x 3.5 m
+Gare d'Austerlitz,10,current,IDFM:463024,10.5,flights (3 down) x 3.5 m
+Javel - André Citroën,10,current,IDFM:21972,7,flights (2 down) x 3.5 m
+Javel - André Citroën,10,current,IDFM:462958,7,flights (2 down) x 3.5 m
+Jussieu,10,current,IDFM:21968,7,flights (2 down) x 3.5 m
+Jussieu,10,current,IDFM:463077,7,flights (2 down) x 3.5 m
+La Motte-Picquet - Grenelle,10,current,IDFM:21969,7,flights (2 down) x 3.5 m
+La Motte-Picquet - Grenelle,10,current,IDFM:463202,7,flights (2 down) x 3.5 m
+Mabillon,10,current,IDFM:21973,7,flights (2 down) x 3.5 m
+Mabillon,10,current,IDFM:462994,7,flights (2 down) x 3.5 m
+Maubert - Mutualité,10,current,IDFM:21975,7,flights (2 down) x 3.5 m
+Maubert - Mutualité,10,current,IDFM:463237,7,flights (2 down) x 3.5 m
+Michel-Ange - Auteuil,10,current,IDFM:21907,7,flights (2 down) x 3.5 m
+Michel-Ange - Molitor,10,current,IDFM:21904,7,flights (2 down) x 3.5 m
+Mirabeau,10,current,IDFM:21982,14,flights (4 down) x 3.5 m
+Odéon,10,current,IDFM:21978,7,flights (2 down) x 3.5 m
+Odéon,10,current,IDFM:462998,7,flights (2 down) x 3.5 m
+Porte d'Auteuil,10,current,IDFM:21974,12,"flights (2 down) x 3.5 m, 12 m: 4 floors x 3 m in the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf p. 11"
+Porte d'Auteuil,10,current,IDFM:463234,12,"flights (2 down) x 3.5 m, 12 m: 4 floors x 3 m in the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L10_Livret_Par_Station_Db_8ed0084a3d.pdf p. 11"
+Ségur,10,current,IDFM:21979,7,flights (2 down) x 3.5 m
+Ségur,10,current,IDFM:463315,7,flights (2 down) x 3.5 m
+Sèvres - Babylone,10,current,IDFM:21976,7,flights (2 down) x 3.5 m
+Sèvres - Babylone,10,current,IDFM:462967,7,flights (2 down) x 3.5 m
+Vaneau,10,current,IDFM:21977,7,flights (2 down) x 3.5 m
+Vaneau,10,current,IDFM:462959,7,flights (2 down) x 3.5 m
+Arts et Métiers,11,current,IDFM:21997,10.3,"estimate (estimates.csv): quai à environ 10,3 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 11,3 m, quai 1 m plus haut)"
+Arts et Métiers,11,current,IDFM:463108,10.3,"estimate (estimates.csv): quai à environ 10,3 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 11,3 m, quai 1 m plus haut)"
+Belleville,11,current,IDFM:21998,9.3,"estimate (estimates.csv): quai à environ 9,3 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 10,3 m, quai 1 m plus haut)"
+Belleville,11,current,IDFM:463110,9.3,"estimate (estimates.csv): quai à environ 9,3 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 10,3 m, quai 1 m plus haut)"
+Châtelet - Les Halles,11,current,IDFM:21966,11.6,"estimate (estimates.csv): quai à environ 11,6 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 12,6 m, quai 1 m plus haut)"
+Châtelet - Les Halles,11,current,IDFM:463079,11.6,"estimate (estimates.csv): quai à environ 11,6 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 12,6 m, quai 1 m plus haut)"
+Coteaux Beauclair,11,current,IDFM:490770,-3.5,flights (1 up) x 3.5 m
+Coteaux Beauclair,11,current,IDFM:490792,-3.5,flights (1 up) x 3.5 m
+Goncourt,11,current,IDFM:21996,13.6,"estimate (estimates.csv): quai à environ 13,6 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 14,6 m, quai 1 m plus haut)"
+Goncourt,11,current,IDFM:463187,13.6,"estimate (estimates.csv): quai à environ 13,6 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 14,6 m, quai 1 m plus haut)"
+Hôtel de Ville,11,current,IDFM:21990,12.1,"estimate (estimates.csv): quai à environ 12,1 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 13,1 m, quai 1 m plus haut)"
+Hôtel de Ville,11,current,IDFM:463061,12.1,"estimate (estimates.csv): quai à environ 12,1 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 13,1 m, quai 1 m plus haut)"
+Jourdain,11,current,IDFM:21995,19.9,"estimate (estimates.csv): quai à environ 19,9 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 20,9 m, quai 1 m plus haut)"
+Jourdain,11,current,IDFM:463192,19.9,"estimate (estimates.csv): quai à environ 19,9 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 20,9 m, quai 1 m plus haut)"
+La Dhuys,11,current,IDFM:490768,10.5,flights (3 down) x 3.5 m
+La Dhuys,11,current,IDFM:490791,10.5,flights (3 down) x 3.5 m
+Mairie des Lilas,11,current,IDFM:21999,17,"estimate (estimates.csv): quai à environ 17 m sous la rue, ordre de grandeur trouvé en ligne par l'auteur, sans document à l'appui"
+Mairie des Lilas,11,current,IDFM:463223,17,"estimate (estimates.csv): quai à environ 17 m sous la rue, ordre de grandeur trouvé en ligne par l'auteur, sans document à l'appui"
+Montreuil - Hôpital,11,current,IDFM:490766,20,document: wikipedia 241286263
+Montreuil - Hôpital,11,current,IDFM:490789,20,document: wikipedia 241286263
+Place des Fêtes,11,current,IDFM:21951,23.4,"estimate (estimates.csv): quai à environ 23,4 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 24,4 m, quai 1 m plus haut)"
+Place des Fêtes,11,current,IDFM:463254,23.4,"estimate (estimates.csv): quai à environ 23,4 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 24,4 m, quai 1 m plus haut)"
+Porte des Lilas,11,current,IDFM:21949,16.5,"estimate (estimates.csv): quai à environ 16,5 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 17,5 m, quai 1 m plus haut)"
+Porte des Lilas,11,current,IDFM:463263,16.5,"estimate (estimates.csv): quai à environ 16,5 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 17,5 m, quai 1 m plus haut)"
+Pyrénées,11,current,IDFM:21991,21.7,"estimate (estimates.csv): quai à environ 21,7 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 22,7 m, quai 1 m plus haut)"
+Pyrénées,11,current,IDFM:463287,21.7,"estimate (estimates.csv): quai à environ 21,7 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 22,7 m, quai 1 m plus haut)"
+Rambuteau,11,current,IDFM:21992,8.2,"estimate (estimates.csv): quai à environ 8,2 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 9,2 m, quai 1 m plus haut)"
+Rambuteau,11,current,IDFM:462945,8.2,"estimate (estimates.csv): quai à environ 8,2 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 9,2 m, quai 1 m plus haut)"
+République,11,current,IDFM:21937,14.3,"estimate (estimates.csv): quai à environ 14,3 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 15,3 m, quai 1 m plus haut)"
+République,11,current,IDFM:462960,14.3,"estimate (estimates.csv): quai à environ 14,3 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 15,3 m, quai 1 m plus haut)"
+Romainville - Carnot,11,current,IDFM:490764,26,document: wikipedia 240697153
+Romainville - Carnot,11,current,IDFM:490788,26,document: wikipedia 240697153
+Rosny Bois Perrier,11,current,IDFM:490772,3.5,flights (1 down) x 3.5 m
+Rosny Bois Perrier,11,current,IDFM:490793,3.5,flights (1 down) x 3.5 m
+Serge Gainsbourg,11,current,IDFM:490762,20,"estimate (estimates.csv): quai à environ 20 m sous la rue, ordre de grandeur trouvé en ligne par l'auteur, sans document à l'appui"
+Serge Gainsbourg,11,current,IDFM:490787,20,"estimate (estimates.csv): quai à environ 20 m sous la rue, ordre de grandeur trouvé en ligne par l'auteur, sans document à l'appui"
+Télégraphe,11,current,IDFM:21993,25.2,"estimate (estimates.csv): quai à environ 25,2 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 26,2 m, quai 1 m plus haut)"
+Télégraphe,11,current,IDFM:463319,25.2,"estimate (estimates.csv): quai à environ 25,2 m sous la rue, d'après le profil en long de la ligne publié en 1935 (rail à 26,2 m, quai 1 m plus haut)"
+Abbesses,12,current,IDFM:22059,36,document: wikipedia 240745675
+Abbesses,12,current,IDFM:463116,36,document: wikipedia 240745675
+Aimé Césaire,12,current,IDFM:483900,22,document: ratp_l12_dossier_presse_2022 p. 5
+Aimé Césaire,12,current,IDFM:483903,22,document: ratp_l12_dossier_presse_2022 p. 5
+Assemblée Nationale,12,current,IDFM:22060,7,flights (2 down) x 3.5 m
+Assemblée Nationale,12,current,IDFM:463123,7,flights (2 down) x 3.5 m
+Concorde,12,current,IDFM:22057,7,flights (2 down) x 3.5 m
+Concorde,12,current,IDFM:463164,7,flights (2 down) x 3.5 m
+Convention,12,current,IDFM:22058,7,flights (2 down) x 3.5 m
+Convention,12,current,IDFM:462949,7,flights (2 down) x 3.5 m
+Corentin Celton,12,current,IDFM:22061,7,flights (2 down) x 3.5 m
+Corentin Celton,12,current,IDFM:463153,7,flights (2 down) x 3.5 m
+Falguière,12,current,IDFM:22056,7,flights (2 down) x 3.5 m
+Falguière,12,current,IDFM:463173,7,flights (2 down) x 3.5 m
+Front Populaire,12,current,IDFM:24679,20,"estimate (estimates.csv): quai à environ 20 m sous la rue d'après Wikipédia, qui ne cite pas de source"
+Front Populaire,12,current,IDFM:463082,20,"estimate (estimates.csv): quai à environ 20 m sous la rue d'après Wikipédia, qui ne cite pas de source"
+Jules Joffrin,12,current,IDFM:22054,7,flights (2 down) x 3.5 m
+Jules Joffrin,12,current,IDFM:463065,7,flights (2 down) x 3.5 m
+Lamarck - Caulaincourt,12,current,IDFM:22055,25,document: wikipedia 242197724
+Lamarck - Caulaincourt,12,current,IDFM:463205,25,document: wikipedia 242197724
+Madeleine,12,current,IDFM:21965,7,flights (2 down) x 3.5 m
+Madeleine,12,current,IDFM:463081,7,flights (2 down) x 3.5 m
+Mairie d'Aubervilliers,12,current,IDFM:483898,20,document: stif_l12_depliant_2015 p. 2
+Mairie d'Aubervilliers,12,current,IDFM:483904,20,document: stif_l12_depliant_2015 p. 2
+Mairie d'Issy,12,current,IDFM:22062,7,flights (2 down) x 3.5 m
+Mairie d'Issy,12,current,IDFM:463219,7,flights (2 down) x 3.5 m
+Marcadet - Poissonniers,12,current,IDFM:22052,3.5,flights (1 down) x 3.5 m
+Marcadet - Poissonniers,12,current,IDFM:462973,3.5,flights (1 down) x 3.5 m
+Marx Dormoy,12,current,IDFM:22053,7,flights (2 down) x 3.5 m
+Marx Dormoy,12,current,IDFM:463236,7,flights (2 down) x 3.5 m
+Montparnasse Bienvenue / Gare Montparnasse,12,current,IDFM:22038,14,"3D model montparnasse, anchor 6: line 6 flights x 3.5 m"
+Montparnasse Bienvenue / Gare Montparnasse,12,current,IDFM:462980,14,"3D model montparnasse, anchor 6: line 6 flights x 3.5 m"
+Notre-Dame-de-Lorette,12,current,IDFM:22050,7,flights (2 down) x 3.5 m
+Notre-Dame-de-Lorette,12,current,IDFM:463062,7,flights (2 down) x 3.5 m
+Notre-Dame-des-Champs,12,current,IDFM:22051,7,flights (2 down) x 3.5 m
+Notre-Dame-des-Champs,12,current,IDFM:462965,7,flights (2 down) x 3.5 m
+Pasteur,12,current,IDFM:22039,7.5,"3D model pasteur, anchor 6: line 6 flights x 3.5 m, held to 7.5 m by the medium class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf p. 28"
+Pasteur,12,current,IDFM:462947,7.5,"3D model pasteur, anchor 6: line 6 flights x 3.5 m, held to 7.5 m by the medium class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf p. 28"
+Pigalle,12,current,IDFM:22040,10.5,flights (3 down) x 3.5 m
+Pigalle,12,current,IDFM:463089,10.5,flights (3 down) x 3.5 m
+Porte de la Chapelle,12,current,IDFM:22041,7,flights (2 down) x 3.5 m
+Porte de la Chapelle,12,current,IDFM:463281,7,flights (2 down) x 3.5 m
+Porte de Versailles / Porte de Versailles - Parc des Expositions,12,current,IDFM:22042,3.5,flights (1 down) x 3.5 m
+Porte de Versailles / Porte de Versailles - Parc des Expositions,12,current,IDFM:463261,3.5,flights (1 down) x 3.5 m
+Rennes,12,current,IDFM:22049,7.5,"flights (2 down) x 3.5 m, held to 7.5 m by the deep class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf p. 24"
+Rennes,12,current,IDFM:462968,7.5,"flights (2 down) x 3.5 m, held to 7.5 m by the deep class of the RATP station guide https://assets-web.bonjour-ratp.fr/Site_L12_Livret_Par_Station_Db_1f65b91dc7.pdf p. 24"
+Rue du Bac,12,current,IDFM:22043,7,flights (2 down) x 3.5 m
+Rue du Bac,12,current,IDFM:462950,7,flights (2 down) x 3.5 m
+Saint-Georges,12,current,IDFM:22044,3.5,flights (1 down) x 3.5 m
+Saint-Georges,12,current,IDFM:463304,3.5,flights (1 down) x 3.5 m
+Saint-Lazare / Gare Saint-Lazare / Haussmann Saint-Lazare,12,current,IDFM:21964,12,"3D model auber, anchor 3: line 3 flights x 3.5 m"
+Saint-Lazare / Gare Saint-Lazare / Haussmann Saint-Lazare,12,current,IDFM:462969,12,"3D model auber, anchor 3: line 3 flights x 3.5 m"
+Sèvres - Babylone,12,current,IDFM:21980,7,flights (2 down) x 3.5 m
+Sèvres - Babylone,12,current,IDFM:462966,7,flights (2 down) x 3.5 m
+Solférino,12,current,IDFM:22045,3.5,flights (1 down) x 3.5 m
+Solférino,12,current,IDFM:463311,3.5,flights (1 down) x 3.5 m
+Trinité - d'Estienne d'Orves,12,current,IDFM:22046,7,flights (2 down) x 3.5 m
+Trinité - d'Estienne d'Orves,12,current,IDFM:463317,7,flights (2 down) x 3.5 m
+Vaugirard,12,current,IDFM:22047,7,flights (2 down) x 3.5 m
+Vaugirard,12,current,IDFM:463321,7,flights (2 down) x 3.5 m
+Volontaires,12,current,IDFM:22048,7,flights (2 down) x 3.5 m
+Volontaires,12,current,IDFM:462964,7,flights (2 down) x 3.5 m
+Asnières - Gennevilliers - Les Courtilles,13,current,IDFM:22233,3.5,flights (1 down) x 3.5 m
+Asnières - Gennevilliers - Les Courtilles,13,current,IDFM:463109,3.5,flights (1 down) x 3.5 m
+Basilique de Saint-Denis,13,current,IDFM:22240,7,flights (2 down) x 3.5 m
+Basilique de Saint-Denis,13,current,IDFM:463126,7,flights (2 down) x 3.5 m
+Brochant,13,current,IDFM:22231,7,flights (2 down) x 3.5 m
+Brochant,13,current,IDFM:462978,7,flights (2 down) x 3.5 m
+Carrefour Pleyel,13,current,IDFM:462976,7,flights (2 down) x 3.5 m
+Carrefour Pleyel,13,current,IDFM:495051,7,flights (2 down) x 3.5 m
+Champs-Élysées - Clemenceau,13,current,IDFM:22093,10.5,flights (3 down) x 3.5 m
+Champs-Élysées - Clemenceau,13,current,IDFM:463011,10.5,flights (3 down) x 3.5 m
+Châtillon - Montrouge,13,current,IDFM:22237,-3.5,flights (1 up) x 3.5 m
+Châtillon - Montrouge,13,current,IDFM:463087,-3.5,flights (1 up) x 3.5 m
+Duroc,13,current,IDFM:22229,7,flights (2 down) x 3.5 m
+Duroc,13,current,IDFM:463083,7,flights (2 down) x 3.5 m
+Gabriel Péri,13,current,IDFM:22234,7,flights (2 down) x 3.5 m
+Gabriel Péri,13,current,IDFM:462953,7,flights (2 down) x 3.5 m
+Gaîté,13,current,IDFM:22230,7,flights (2 down) x 3.5 m
+Gaîté,13,current,IDFM:463184,7,flights (2 down) x 3.5 m
+Garibaldi,13,current,IDFM:22244,7,flights (2 down) x 3.5 m
+Garibaldi,13,current,IDFM:462977,7,flights (2 down) x 3.5 m
+Guy Môquet,13,current,IDFM:22228,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf p. 16"
+Guy Môquet,13,current,IDFM:462952,6,"flights (2 down) x 3.5 m, held to 6 m by the shallow class of the RATP station guide https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf p. 16"
+Invalides,13,current,IDFM:22185,7,flights (2 down) x 3.5 m
+Invalides,13,current,IDFM:463198,7,flights (2 down) x 3.5 m
+La Fourche,13,current,IDFM:22227,7,flights (2 down) x 3.5 m
+La Fourche,13,current,IDFM:462975,7,flights (2 down) x 3.5 m
+La Fourche,13,current,IDFM:478395,7,flights (2 down) x 3.5 m
+Les Agnettes,13,current,IDFM:22232,7,flights (2 down) x 3.5 m
+Les Agnettes,13,current,IDFM:463207,7,flights (2 down) x 3.5 m
+Liège,13,current,IDFM:22225,12,"flights (3 down) x 3.5 m, 12 m: 4 floors x 3 m in the RATP station guide https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf p. 19"
+Liège,13,current,IDFM:463066,12,"flights (3 down) x 3.5 m, 12 m: 4 floors x 3 m in the RATP station guide https://assets-web.bonjour-ratp.fr/L13_Livret_Par_Station_Db_e9f35e6888.pdf p. 19"
+Mairie de Clichy,13,current,IDFM:22238,7,flights (2 down) x 3.5 m
+Mairie de Clichy,13,current,IDFM:463086,7,flights (2 down) x 3.5 m
+Mairie de Saint-Ouen,13,current,IDFM:22243,7,flights (2 down) x 3.5 m
+Mairie de Saint-Ouen,13,current,IDFM:463212,7,flights (2 down) x 3.5 m
+Malakoff - Plateau de Vanves,13,current,IDFM:22235,3.5,flights (1 down) x 3.5 m
+Malakoff - Plateau de Vanves,13,current,IDFM:463213,3.5,flights (1 down) x 3.5 m
+Malakoff - Rue Étienne Dolet,13,current,IDFM:22236,-7,flights (2 up) x 3.5 m
+Malakoff - Rue Étienne Dolet,13,current,IDFM:463214,-7,flights (2 up) x 3.5 m
+Miromesnil,13,current,IDFM:22224,7,flights (2 down) x 3.5 m
+Miromesnil,13,current,IDFM:474397,7,flights (2 down) x 3.5 m
+Montparnasse Bienvenue / Gare Montparnasse,13,current,IDFM:22157,15,"3D model montparnasse, anchor 6: line 6 flights x 3.5 m"
+Montparnasse Bienvenue / Gare Montparnasse,13,current,IDFM:462954,15,"3D model montparnasse, anchor 6: line 6 flights x 3.5 m"
+Pernety,13,current,IDFM:22222,3.5,flights (1 down) x 3.5 m
+Pernety,13,current,IDFM:463229,3.5,flights (1 down) x 3.5 m
+Place de Clichy,13,current,IDFM:22129,10.5,"3D model pl_clichy, anchor 13: line 13 flights x 3.5 m"
+Place de Clichy,13,current,IDFM:463253,10.5,"3D model pl_clichy, anchor 13: line 13 flights x 3.5 m"
+Plaisance,13,current,IDFM:22223,7,flights (2 down) x 3.5 m
+Plaisance,13,current,IDFM:463085,7,flights (2 down) x 3.5 m
+Porte de Clichy / Porte de Clichy - Tribunal de Paris,13,current,IDFM:22219,7,flights (2 down) x 3.5 m
+Porte de Clichy / Porte de Clichy - Tribunal de Paris,13,current,IDFM:463278,7,flights (2 down) x 3.5 m
+Porte de Saint-Ouen,13,current,IDFM:22220,7,flights (2 down) x 3.5 m
+Porte de Saint-Ouen,13,current,IDFM:462951,7,flights (2 down) x 3.5 m
+Porte de Vanves,13,current,IDFM:22221,7,flights (2 down) x 3.5 m
+Porte de Vanves,13,current,IDFM:463260,7,flights (2 down) x 3.5 m
+Saint-Denis - Porte de Paris,13,current,IDFM:22241,7,flights (2 down) x 3.5 m
+Saint-Denis - Porte de Paris,13,current,IDFM:463301,7,flights (2 down) x 3.5 m
+Saint-Denis - Université,13,current,IDFM:22242,3.5,flights (1 down) x 3.5 m
+Saint-Denis - Université,13,current,IDFM:463302,3.5,flights (1 down) x 3.5 m
+Saint-François-Xavier,13,current,IDFM:22217,7,flights (2 down) x 3.5 m
+Saint-François-Xavier,13,current,IDFM:463303,7,flights (2 down) x 3.5 m
+Saint-Lazare / Gare Saint-Lazare / Haussmann Saint-Lazare,13,current,IDFM:22218,8.5,"3D model auber, anchor 3: line 3 flights x 3.5 m"
+Saint-Lazare / Gare Saint-Lazare / Haussmann Saint-Lazare,13,current,IDFM:462970,8.5,"3D model auber, anchor 3: line 3 flights x 3.5 m"
+Varenne,13,current,IDFM:22226,7,flights (2 down) x 3.5 m
+Varenne,13,current,IDFM:463320,7,flights (2 down) x 3.5 m
+Aéroport d'Orly / Orly 1-2-3,14,current,IDFM:490908,7,flights (2 down) x 3.5 m
+Aéroport d'Orly / Orly 1-2-3,14,current,IDFM:490917,7,flights (2 down) x 3.5 m
+Bercy,14,current,IDFM:21957,7,flights (2 down) x 3.5 m
+Bercy,14,current,IDFM:463129,7,flights (2 down) x 3.5 m
+Bibliothèque François Mitterrand,14,current,IDFM:21955,7,flights (2 down) x 3.5 m
+Bibliothèque François Mitterrand,14,current,IDFM:463112,7,flights (2 down) x 3.5 m
+Châtelet - Les Halles,14,current,IDFM:21959,21.5,"3D model chatelet, anchor B: ae_2011_83_les_halles p. 4"
+Châtelet - Les Halles,14,current,IDFM:463159,21.5,"3D model chatelet, anchor B: ae_2011_83_les_halles p. 4"
+Chevilly-Larue (Marché International),14,current,IDFM:490835,7,flights (2 down) x 3.5 m
+Chevilly-Larue (Marché International),14,current,IDFM:490851,7,flights (2 down) x 3.5 m
+Cour Saint-Emilion,14,current,IDFM:21956,7,flights (2 down) x 3.5 m
+Cour Saint-Emilion,14,current,IDFM:463165,7,flights (2 down) x 3.5 m
+Gare de Lyon,14,current,IDFM:21958,7,flights (2 down) x 3.5 m
+Gare de Lyon,14,current,IDFM:463046,7,flights (2 down) x 3.5 m
+Hôpital Bicêtre,14,current,IDFM:490839,7,flights (2 down) x 3.5 m
+Hôpital Bicêtre,14,current,IDFM:490849,7,flights (2 down) x 3.5 m
+L'Haÿ-les-Roses,14,current,IDFM:490837,7,flights (2 down) x 3.5 m
+L'Haÿ-les-Roses,14,current,IDFM:490850,7,flights (2 down) x 3.5 m
+Madeleine,14,current,IDFM:21961,14,flights (4 down) x 3.5 m
+Madeleine,14,current,IDFM:463064,14,flights (4 down) x 3.5 m
+Mairie de Saint-Ouen,14,current,IDFM:480290,21,document: wikipedia 236116289
+Mairie de Saint-Ouen,14,current,IDFM:480330,21,document: wikipedia 236116289
+Maison Blanche,14,current,IDFM:490841,21,document: wikipedia 241908197
+Maison Blanche,14,current,IDFM:490848,21,document: wikipedia 241908197
+Olympiades,14,current,IDFM:21954,10.5,flights (3 down) x 3.5 m
+Olympiades,14,current,IDFM:463045,10.5,flights (3 down) x 3.5 m
+Pont Cardinet,14,current,IDFM:480286,20,document: wikipedia 241790235
+Pont Cardinet,14,current,IDFM:480340,20,document: wikipedia 241790235
+Pont de Rungis Aéroport d'Orly / Thiais - Orly (Pont de Rungis),14,current,IDFM:490833,26,document: wikipedia 238801916
+Pont de Rungis Aéroport d'Orly / Thiais - Orly (Pont de Rungis),14,current,IDFM:490852,26,document: wikipedia 238801916
+Porte de Clichy / Porte de Clichy - Tribunal de Paris,14,current,IDFM:480531,26,document: wikipedia 242380728
+Porte de Clichy / Porte de Clichy - Tribunal de Paris,14,current,IDFM:480541,26,document: wikipedia 242380728
+Pyramides,14,current,IDFM:21960,14,flights (4 down) x 3.5 m
+Pyramides,14,current,IDFM:463284,14,flights (4 down) x 3.5 m
+Saint-Denis - Pleyel,14,current,IDFM:490774,27,document: wikipedia 240065842
+Saint-Denis - Pleyel,14,current,IDFM:490794,27,document: wikipedia 240065842
+Saint-Lazare / Gare Saint-Lazare / Haussmann Saint-Lazare,14,current,IDFM:21962,17.5,flights (5 down) x 3.5 m
+Saint-Lazare / Gare Saint-Lazare / Haussmann Saint-Lazare,14,current,IDFM:462972,17.5,flights (5 down) x 3.5 m
+Saint-Ouen,14,current,IDFM:480288,18.3,document: wikipedia 236140584
+Saint-Ouen,14,current,IDFM:480341,18.3,document: wikipedia 236140584
+Villejuif - Gustave Roussy,14,current,IDFM:490906,36.7,document: wikipedia 240719019
+Villejuif - Gustave Roussy,14,current,IDFM:490916,36.7,document: wikipedia 240719019
+Achères Grand Cormier,A,current,IDFM:monomodalStopPlace:47915,5,rule: one flight
+Achères Ville,A L,current,IDFM:monomodalStopPlace:46647,5,rule: one flight
+Auber,A,current,IDFM:monomodalStopPlace:45873,30,"3D model auber, anchor 3: line 3 flights x 3.5 m"
+Boissy-Saint-Léger,A,current,IDFM:monomodalStopPlace:43094,5,rule: one flight
+Bry-sur-Marne,A,current,IDFM:monomodalStopPlace:43101,5,rule: one flight
+Bussy-Saint-Georges,A,current,IDFM:monomodalStopPlace:58874,3.5,flights (1 down) x 3.5 m
+Cergy le Haut,A L,current,IDFM:monomodalStopPlace:43104,3.5,flights (1 down) x 3.5 m
+Cergy Préfecture,A L,current,IDFM:monomodalStopPlace:44559,3.5,flights (1 down) x 3.5 m
+Cergy Saint-Christophe,A L,current,IDFM:monomodalStopPlace:47897,3.5,flights (1 down) x 3.5 m
+Champigny,A,current,IDFM:monomodalStopPlace:58270,5,rule: one flight
+Charles de Gaulle - Étoile,A,current,IDFM:monomodalStopPlace:58759,27,"3D model etoile, anchor 6: line 6 flights x 3.5 m"
+Châtelet - Les Halles,A,current,IDFM:monomodalStopPlace:45102:SP:A,22.5,document: ae_2011_83_les_halles p. 4
+Chatou - Croissy,A,current,IDFM:monomodalStopPlace:53783,-5,rule: on a bridge in OpenStreetMap
+Conflans Fin d'Oise,A L,current,IDFM:monomodalStopPlace:43114,5,rule: one flight
+Fontenay-sous-Bois,A,current,IDFM:monomodalStopPlace:47238,3.5,flights (1 down) x 3.5 m
+Gare de Lyon,A,current,IDFM:monomodalStopPlace:470195:SP:A,7,flights (2 down) x 3.5 m
+Houilles - Carrières-sur-Seine,A J L,current,IDFM:monomodalStopPlace:43082,5,rule: one flight
+Joinville-le-Pont,A,current,IDFM:monomodalStopPlace:43135,-5,rule: on a bridge in OpenStreetMap
+La Défense,A U,current,IDFM:monomodalStopPlace:470549,7,flights (2 down) x 3.5 m
+La Varenne - Chennevières,A,current,IDFM:monomodalStopPlace:43146,5,rule: one flight
+Le Parc de Saint-Maur,A,current,IDFM:monomodalStopPlace:43234,5,rule: one flight
+Le Vésinet - Centre,A,current,IDFM:monomodalStopPlace:53784,5,rule: one flight
+Le Vésinet - Le Pecq,A,current,IDFM:monomodalStopPlace:43237,5,rule: one flight
+Lognes,A,current,IDFM:monomodalStopPlace:43152,5,rule: one flight
+Maisons-Laffitte,A J L,current,IDFM:monomodalStopPlace:473109,5,rule: one flight
+Marne-la-Vallée - Chessy,A,current,IDFM:monomodalStopPlace:43239,3.5,flights (1 down) x 3.5 m
+Nanterre - Préfecture,A,current,IDFM:monomodalStopPlace:43169,7,flights (2 down) x 3.5 m
+Nanterre Université,A,current,IDFM:monomodalStopPlace:43170:SP:A,3.5,flights (1 down) x 3.5 m
+Nanterre - Ville,A,current,IDFM:monomodalStopPlace:43171,-5,rule: on a bridge in OpenStreetMap
+Nation,A,current,IDFM:monomodalStopPlace:473875,26,"3D model nation, anchor 6: line 6 flights x 3.5 m"
+Neuilly-Plaisance,A,current,IDFM:monomodalStopPlace:43172,-5,rule: on a bridge in OpenStreetMap
+Neuville - Université,A L,current,IDFM:monomodalStopPlace:47879,3.5,flights (1 down) x 3.5 m
+Nogent-sur-Marne,A,current,IDFM:monomodalStopPlace:47886,3.5,flights (1 down) x 3.5 m
+Noisiel,A,current,IDFM:monomodalStopPlace:44199,5,rule: one flight
+Noisy - Champs,A,current,IDFM:monomodalStopPlace:58937,5,rule: one flight
+Noisy-le-Grand - Mont d'Est,A,current,IDFM:monomodalStopPlace:474082,3.5,flights (1 down) x 3.5 m
+Poissy,A J,current,IDFM:monomodalStopPlace:47874,5,rule: one flight
+Rueil-Malmaison,A,current,IDFM:monomodalStopPlace:58875,-5,rule: on a bridge in OpenStreetMap
+Saint-Germain-en-Laye,A,current,IDFM:monomodalStopPlace:43198,3.5,flights (1 down) x 3.5 m
+Saint-Maur - Créteil,A,current,IDFM:monomodalStopPlace:44801,-5,rule: on a bridge in OpenStreetMap
+Sartrouville,A J L,current,IDFM:monomodalStopPlace:43191,-5,rule: on a bridge in OpenStreetMap
+Sucy - Bonneuil,A,current,IDFM:monomodalStopPlace:58792,5,rule: one flight
+Torcy,A,current,IDFM:monomodalStopPlace:43207,5,rule: one flight
+Val d'Europe,A,current,IDFM:monomodalStopPlace:43213,3.5,flights (1 down) x 3.5 m
+Val de Fontenay,A,current,IDFM:monomodalStopPlace:47900,0,flights (0 level) x 3.5 m
+Vincennes,A,current,IDFM:monomodalStopPlace:43224,3.5,flights (1 down) x 3.5 m
+Aéroport CDG 1 (Terminal 3) - RER,B,current,IDFM:monomodalStopPlace:462398,3.5,flights (1 down) x 3.5 m
+Aéroport Charles de Gaulle 2 (Terminal 2) / Terminal 2 Gare,B,current,IDFM:monomodalStopPlace:473364,3.5,flights (1 down) x 3.5 m
+Antony,B,current,IDFM:monomodalStopPlace:43066,3.5,flights (1 down) x 3.5 m
+Arcueil - Cachan,B,current,IDFM:monomodalStopPlace:43067,-5,rule: on a bridge in OpenStreetMap
+Aulnay-sous-Bois,B K,current,IDFM:monomodalStopPlace:43071,5,rule: one flight
+Bagneux,B,current,IDFM:monomodalStopPlace:44493,3.5,flights (1 down) x 3.5 m
+Bourg-la-Reine,B,current,IDFM:monomodalStopPlace:43097,5,rule: one flight
+Bures-sur-Yvette,B,current,IDFM:monomodalStopPlace:43103,5,rule: one flight
+Châtelet - Les Halles,B D,current,IDFM:monomodalStopPlace:45102,22.5,document: ae_2011_83_les_halles p. 4
+Cité Universitaire,B,current,IDFM:monomodalStopPlace:473843,5,rule: one flight
+Courcelle-sur-Yvette,B,current,IDFM:monomodalStopPlace:47052,5,rule: one flight
+Denfert-Rochereau,B,current,IDFM:monomodalStopPlace:473890,2.3,"3D model denfert, anchor 4: line 4 flights x 3.5 m"
+Drancy,B,current,IDFM:monomodalStopPlace:43122,5,rule: one flight
+Fontaine Michalon,B,current,IDFM:monomodalStopPlace:43124,5,rule: one flight
+Fontenay-aux-Roses,B,current,IDFM:monomodalStopPlace:43125,5,rule: one flight
+Gare du Nord,B D,current,IDFM:monomodalStopPlace:462394:SP:B-D,7,flights (2 down) x 3.5 m
+Gentilly,B,current,IDFM:monomodalStopPlace:45877,5,rule: one flight
+Gif-sur-Yvette,B,current,IDFM:monomodalStopPlace:47888,5,rule: one flight
+La Courneuve - Aubervilliers,B,current,IDFM:monomodalStopPlace:43140,5,rule: one flight
+La Croix de Berny,B,current,IDFM:monomodalStopPlace:46007,5,rule: one flight
+La Hacquinière,B,current,IDFM:monomodalStopPlace:47046,5,rule: one flight
+La Plaine Stade de France,B,current,IDFM:monomodalStopPlace:43145,-5,rule: on a bridge in OpenStreetMap
+Laplace,B,current,IDFM:monomodalStopPlace:43607,-5,rule: on a bridge in OpenStreetMap
+Le Blanc-Mesnil,B,current,IDFM:monomodalStopPlace:46163,3.5,flights (1 down) x 3.5 m
+Le Bourget,B,current,IDFM:monomodalStopPlace:43231,5,rule: one flight
+Le Guichet,B,current,IDFM:monomodalStopPlace:43232,5,rule: one flight
+Les Baconnets,B,current,IDFM:monomodalStopPlace:43228,5,rule: one flight
+Lozère,B,current,IDFM:monomodalStopPlace:474069,5,rule: one flight
+Luxembourg,B,current,IDFM:monomodalStopPlace:43833,7,flights (2 down) x 3.5 m
+Massy - Palaiseau,B,current,IDFM:monomodalStopPlace:58774:SP:B,3.5,flights (1 down) x 3.5 m
+Massy - Verrières,B C,current,IDFM:monomodalStopPlace:47940,5,rule: one flight
+Mitry - Claye,B K,current,IDFM:monomodalStopPlace:43164,5,rule: one flight
+Orsay - Ville,B,current,IDFM:monomodalStopPlace:43086,5,rule: one flight
+Palaiseau,B,current,IDFM:monomodalStopPlace:47009,3.5,flights (1 down) x 3.5 m
+Palaiseau - Villebon,B,current,IDFM:monomodalStopPlace:43175,5,rule: one flight
+Parc de Sceaux,B,current,IDFM:monomodalStopPlace:43177,5,rule: one flight
+Parc des Expositions,B,current,IDFM:monomodalStopPlace:47878,5,rule: one flight
+Port Royal,B,current,IDFM:monomodalStopPlace:44500,3.5,flights (1 down) x 3.5 m
+Robinson,B,current,IDFM:monomodalStopPlace:43186,5,rule: one flight
+Saint-Michel Notre-Dame,B,current,IDFM:monomodalStopPlace:44877,13.5,"estimate (estimates.csv): quai à environ 13,5 m sous la rue, au milieu de la fourchette de 12 à 15 m donnée par l'auteur, qui connaît la station : le B passe sous le niveau de la Seine"
+Saint-Rémy-lès-Chevreuse,B,current,IDFM:monomodalStopPlace:47889,5,rule: one flight
+Sceaux,B,current,IDFM:monomodalStopPlace:59206,5,rule: one flight
+Sevran - Beaudottes,B,current,IDFM:monomodalStopPlace:43193,3.5,flights (1 down) x 3.5 m
+Sevran - Livry,B,current,IDFM:monomodalStopPlace:43194,5,rule: one flight
+Vert-Galant,B,current,IDFM:monomodalStopPlace:46222,5,rule: one flight
+Villeparisis - Mitry-le-Neuf,B,current,IDFM:monomodalStopPlace:46725,5,rule: one flight
+Villepinte,B,current,IDFM:monomodalStopPlace:58793,5,rule: one flight
+Ablon,C,current,IDFM:monomodalStopPlace:46387,5,rule: one flight
+Arpajon,C,current,IDFM:monomodalStopPlace:43068,5,rule: one flight
+Athis-Mons,C,current,IDFM:monomodalStopPlace:46395,5,rule: one flight
+Avenue du Président Kennedy Maison de Radio France,C,current,IDFM:monomodalStopPlace:45419,0,flights (0 level) x 3.5 m
+Avenue Foch,C,current,IDFM:monomodalStopPlace:45437,3.5,flights (1 down) x 3.5 m
+Avenue Henri Martin,C,current,IDFM:monomodalStopPlace:45447,3.5,flights (1 down) x 3.5 m
+Bibliothèque François Mitterrand,C,current,IDFM:monomodalStopPlace:45301,3.5,flights (1 down) x 3.5 m
+Boulainvilliers,C,current,IDFM:monomodalStopPlace:45453,3.5,flights (1 down) x 3.5 m
+Bouray,C,current,IDFM:monomodalStopPlace:47905,5,rule: one flight
+Brétigny,C,current,IDFM:monomodalStopPlace:43098,5,rule: one flight
+Breuillet - Bruyères-le-Châtel,C,current,IDFM:monomodalStopPlace:47925,5,rule: one flight
+Breuillet Village,C,current,IDFM:monomodalStopPlace:43099,5,rule: one flight
+Cernay,C H,current,IDFM:monomodalStopPlace:43105,5,rule: one flight
+Champ de Mars Tour Eiffel,C,current,IDFM:monomodalStopPlace:58757,3.5,flights (1 down) x 3.5 m
+Chaville - Vélizy,C,current,IDFM:monomodalStopPlace:47883,5,rule: one flight
+Chemin d'Antony,C,current,IDFM:monomodalStopPlace:46035,5,rule: one flight
+Choisy-le-Roi,C,current,IDFM:monomodalStopPlace:43110,5,rule: one flight
+Dourdan,C,current,IDFM:monomodalStopPlace:43121,5,rule: one flight
+Dourdan la Forêt,C,current,IDFM:monomodalStopPlace:47095,5,rule: one flight
+Égly,C,current,IDFM:monomodalStopPlace:415484,5,rule: one flight
+Épinay-sur-Orge,C,current,IDFM:monomodalStopPlace:43076,-5,rule: on a bridge in OpenStreetMap
+Épinay-sur-Seine / Épinay-sur-Seine - Gare,C,current,IDFM:monomodalStopPlace:43077,3.5,flights (1 down) x 3.5 m
+Ermont - Eaubonne,C H,current,IDFM:monomodalStopPlace:47898,5,rule: one flight
+Étampes,C,current,IDFM:monomodalStopPlace:43080,5,rule: one flight
+Étréchy,C,current,IDFM:monomodalStopPlace:43081,5,rule: one flight
+Franconville - Le Plessis-Bouchard,C H,current,IDFM:monomodalStopPlace:43126,5,rule: one flight
+Gare d'Austerlitz,C,current,IDFM:monomodalStopPlace:43072,7,flights (2 down) x 3.5 m
+Gare de Chamarande,C,current,IDFM:monomodalStopPlace:47927,5,rule: one flight
+Gare de Gennevilliers,C,current,IDFM:monomodalStopPlace:43130,5,rule: one flight
+Invalides,C,current,IDFM:monomodalStopPlace:470540,7,flights (2 down) x 3.5 m
+Issy,C,current,IDFM:monomodalStopPlace:43084,-12,"estimate (estimates.csv): voies sur viaduc à environ 12 m au-dessus de la rue, estimées à l'œil sur une vue Google Street View de mars 2026 (D989)"
+Issy - Val de Seine,C,current,IDFM:monomodalStopPlace:462357,5,rule: one flight
+Ivry-sur-Seine,C,current,IDFM:monomodalStopPlace:46366,5,rule: one flight
+Javel - André Citroën,C,current,IDFM:monomodalStopPlace:45346,3.5,flights (1 down) x 3.5 m
+Juvisy,C,current,IDFM:monomodalStopPlace:45739,5,rule: one flight
+La Norville - Saint-Germain-lès-Arpajon,C,current,IDFM:monomodalStopPlace:47939,5,rule: one flight
+Lardy,C,current,IDFM:monomodalStopPlace:43149,5,rule: one flight
+Les Ardoines,C,current,IDFM:monomodalStopPlace:43227,5,rule: one flight
+Les Grésillons,C,current,IDFM:monomodalStopPlace:43230,-5,rule: on a bridge in OpenStreetMap
+Les Saules,C,current,IDFM:monomodalStopPlace:46298,5,rule: one flight
+Marolles-en-Hurepoix,C,current,IDFM:monomodalStopPlace:43159,5,rule: one flight
+Massy - Palaiseau,C V,current,IDFM:monomodalStopPlace:58774,5,rule: one flight
+Meudon Val Fleury,C,current,IDFM:monomodalStopPlace:43163,3.5,flights (1 down) x 3.5 m
+Montigny - Beauchamp,C H,current,IDFM:monomodalStopPlace:43166,5,rule: one flight
+Musée d'Orsay,C,current,IDFM:monomodalStopPlace:45705,3.5,flights (1 down) x 3.5 m
+Neuilly - Porte Maillot / Porte Maillot - Palais des Congrès,C,current,IDFM:monomodalStopPlace:415093,3.5,flights (1 down) x 3.5 m
+Orly Ville,C,current,IDFM:monomodalStopPlace:46299,5,rule: one flight
+Péreire Levallois,C,current,IDFM:monomodalStopPlace:44314,3.5,flights (1 down) x 3.5 m
+Pierrelaye,C H,current,IDFM:monomodalStopPlace:43180,5,rule: one flight
+Pont de l'Alma,C,current,IDFM:monomodalStopPlace:415091,3.5,flights (1 down) x 3.5 m
+Pont de Rungis Aéroport d'Orly / Thiais - Orly (Pont de Rungis),C,current,IDFM:monomodalStopPlace:47907,3.5,flights (1 down) x 3.5 m
+Pont du Garigliano - Hôpital Européen G. Pompidou,C,current,IDFM:monomodalStopPlace:58798,3.5,flights (1 down) x 3.5 m
+Pontoise,C H,current,IDFM:monomodalStopPlace:44411,5,rule: one flight
+Porchefontaine,C,current,IDFM:monomodalStopPlace:43183,5,rule: one flight
+Porte de Clichy / Porte de Clichy - Tribunal de Paris,C,current,IDFM:monomodalStopPlace:44514,3.5,flights (1 down) x 3.5 m
+Rungis la Fraternelle,C,current,IDFM:monomodalStopPlace:44787,5,rule: one flight
+Saint-Chéron,C,current,IDFM:monomodalStopPlace:47952,5,rule: one flight
+Saint-Cyr,C N U,current,IDFM:monomodalStopPlace:46990,5,rule: one flight
+Saint-Gratien,C,current,IDFM:monomodalStopPlace:43201,-5,rule: on a bridge in OpenStreetMap
+Saint-Martin d'Étampes,C,current,IDFM:monomodalStopPlace:47115,5,rule: one flight
+Saint-Michel Notre-Dame,C,current,IDFM:monomodalStopPlace:44877:SP:C,4.5,"estimate (estimates.csv): quai à environ 4,5 m sous la rue, au milieu de la fourchette de 4 à 5 m donnée par l'auteur, qui connaît la station : le C passe au-dessus du niveau de la Seine"
+Saint-Michel-sur-Orge,C,current,IDFM:monomodalStopPlace:43202,5,rule: one flight
+Saint-Ouen,C,current,IDFM:monomodalStopPlace:43203,3.5,flights (1 down) x 3.5 m
+Saint-Ouen-l'Aumône,C H,current,IDFM:monomodalStopPlace:47599,5,rule: one flight
+Saint-Ouen-l'Aumône Liesse,C H,current,IDFM:monomodalStopPlace:43150,5,rule: one flight
+Saint-Quentin en Yvelines - Montigny-le-Bretonneux,C N U,current,IDFM:monomodalStopPlace:461504,5,rule: one flight
+Sainte-Geneviève-des-Bois,C,current,IDFM:monomodalStopPlace:43188,5,rule: one flight
+Savigny-sur-Orge,C,current,IDFM:monomodalStopPlace:43192,5,rule: one flight
+Sermaise,C,current,IDFM:monomodalStopPlace:47950,5,rule: one flight
+Versailles Chantiers,C N U,current,IDFM:monomodalStopPlace:43219,5,rule: one flight
+Versailles Château Rive Gauche,C,current,IDFM:monomodalStopPlace:43220,5,rule: one flight
+Villeneuve-le-Roi,C,current,IDFM:monomodalStopPlace:46307,5,rule: one flight
+Viroflay Rive Gauche,C N,current,IDFM:monomodalStopPlace:462388,3.5,flights (1 down) x 3.5 m
+Vitry-sur-Seine,C,current,IDFM:monomodalStopPlace:46375,5,rule: one flight
+Ballancourt,D,current,IDFM:monomodalStopPlace:43087,5,rule: one flight
+Boigneville,D,current,IDFM:monomodalStopPlace:43092,5,rule: one flight
+Boissise-le-Roi,D,current,IDFM:monomodalStopPlace:45763,5,rule: one flight
+Boussy-Saint-Antoine,D,current,IDFM:monomodalStopPlace:47924,5,rule: one flight
+Boutigny,D,current,IDFM:monomodalStopPlace:47895,5,rule: one flight
+Brunoy,D,current,IDFM:monomodalStopPlace:58873,5,rule: one flight
+Buno - Gironville,D,current,IDFM:monomodalStopPlace:43102,5,rule: one flight
+Cesson,D,current,IDFM:monomodalStopPlace:42516,5,rule: one flight
+Chantilly - Gouvieux,D,current,IDFM:monomodalStopPlace:411428,5,rule: one flight
+Combs-la-Ville - Quincy,D,current,IDFM:monomodalStopPlace:45771,5,rule: one flight
+Corbeil-Essonnes,D,current,IDFM:monomodalStopPlace:43115,-5,rule: on a bridge in OpenStreetMap
+Creil,D H,current,IDFM:monomodalStopPlace:411440,5,rule: one flight
+Créteil Pompadour,D,current,IDFM:monomodalStopPlace:46286,5,rule: one flight
+Essonnes Robinson,D,current,IDFM:monomodalStopPlace:45759,5,rule: one flight
+Évry - Courcouronnes,D,current,IDFM:monomodalStopPlace:47906,3.5,flights (1 down) x 3.5 m
+Évry - Val de Seine,D,current,IDFM:monomodalStopPlace:45745,5,rule: one flight
+Gare de Lyon,D,current,IDFM:monomodalStopPlace:470195:SP:D,7,flights (2 down) x 3.5 m
+Garges - Sarcelles,D,current,IDFM:monomodalStopPlace:43251,5,rule: one flight
+Goussainville,D,current,IDFM:monomodalStopPlace:47876,5,rule: one flight
+Grand Bourg,D,current,IDFM:monomodalStopPlace:45860,5,rule: one flight
+Grigny Centre,D,current,IDFM:monomodalStopPlace:43132,3.5,flights (1 down) x 3.5 m
+Juvisy,D,current,IDFM:monomodalStopPlace:45739:SP:D,5,rule: one flight
+La Borne Blanche,D,current,IDFM:monomodalStopPlace:411418,5,rule: one flight
+La Ferté-Alais,D,current,IDFM:monomodalStopPlace:43142,5,rule: one flight
+Le Bras de Fer,D,current,IDFM:monomodalStopPlace:45850,3.5,flights (1 down) x 3.5 m
+Le Coudray-Montceaux,D,current,IDFM:monomodalStopPlace:45824,5,rule: one flight
+Le Mée,D,current,IDFM:monomodalStopPlace:45784,5,rule: one flight
+Le Plessis Chenet,D,current,IDFM:monomodalStopPlace:45820,5,rule: one flight
+Le Vert de Maisons,D,current,IDFM:monomodalStopPlace:464040,5,rule: one flight
+Les Noues,D,current,IDFM:monomodalStopPlace:47968,5,rule: one flight
+Lieusaint - Moissy,D,current,IDFM:monomodalStopPlace:47669,3.5,flights (1 down) x 3.5 m
+Louvres,D,current,IDFM:monomodalStopPlace:44628,5,rule: one flight
+Maisons-Alfort - Alfortville,D,current,IDFM:monomodalStopPlace:43154,5,rule: one flight
+Maisse,D,current,IDFM:monomodalStopPlace:43156,5,rule: one flight
+Malesherbes,D,current,IDFM:monomodalStopPlace:411485,5,rule: one flight
+Melun,D,current,IDFM:monomodalStopPlace:47909,5,rule: one flight
+Mennecy,D,current,IDFM:monomodalStopPlace:47899,5,rule: one flight
+Montgeron - Crosne,D,current,IDFM:monomodalStopPlace:47684,5,rule: one flight
+Moulin Galant,D,current,IDFM:monomodalStopPlace:45761,5,rule: one flight
+Orangis Bois de l'Épine,D,current,IDFM:monomodalStopPlace:48489,5,rule: one flight
+Orry-la-Ville - Coye,D,current,IDFM:monomodalStopPlace:411421,5,rule: one flight
+Pierrefitte - Stains,D,current,IDFM:monomodalStopPlace:43179,5,rule: one flight
+Ponthierry - Pringy,D,current,IDFM:monomodalStopPlace:45812,5,rule: one flight
+Ris-Orangis,D,current,IDFM:monomodalStopPlace:47948,5,rule: one flight
+Saint-Denis / Gare de Saint-Denis / Saint-Denis - Gare,D H,current,IDFM:monomodalStopPlace:412743,5,rule: one flight
+Saint-Fargeau,D,current,IDFM:monomodalStopPlace:45814,5,rule: one flight
+Savigny-le-Temple - Nandy,D,current,IDFM:monomodalStopPlace:47665,3.5,flights (1 down) x 3.5 m
+Stade de France Saint-Denis,D,current,IDFM:monomodalStopPlace:43204,3.5,flights (1 down) x 3.5 m
+Survilliers - Fosses,D,current,IDFM:monomodalStopPlace:47958,5,rule: one flight
+Vigneux-sur-Seine,D,current,IDFM:monomodalStopPlace:45735,5,rule: one flight
+Villabé,D,current,IDFM:monomodalStopPlace:47904,5,rule: one flight
+Villeneuve-Saint-Georges,D,current,IDFM:monomodalStopPlace:45067,5,rule: one flight
+Villeneuve Triage,D,current,IDFM:monomodalStopPlace:46304,5,rule: one flight
+Villiers-le-Bel - Gonesse - Arnouville,D,current,IDFM:monomodalStopPlace:43222,5,rule: one flight
+Viry-Châtillon,D,current,IDFM:monomodalStopPlace:43225,5,rule: one flight
+Vosves,D,current,IDFM:monomodalStopPlace:47967,5,rule: one flight
+Yerres,D,current,IDFM:monomodalStopPlace:43226,5,rule: one flight
+Bondy,E P,current,IDFM:monomodalStopPlace:43096,5,rule: one flight
+Chelles - Gournay,E P,current,IDFM:monomodalStopPlace:58879,5,rule: one flight
+Émerainville - Pontault-Combault,E,current,IDFM:monomodalStopPlace:43074,5,rule: one flight
+Gagny,E P,current,IDFM:monomodalStopPlace:43044,5,rule: one flight
+Gare de l'Est,E P,current,IDFM:monomodalStopPlace:470519,5,rule: one flight
+Gretz-Armainvilliers,E,current,IDFM:monomodalStopPlace:43131,5,rule: one flight
+La Défense,E,current,IDFM:monomodalStopPlace:470549:SP:E,10.5,flights (3 down) x 3.5 m
+Le Chénay Gagny,E P,current,IDFM:monomodalStopPlace:43127,5,rule: one flight
+Le Raincy - Villemomble - Montfermeil,E P,current,IDFM:monomodalStopPlace:47901,-5,rule: on a bridge in OpenStreetMap
+Les Boullereaux Champigny,E,current,IDFM:monomodalStopPlace:58267,5,rule: one flight
+Les Yvris Noisy-le-Grand,E,current,IDFM:monomodalStopPlace:58288,5,rule: one flight
+Magenta,E,current,IDFM:monomodalStopPlace:58572,30,document: wikipedia 240301896
+Nanterre-La-Folie,E,current,IDFM:monomodalStopPlace:487011,3.5,flights (1 down) x 3.5 m
+Neuilly - Porte Maillot / Porte Maillot - Palais des Congrès,E,current,IDFM:monomodalStopPlace:415093:SP:E,7,flights (2 down) x 3.5 m
+Nogent - Le Perreux,E,current,IDFM:monomodalStopPlace:46552,5,rule: one flight
+Noisy-le-Sec / Gare de Noisy-le-Sec,E P,current,IDFM:monomodalStopPlace:44201,5,rule: one flight
+Ozoir-la-Ferrière,E,current,IDFM:monomodalStopPlace:462901,5,rule: one flight
+Pantin,E P,current,IDFM:monomodalStopPlace:43176,3.5,flights (1 down) x 3.5 m
+Roissy-en-Brie,E,current,IDFM:monomodalStopPlace:46568,5,rule: one flight
+Rosa Parks,E P,current,IDFM:monomodalStopPlace:58498,-5,rule: on a bridge in OpenStreetMap
+Rosny Bois Perrier,E,current,IDFM:monomodalStopPlace:42356,5,rule: one flight
+Rosny-sous-Bois,E,current,IDFM:monomodalStopPlace:47877,5,rule: one flight
+Saint-Lazare / Gare Saint-Lazare / Haussmann Saint-Lazare,E,current,IDFM:monomodalStopPlace:58718,29,"3D model auber, anchor 3: line 3 flights x 3.5 m"
+Tournan,E P,current,IDFM:monomodalStopPlace:43208,5,rule: one flight
+Vaires - Torcy,E P,current,IDFM:monomodalStopPlace:43211,5,rule: one flight
+Val de Fontenay,E,current,IDFM:monomodalStopPlace:47900:SP:E,5,rule: one flight
+Villiers-sur-Marne - Le Plessis-Trévise,E,current,IDFM:monomodalStopPlace:43223,5,rule: one flight
+Auvers-sur-Oise,H,current,IDFM:monomodalStopPlace:47918,5,rule: one flight
+Belloy - Saint-Martin,H,current,IDFM:monomodalStopPlace:47524,5,rule: one flight
+Bessancourt,H,current,IDFM:monomodalStopPlace:43090,5,rule: one flight
+Boran-sur-Oise,H,current,IDFM:monomodalStopPlace:411332,5,rule: one flight
+Bouffémont - Moisselles,H,current,IDFM:monomodalStopPlace:47517,5,rule: one flight
+Bruyères-sur-Oise,H,current,IDFM:monomodalStopPlace:47533,5,rule: one flight
+Champ de Courses d'Enghien,H,current,IDFM:monomodalStopPlace:46477,5,rule: one flight
+Champagne-sur-Oise,H,current,IDFM:monomodalStopPlace:47590,5,rule: one flight
+Chaponval,H,current,IDFM:monomodalStopPlace:47591,5,rule: one flight
+Deuil - Montmagny,H,current,IDFM:monomodalStopPlace:473159,5,rule: one flight
+Domont,H,current,IDFM:monomodalStopPlace:43120,5,rule: one flight
+Écouen - Ézanville,H,current,IDFM:monomodalStopPlace:43073,5,rule: one flight
+Enghien-les-Bains,H,current,IDFM:monomodalStopPlace:43075,5,rule: one flight
+Épinay - Villetaneuse,H,current,IDFM:monomodalStopPlace:43078,5,rule: one flight
+Épluches,H,current,IDFM:monomodalStopPlace:47596,5,rule: one flight
+Ermont Halte,H,current,IDFM:monomodalStopPlace:47920,5,rule: one flight
+Frépillon,H,current,IDFM:monomodalStopPlace:47580,5,rule: one flight
+Gare du Nord,H K,current,IDFM:monomodalStopPlace:462394,5,rule: one flight
+Gros Noyer Saint-Prix,H,current,IDFM:monomodalStopPlace:46482,5,rule: one flight
+Groslay,H,current,IDFM:monomodalStopPlace:43133,5,rule: one flight
+L'Isle-Adam - Parmain,H,current,IDFM:monomodalStopPlace:47589,5,rule: one flight
+La Barre Ormesson,H,current,IDFM:monomodalStopPlace:46470,5,rule: one flight
+Luzarches,H,current,IDFM:monomodalStopPlace:47528,5,rule: one flight
+Mériel,H,current,IDFM:monomodalStopPlace:47585,5,rule: one flight
+Méry-sur-Oise,H,current,IDFM:monomodalStopPlace:47582,5,rule: one flight
+Montsoult - Maffliers,H,current,IDFM:monomodalStopPlace:43168,5,rule: one flight
+Nointel - Mours,H,current,IDFM:monomodalStopPlace:47530,5,rule: one flight
+Persan - Beaumont,H,current,IDFM:monomodalStopPlace:43178,5,rule: one flight
+Pont Petit,H,current,IDFM:monomodalStopPlace:47595,5,rule: one flight
+Précy-sur-Oise,H,current,IDFM:monomodalStopPlace:411326,5,rule: one flight
+Presles - Courcelles,H,current,IDFM:monomodalStopPlace:47946,5,rule: one flight
+Saint-Leu-d'Esserent,H,current,IDFM:monomodalStopPlace:411329,5,rule: one flight
+Saint-Leu-la-Forêt,H,current,IDFM:monomodalStopPlace:48964,5,rule: one flight
+Sarcelles - Saint-Brice,H,current,IDFM:monomodalStopPlace:43190,5,rule: one flight
+Seugy,H,current,IDFM:monomodalStopPlace:47951,5,rule: one flight
+Taverny,H,current,IDFM:monomodalStopPlace:43206,5,rule: one flight
+Valmondois,H,current,IDFM:monomodalStopPlace:47588,5,rule: one flight
+Vaucelles,H,current,IDFM:monomodalStopPlace:47963,5,rule: one flight
+Viarmes,H,current,IDFM:monomodalStopPlace:47525,5,rule: one flight
+Villaines,H,current,IDFM:monomodalStopPlace:47522,5,rule: one flight
+Andrésy,J,current,IDFM:monomodalStopPlace:47916,5,rule: one flight
+Argenteuil,J,current,IDFM:monomodalStopPlace:47875,5,rule: one flight
+Asnières-sur-Seine,J,current,IDFM:monomodalStopPlace:43069,5,rule: one flight
+Aubergenville Élisabethville,J,current,IDFM:monomodalStopPlace:43070,5,rule: one flight
+Bois-Colombes,J,current,IDFM:monomodalStopPlace:51238,5,rule: one flight
+Boissy-l'Aillerie,J,current,IDFM:monomodalStopPlace:46801,5,rule: one flight
+Bonnières,J,current,IDFM:monomodalStopPlace:46984,5,rule: one flight
+Chanteloup-les-Vignes,J,current,IDFM:monomodalStopPlace:47929,5,rule: one flight
+Chars,J,current,IDFM:monomodalStopPlace:47930,5,rule: one flight
+Chaumont-en-Vexin,J,current,IDFM:monomodalStopPlace:411345,5,rule: one flight
+Colombes,J,current,IDFM:monomodalStopPlace:43113,-5,rule: on a bridge in OpenStreetMap
+Conflans Fin d'Oise,J,current,IDFM:monomodalStopPlace:43114:SP:J,-5,rule: on a bridge in OpenStreetMap
+Conflans-Sainte-Honorine,J,current,IDFM:monomodalStopPlace:47447,5,rule: one flight
+Cormeilles-en-Parisis,J,current,IDFM:monomodalStopPlace:43116,5,rule: one flight
+Épône - Mézières,J N,current,IDFM:monomodalStopPlace:47882,5,rule: one flight
+Éragny - Neuville,J,current,IDFM:monomodalStopPlace:43079,5,rule: one flight
+Ermont - Eaubonne,J,current,IDFM:monomodalStopPlace:47898:SP:J,-5,rule: on a bridge in OpenStreetMap
+Gargenville,J,current,IDFM:monomodalStopPlace:43129,5,rule: one flight
+Gisors,J,current,IDFM:monomodalStopPlace:59301,5,rule: one flight
+Herblay,J,current,IDFM:monomodalStopPlace:47603,5,rule: one flight
+Issou - Porcheville,J,current,IDFM:monomodalStopPlace:46975,5,rule: one flight
+Juziers,J,current,IDFM:monomodalStopPlace:43137,5,rule: one flight
+La Frette - Montigny,J,current,IDFM:monomodalStopPlace:43143,5,rule: one flight
+La Garenne-Colombes,J L,current,IDFM:monomodalStopPlace:47412,5,rule: one flight
+Lavilletertre,J,current,IDFM:monomodalStopPlace:411348,5,rule: one flight
+Le Stade,J,current,IDFM:monomodalStopPlace:43236,5,rule: one flight
+Les Clairières de Verneuil,J,current,IDFM:monomodalStopPlace:54249,5,rule: one flight
+Les Mureaux,J,current,IDFM:monomodalStopPlace:47881,5,rule: one flight
+Liancourt-Saint-Pierre,J,current,IDFM:monomodalStopPlace:411342,5,rule: one flight
+Limay,J,current,IDFM:monomodalStopPlace:43151,5,rule: one flight
+Mantes-la-Jolie,J,current,IDFM:monomodalStopPlace:43157,5,rule: one flight
+Mantes Station,J,current,IDFM:monomodalStopPlace:46965,-5,rule: on a bridge in OpenStreetMap
+Maurecourt,J,current,IDFM:monomodalStopPlace:43160,5,rule: one flight
+Meulan - Hardricourt,J,current,IDFM:monomodalStopPlace:46897,-5,rule: on a bridge in OpenStreetMap
+Montgeroult - Courcelles,J,current,IDFM:monomodalStopPlace:44161,5,rule: one flight
+Osny,J,current,IDFM:monomodalStopPlace:51494,5,rule: one flight
+Pontoise,J,current,IDFM:monomodalStopPlace:44411:SP:J,5,rule: one flight
+Rosny-sur-Seine,J,current,IDFM:monomodalStopPlace:479059,5,rule: one flight
+Saint-Lazare / Gare Saint-Lazare / Haussmann Saint-Lazare,J,current,IDFM:monomodalStopPlace:58566,5,rule: one flight
+Saint-Ouen-l'Aumône Quartier de l'Église,J,current,IDFM:monomodalStopPlace:47955,5,rule: one flight
+Sannois,J,current,IDFM:monomodalStopPlace:43189,5,rule: one flight
+Santeuil - Le Perchay,J,current,IDFM:monomodalStopPlace:47949,5,rule: one flight
+Thun le Paradis,J,current,IDFM:monomodalStopPlace:46902,5,rule: one flight
+Trie-Château,J,current,IDFM:monomodalStopPlace:411338,5,rule: one flight
+Triel-sur-Seine,J,current,IDFM:monomodalStopPlace:46926,5,rule: one flight
+Us,J,current,IDFM:monomodalStopPlace:47922,5,rule: one flight
+Val d'Argenteuil,J,current,IDFM:monomodalStopPlace:43212,5,rule: one flight
+Vaux-sur-Seine,J,current,IDFM:monomodalStopPlace:43217,5,rule: one flight
+Vernon - Giverny,J,current,IDFM:monomodalStopPlace:59038,5,rule: one flight
+Vernouillet - Verneuil,J,current,IDFM:monomodalStopPlace:47964,5,rule: one flight
+Villennes-sur-Seine,J,current,IDFM:monomodalStopPlace:47966,5,rule: one flight
+Compans,K,current,IDFM:monomodalStopPlace:46731,5,rule: one flight
+Crépy-en-Valois,K,current,IDFM:monomodalStopPlace:411396,5,rule: one flight
+Dammartin - Juilly - Saint-Mard,K,current,IDFM:monomodalStopPlace:46736,5,rule: one flight
+Le Plessis-Belleville,K,current,IDFM:monomodalStopPlace:411405,5,rule: one flight
+Nanteuil-le-Haudouin,K,current,IDFM:monomodalStopPlace:411390,5,rule: one flight
+Ormoy-Villers,K,current,IDFM:monomodalStopPlace:411387,5,rule: one flight
+Thieux - Nantouillet,K,current,IDFM:monomodalStopPlace:47960,5,rule: one flight
+Asnières-sur-Seine,L,current,IDFM:monomodalStopPlace:43069:SP:L,5,rule: one flight
+Bécon les Bruyères,L,current,IDFM:monomodalStopPlace:47923,5,rule: one flight
+Bougival,L,current,IDFM:monomodalStopPlace:47790,5,rule: one flight
+Chaville Rive Droite,L U,current,IDFM:monomodalStopPlace:43241,5,rule: one flight
+Clichy - Levallois,L,current,IDFM:monomodalStopPlace:43112,5,rule: one flight
+Courbevoie,L,current,IDFM:monomodalStopPlace:43118,-5,rule: on a bridge in OpenStreetMap
+Garches - Marnes-la-Coquette,L,current,IDFM:monomodalStopPlace:47770,5,rule: one flight
+L'Étang-la-Ville,L,current,IDFM:monomodalStopPlace:47937,5,rule: one flight
+La Celle-Saint-Cloud,L,current,IDFM:monomodalStopPlace:47880,5,rule: one flight
+La Défense,L,current,IDFM:monomodalStopPlace:470549:SP:L,5,rule: one flight
+Le Val d'Or,L,current,IDFM:monomodalStopPlace:422065,5,rule: one flight
+Les Vallées,L,current,IDFM:monomodalStopPlace:47969,5,rule: one flight
+Louveciennes,L,current,IDFM:monomodalStopPlace:473506,-5,rule: on a bridge in OpenStreetMap
+Marly-le-Roi,L,current,IDFM:monomodalStopPlace:43248,5,rule: one flight
+Montreuil,L,current,IDFM:monomodalStopPlace:43167,5,rule: one flight
+Nanterre Université,L,current,IDFM:monomodalStopPlace:43170,5,rule: one flight
+Pont Cardinet,L,current,IDFM:monomodalStopPlace:45493,5,rule: one flight
+Puteaux,L U,current,IDFM:monomodalStopPlace:43184,5,rule: one flight
+Saint-Cloud,L U,current,IDFM:monomodalStopPlace:43196,5,rule: one flight
+Saint-Lazare / Gare Saint-Lazare / Haussmann Saint-Lazare,L,current,IDFM:monomodalStopPlace:58566:SP:L,5,rule: one flight
+Saint-Nom-la-Bretèche - Forêt de Marly,L,current,IDFM:monomodalStopPlace:47954,5,rule: one flight
+Sèvres - Ville-d'Avray,L U,current,IDFM:monomodalStopPlace:47767,5,rule: one flight
+Suresnes Mont Valérien,L U,current,IDFM:monomodalStopPlace:43205,5,rule: one flight
+Vaucresson,L,current,IDFM:monomodalStopPlace:43216,5,rule: one flight
+Versailles Rive Droite,L,current,IDFM:monomodalStopPlace:44602,5,rule: one flight
+Viroflay - Rive Droite,L,current,IDFM:monomodalStopPlace:46689,5,rule: one flight
+Beynes,N,current,IDFM:monomodalStopPlace:46857,5,rule: one flight
+Chaville Rive Gauche,N,current,IDFM:monomodalStopPlace:43108,5,rule: one flight
+Clamart,N,current,IDFM:monomodalStopPlace:43111,5,rule: one flight
+Coignières,N,current,IDFM:monomodalStopPlace:47932,5,rule: one flight
+Dreux,N,current,IDFM:monomodalStopPlace:411492,5,rule: one flight
+Fontenay-le-Fleury,N,current,IDFM:monomodalStopPlace:47884,5,rule: one flight
+Garancières - La Queue,N,current,IDFM:monomodalStopPlace:47903,5,rule: one flight
+Gare de Bellevue,N,current,IDFM:monomodalStopPlace:43088,5,rule: one flight
+Gare de Villiers Neauphle Pontchartrain,N,current,IDFM:monomodalStopPlace:46847,5,rule: one flight
+Houdan,N,current,IDFM:monomodalStopPlace:47935,5,rule: one flight
+La Verrière,N U,current,IDFM:monomodalStopPlace:43147,5,rule: one flight
+Le Perray,N,current,IDFM:monomodalStopPlace:43235,5,rule: one flight
+Les Essarts-le-Roi,N,current,IDFM:monomodalStopPlace:43229,5,rule: one flight
+Mantes-la-Jolie,N,current,IDFM:monomodalStopPlace:43157:SP:N,5,rule: one flight
+Marchezais - Broué,N,current,IDFM:monomodalStopPlace:411495,5,rule: one flight
+Mareil-sur-Mauldre,N,current,IDFM:monomodalStopPlace:46884,5,rule: one flight
+Maule,N,current,IDFM:monomodalStopPlace:46886,5,rule: one flight
+Meudon,N,current,IDFM:monomodalStopPlace:43162,5,rule: one flight
+Montfort-l'Amaury - Méré,N,current,IDFM:monomodalStopPlace:46850,5,rule: one flight
+Montparnasse Bienvenue / Gare Montparnasse,N,current,IDFM:monomodalStopPlace:43238,5,rule: one flight
+Nézel - Aulnay,N,current,IDFM:monomodalStopPlace:47944,5,rule: one flight
+Orgerus - Béhoust,N,current,IDFM:monomodalStopPlace:47921,5,rule: one flight
+Plaisir - Grignon,N,current,IDFM:monomodalStopPlace:47885,5,rule: one flight
+Plaisir - Les Clayes,N,current,IDFM:monomodalStopPlace:43181,5,rule: one flight
+Rambouillet,N,current,IDFM:monomodalStopPlace:427870,5,rule: one flight
+Sèvres Rive Gauche,N,current,IDFM:monomodalStopPlace:43195,-5,rule: on a bridge in OpenStreetMap
+Tacoignières - Richebourg,N,current,IDFM:monomodalStopPlace:47959,5,rule: one flight
+Trappes,N U,current,IDFM:monomodalStopPlace:43209,5,rule: one flight
+Vanves - Malakoff,N,current,IDFM:monomodalStopPlace:43214,5,rule: one flight
+Villepreux - Les Clayes,N,current,IDFM:monomodalStopPlace:43221,5,rule: one flight
+Champbenoist Poigny,P,current,IDFM:monomodalStopPlace:47174,5,rule: one flight
+Changis - Saint-Jean,P,current,IDFM:monomodalStopPlace:47928,5,rule: one flight
+Château-Thierry,P,current,IDFM:monomodalStopPlace:411378,5,rule: one flight
+Chézy-sur-Marne,P,current,IDFM:monomodalStopPlace:411381,5,rule: one flight
+Coulommiers,P,current,IDFM:monomodalStopPlace:43117,5,rule: one flight
+Crouy-sur-Ourcq,P,current,IDFM:monomodalStopPlace:47491,5,rule: one flight
+Esbly,P,current,IDFM:monomodalStopPlace:47322,5,rule: one flight
+Faremoutiers - Pommeuse,P,current,IDFM:monomodalStopPlace:47199,5,rule: one flight
+Guérard - La Celle-sur-Morin,P,current,IDFM:monomodalStopPlace:47205,5,rule: one flight
+Isles - Armentières - Congis,P,current,IDFM:monomodalStopPlace:47484,5,rule: one flight
+La Ferté-Milon,P,current,IDFM:monomodalStopPlace:411372,5,rule: one flight
+La Ferté-sous-Jouarre,P,current,IDFM:monomodalStopPlace:43246,5,rule: one flight
+Lagny - Thorigny,P,current,IDFM:monomodalStopPlace:427872,5,rule: one flight
+Lizy-sur-Ourcq,P,current,IDFM:monomodalStopPlace:47486,5,rule: one flight
+Longueville,P,current,IDFM:monomodalStopPlace:47914,5,rule: one flight
+Mareuil-sur-Ourcq,P,current,IDFM:monomodalStopPlace:411375,5,rule: one flight
+Marles-en-Brie,P,current,IDFM:monomodalStopPlace:43247,5,rule: one flight
+Meaux,P,current,IDFM:monomodalStopPlace:43161,5,rule: one flight
+Mormant,P,current,IDFM:monomodalStopPlace:47184,5,rule: one flight
+Mortcerf,P,current,IDFM:monomodalStopPlace:47942,5,rule: one flight
+Mouroux,P,current,IDFM:monomodalStopPlace:47943,5,rule: one flight
+Nangis,P,current,IDFM:monomodalStopPlace:47158,5,rule: one flight
+Nanteuil - Saâcy,P,current,IDFM:monomodalStopPlace:47482,5,rule: one flight
+Nogent-L'Artaud - Charly,P,current,IDFM:monomodalStopPlace:411384,5,rule: one flight
+Provins,P,current,IDFM:monomodalStopPlace:47181,5,rule: one flight
+Sainte-Colombe Septveilles,P,current,IDFM:monomodalStopPlace:47171,5,rule: one flight
+Trilport,P,current,IDFM:monomodalStopPlace:47962,5,rule: one flight
+Verneuil-l'Étang,P,current,IDFM:monomodalStopPlace:47187,5,rule: one flight
+Bagneaux-sur-Loing,R,current,IDFM:monomodalStopPlace:47119,5,rule: one flight
+Bois-le-Roi,R,current,IDFM:monomodalStopPlace:47654,5,rule: one flight
+Bourron-Marlotte - Grez,R,current,IDFM:monomodalStopPlace:47124,5,rule: one flight
+Champagne-sur-Seine,R,current,IDFM:monomodalStopPlace:43106,5,rule: one flight
+Chartrettes,R,current,IDFM:monomodalStopPlace:43107,5,rule: one flight
+Dordives,R,current,IDFM:monomodalStopPlace:58955,5,rule: one flight
+Ferrières - Fontenay,R,current,IDFM:monomodalStopPlace:411488,5,rule: one flight
+Fontaine-le-Port,R,current,IDFM:monomodalStopPlace:43123,5,rule: one flight
+Fontainebleau - Avon,R,current,IDFM:monomodalStopPlace:47911,5,rule: one flight
+Gare de Lyon,R,current,IDFM:monomodalStopPlace:470195,5,rule: one flight
+Héricy,R,current,IDFM:monomodalStopPlace:47145,5,rule: one flight
+La Grande-Paroisse,R,current,IDFM:monomodalStopPlace:43144,5,rule: one flight
+Livry-sur-Seine,R,current,IDFM:monomodalStopPlace:45804,5,rule: one flight
+Melun,R,current,IDFM:monomodalStopPlace:47909:SP:R,5,rule: one flight
+Montargis,R,current,IDFM:monomodalStopPlace:411482,5,rule: one flight
+Montereau,R,current,IDFM:monomodalStopPlace:47910,5,rule: one flight
+Montigny-sur-Loing,R,current,IDFM:monomodalStopPlace:47125,5,rule: one flight
+Moret - Veneux-les-Sablons,R,current,IDFM:monomodalStopPlace:47130,5,rule: one flight
+Nemours - Saint-Pierre,R,current,IDFM:monomodalStopPlace:43245,5,rule: one flight
+Saint-Mammès,R,current,IDFM:monomodalStopPlace:47953,-5,rule: on a bridge in OpenStreetMap
+Souppes - Château-Landon,R,current,IDFM:monomodalStopPlace:47118,5,rule: one flight
+Thomery,R,current,IDFM:monomodalStopPlace:47961,5,rule: one flight
+Vernou-sur-Seine,R,current,IDFM:monomodalStopPlace:43218,5,rule: one flight
+Vulaines-sur-Seine - Samoreau,R,current,IDFM:monomodalStopPlace:47136,5,rule: one flight
+Bièvres,V,current,IDFM:monomodalStopPlace:43091,5,rule: one flight
+Igny,V,current,IDFM:monomodalStopPlace:43083,5,rule: one flight
+Jouy-en-Josas,V,current,IDFM:monomodalStopPlace:43136,5,rule: one flight
+Petit Jouy Les Loges,V,current,IDFM:monomodalStopPlace:57674,5,rule: one flight
+Vauboyen,V,current,IDFM:monomodalStopPlace:43215,5,rule: one flight
+Versailles Chantiers,V,current,IDFM:monomodalStopPlace:43219:SP:V,5,rule: one flight
+Asnières - Gennevilliers - Les Courtilles,T1,current,IDFM:23277,0,rule: tram at street level
+Asnières - Gennevilliers - Les Courtilles,T1,current,IDFM:23278,0,rule: tram at street level
+Asnières - Quatre Routes,T1,current,IDFM:477913,0,rule: tram at street level
+Asnières - Quatre Routes,T1,current,IDFM:477914,0,rule: tram at street level
+Auguste Delaune,T1,current,IDFM:22257,0,rule: tram at street level
+Auguste Delaune,T1,current,IDFM:22258,0,rule: tram at street level
+Basilique de Saint-Denis,T1,current,IDFM:22633,0,rule: tram at street level
+Basilique de Saint-Denis,T1,current,IDFM:22634,0,rule: tram at street level
+Bobigny - Pablo Picasso,T1,current,IDFM:22624,0,rule: tram at street level
+Bobigny - Pablo Picasso,T1,current,IDFM:22625,0,rule: tram at street level
+Chemin des Reniers,T1,current,IDFM:23289,0,rule: tram at street level
+Chemin des Reniers,T1,current,IDFM:23293,0,rule: tram at street level
+Cimetière de Saint-Denis,T1,current,IDFM:23312,0,rule: tram at street level
+Cimetière de Saint-Denis,T1,current,IDFM:23314,0,rule: tram at street level
+Cosmonautes,T1,current,IDFM:22628,0,rule: tram at street level
+Cosmonautes,T1,current,IDFM:22632,0,rule: tram at street level
+Danton,T1,current,IDFM:23302,0,rule: tram at street level
+Danton,T1,current,IDFM:24427,0,rule: tram at street level
+Drancy - Avenir,T1,current,IDFM:23306,0,rule: tram at street level
+Drancy - Avenir,T1,current,IDFM:24424,0,rule: tram at street level
+Escadrille Normandie-Niémen,T1,current,IDFM:22626,0,rule: tram at street level
+Escadrille Normandie-Niémen,T1,current,IDFM:22627,0,rule: tram at street level
+Gare de Gennevilliers,T1,current,IDFM:23281,0,rule: tram at street level
+Gare de Gennevilliers,T1,current,IDFM:23287,0,rule: tram at street level
+Gaston Roulaud,T1,current,IDFM:22261,0,rule: tram at street level
+Gaston Roulaud,T1,current,IDFM:23307,0,rule: tram at street level
+Hôpital Avicenne,T1,current,IDFM:23297,0,rule: tram at street level
+Hôpital Avicenne,T1,current,IDFM:23304,0,rule: tram at street level
+Hôpital Delafontaine,T1,current,IDFM:460549,0,rule: tram at street level
+Hôpital Delafontaine,T1,current,IDFM:460550,0,rule: tram at street level
+Hôtel de Ville de Bobigny,T1,current,IDFM:24425,0,rule: tram at street level
+Hôtel de Ville de Bobigny,T1,current,IDFM:37466,0,rule: tram at street level
+Hôtel de ville de la Courneuve,T1,current,IDFM:23301,0,rule: tram at street level
+Hôtel de ville de la Courneuve,T1,current,IDFM:24428,0,rule: tram at street level
+Jean Rostand,T1,current,IDFM:22259,0,rule: tram at street level
+Jean Rostand,T1,current,IDFM:22260,0,rule: tram at street level
+L'Île-Saint-Denis,T1,current,IDFM:23308,0,rule: tram at street level
+L'Île-Saint-Denis,T1,current,IDFM:23309,0,rule: tram at street level
+La Courneuve - 8 Mai 1945,T1,current,IDFM:22629,0,rule: tram at street level
+La Courneuve - 8 Mai 1945,T1,current,IDFM:24426,0,rule: tram at street level
+La Courneuve - Six Routes,T1,current,IDFM:22630,0,rule: tram at street level
+La Courneuve - Six Routes,T1,current,IDFM:22631,0,rule: tram at street level
+La Ferme,T1,current,IDFM:23298,0,rule: tram at street level
+La Ferme,T1,current,IDFM:23299,0,rule: tram at street level
+La Noue,T1,current,IDFM:23294,0,rule: tram at street level
+La Noue,T1,current,IDFM:460552,0,rule: tram at street level
+Le Luth,T1,current,IDFM:23279,0,rule: tram at street level
+Le Luth,T1,current,IDFM:23285,0,rule: tram at street level
+Le Village,T1,current,IDFM:23280,0,rule: tram at street level
+Le Village,T1,current,IDFM:23288,0,rule: tram at street level
+Libération,T1,current,IDFM:23296,0,rule: tram at street level
+Libération,T1,current,IDFM:23300,0,rule: tram at street level
+Mairie de Villeneuve-la-Garenne,T1,current,IDFM:23290,0,rule: tram at street level
+Mairie de Villeneuve-la-Garenne,T1,current,IDFM:23291,0,rule: tram at street level
+Marché de Saint-Denis,T1,current,IDFM:22267,0,rule: tram at street level
+Marché de Saint-Denis,T1,current,IDFM:22268,0,rule: tram at street level
+Maurice Lachâtre,T1,current,IDFM:23295,0,rule: tram at street level
+Maurice Lachâtre,T1,current,IDFM:23305,0,rule: tram at street level
+Noisy-le-Sec / Gare de Noisy-le-Sec,T1,current,IDFM:22262,0,rule: tram at street level
+Noisy-le-Sec / Gare de Noisy-le-Sec,T1,current,IDFM:23310,0,rule: tram at street level
+Parc des Chanteraines,T1,current,IDFM:23286,0,rule: tram at street level
+Parc des Chanteraines,T1,current,IDFM:460554,0,rule: tram at street level
+Petit Noisy,T1,current,IDFM:22263,0,rule: tram at street level
+Petit Noisy,T1,current,IDFM:23311,0,rule: tram at street level
+Pont de Bondy,T1,current,IDFM:22264,0,rule: tram at street level
+Pont de Bondy,T1,current,IDFM:24430,0,rule: tram at street level
+Saint-Denis / Gare de Saint-Denis / Saint-Denis - Gare,T1,current,IDFM:22635,0,rule: tram at street level
+Saint-Denis / Gare de Saint-Denis / Saint-Denis - Gare,T1,current,IDFM:24431,0,rule: tram at street level
+Stade Géo André,T1,current,IDFM:23303,0,rule: tram at street level
+Stade Géo André,T1,current,IDFM:24429,0,rule: tram at street level
+Théâtre Gérard Philipe,T1,current,IDFM:22269,0,rule: tram at street level
+Théâtre Gérard Philipe,T1,current,IDFM:23313,0,rule: tram at street level
+Timbaud,T1,current,IDFM:23283,0,rule: tram at street level
+Timbaud,T1,current,IDFM:23284,0,rule: tram at street level
+Belvédère,T2,current,IDFM:22303,0,rule: tram at street level
+Belvédère,T2,current,IDFM:22304,0,rule: tram at street level
+Brimborion,T2,current,IDFM:23441,-5,rule: on a bridge in OpenStreetMap
+Brimborion,T2,current,IDFM:27464,-5,rule: on a bridge in OpenStreetMap
+Charlebourg,T2,current,IDFM:23436,0,rule: tram at street level
+Charlebourg,T2,current,IDFM:23437,0,rule: tram at street level
+Faubourg de l'Arche,T2,current,IDFM:23433,0,rule: tram at street level
+Faubourg de l'Arche,T2,current,IDFM:24432,0,rule: tram at street level
+Henri Farman,T2,current,IDFM:460556,0,rule: tram at street level
+Henri Farman,T2,current,IDFM:460557,0,rule: tram at street level
+Issy - Val de Seine,T2,current,IDFM:25635,-5,rule: on a bridge in OpenStreetMap
+Issy - Val de Seine,T2,current,IDFM:25638,-5,rule: on a bridge in OpenStreetMap
+Jacqueline Auriol,T2,current,IDFM:23428,0,rule: tram at street level
+Jacqueline Auriol,T2,current,IDFM:23430,0,rule: tram at street level
+Jacques-Henri Lartigue,T2,current,IDFM:23438,-5,rule: on a bridge in OpenStreetMap
+Jacques-Henri Lartigue,T2,current,IDFM:23439,-5,rule: on a bridge in OpenStreetMap
+La Défense,T2,current,IDFM:25641,5,rule: one flight
+La Défense,T2,current,IDFM:25642,5,rule: one flight
+Les Coteaux,T2,current,IDFM:22300,-5,rule: on a bridge in OpenStreetMap
+Les Coteaux,T2,current,IDFM:22301,-5,rule: on a bridge in OpenStreetMap
+Les Fauvelles,T2,current,IDFM:23434,0,rule: tram at street level
+Les Fauvelles,T2,current,IDFM:23435,0,rule: tram at street level
+Les Milons,T2,current,IDFM:23442,-5,rule: on a bridge in OpenStreetMap
+Les Milons,T2,current,IDFM:23443,-5,rule: on a bridge in OpenStreetMap
+Les Moulineaux,T2,current,IDFM:22297,-5,rule: on a bridge in OpenStreetMap
+Les Moulineaux,T2,current,IDFM:23440,-5,rule: on a bridge in OpenStreetMap
+Meudon-sur-Seine,T2,current,IDFM:25639,-5,rule: on a bridge in OpenStreetMap
+Meudon-sur-Seine,T2,current,IDFM:25640,-5,rule: on a bridge in OpenStreetMap
+Musée de Sèvres,T2,current,IDFM:22302,0,rule: tram at street level
+Musée de Sèvres,T2,current,IDFM:23444,0,rule: tram at street level
+Parc de Saint-Cloud,T2,current,IDFM:25643,-5,rule: on a bridge in OpenStreetMap
+Parc de Saint-Cloud,T2,current,IDFM:25644,-5,rule: on a bridge in OpenStreetMap
+Parc Pierre Lagravère,T2,current,IDFM:23427,0,rule: tram at street level
+Parc Pierre Lagravère,T2,current,IDFM:23429,0,rule: tram at street level
+Pont de Bezons,T2,current,IDFM:23445,0,rule: tram at street level
+Pont de Bezons,T2,current,IDFM:25647,0,rule: tram at street level
+Porte d'Issy,T2,current,IDFM:25636,0,rule: tram at street level
+Porte d'Issy,T2,current,IDFM:25637,0,rule: tram at street level
+Porte de Versailles / Porte de Versailles - Parc des Expositions,T2,current,IDFM:25631,0,rule: tram at street level
+Porte de Versailles / Porte de Versailles - Parc des Expositions,T2,current,IDFM:25633,0,rule: tram at street level
+Puteaux,T2,current,IDFM:22298,0,rule: tram at street level
+Puteaux,T2,current,IDFM:22299,0,rule: tram at street level
+Suresnes - Longchamp,T2,current,IDFM:25645,0,rule: tram at street level
+Suresnes - Longchamp,T2,current,IDFM:25646,0,rule: tram at street level
+Suzanne Lenglen,T2,current,IDFM:22295,0,rule: tram at street level
+Suzanne Lenglen,T2,current,IDFM:22296,0,rule: tram at street level
+Victor Basch,T2,current,IDFM:23431,0,rule: tram at street level
+Victor Basch,T2,current,IDFM:23432,0,rule: tram at street level
+Alexandra David-Néel,T3a,current,IDFM:24107,0,rule: tram at street level
+Alexandra David-Néel,T3a,current,IDFM:24139,0,rule: tram at street level
+Avenue de France,T3a,current,IDFM:24123,5,rule: one flight
+Avenue de France,T3a,current,IDFM:24137,5,rule: one flight
+Balard,T3a,current,IDFM:24103,0,rule: tram at street level
+Balard,T3a,current,IDFM:24108,0,rule: tram at street level
+Baron le Roy,T3a,current,IDFM:36482,0,rule: tram at street level
+Baron le Roy,T3a,current,IDFM:460561,0,rule: tram at street level
+Brancion,T3a,current,IDFM:24104,0,rule: tram at street level
+Brancion,T3a,current,IDFM:24121,0,rule: tram at street level
+Cité Universitaire,T3a,current,IDFM:24100,0,rule: tram at street level
+Cité Universitaire,T3a,current,IDFM:24115,0,rule: tram at street level
+Desnouettes,T3a,current,IDFM:24101,0,rule: tram at street level
+Desnouettes,T3a,current,IDFM:24116,0,rule: tram at street level
+Didot,T3a,current,IDFM:24105,0,rule: tram at street level
+Didot,T3a,current,IDFM:24130,0,rule: tram at street level
+Georges Brassens,T3a,current,IDFM:24113,0,rule: tram at street level
+Georges Brassens,T3a,current,IDFM:24131,0,rule: tram at street level
+Jean Moulin,T3a,current,IDFM:24109,0,rule: tram at street level
+Jean Moulin,T3a,current,IDFM:24132,0,rule: tram at street level
+Maryse Bastié,T3a,current,IDFM:24124,0,rule: tram at street level
+Maryse Bastié,T3a,current,IDFM:24141,0,rule: tram at street level
+Montempoivre,T3a,current,IDFM:24125,0,rule: tram at street level
+Montempoivre,T3a,current,IDFM:40067,0,rule: tram at street level
+Montsouris,T3a,current,IDFM:24119,0,rule: tram at street level
+Montsouris,T3a,current,IDFM:24122,0,rule: tram at street level
+Pont du Garigliano - Hôpital Européen G. Pompidou,T3a,current,IDFM:24102,-5,rule: on a bridge in OpenStreetMap
+Pont du Garigliano - Hôpital Européen G. Pompidou,T3a,current,IDFM:480964,-5,rule: on a bridge in OpenStreetMap
+Porte d'Italie,T3a,current,IDFM:24106,0,rule: tram at street level
+Porte d'Italie,T3a,current,IDFM:24117,0,rule: tram at street level
+Porte d'Ivry,T3a,current,IDFM:24110,0,rule: tram at street level
+Porte d'Ivry,T3a,current,IDFM:24133,0,rule: tram at street level
+Porte d'Orléans,T3a,current,IDFM:24118,0,rule: tram at street level
+Porte d'Orléans,T3a,current,IDFM:460547,0,rule: tram at street level
+Porte de Charenton,T3a,current,IDFM:24138,0,rule: tram at street level
+Porte de Charenton,T3a,current,IDFM:24142,0,rule: tram at street level
+Porte de Choisy,T3a,current,IDFM:24120,0,rule: tram at street level
+Porte de Choisy,T3a,current,IDFM:24126,0,rule: tram at street level
+Porte de Vanves,T3a,current,IDFM:24128,0,rule: tram at street level
+Porte de Vanves,T3a,current,IDFM:24129,0,rule: tram at street level
+Porte de Versailles / Porte de Versailles - Parc des Expositions,T3a,current,IDFM:24111,0,rule: tram at street level
+Porte de Versailles / Porte de Versailles - Parc des Expositions,T3a,current,IDFM:24114,0,rule: tram at street level
+Porte de Vincennes,T3a,current,IDFM:460560,0,rule: tram at street level
+Porte de Vincennes,T3a,current,IDFM:460563,0,rule: tram at street level
+Porte Dorée,T3a,current,IDFM:24134,0,rule: tram at street level
+Porte Dorée,T3a,current,IDFM:24135,0,rule: tram at street level
+Poterne des Peupliers,T3a,current,IDFM:24127,0,rule: tram at street level
+Poterne des Peupliers,T3a,current,IDFM:24136,0,rule: tram at street level
+Stade Charléty - Porte de Gentilly,T3a,current,IDFM:24112,0,rule: tram at street level
+Stade Charléty - Porte de Gentilly,T3a,current,IDFM:28847,0,rule: tram at street level
+Adrienne Bolland,T3b,current,IDFM:24421,0,rule: tram at street level
+Adrienne Bolland,T3b,current,IDFM:24422,0,rule: tram at street level
+Angélique Compoint - Porte de Montmartre,T3b,current,IDFM:462437,0,rule: tram at street level
+Angélique Compoint - Porte de Montmartre,T3b,current,IDFM:462443,0,rule: tram at street level
+Anna de Noailles,T3b,current,IDFM:490879,0,rule: tram at street level
+Anna de Noailles,T3b,current,IDFM:490881,0,rule: tram at street level
+Anny Flore,T3b,current,IDFM:490884,0,rule: tram at street level
+Anny Flore,T3b,current,IDFM:490886,0,rule: tram at street level
+Butte du Chapeau Rouge,T3b,current,IDFM:24404,0,rule: tram at street level
+Butte du Chapeau Rouge,T3b,current,IDFM:24416,0,rule: tram at street level
+Canal Saint-Denis,T3b,current,IDFM:24401,0,rule: tram at street level
+Canal Saint-Denis,T3b,current,IDFM:24402,0,rule: tram at street level
+Colette Besson,T3b,current,IDFM:24412,0,rule: tram at street level
+Colette Besson,T3b,current,IDFM:24420,0,rule: tram at street level
+Delphine Seyrig,T3b,current,IDFM:24533,0,rule: tram at street level
+Delphine Seyrig,T3b,current,IDFM:460562,0,rule: tram at street level
+Diane Arbus - Porte des Poissonniers,T3b,current,IDFM:462415,0,rule: tram at street level
+Diane Arbus - Porte des Poissonniers,T3b,current,IDFM:462444,0,rule: tram at street level
+Ella Fitzgerald,T3b,current,IDFM:24398,0,rule: tram at street level
+Ella Fitzgerald,T3b,current,IDFM:24417,0,rule: tram at street level
+Epinettes - Pouchet,T3b,current,IDFM:462439,0,rule: tram at street level
+Epinettes - Pouchet,T3b,current,IDFM:462442,0,rule: tram at street level
+Honoré De Balzac,T3b,current,IDFM:462438,0,rule: tram at street level
+Honoré De Balzac,T3b,current,IDFM:462445,0,rule: tram at street level
+Hôpital Robert Debré,T3b,current,IDFM:24410,0,rule: tram at street level
+Hôpital Robert Debré,T3b,current,IDFM:24418,0,rule: tram at street level
+Marguerite Long,T3b,current,IDFM:462430,0,rule: tram at street level
+Marguerite Long,T3b,current,IDFM:462440,0,rule: tram at street level
+Marie de Miribel,T3b,current,IDFM:24394,0,rule: tram at street level
+Marie de Miribel,T3b,current,IDFM:24405,0,rule: tram at street level
+Neuilly - Porte Maillot / Porte Maillot - Palais des Congrès,T3b,current,IDFM:490882,0,rule: tram at street level
+Neuilly - Porte Maillot / Porte Maillot - Palais des Congrès,T3b,current,IDFM:490892,0,rule: tram at street level
+Porte d'Aubervilliers,T3b,current,IDFM:24407,0,rule: tram at street level
+Porte d'Aubervilliers,T3b,current,IDFM:24413,0,rule: tram at street level
+Porte Dauphine (Avenue Foch),T3b,current,IDFM:490876,0,rule: tram at street level
+Porte Dauphine (Avenue Foch),T3b,current,IDFM:490878,0,rule: tram at street level
+Porte de Bagnolet,T3b,current,IDFM:24414,0,rule: tram at street level
+Porte de Bagnolet,T3b,current,IDFM:24419,0,rule: tram at street level
+Porte de Champerret,T3b,current,IDFM:490890,0,rule: tram at street level
+Porte de Champerret,T3b,current,IDFM:490895,0,rule: tram at street level
+Porte de Clichy / Porte de Clichy - Tribunal de Paris,T3b,current,IDFM:462429,0,rule: tram at street level
+Porte de Clichy / Porte de Clichy - Tribunal de Paris,T3b,current,IDFM:462441,0,rule: tram at street level
+Porte de Clignancourt,T3b,current,IDFM:462414,0,rule: tram at street level
+Porte de Clignancourt,T3b,current,IDFM:462431,0,rule: tram at street level
+Porte de la Chapelle,T3b,current,IDFM:412987,0,rule: tram at street level
+Porte de la Chapelle,T3b,current,IDFM:412988,0,rule: tram at street level
+Porte de la Villette (Cité des Sciences et de l'industrie),T3b,current,IDFM:24399,-5,rule: on a bridge in OpenStreetMap
+Porte de la Villette (Cité des Sciences et de l'industrie),T3b,current,IDFM:29379,0,rule: tram at street level
+Porte de Montreuil,T3b,current,IDFM:24406,0,rule: tram at street level
+Porte de Montreuil,T3b,current,IDFM:24408,0,rule: tram at street level
+Porte de Pantin - Parc de la Villette,T3b,current,IDFM:24403,0,rule: tram at street level
+Porte de Pantin - Parc de la Villette,T3b,current,IDFM:24423,0,rule: tram at street level
+Porte de Saint-Ouen,T3b,current,IDFM:462436,0,rule: tram at street level
+Porte de Saint-Ouen,T3b,current,IDFM:462446,0,rule: tram at street level
+Porte de Vincennes,T3b,current,IDFM:24396,0,rule: tram at street level
+Porte de Vincennes,T3b,current,IDFM:26534,0,rule: tram at street level
+Porte des Lilas,T3b,current,IDFM:24409,0,rule: tram at street level
+Porte des Lilas,T3b,current,IDFM:24415,0,rule: tram at street level
+Rosa Parks,T3b,current,IDFM:24530,0,rule: tram at street level
+Rosa Parks,T3b,current,IDFM:24531,0,rule: tram at street level
+Séverine,T3b,current,IDFM:24397,0,rule: tram at street level
+Séverine,T3b,current,IDFM:24400,0,rule: tram at street level
+Square Sainte-Odile,T3b,current,IDFM:490893,0,rule: tram at street level
+Square Sainte-Odile,T3b,current,IDFM:490896,0,rule: tram at street level
+Thérèse Pierre,T3b,current,IDFM:490887,0,rule: tram at street level
+Thérèse Pierre,T3b,current,IDFM:490889,0,rule: tram at street level
+Allée de la Tour - Rendez-vous,T4,current,IDFM:471757,0,rule: tram at street level
+Allée de la Tour - Rendez-vous,T4,current,IDFM:472172,0,rule: tram at street level
+Arboretum,T4,current,IDFM:478646,0,rule: tram at street level
+Arboretum,T4,current,IDFM:478651,0,rule: tram at street level
+Aulnay-sous-Bois,T4,current,IDFM:472147,0,rule: tram at street level
+Aulnay-sous-Bois,T4,current,IDFM:472363,0,rule: tram at street level
+Bondy,T4,current,IDFM:471982,0,rule: tram at street level
+Bondy,T4,current,IDFM:479491,0,rule: tram at street level
+Clichy - Montfermeil,T4,current,IDFM:478661,0,rule: tram at street level
+Clichy - Montfermeil,T4,current,IDFM:478664,0,rule: tram at street level
+Clichy-sous-Bois - Mairie,T4,current,IDFM:477286,0,rule: tram at street level
+Clichy-sous-Bois - Mairie,T4,current,IDFM:478663,0,rule: tram at street level
+Freinville Sevran,T4,current,IDFM:472197,0,rule: tram at street level
+Freinville Sevran,T4,current,IDFM:472316,0,rule: tram at street level
+Gargan,T4,current,IDFM:471825,0,rule: tram at street level
+Gargan,T4,current,IDFM:472211,0,rule: tram at street level
+Gargan,T4,current,IDFM:472857,0,rule: tram at street level
+Hôpital de Montfermeil,T4,current,IDFM:478656,0,rule: tram at street level
+Hôpital de Montfermeil,T4,current,IDFM:478660,0,rule: tram at street level
+L'Abbaye,T4,current,IDFM:472077,0,rule: tram at street level
+L'Abbaye,T4,current,IDFM:472657,0,rule: tram at street level
+Léon Blum,T4,current,IDFM:478653,0,rule: tram at street level
+Léon Blum,T4,current,IDFM:478658,0,rule: tram at street level
+Les Coquetiers,T4,current,IDFM:471005,0,rule: tram at street level
+Les Coquetiers,T4,current,IDFM:471008,0,rule: tram at street level
+Les Pavillons-sous-Bois,T4,current,IDFM:471878,0,rule: tram at street level
+Les Pavillons-sous-Bois,T4,current,IDFM:472503,0,rule: tram at street level
+Lycée Henri Sellier,T4,current,IDFM:470693,0,rule: tram at street level
+Lycée Henri Sellier,T4,current,IDFM:472642,0,rule: tram at street level
+Maurice Audin,T4,current,IDFM:478654,0,rule: tram at street level
+Maurice Audin,T4,current,IDFM:478657,0,rule: tram at street level
+Notre-Dame-des-Anges,T4,current,IDFM:478649,0,rule: tram at street level
+Notre-Dame-des-Anges,T4,current,IDFM:478652,0,rule: tram at street level
+Remise à Jorelle,T4,current,IDFM:471837,0,rule: tram at street level
+Remise à Jorelle,T4,current,IDFM:472376,0,rule: tram at street level
+République - Marx Dormoy,T4,current,IDFM:478650,0,rule: tram at street level
+République - Marx Dormoy,T4,current,IDFM:478662,0,rule: tram at street level
+Romain Rolland,T4,current,IDFM:478655,0,rule: tram at street level
+Romain Rolland,T4,current,IDFM:478659,0,rule: tram at street level
+Rougemont Chanteloup,T4,current,IDFM:471289,0,rule: tram at street level
+Rougemont Chanteloup,T4,current,IDFM:472618,0,rule: tram at street level
+Alcide d'Orbigny,T5,current,IDFM:28856,0,rule: tram at street level
+Alcide d'Orbigny,T5,current,IDFM:28859,0,rule: tram at street level
+Baudelaire,T5,current,IDFM:28866,0,rule: tram at street level
+Baudelaire,T5,current,IDFM:28867,0,rule: tram at street level
+Butte Pinson (Parc Régional),T5,current,IDFM:28850,0,rule: tram at street level
+Butte Pinson (Parc Régional),T5,current,IDFM:28853,0,rule: tram at street level
+Garges - Sarcelles,T5,current,IDFM:479383,-5,rule: on a bridge in OpenStreetMap
+Garges - Sarcelles,T5,current,IDFM:479384,-5,rule: on a bridge in OpenStreetMap
+Guynemer,T5,current,IDFM:28864,0,rule: tram at street level
+Guynemer,T5,current,IDFM:28865,0,rule: tram at street level
+Jacques Prévert,T5,current,IDFM:28855,0,rule: tram at street level
+Jacques Prévert,T5,current,IDFM:28861,0,rule: tram at street level
+Joncherolles,T5,current,IDFM:28849,0,rule: tram at street level
+Joncherolles,T5,current,IDFM:28858,0,rule: tram at street level
+Les Cholettes,T5,current,IDFM:28874,0,rule: tram at street level
+Les Cholettes,T5,current,IDFM:28876,0,rule: tram at street level
+Les Flanades,T5,current,IDFM:28868,0,rule: tram at street level
+Les Flanades,T5,current,IDFM:28872,0,rule: tram at street level
+Lochères,T5,current,IDFM:28869,0,rule: tram at street level
+Lochères,T5,current,IDFM:28870,0,rule: tram at street level
+Mairie de Pierrefitte,T5,current,IDFM:28852,0,rule: tram at street level
+Mairie de Pierrefitte,T5,current,IDFM:28854,0,rule: tram at street level
+Marché de Saint-Denis,T5,current,IDFM:28846,0,rule: tram at street level
+Marché de Saint-Denis,T5,current,IDFM:490553,0,rule: tram at street level
+Paul Valéry,T5,current,IDFM:28873,0,rule: tram at street level
+Paul Valéry,T5,current,IDFM:28875,0,rule: tram at street level
+Petit Pierrefitte,T5,current,IDFM:28851,0,rule: tram at street level
+Petit Pierrefitte,T5,current,IDFM:28860,0,rule: tram at street level
+Roger Semât,T5,current,IDFM:28862,0,rule: tram at street level
+Roger Semât,T5,current,IDFM:28863,0,rule: tram at street level
+Suzanne Valadon,T5,current,IDFM:28848,0,rule: tram at street level
+Suzanne Valadon,T5,current,IDFM:28857,0,rule: tram at street level
+Centre de Châtillon,T6,current,IDFM:2337,0,rule: tram at street level
+Centre de Châtillon,T6,current,IDFM:41952,0,rule: tram at street level
+Châtillon - Montrouge,T6,current,IDFM:2336,0,rule: tram at street level
+Châtillon - Montrouge,T6,current,IDFM:482428,0,rule: tram at street level
+Dewoitine,T6,current,IDFM:2328,0,rule: tram at street level
+Dewoitine,T6,current,IDFM:2335,0,rule: tram at street level
+Division Leclerc,T6,current,IDFM:41855,0,rule: tram at street level
+Division Leclerc,T6,current,IDFM:41856,0,rule: tram at street level
+Georges Millandy,T6,current,IDFM:41673,0,rule: tram at street level
+Georges Millandy,T6,current,IDFM:41674,0,rule: tram at street level
+Georges Pompidou,T6,current,IDFM:2343,0,rule: tram at street level
+Georges Pompidou,T6,current,IDFM:2346,0,rule: tram at street level
+Hôpital Béclère,T6,current,IDFM:2342,0,rule: tram at street level
+Hôpital Béclère,T6,current,IDFM:2344,0,rule: tram at street level
+Inovel Parc Nord,T6,current,IDFM:2327,0,rule: tram at street level
+Inovel Parc Nord,T6,current,IDFM:2333,0,rule: tram at street level
+L'Onde (Maison des Arts),T6,current,IDFM:2329,0,rule: tram at street level
+L'Onde (Maison des Arts),T6,current,IDFM:41852,0,rule: tram at street level
+Louvois,T6,current,IDFM:2330,0,rule: tram at street level
+Louvois,T6,current,IDFM:2334,0,rule: tram at street level
+Mail de la Plaine,T6,current,IDFM:2340,0,rule: tram at street level
+Mail de la Plaine,T6,current,IDFM:2341,0,rule: tram at street level
+Mairie de Vélizy,T6,current,IDFM:2331,0,rule: tram at street level
+Mairie de Vélizy,T6,current,IDFM:2332,0,rule: tram at street level
+Meudon-la-Forêt,T6,current,IDFM:2347,0,rule: tram at street level
+Meudon-la-Forêt,T6,current,IDFM:2348,0,rule: tram at street level
+Parc André Malraux,T6,current,IDFM:2338,0,rule: tram at street level
+Parc André Malraux,T6,current,IDFM:41670,0,rule: tram at street level
+Pavé Blanc,T6,current,IDFM:2339,0,rule: tram at street level
+Pavé Blanc,T6,current,IDFM:2345,0,rule: tram at street level
+Robert Wagner,T6,current,IDFM:41850,0,rule: tram at street level
+Robert Wagner,T6,current,IDFM:41853,0,rule: tram at street level
+Soleil Levant,T6,current,IDFM:41857,0,rule: tram at street level
+Soleil Levant,T6,current,IDFM:41858,0,rule: tram at street level
+Vauban,T6,current,IDFM:41671,0,rule: tram at street level
+Vauban,T6,current,IDFM:41672,0,rule: tram at street level
+Vélizy 2,T6,current,IDFM:41851,0,rule: tram at street level
+Vélizy 2,T6,current,IDFM:41854,0,rule: tram at street level
+Viroflay - Rive Droite,T6,current,IDFM:422039,5,rule: one flight
+Viroflay - Rive Droite,T6,current,IDFM:422040,5,rule: one flight
+Viroflay Rive Gauche,T6,current,IDFM:422037,5,rule: one flight
+Viroflay Rive Gauche,T6,current,IDFM:422038,5,rule: one flight
+Aéroport d'Orly / Orly 4,T7,current,IDFM:29894,0,rule: tram at street level
+Aéroport d'Orly / Orly 4,T7,current,IDFM:35927,0,rule: tram at street level
+Auguste Perret (Cimetière Parisien),T7,current,IDFM:29897,0,rule: tram at street level
+Auguste Perret (Cimetière Parisien),T7,current,IDFM:35931,0,rule: tram at street level
+Bretagne,T7,current,IDFM:29902,0,rule: tram at street level
+Bretagne,T7,current,IDFM:413057,0,rule: tram at street level
+Caroline Aigle (Orlyfret),T7,current,IDFM:29898,0,rule: tram at street level
+Caroline Aigle (Orlyfret),T7,current,IDFM:29899,0,rule: tram at street level
+Chevilly-Larue (Marché International),T7,current,IDFM:35929,0,rule: tram at street level
+Chevilly-Larue (Marché International),T7,current,IDFM:35930,0,rule: tram at street level
+Coeur d'Orly,T7,current,IDFM:35932,0,rule: tram at street level
+Coeur d'Orly,T7,current,IDFM:460558,0,rule: tram at street level
+Domaine Chérioux,T7,current,IDFM:29895,0,rule: tram at street level
+Domaine Chérioux,T7,current,IDFM:29896,0,rule: tram at street level
+Hélène Boucher (Orlytech),T7,current,IDFM:29893,0,rule: tram at street level
+Hélène Boucher (Orlytech),T7,current,IDFM:35928,0,rule: tram at street level
+La Belle Epine,T7,current,IDFM:35937,0,rule: tram at street level
+La Belle Epine,T7,current,IDFM:35941,0,rule: tram at street level
+Lamartine,T7,current,IDFM:35945,0,rule: tram at street level
+Lamartine,T7,current,IDFM:460559,0,rule: tram at street level
+Moulin Vert,T7,current,IDFM:29904,0,rule: tram at street level
+Moulin Vert,T7,current,IDFM:29905,0,rule: tram at street level
+Place de la Logistique,T7,current,IDFM:35936,0,rule: tram at street level
+Place de la Logistique,T7,current,IDFM:35940,0,rule: tram at street level
+Porte de l'Essonne,T7,current,IDFM:35926,0,rule: tram at street level
+Porte de l'Essonne,T7,current,IDFM:462937,0,rule: tram at street level
+Porte de Rungis,T7,current,IDFM:29901,0,rule: tram at street level
+Porte de Rungis,T7,current,IDFM:35934,0,rule: tram at street level
+Robert Schuman (Parc Silic Centre),T7,current,IDFM:35938,0,rule: tram at street level
+Robert Schuman (Parc Silic Centre),T7,current,IDFM:35943,0,rule: tram at street level
+Rungis la Fraternelle,T7,current,IDFM:29900,0,rule: tram at street level
+Rungis la Fraternelle,T7,current,IDFM:35942,0,rule: tram at street level
+Saarinen,T7,current,IDFM:35935,0,rule: tram at street level
+Saarinen,T7,current,IDFM:35939,0,rule: tram at street level
+Villejuif - Louis Aragon,T7,current,IDFM:29903,0,rule: tram at street level
+Villejuif - Louis Aragon,T7,current,IDFM:35946,0,rule: tram at street level
+Blumenthal,T8,current,IDFM:42105,0,rule: tram at street level
+Blumenthal,T8,current,IDFM:42116,0,rule: tram at street level
+César,T8,current,IDFM:42132,0,rule: tram at street level
+César,T8,current,IDFM:42133,0,rule: tram at street level
+Delaunay - Belleville,T8,current,IDFM:42117,0,rule: tram at street level
+Delaunay - Belleville,T8,current,IDFM:42125,0,rule: tram at street level
+Épinay - Orgemont,T8,current,IDFM:42101,0,rule: tram at street level
+Épinay - Orgemont,T8,current,IDFM:42109,0,rule: tram at street level
+Épinay-sur-Seine / Épinay-sur-Seine - Gare,T8,current,IDFM:42102,-5,rule: on a bridge in OpenStreetMap
+Épinay-sur-Seine / Épinay-sur-Seine - Gare,T8,current,IDFM:42112,-5,rule: on a bridge in OpenStreetMap
+Gilbert Bonnemaison,T8,current,IDFM:42111,0,rule: tram at street level
+Gilbert Bonnemaison,T8,current,IDFM:42113,0,rule: tram at street level
+Jean Vilar,T8,current,IDFM:42128,0,rule: tram at street level
+Jean Vilar,T8,current,IDFM:42131,0,rule: tram at street level
+Lacépède,T8,current,IDFM:42106,0,rule: tram at street level
+Lacépède,T8,current,IDFM:42115,0,rule: tram at street level
+Les Béatus,T8,current,IDFM:42110,0,rule: tram at street level
+Les Béatus,T8,current,IDFM:42114,0,rule: tram at street level
+Les Mobiles,T8,current,IDFM:42103,0,rule: tram at street level
+Les Mobiles,T8,current,IDFM:42107,0,rule: tram at street level
+Pablo Neruda,T8,current,IDFM:42130,0,rule: tram at street level
+Pablo Neruda,T8,current,IDFM:42134,0,rule: tram at street level
+Paul Éluard,T8,current,IDFM:42119,0,rule: tram at street level
+Paul Éluard,T8,current,IDFM:42124,0,rule: tram at street level
+Pierre de Geyter,T8,current,IDFM:42118,0,rule: tram at street level
+Pierre de Geyter,T8,current,IDFM:42121,0,rule: tram at street level
+Rose Bertin,T8,current,IDFM:42104,0,rule: tram at street level
+Rose Bertin,T8,current,IDFM:42108,0,rule: tram at street level
+Saint-Denis / Gare de Saint-Denis / Saint-Denis - Gare,T8,current,IDFM:42122,0,rule: tram at street level
+Saint-Denis / Gare de Saint-Denis / Saint-Denis - Gare,T8,current,IDFM:42126,0,rule: tram at street level
+Saint-Denis - Porte de Paris,T8,current,IDFM:42120,0,rule: tram at street level
+Saint-Denis - Porte de Paris,T8,current,IDFM:42123,0,rule: tram at street level
+Villetaneuse - Université,T8,current,IDFM:42127,0,rule: tram at street level
+Villetaneuse - Université,T8,current,IDFM:42129,0,rule: tram at street level
+Beethoven - Concorde,T9,current,IDFM:478993,0,rule: tram at street level
+Beethoven - Concorde,T9,current,IDFM:478996,0,rule: tram at street level
+Camille Groult,T9,current,IDFM:478992,0,rule: tram at street level
+Camille Groult,T9,current,IDFM:479013,0,rule: tram at street level
+Carle - Darthé,T9,current,IDFM:479010,0,rule: tram at street level
+Carle - Darthé,T9,current,IDFM:479012,0,rule: tram at street level
+Châteaudun - Barbès,T9,current,IDFM:479006,0,rule: tram at street level
+Châteaudun - Barbès,T9,current,IDFM:479007,0,rule: tram at street level
+Christophe Colomb,T9,current,IDFM:479008,0,rule: tram at street level
+Christophe Colomb,T9,current,IDFM:479009,0,rule: tram at street level
+Cimetière Parisien d'Ivry,T9,current,IDFM:479004,0,rule: tram at street level
+Cimetière Parisien d'Ivry,T9,current,IDFM:479005,0,rule: tram at street level
+Constant Coquelin,T9,current,IDFM:479002,0,rule: tram at street level
+Constant Coquelin,T9,current,IDFM:479003,0,rule: tram at street level
+Four - Peary,T9,current,IDFM:479000,0,rule: tram at street level
+Four - Peary,T9,current,IDFM:479001,0,rule: tram at street level
+Germaine Tailleferre,T9,current,IDFM:478998,0,rule: tram at street level
+Germaine Tailleferre,T9,current,IDFM:478999,0,rule: tram at street level
+La Briqueterie,T9,current,IDFM:478991,0,rule: tram at street level
+La Briqueterie,T9,current,IDFM:478995,0,rule: tram at street level
+Les Saules,T9,current,IDFM:478983,0,rule: tram at street level
+Les Saules,T9,current,IDFM:478985,0,rule: tram at street level
+Mairie de Vitry-sur-Seine,T9,current,IDFM:478977,0,rule: tram at street level
+Mairie de Vitry-sur-Seine,T9,current,IDFM:478997,0,rule: tram at street level
+Musée MAC VAL,T9,current,IDFM:478975,0,rule: tram at street level
+Musée MAC VAL,T9,current,IDFM:478976,0,rule: tram at street level
+Orly - Gaston Viens,T9,current,IDFM:478974,0,rule: tram at street level
+Orly - Gaston Viens,T9,current,IDFM:478981,0,rule: tram at street level
+Porte de Choisy,T9,current,IDFM:478979,0,rule: tram at street level
+Porte de Choisy,T9,current,IDFM:478980,0,rule: tram at street level
+Rouget de Lisle,T9,current,IDFM:478978,0,rule: tram at street level
+Rouget de Lisle,T9,current,IDFM:478986,0,rule: tram at street level
+Trois Communes,T9,current,IDFM:478982,0,rule: tram at street level
+Trois Communes,T9,current,IDFM:478990,0,rule: tram at street level
+Verdun - Hoche,T9,current,IDFM:478988,0,rule: tram at street level
+Verdun - Hoche,T9,current,IDFM:478989,0,rule: tram at street level
+Watteau - Rondenay,T9,current,IDFM:478973,0,rule: tram at street level
+Watteau - Rondenay,T9,current,IDFM:478987,0,rule: tram at street level
+Cité-Jardin,T10,current,IDFM:486824,0,rule: tram at street level
+Cité-Jardin,T10,current,IDFM:486846,0,rule: tram at street level
+Hôpital Béclère,T10,current,IDFM:486812,0,rule: tram at street level
+Hôpital Béclère,T10,current,IDFM:486839,0,rule: tram at street level
+Jardin Parisien,T10,current,IDFM:486810,0,rule: tram at street level
+Jardin Parisien,T10,current,IDFM:486840,0,rule: tram at street level
+La Croix de Berny,T10,current,IDFM:486834,0,rule: tram at street level
+La Croix de Berny,T10,current,IDFM:486841,0,rule: tram at street level
+LaVallée,T10,current,IDFM:486832,0,rule: tram at street level
+LaVallée,T10,current,IDFM:486842,0,rule: tram at street level
+Le Hameau,T10,current,IDFM:486814,0,rule: tram at street level
+Le Hameau,T10,current,IDFM:486838,0,rule: tram at street level
+Les Peintres,T10,current,IDFM:486826,0,rule: tram at street level
+Les Peintres,T10,current,IDFM:486845,0,rule: tram at street level
+Malabry,T10,current,IDFM:486820,0,rule: tram at street level
+Malabry,T10,current,IDFM:486848,0,rule: tram at street level
+Noveos,T10,current,IDFM:486818,0,rule: tram at street level
+Noveos,T10,current,IDFM:486836,0,rule: tram at street level
+Parc des Sports,T10,current,IDFM:486816,0,rule: tram at street level
+Parc des Sports,T10,current,IDFM:486837,0,rule: tram at street level
+Petit-Châtenay,T10,current,IDFM:486830,0,rule: tram at street level
+Petit-Châtenay,T10,current,IDFM:486843,0,rule: tram at street level
+Théâtre La Piscine,T10,current,IDFM:486828,0,rule: tram at street level
+Théâtre La Piscine,T10,current,IDFM:486844,0,rule: tram at street level
+Vallée aux Loups,T10,current,IDFM:486822,0,rule: tram at street level
+Vallée aux Loups,T10,current,IDFM:486847,0,rule: tram at street level
+Dugny - La Courneuve,T11,current,IDFM:470721,0,rule: tram at street level
+Dugny - La Courneuve,T11,current,IDFM:472210,0,rule: tram at street level
+Épinay-sur-Seine / Épinay-sur-Seine - Gare,T11,current,IDFM:472920,-5,rule: on a bridge in OpenStreetMap
+Épinay-sur-Seine / Épinay-sur-Seine - Gare,T11,current,IDFM:472986,-5,rule: on a bridge in OpenStreetMap
+Épinay - Villetaneuse,T11,current,IDFM:470874,0,rule: tram at street level
+Épinay - Villetaneuse,T11,current,IDFM:472969,0,rule: tram at street level
+Le Bourget,T11,current,IDFM:470688,-5,rule: on a bridge in OpenStreetMap
+Le Bourget,T11,current,IDFM:472194,0,rule: tram at street level
+Pierrefitte - Stains,T11,current,IDFM:471675,0,rule: tram at street level
+Pierrefitte - Stains,T11,current,IDFM:471933,-5,rule: on a bridge in OpenStreetMap
+Stains La Cerisaie,T11,current,IDFM:471887,0,rule: tram at street level
+Stains La Cerisaie,T11,current,IDFM:472968,0,rule: tram at street level
+Villetaneuse - Université,T11,current,IDFM:470851,5,rule: one flight
+Villetaneuse - Université,T11,current,IDFM:472820,5,rule: one flight
+Amédée Gordini,T12,current,IDFM:486973,0,rule: tram at street level
+Amédée Gordini,T12,current,IDFM:486975,0,rule: tram at street level
+Bois Briard,T12,current,IDFM:486963,0,rule: tram at street level
+Bois Briard,T12,current,IDFM:486988,0,rule: tram at street level
+Bois de Saint-Eutrope,T12,current,IDFM:486967,0,rule: tram at street level
+Bois de Saint-Eutrope,T12,current,IDFM:486969,0,rule: tram at street level
+Champlan,T12,current,IDFM:486957,0,rule: tram at street level
+Champlan,T12,current,IDFM:486990,0,rule: tram at street level
+Chilly-Mazarin,T12,current,IDFM:486892,0,rule: tram at street level
+Chilly-Mazarin,T12,current,IDFM:486894,0,rule: tram at street level
+Coteaux de l'Orge,T12,current,IDFM:486976,0,rule: tram at street level
+Coteaux de l'Orge,T12,current,IDFM:486991,0,rule: tram at street level
+Épinay-sur-Orge,T12,current,IDFM:486878,0,rule: tram at street level
+Épinay-sur-Orge,T12,current,IDFM:486898,0,rule: tram at street level
+Épinay-sur-Orge,T12,current,IDFM:486899,0,rule: tram at street level
+Évry - Courcouronnes,T12,current,IDFM:486900,0,rule: tram at street level
+Évry - Courcouronnes,T12,current,IDFM:486902,0,rule: tram at street level
+Ferme Neuve,T12,current,IDFM:486970,0,rule: tram at street level
+Ferme Neuve,T12,current,IDFM:486972,0,rule: tram at street level
+Gravigny Balizy,T12,current,IDFM:486889,0,rule: tram at street level
+Gravigny Balizy,T12,current,IDFM:486891,0,rule: tram at street level
+Longjumeau,T12,current,IDFM:486895,0,rule: tram at street level
+Longjumeau,T12,current,IDFM:486897,0,rule: tram at street level
+Massy Europe,T12,current,IDFM:486960,0,rule: tram at street level
+Massy Europe,T12,current,IDFM:486962,0,rule: tram at street level
+Massy - Palaiseau,T12,current,IDFM:486883,0,rule: tram at street level
+Massy - Palaiseau,T12,current,IDFM:494313,0,rule: tram at street level
+Parc du Château,T12,current,IDFM:486978,0,rule: tram at street level
+Parc du Château,T12,current,IDFM:486980,0,rule: tram at street level
+Petit Vaux,T12,current,IDFM:486886,0,rule: tram at street level
+Petit Vaux,T12,current,IDFM:486888,0,rule: tram at street level
+Traité de Rome,T12,current,IDFM:486965,0,rule: tram at street level
+Traité de Rome,T12,current,IDFM:486994,0,rule: tram at street level
+Allée Royale,T13,current,IDFM:480934,0,rule: tram at street level
+Allée Royale,T13,current,IDFM:481074,0,rule: tram at street level
+Bailly,T13,current,IDFM:480932,0,rule: tram at street level
+Bailly,T13,current,IDFM:481073,0,rule: tram at street level
+Camp des Loges,T13,current,IDFM:480925,0,rule: tram at street level
+Camp des Loges,T13,current,IDFM:481068,0,rule: tram at street level
+Fourqueux - Bel Air,T13,current,IDFM:480940,0,rule: tram at street level
+Fourqueux - Bel Air,T13,current,IDFM:481070,0,rule: tram at street level
+L'Etang - Les Sablons,T13,current,IDFM:480930,0,rule: tram at street level
+L'Etang - Les Sablons,T13,current,IDFM:481071,0,rule: tram at street level
+Les Portes de Saint-Cyr,T13,current,IDFM:480936,0,rule: tram at street level
+Les Portes de Saint-Cyr,T13,current,IDFM:481075,0,rule: tram at street level
+Lisière Pereire,T13,current,IDFM:480928,0,rule: tram at street level
+Lisière Pereire,T13,current,IDFM:481069,0,rule: tram at street level
+Mareil-Marly,T13,current,IDFM:480942,0,rule: tram at street level
+Mareil-Marly,T13,current,IDFM:481038,0,rule: tram at street level
+Noisy-le-Roi,T13,current,IDFM:480938,0,rule: tram at street level
+Noisy-le-Roi,T13,current,IDFM:481065,0,rule: tram at street level
+Saint-Cyr,T13,current,IDFM:480908,0,rule: tram at street level
+Saint-Germain-en-Laye,T13,current,IDFM:480904,0,rule: tram at street level
+Saint-Germain-en-Laye,T13,current,IDFM:481067,0,rule: tram at street level
+Saint-Nom-la-Bretèche - Forêt de Marly,T13,current,IDFM:480906,0,rule: tram at street level
+Saint-Nom-la-Bretèche - Forêt de Marly,T13,current,IDFM:481072,0,rule: tram at street level
+Couilly - Saint-Germain - Quincy,T14,current,IDFM:492420,0,rule: tram at street level
+Crécy-la-Chapelle,T14,current,IDFM:492424,0,rule: tram at street level
+Esbly,T14,current,IDFM:492416,0,rule: tram at street level
+Montry - Condé,T14,current,IDFM:492418,0,rule: tram at street level
+Villiers Montbarbin,T14,current,IDFM:492422,0,rule: tram at street level
+La Végétale,C1,current,IDFM:494015,-3.5,assumed: one flight up (board inside the station building)
+La Végétale,C1,current,IDFM:494119,-3.5,assumed: one flight up (board inside the station building)
+Limeil-Brévannes,C1,current,IDFM:494019,-3.5,assumed: one flight up (board inside the station building)
+Limeil-Brévannes,C1,current,IDFM:494116,-3.5,assumed: one flight up (board inside the station building)
+Pointe du Lac,C1,current,IDFM:494021,-3.5,assumed: one flight up (board inside the station building)
+Pointe du Lac,C1,current,IDFM:494115,-3.5,assumed: one flight up (board inside the station building)
+Valenton,C1,current,IDFM:494017,-3.5,assumed: one flight up (board inside the station building)
+Valenton,C1,current,IDFM:494117,-3.5,assumed: one flight up (board inside the station building)
+Villa Nova,C1,current,IDFM:494013,-3.5,assumed: one flight up (board inside the station building)
+Villa Nova,C1,current,IDFM:494120,-3.5,assumed: one flight up (board inside the station building)
+Aéroport CDG 1 (Terminal 3) - RER,CDG VAL,current,IDFM:2271,5,rule: one flight
+Aéroport CDG 1 (Terminal 3) - RER,CDG VAL,current,IDFM:2272,5,rule: one flight
+Aéroport Charles de Gaulle 2 (Terminal 2) / Terminal 2 Gare,CDG VAL,current,IDFM:10218,5,rule: one flight
+Aéroport Charles de Gaulle 2 (Terminal 2) / Terminal 2 Gare,CDG VAL,current,IDFM:10219,5,rule: one flight
+Parking Pr,CDG VAL,current,IDFM:10214,0,rule: tram at street level
+Parking Pr,CDG VAL,current,IDFM:10215,0,rule: tram at street level
+Parking Px,CDG VAL,current,IDFM:10216,5,rule: one flight
+Parking Px,CDG VAL,current,IDFM:10217,5,rule: one flight
+Terminal 1,CDG VAL,current,IDFM:10220,0,rule: tram at street level
+Terminal 1,CDG VAL,current,IDFM:41833,0,rule: tram at street level
+Aéroport d'Orly / Orly 1-2-3,ORLYVAL,current,IDFM:473827,0,rule: tram at street level
+Aéroport d'Orly / Orly 1-2-3,ORLYVAL,current,IDFM:492974,0,rule: tram at street level
+Aéroport d'Orly / Orly 4,ORLYVAL,current,IDFM:473828,5,rule: one flight
+Aéroport d'Orly / Orly 4,ORLYVAL,current,IDFM:474424,0,rule: tram at street level
+Antony,ORLYVAL,current,IDFM:462400,5,rule: one flight
+Antony,ORLYVAL,current,IDFM:463014,5,rule: one flight
+Arcueil - Cachan,15,gpe2031,GPE:GA18:15S,25,gpe.csv: sgp_station_pages
+Bagneux - Lucie Aubrac,15,gpe2031,GPE:GA19:15S,33,gpe.csv: sgp_station_pages
+Bécon les Bruyères,15,gpe2031,GPE:GA29:15S,35,gpe.csv: sgp_station_pages
+Bobigny - Pablo Picasso,15,gpe2031,GPE:GA68:15S,26,gpe.csv: sgp_station_pages
+Bois-Colombes,15,gpe2031,GPE:GA30:15S,28,gpe.csv: sgp_station_pages
+Bondy,15,gpe2031,GPE:GA70:15S,25,default: median Grand Paris Express depth
+Bry - Villiers - Champigny,15,gpe2031,GPE:GA09:15S,23,gpe.csv: wikipedia
+Champigny Centre,15,gpe2031,GPE:GA10:15S,21,gpe.csv: sgp_station_pages
+Clamart,15,gpe2031,GPE:GA21:15S,26,gpe.csv: sgp_station_pages
+Créteil - L'Échat,15,gpe2031,GPE:GA12:15S,21,gpe.csv: sgp_station_pages
+Fort d'Aubervilliers,15,gpe2031,GPE:GA66:15S,25,gpe.csv: sgp_station_pages
+Hôpital Avicenne,15,gpe2031,GPE:GA67:15S,21,gpe.csv: sgp_station_pages
+Issy,15,gpe2031,GPE:GA22:15S,22,gpe.csv: sgp_station_pages
+La Défense,15,gpe2031,GPE:GA28:15S,30,gpe.csv: sgp_station_pages
+La Plaine Stade de France,15,gpe2031,GPE:GA64:15S,20,gpe.csv: wikipedia
+Le Vert de Maisons,15,gpe2031,GPE:GA13:15S,35,gpe.csv: sgp_station_pages
+Les Agnettes,15,gpe2031,GPE:GA31:15S,28,gpe.csv: sgp_station_pages
+Les Ardoines,15,gpe2031,GPE:GA14:15S,28,gpe.csv: sgp_station_pages
+Les Grésillons,15,gpe2031,GPE:GA32:15S,23,gpe.csv: sgp_station_pages
+Mairie d'Aubervilliers,15,gpe2031,GPE:GA65:15S,33,gpe.csv: sgp_station_pages
+Mairie de Vitry-sur-Seine,15,gpe2031,GPE:GA15:15S,25,gpe.csv: sgp_station_pages
+Malakoff - Rue Étienne Dolet,15,gpe2031,GPE:GA20:15S,32,gpe.csv: sgp_station_pages
+Nanterre La Boule,15,gpe2031,GPE:GA26:15S,29,gpe.csv: sgp_station_pages
+Nanterre-La-Folie,15,gpe2031,GPE:GA27:15S,27,gpe.csv: sgp_l15o_nlf_leaflet
+Nogent - Le Perreux,15,gpe2031,GPE:GA74:15S,24,gpe.csv: sgp_station_pages
+Noisy - Champs,15,gpe2031,GPE:GA08:15S,13.5,gpe.csv: sgp_station_pages
+Pont de Bondy,15,gpe2031,GPE:GA69:15S,23,gpe.csv: sgp_station_pages
+Pont de Sèvres,15,gpe2031,GPE:GA23:15S,28,gpe.csv: sgp_l15s_press_kit
+Rosny Bois Perrier,15,gpe2031,GPE:GA71:15S,25,gpe.csv: sgp_station_pages
+Rueil - Suresnes Mont-Valérien,15,gpe2031,GPE:GA25:15S,25,gpe.csv: sgp_station_pages
+Saint-Cloud,15,gpe2031,GPE:GA24:15S,48,gpe.csv: sgp_station_pages
+Saint-Denis - Pleyel,15,gpe2031,GPE:GA33:15S,28,gpe.csv: wikipedia
+Saint-Maur - Créteil,15,gpe2031,GPE:GA11:15S,52,gpe.csv: sgp_station_pages
+Val de Fontenay,15,gpe2031,GPE:GA73:15S,19,gpe.csv: sgp_station_pages
+Villejuif - Gustave Roussy,15,gpe2031,GPE:GA17:15S,49,gpe.csv: sgp_l15s_press_kit
+Villejuif - Louis Aragon,15,gpe2031,GPE:GA16:15S,29,gpe.csv: sgp_station_pages
+Aulnay,16,gpe2031,GPE:GA03:16,20,gpe.csv: sgp_station_pages
+Chelles - Gournay,16,gpe2031,GPE:GA07:16,28,gpe.csv: sgp_station_pages
+Clichy - Montfermeil,16,gpe2031,GPE:GA06:16,24,gpe.csv: sgp_station_pages
+Hôtel de ville de la Courneuve,16,gpe2031,GPE:GA34:16,20,gpe.csv: wikipedia
+Le Blanc-Mesnil,16,gpe2031,GPE:GA02:16,21,gpe.csv: sgp_station_pages
+Le Bourget,16,gpe2031,GPE:GA01:16,24,gpe.csv: sgp_station_pages
+Noisy - Champs,16,gpe2031,GPE:GA08:16,21,gpe.csv: sgp_station_pages
+Saint-Denis - Pleyel,16,gpe2031,GPE:GA33:16,28,gpe.csv: wikipedia
+Sevran - Beaudottes,16,gpe2031,GPE:GA04:16,30,gpe.csv: sgp_station_pages
+Sevran - Livry,16,gpe2031,GPE:GA05:16,20,gpe.csv: sgp_station_pages
+Aéroport Charles de Gaulle 2 (Terminal 2) / Terminal 2 Gare,17,gpe2031,GPE:GA38:17,25,default: median Grand Paris Express depth
+Hôtel de ville de la Courneuve,17,gpe2031,GPE:GA34:17,20,gpe.csv: wikipedia
+Le Bourget,17,gpe2031,GPE:GA01:17,25,default: median Grand Paris Express depth
+Le Bourget Aéroport,17,gpe2031,GPE:GA35:17,20,gpe.csv: sgp_station_pages
+Le Mesnil-Amelot,17,gpe2031,GPE:GA40:17,25,default: median Grand Paris Express depth
+Parc des Expositions,17,gpe2031,GPE:GA37:17,-14,gpe.csv: wikipedia
+Saint-Denis - Pleyel,17,gpe2031,GPE:GA33:17,28,gpe.csv: wikipedia
+Triangle de Gonesse,17,gpe2031,GPE:GA36:17,13.5,gpe.csv: sgp_station_pages
+Aéroport d'Orly / Orly 1-2-3,18,gpe2031,GPE:GA46:18,25,default: median Grand Paris Express depth
+Antonypôle,18,gpe2031,GPE:GA47:18,20,gpe.csv: wikipedia
+CEA Saint-Aubin,18,gpe2031,GPE:GA52:18,-10,gpe.csv: sgp_station_pages
+Massy Opéra,18,gpe2031,GPE:GA48:18,20.1,gpe.csv: sgp_station_pages
+Massy - Palaiseau,18,gpe2031,GPE:GA49:18,22,gpe.csv: sgp_station_pages
+Orsay - Gif,18,gpe2031,GPE:GA51:18,-10,gpe.csv: sgp_station_pages
+Palaiseau,18,gpe2031,GPE:GA50:18,-10,gpe.csv: sgp_station_pages
+Saint-Quentin Est,18,gpe2031,GPE:GA53:18,12,gpe.csv: sgp_station_pages
+Satory,18,gpe2031,GPE:GA55:18,25,gpe.csv: sgp_station_pages
+Versailles Chantiers,18,gpe2031,GPE:GA56:18,21,gpe.csv: sgp_station_pages

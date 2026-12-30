@@ -1,0 +1,413 @@
+{
+ "name": "gare-de-bellevue",
+ "headline": {
+  "platform_z": {
+   "Quai A": 91.4691
+  },
+  "pairs": 3,
+  "pairs_with_a_path": 0,
+  "climb_max_m": null
+ },
+ "tables": {
+  "platforms": [
+   {
+    "platform": "track/right/0",
+    "label": "Quai A",
+    "lines": [
+     "N"
+    ],
+    "stops": [
+     "IDFM:monomodalStopPlace:43088"
+    ],
+    "z": 91.2,
+    "z_range": [
+     91.13,
+     91.26
+    ],
+    "length_m": 47.8109,
+    "rail_z": 90.77,
+    "above_rail_m": 0.6872,
+    "points": 431,
+    "sd_m": 0.0267,
+    "how": "marked",
+    "base": "surface",
+    "edge": [
+     [
+      643404.34,
+      6857950.8,
+      91.13
+     ],
+     [
+      643400.21,
+      6857953.2,
+      91.15
+     ],
+     [
+      643396.07,
+      6857955.6,
+      91.16
+     ],
+     [
+      643391.93,
+      6857957.99,
+      91.17
+     ],
+     [
+      643387.79,
+      6857960.39,
+      91.19
+     ],
+     [
+      643383.66,
+      6857962.78,
+      91.2
+     ],
+     [
+      643379.52,
+      6857965.18,
+      91.21
+     ],
+     [
+      643375.4,
+      6857967.57,
+      91.23
+     ],
+     [
+      643371.31,
+      6857970.03,
+      91.24
+     ],
+     [
+      643367.21,
+      6857972.49,
+      91.25
+     ],
+     [
+      643363.1,
+      6857974.95,
+      91.26
+     ]
+    ],
+    "mark": {
+     "x": 643462.68,
+     "y": 6857919.56,
+     "z": 91.13
+    },
+    "measured_how": "beside"
+   }
+  ],
+  "entrances": [
+   {
+    "entrance": "IDFM:StopPlaceEntrance:50170704",
+    "n": 1,
+    "name": "pl. du Souvenir Français (bâtiment voyageur)",
+    "kind": "idfm",
+    "z": 97.47,
+    "to_footway_m": 1.173,
+    "xy": [
+     643442.0,
+     6857931.0
+    ],
+    "z_point": 97.455,
+    "joins": [
+     643442.59,
+     6857932.01
+    ]
+   },
+   {
+    "entrance": "IDFM:StopPlaceEntrance:50170762",
+    "n": 2,
+    "name": "r. Albert de Mun",
+    "kind": "idfm",
+    "z": 90.75,
+    "to_footway_m": 0.2604,
+    "xy": [
+     643318.0,
+     6858020.0
+    ],
+    "z_point": 90.74,
+    "joins": [
+     643317.87,
+     6858019.77
+    ]
+   },
+   {
+    "entrance": "IDFM:StopPlaceEntrance:50171201",
+    "n": 3,
+    "name": "r. Dumont d'Urville",
+    "kind": "idfm",
+    "z": 91.63,
+    "to_footway_m": 0.2077,
+    "xy": [
+     643300.0,
+     6858001.0
+    ],
+    "z_point": 91.64,
+    "joins": [
+     643299.88,
+     6858000.83
+    ]
+   }
+  ],
+  "access": [
+   {
+    "entrance": "IDFM:StopPlaceEntrance:50170704",
+    "n": 1,
+    "name": "pl. du Souvenir Français (bâtiment voyageur)",
+    "platform": "track/right/0",
+    "label": "Quai A",
+    "z0": 97.47,
+    "how": "no path",
+    "base_end": 91.4035,
+    "net_m": -6.336500000000015,
+    "up_m": null,
+    "down_m": null
+   },
+   {
+    "entrance": "IDFM:StopPlaceEntrance:50170762",
+    "n": 2,
+    "name": "r. Albert de Mun",
+    "platform": "track/right/0",
+    "label": "Quai A",
+    "z0": 90.75,
+    "how": "no path",
+    "base_end": 91.5347,
+    "net_m": 0.5146999999999906,
+    "up_m": null,
+    "down_m": null
+   },
+   {
+    "entrance": "IDFM:StopPlaceEntrance:50171201",
+    "n": 3,
+    "name": "r. Dumont d'Urville",
+    "platform": "track/right/0",
+    "label": "Quai A",
+    "z0": 91.63,
+    "how": "no path",
+    "base_end": 91.5347,
+    "net_m": -0.36530000000000484,
+    "up_m": null,
+    "down_m": null
+   }
+  ],
+  "stairs": [
+   {
+    "way": "way/145174171",
+    "name": "",
+    "z_low": 90.4825,
+    "z_high": 91.74,
+    "rise_m": 1.2575,
+    "length_m": 10.0036,
+    "steps_osm": 29
+   },
+   {
+    "way": "way/179411631",
+    "name": "",
+    "z_low": 88.53,
+    "z_high": 90.7,
+    "rise_m": 2.17,
+    "length_m": 8.6218,
+    "steps_osm": 18
+   },
+   {
+    "way": "way/179411636",
+    "name": "",
+    "z_low": 89.19,
+    "z_high": 91.63,
+    "rise_m": 2.44,
+    "length_m": 8.7841,
+    "steps_osm": 25
+   },
+   {
+    "way": "way/179411637",
+    "name": "",
+    "z_low": 90.57,
+    "z_high": 94.345,
+    "rise_m": 3.775,
+    "length_m": 20.7254,
+    "steps_osm": 44
+   },
+   {
+    "way": "way/348571572",
+    "name": "",
+    "z_low": 94.2317,
+    "z_high": 94.2317,
+    "rise_m": 0.0,
+    "length_m": 18.4075,
+    "steps_osm": 41
+   },
+   {
+    "way": "way/397749508",
+    "name": "",
+    "z_low": 91.43,
+    "z_high": 92.275,
+    "rise_m": 0.845,
+    "length_m": 3.74,
+    "steps_osm": null
+   },
+   {
+    "way": "way/1065889952",
+    "name": "",
+    "z_low": 91.33,
+    "z_high": 91.875,
+    "rise_m": 0.545,
+    "length_m": 1.8893,
+    "steps_osm": 7
+   },
+   {
+    "way": "way/1111096962",
+    "name": "",
+    "z_low": 90.95,
+    "z_high": 91.86,
+    "rise_m": 0.91,
+    "length_m": 2.3361,
+    "steps_osm": 6
+   }
+  ],
+  "bridges": [
+   {
+    "bridge": "way/27642324",
+    "carries": "secondary",
+    "over": "way/90396346",
+    "over_what": "Ligne de Paris-Montparnasse à Brest",
+    "top_z": 96.52,
+    "below_z": 89.9299,
+    "height_m": 6.5901,
+    "gap_m": 14.0
+   },
+   {
+    "bridge": "way/27642324",
+    "carries": "secondary",
+    "over": "way/90396374",
+    "over_what": "Ligne de Paris-Montparnasse à Brest",
+    "top_z": 96.41,
+    "below_z": 89.9565,
+    "height_m": 6.4535,
+    "gap_m": 16.0
+   },
+   {
+    "bridge": "way/27642324",
+    "carries": "secondary",
+    "over": "way/90396389",
+    "over_what": "Ligne de Paris-Montparnasse à Brest",
+    "top_z": 96.73,
+    "below_z": 90.0327,
+    "height_m": 6.6973,
+    "gap_m": 16.0
+   },
+   {
+    "bridge": "way/27642324",
+    "carries": "secondary",
+    "over": "way/362722981",
+    "over_what": "Ligne de Paris-Montparnasse à Brest",
+    "top_z": 96.68,
+    "below_z": 90.065,
+    "height_m": 6.615,
+    "gap_m": 14.0
+   },
+   {
+    "bridge": "way/145175323",
+    "carries": "footway",
+    "over": "way/90396353",
+    "over_what": "Ligne de Paris-Montparnasse à Brest",
+    "top_z": 98.0,
+    "below_z": 91.3837,
+    "height_m": 6.6163,
+    "gap_m": 6.0
+   },
+   {
+    "bridge": "way/145175323",
+    "carries": "footway",
+    "over": "way/90396440",
+    "over_what": "Ligne de Paris-Montparnasse à Brest",
+    "top_z": 98.0,
+    "below_z": 91.374,
+    "height_m": 6.626,
+    "gap_m": 8.0
+   },
+   {
+    "bridge": "way/1329667427",
+    "carries": "footway",
+    "over": "way/90396346",
+    "over_what": "Ligne de Paris-Montparnasse à Brest",
+    "top_z": 96.59,
+    "below_z": 89.9586,
+    "height_m": 6.6314,
+    "gap_m": 14.0
+   },
+   {
+    "bridge": "way/1329667427",
+    "carries": "footway",
+    "over": "way/90396374",
+    "over_what": "Ligne de Paris-Montparnasse à Brest",
+    "top_z": 96.5,
+    "below_z": 89.964,
+    "height_m": 6.536,
+    "gap_m": 18.0
+   },
+   {
+    "bridge": "way/1329667427",
+    "carries": "footway",
+    "over": "way/90396389",
+    "over_what": "Ligne de Paris-Montparnasse à Brest",
+    "top_z": 96.77,
+    "below_z": 90.0725,
+    "height_m": 6.6975,
+    "gap_m": 16.0
+   },
+   {
+    "bridge": "way/1329667427",
+    "carries": "footway",
+    "over": "way/362722981",
+    "over_what": "Ligne de Paris-Montparnasse à Brest",
+    "top_z": 96.74,
+    "below_z": 90.0875,
+    "height_m": 6.6525,
+    "gap_m": 16.0
+   }
+  ],
+  "underpasses": [],
+  "not_measured": []
+ },
+ "stamp": {
+  "script": "lidar_station.py",
+  "argv": [
+   "gare-de-bellevue",
+   "--progress"
+  ],
+  "scenario": "current",
+  "commit": "053603f-dirty",
+  "time": "2026-12-21T22:01:03",
+  "station": "Gare de Bellevue",
+  "slug": "gare-de-bellevue",
+  "version": 5,
+  "box_lambert93": [
+   643240,
+   6857803,
+   643614,
+   6858080
+  ],
+  "points": 1745066,
+  "osm": "ile-de-france-latest.osm.pbf",
+  "flown": [
+   "2023-03-01",
+   "2023-03-03"
+  ],
+  "tiles": [
+   {
+    "tile": "0643_6858",
+    "sha256": "aae739f31e73ca1df648e4ca1a294bbd47f06455e1cbb15fe0acf66d67b00386",
+    "flown_from": "2023-03-01",
+    "flown_to": "2023-03-01",
+    "edition": "2025-06-06"
+   },
+   {
+    "tile": "0643_6859",
+    "sha256": "723bad00e0448612c08a470d2ce76c29ec6dcc04ad27437f75d53e6f8d7cf62f",
+    "flown_from": "2023-03-01",
+    "flown_to": "2023-03-03",
+    "edition": "2025-06-06"
+   }
+  ]
+ }
+}

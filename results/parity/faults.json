@@ -1,0 +1,157 @@
+{
+ "name": "parity/faults",
+ "headline": {
+  "faults": 4037,
+  "reached": 3300,
+  "caught": 1736,
+  "only_by_never_ending": 24
+ },
+ "tables": {
+  "cases": [
+   {
+    "case": "limits",
+    "caught_so_far": 1546,
+    "tried": 3235,
+    "left": 3235
+   },
+   {
+    "case": "pruning",
+    "caught_so_far": 1669,
+    "tried": 1632,
+    "left": 1632
+   },
+   {
+    "case": "stop-without-street",
+    "caught_so_far": 1721,
+    "tried": 1493,
+    "left": 1493
+   },
+   {
+    "case": "edge-of-no-length",
+    "caught_so_far": 1736,
+    "tried": 1596,
+    "left": 1596
+   }
+  ],
+  "checks": [],
+  "files": [
+   {
+    "file": "raptor.rs",
+    "faults": 238,
+    "reached": 224,
+    "caught": 153
+   },
+   {
+    "file": "propagation.rs",
+    "faults": 151,
+    "reached": 141,
+    "caught": 75
+   },
+   {
+    "file": "streets.rs",
+    "faults": 288,
+    "reached": 211,
+    "caught": 128
+   },
+   {
+    "file": "snap.rs",
+    "faults": 440,
+    "reached": 403,
+    "caught": 229
+   },
+   {
+    "file": "prune.rs",
+    "faults": 107,
+    "reached": 106,
+    "caught": 63
+   },
+   {
+    "file": "fine.rs",
+    "faults": 756,
+    "reached": 555,
+    "caught": 250
+   },
+   {
+    "file": "query.rs",
+    "faults": 54,
+    "reached": 44,
+    "caught": 20
+   },
+   {
+    "file": "gpu.rs",
+    "faults": 173,
+    "reached": 153,
+    "caught": 67
+   },
+   {
+    "file": "gpu_raptor.rs",
+    "faults": 97,
+    "reached": 78,
+    "caught": 55
+   },
+   {
+    "file": "build/link.rs",
+    "faults": 39,
+    "reached": 39,
+    "caught": 33
+   },
+   {
+    "file": "build/transfers.rs",
+    "faults": 52,
+    "reached": 52,
+    "caught": 22
+   },
+   {
+    "file": "build/trove.rs",
+    "faults": 177,
+    "reached": 79,
+    "caught": 27
+   },
+   {
+    "file": "build/gtfs.rs",
+    "faults": 136,
+    "reached": 83,
+    "caught": 44
+   },
+   {
+    "file": "build/timetable.rs",
+    "faults": 187,
+    "reached": 138,
+    "caught": 76
+   },
+   {
+    "file": "build/osm.rs",
+    "faults": 430,
+    "reached": 307,
+    "caught": 156
+   },
+   {
+    "file": "build/pbf.rs",
+    "faults": 103,
+    "reached": 86,
+    "caught": 66
+   },
+   {
+    "file": "backward.rs",
+    "faults": 535,
+    "reached": 527,
+    "caught": 244
+   },
+   {
+    "file": "origin_walks.rs",
+    "faults": 74,
+    "reached": 74,
+    "caught": 28
+   }
+  ],
+  "uncaught": []
+ },
+ "stamp": {
+  "script": "-",
+  "argv": [],
+  "scenario": "current",
+  "commit": "5f16d2b-dirty",
+  "time": "2026-12-25T13:51:55",
+  "note": "the engine with both fixes and the backward pass. Paused on 2026-12-25 (the user): only the four networks built by hand are done, seed-101 is under way, seed-102, seed-103, seed-001 and seed-002 are not tried"
+ }
+}

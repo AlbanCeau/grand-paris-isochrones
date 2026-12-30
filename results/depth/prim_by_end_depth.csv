@@ -1,0 +1,4 @@
+group,n,model_change_median,model_change_mean,diff_before_median,diff_after_median,median_diff_moved
+deep end (>20 m),24,2.0,2.17,-1.49,0.5,1.99
+metro/RER end <=20 m,133,0.0,0.59,-0.6,-0.4,0.2
+no metro/RER end,135,0.0,0.02,-0.9,-0.9,0.0

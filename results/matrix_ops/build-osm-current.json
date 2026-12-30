@@ -1,0 +1,28 @@
+{
+ "name": "matrix_ops/build-osm-current",
+ "headline": {
+  "s": 42.73,
+  "peak_gb": 2.422
+ },
+ "tables": {
+  "stages": [
+   {
+    "stage": "streets extract",
+    "s": 42.73,
+    "cpu_s": 58.3511,
+    "load": 2.8872
+   }
+  ]
+ },
+ "stamp": {
+  "script": "matrix_ops.py",
+  "argv": [
+   "build",
+   "osm",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "ca73e90-dirty",
+  "time": "2026-12-24T20:13:07"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "name": "rer_e_mantes",
+ "headline": {
+  "trains": {
+   "from Paris": 51,
+   "to Paris": 55
+  },
+  "copies": 15,
+  "les_mureaux_trains_added": 18,
+  "line_j_trains_taken_out": 61,
+  "poissy_trains_per_hour_both_ways": {
+   "today, line J": {
+    "7": 5,
+    "8": 5,
+    "12": 4,
+    "17": 4,
+    "18": 5
+   },
+   "2027": {
+    "7": 5,
+    "8": 5,
+    "12": 6,
+    "17": 6,
+    "18": 5
+   }
+  },
+  "minutes": {
+   "Mantes-la-Jolie - La Défense, to Paris, semi-direct": [
+    48.7,
+    40
+   ],
+   "Mantes-la-Jolie - La Défense, to Paris, all stops": [
+    56.0,
+    40
+   ],
+   "Mantes-la-Jolie - La Défense, from Paris, semi-direct": [
+    48.8,
+    40
+   ],
+   "Mantes-la-Jolie - La Défense, from Paris, all stops": [
+    55.3,
+    40
+   ],
+   "Mantes-la-Jolie - Haussmann Saint-Lazare, to Paris, semi-direct": [
+    56.2,
+    48
+   ],
+   "Mantes-la-Jolie - Haussmann Saint-Lazare, to Paris, all stops": [
+    63.7,
+    48
+   ],
+   "Mantes-la-Jolie - Haussmann Saint-Lazare, from Paris, semi-direct": [
+    56.5,
+    48
+   ],
+   "Mantes-la-Jolie - Haussmann Saint-Lazare, from Paris, all stops": [
+    62.8,
+    48
+   ],
+   "Poissy - Haussmann Saint-Lazare, to Paris, all stops": [
+    24.2,
+    22
+   ],
+   "Poissy - Haussmann Saint-Lazare, from Paris, all stops": [
+    23.7,
+    22
+   ],
+   "Les Mureaux - Haussmann Saint-Lazare, to Paris, semi-direct": [
+    35.7,
+    34
+   ],
+   "Les Mureaux - Haussmann Saint-Lazare, to Paris, all stops": [
+    42.0,
+    34
+   ],
+   "Les Mureaux - Haussmann Saint-Lazare, from Paris, semi-direct": [
+    36.5,
+    34
+   ],
+   "Les Mureaux - Haussmann Saint-Lazare, from Paris, all stops": [
+    41.8,
+    34
+   ]
+  },
+  "to_paris_at_nanterre_7h": {
+   "today": 16,
+   "2027": 16,
+   "2030": 22
+  },
+  "link": {
+   "km": 3.95,
+   "minutes_taken": 4.0,
+   "by the legs of RER E": 4.4,
+   "by the legs of line J": 3.7,
+   "by the legs of both": 3.9
+  }
+ },
+ "tables": {},
+ "stamp": {
+  "script": "rer_e_check.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "c4780e7-dirty",
+  "time": "2026-12-24T19:09:12"
+ }
+}

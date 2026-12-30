@@ -1,0 +1,1262 @@
+{
+ "name": "matrix_ops/city_speed",
+ "headline": {
+  "four_cities_seconds": {
+   "current": 63.42,
+   "current-stepfree": 49.02,
+   "gpe2031": 65.37
+  },
+  "four_cities_seconds_logs_2026-12-23": {
+   "current": 595,
+   "gpe2031": 668,
+   "current-stepfree": 450
+  },
+  "cities": {
+   "compared_with_the_present_script_run_again": 6,
+   "compared_with_the_files_of_2026-12-23": 6,
+   "different": 0
+  }
+ },
+ "tables": {
+  "runs": [
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "45",
+    "seconds": 52.58,
+    "peak_resident_gb": 4.4326,
+    "peak_with_gpu_gb": 8.9739
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "90",
+    "seconds": 298.58,
+    "peak_resident_gb": 5.7459,
+    "peak_with_gpu_gb": 12.3756
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "45",
+    "seconds": 25.83,
+    "peak_resident_gb": 4.863,
+    "peak_with_gpu_gb": 8.0338
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "60",
+    "seconds": 58.2,
+    "peak_resident_gb": 5.2426,
+    "peak_with_gpu_gb": 8.5405
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "45",
+    "seconds": 45.63,
+    "peak_resident_gb": 4.8418,
+    "peak_with_gpu_gb": 8.9658
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "60",
+    "seconds": 100.97,
+    "peak_resident_gb": 4.8782,
+    "peak_with_gpu_gb": 9.423
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "seconds": 63.42,
+    "peak_resident_gb": 3.2727,
+    "peak_with_gpu_gb": 4.8192
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "seconds": 49.02,
+    "peak_resident_gb": 2.6418,
+    "peak_with_gpu_gb": 3.7421
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "seconds": 65.37,
+    "peak_resident_gb": 3.3324,
+    "peak_with_gpu_gb": 4.9175
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "seconds": 15.56,
+    "peak_resident_gb": 2.5115,
+    "peak_with_gpu_gb": 2.7212
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "seconds": 39.38,
+    "peak_resident_gb": 3.6271,
+    "peak_with_gpu_gb": 4.9597
+   }
+  ],
+  "stages": [
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "imports",
+    "seconds": 4.98
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "Matrix()",
+    "seconds": 0.67
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "hub_cells",
+    "seconds": 0.05
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "around",
+    "seconds": 6.64
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "ball",
+    "seconds": 2.77
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "conflict_pop (in peel)",
+    "seconds": 0.26
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "peel",
+    "seconds": 1.38
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "improve",
+    "seconds": 1.17
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "near_misses",
+    "seconds": 1.23
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "bundle opened",
+    "seconds": 3.0
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "matrix_rows",
+    "seconds": 28.08
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "whole process",
+    "seconds": 52.38
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "imports",
+    "seconds": 0.61
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "Matrix()",
+    "seconds": 0.19
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "hub_cells",
+    "seconds": 0.05
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "around",
+    "seconds": 40.57
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "ball",
+    "seconds": 7.56
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "conflict_pop (in peel)",
+    "seconds": 6.19
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "peel",
+    "seconds": 25.61
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "improve",
+    "seconds": 11.8
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "near_misses",
+    "seconds": 3.63
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "bundle opened",
+    "seconds": 2.68
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "matrix_rows",
+    "seconds": 190.64
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "whole process",
+    "seconds": 298.23
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "45",
+    "stage": "imports",
+    "seconds": 0.36
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "45",
+    "stage": "Matrix()",
+    "seconds": 0.13
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "45",
+    "stage": "hub_cells",
+    "seconds": 0.04
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "45",
+    "stage": "around",
+    "seconds": 5.11
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "45",
+    "stage": "ball",
+    "seconds": 2.25
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "45",
+    "stage": "conflict_pop (in peel)",
+    "seconds": 0.16
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "45",
+    "stage": "peel",
+    "seconds": 0.94
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "45",
+    "stage": "improve",
+    "seconds": 1.31
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "45",
+    "stage": "near_misses",
+    "seconds": 0.84
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "45",
+    "stage": "bundle opened",
+    "seconds": 1.76
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "45",
+    "stage": "matrix_rows",
+    "seconds": 11.57
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "45",
+    "stage": "whole process",
+    "seconds": 25.64
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "60",
+    "stage": "imports",
+    "seconds": 0.37
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "60",
+    "stage": "Matrix()",
+    "seconds": 0.13
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "60",
+    "stage": "hub_cells",
+    "seconds": 0.04
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "60",
+    "stage": "around",
+    "seconds": 10.73
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "60",
+    "stage": "ball",
+    "seconds": 3.25
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "60",
+    "stage": "conflict_pop (in peel)",
+    "seconds": 0.85
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "60",
+    "stage": "peel",
+    "seconds": 4.64
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "60",
+    "stage": "improve",
+    "seconds": 2.36
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "60",
+    "stage": "near_misses",
+    "seconds": 1.35
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "60",
+    "stage": "bundle opened",
+    "seconds": 1.8
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "60",
+    "stage": "matrix_rows",
+    "seconds": 30.85
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "current-stepfree",
+    "minutes": "60",
+    "stage": "whole process",
+    "seconds": 58.02
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "45",
+    "stage": "imports",
+    "seconds": 1.0
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "45",
+    "stage": "Matrix()",
+    "seconds": 0.25
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "45",
+    "stage": "hub_cells",
+    "seconds": 0.05
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "45",
+    "stage": "around",
+    "seconds": 5.88
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "45",
+    "stage": "ball",
+    "seconds": 2.35
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "45",
+    "stage": "conflict_pop (in peel)",
+    "seconds": 0.26
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "45",
+    "stage": "peel",
+    "seconds": 1.43
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "45",
+    "stage": "improve",
+    "seconds": 1.0
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "45",
+    "stage": "near_misses",
+    "seconds": 1.06
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "45",
+    "stage": "bundle opened",
+    "seconds": 2.79
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "45",
+    "stage": "matrix_rows",
+    "seconds": 27.45
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "45",
+    "stage": "whole process",
+    "seconds": 45.32
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "60",
+    "stage": "imports",
+    "seconds": 0.32
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "60",
+    "stage": "Matrix()",
+    "seconds": 0.12
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "60",
+    "stage": "hub_cells",
+    "seconds": 0.04
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "60",
+    "stage": "around",
+    "seconds": 14.26
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "60",
+    "stage": "ball",
+    "seconds": 4.04
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "60",
+    "stage": "conflict_pop (in peel)",
+    "seconds": 1.28
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "60",
+    "stage": "peel",
+    "seconds": 6.41
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "60",
+    "stage": "improve",
+    "seconds": 3.45
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "60",
+    "stage": "near_misses",
+    "seconds": 1.66
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "60",
+    "stage": "bundle opened",
+    "seconds": 2.65
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "60",
+    "stage": "matrix_rows",
+    "seconds": 63.75
+   },
+   {
+    "script": "present (cd9d6fa)",
+    "network": "gpe2031",
+    "minutes": "60",
+    "stage": "whole process",
+    "seconds": 100.78
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "imports",
+    "seconds": 0.61
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "Matrix()",
+    "seconds": 0.17
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "hub_cells",
+    "seconds": 0.13
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "read_conflicts",
+    "seconds": 17.97
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "of_seeds",
+    "seconds": 8.13
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "weigh",
+    "seconds": 2.35
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "peel",
+    "seconds": 12.28
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "improve",
+    "seconds": 18.41
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "near_misses",
+    "seconds": 10.1
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "bundle opened",
+    "seconds": 2.83
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "centre_access",
+    "seconds": 3.3
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "cell_walks",
+    "seconds": 3.14
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "_matrix_egress",
+    "seconds": 0.67
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "pass, run",
+    "seconds": 14.95
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "matrix_rows",
+    "seconds": 2.15
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "pass, searched again",
+    "seconds": 2.15
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "pass, whole call",
+    "seconds": 17.15
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current",
+    "minutes": "45-60-75-90",
+    "stage": "whole process",
+    "seconds": 63.28
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "imports",
+    "seconds": 0.32
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "Matrix()",
+    "seconds": 0.13
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "hub_cells",
+    "seconds": 0.1
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "read_conflicts",
+    "seconds": 12.97
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "of_seeds",
+    "seconds": 6.31
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "weigh",
+    "seconds": 1.27
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "peel",
+    "seconds": 8.15
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "improve",
+    "seconds": 14.35
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "near_misses",
+    "seconds": 6.89
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "bundle opened",
+    "seconds": 1.69
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "centre_access",
+    "seconds": 3.34
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "cell_walks",
+    "seconds": 2.83
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "_matrix_egress",
+    "seconds": 0.5
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "pass, run",
+    "seconds": 10.9
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "matrix_rows",
+    "seconds": 3.62
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "pass, searched again",
+    "seconds": 3.62
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "pass, whole call",
+    "seconds": 14.59
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "current-stepfree",
+    "minutes": "45-60-75-90",
+    "stage": "whole process",
+    "seconds": 48.85
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "imports",
+    "seconds": 0.34
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "Matrix()",
+    "seconds": 0.12
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "hub_cells",
+    "seconds": 0.1
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "read_conflicts",
+    "seconds": 17.05
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "of_seeds",
+    "seconds": 8.33
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "weigh",
+    "seconds": 1.9
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "peel",
+    "seconds": 11.4
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "improve",
+    "seconds": 20.56
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "near_misses",
+    "seconds": 8.99
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "bundle opened",
+    "seconds": 2.74
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "centre_access",
+    "seconds": 3.5
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "cell_walks",
+    "seconds": 3.13
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "_matrix_egress",
+    "seconds": 0.75
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "pass, run",
+    "seconds": 16.56
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "matrix_rows",
+    "seconds": 2.0
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "pass, searched again",
+    "seconds": 2.0
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "pass, whole call",
+    "seconds": 18.63
+   },
+   {
+    "script": "new (0fce658)",
+    "network": "gpe2031",
+    "minutes": "45-60-75-90",
+    "stage": "whole process",
+    "seconds": 65.23
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "imports",
+    "seconds": 0.95
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "Matrix()",
+    "seconds": 0.21
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "hub_cells",
+    "seconds": 0.05
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "read_conflicts",
+    "seconds": 2.6
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "of_seeds",
+    "seconds": 1.17
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "weigh",
+    "seconds": 0.04
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "peel",
+    "seconds": 0.3
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "improve",
+    "seconds": 1.49
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "near_misses",
+    "seconds": 1.48
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "bundle opened",
+    "seconds": 2.59
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "centre_access",
+    "seconds": 1.43
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "cell_walks",
+    "seconds": 1.44
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "_matrix_egress",
+    "seconds": 0.2
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "pass, run",
+    "seconds": 5.78
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "matrix_rows",
+    "seconds": 0.57
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "pass, searched again",
+    "seconds": 0.57
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "pass, whole call",
+    "seconds": 6.35
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "45",
+    "stage": "whole process",
+    "seconds": 15.41
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "imports",
+    "seconds": 0.26
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "Matrix()",
+    "seconds": 0.12
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "hub_cells",
+    "seconds": 0.04
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "read_conflicts",
+    "seconds": 5.4
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "of_seeds",
+    "seconds": 2.63
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "weigh",
+    "seconds": 0.83
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "peel",
+    "seconds": 5.94
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "improve",
+    "seconds": 7.52
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "near_misses",
+    "seconds": 2.85
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "bundle opened",
+    "seconds": 2.21
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "centre_access",
+    "seconds": 3.19
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "cell_walks",
+    "seconds": 3.04
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "_matrix_egress",
+    "seconds": 0.66
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "pass, run",
+    "seconds": 14.74
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "matrix_rows",
+    "seconds": 2.02
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "pass, searched again",
+    "seconds": 2.02
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "pass, whole call",
+    "seconds": 16.82
+   },
+   {
+    "script": "new, one budget (3f44d5f)",
+    "network": "current",
+    "minutes": "90",
+    "stage": "whole process",
+    "seconds": 39.24
+   }
+  ]
+ },
+ "stamp": {
+  "script": "one_hour_city.py",
+  "argv": [
+   "--minutes",
+   "45",
+   "60",
+   "75",
+   "90"
+  ],
+  "scenario": "current",
+  "commit": "0a0be1c-dirty",
+  "time": "2026-12-25T14:16:45",
+  "note": "Four threads, other light work on the machine, one run each. Stages on several threads are added up."
+ }
+}

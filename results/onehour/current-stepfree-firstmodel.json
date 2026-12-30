@@ -1,0 +1,27 @@
+{
+ "name": "onehour/current-stepfree-firstmodel",
+ "headline": {
+  "minutes": 60,
+  "residents": 1935000.0,
+  "share": 0.163,
+  "jobs": 2030000.0,
+  "cells": 2713,
+  "cells_jobs_only": 203,
+  "cells_empty_neighbours": 83,
+  "best_seed": "Châtelet - Les Halles",
+  "near_miss_residents": {
+   "1-1 min": 169000.0,
+   "2-5 min": 762000.0,
+   "6-15 min": 2353000.0
+  }
+ },
+ "tables": {},
+ "stamp": {
+  "script": "-",
+  "argv": [],
+  "scenario": "current",
+  "commit": "649503e-dirty",
+  "time": "2026-12-07T14:28:54",
+  "source": "first step-free model (OSM without steps), commit 649503e; figures from the run log, rounded as printed"
+ }
+}

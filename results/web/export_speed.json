@@ -1,0 +1,2648 @@
+{
+ "name": "web/export_speed",
+ "headline": {
+  "before: cold": 329.8,
+  "before: warm, full": 68.0,
+  "before: update, nothing changed": 1.1,
+  "before: update, a template": 4.5,
+  "before: update, worker.js": 4.8,
+  "before: update, tab_layers.py": 68.1,
+  "before: update, a one-hour city": 67.9,
+  "before: update, web_master.py": 68.1,
+  "before: exact, after a published export": 251.9,
+  "before: exact, warm, full": 67.3,
+  "after: cold": 296.0,
+  "after: warm, full": 34.2,
+  "after: update, nothing changed": 1.0,
+  "after: update, a template": 2.7,
+  "after: update, worker.js": 2.8,
+  "after: update, tab_layers.py": 6.1,
+  "after: update, a one-hour city": 6.0,
+  "after: update, web_master.py": 25.2,
+  "after: exact, cold": 330.6,
+  "after: exact, after a published export": 31.1,
+  "after: exact, warm, full": 29.6,
+  "after: cold, 4 jobs": 104.4
+ },
+ "tables": {
+  "runs": [
+   {
+    "label": "before: cold",
+    "wall_s": 329.7892,
+    "cpu_s": 327.0726,
+    "peak_rss_gb": 6.789,
+    "brotli_files": 5980,
+    "brotli_mb_in": 321.7356,
+    "exact": false,
+    "full": true,
+    "cold": true,
+    "jobs": 1,
+    "touch": "",
+    "commit": "988a378"
+   },
+   {
+    "label": "before: warm, full",
+    "wall_s": 67.9545,
+    "cpu_s": 64.6501,
+    "peak_rss_gb": 6.4437,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": true,
+    "cold": false,
+    "jobs": 1,
+    "touch": "",
+    "commit": "988a378"
+   },
+   {
+    "label": "before: update, nothing changed",
+    "wall_s": 1.0717,
+    "cpu_s": 1.0908,
+    "peak_rss_gb": 0.5341,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": false,
+    "cold": false,
+    "jobs": 1,
+    "touch": "",
+    "commit": "988a378"
+   },
+   {
+    "label": "before: update, a template",
+    "wall_s": 4.5099,
+    "cpu_s": 4.5129,
+    "peak_rss_gb": 1.0534,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": false,
+    "cold": false,
+    "jobs": 1,
+    "touch": "src/idf_transit/templates/map/90-controls.js",
+    "commit": "988a378"
+   },
+   {
+    "label": "before: update, worker.js",
+    "wall_s": 4.8023,
+    "cpu_s": 4.6679,
+    "peak_rss_gb": 1.05,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": false,
+    "cold": false,
+    "jobs": 1,
+    "touch": "src/idf_transit/templates/web/worker.js",
+    "commit": "988a378"
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "wall_s": 68.0882,
+    "cpu_s": 64.9265,
+    "peak_rss_gb": 6.1678,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": false,
+    "cold": false,
+    "jobs": 1,
+    "touch": "src/idf_transit/tab_layers.py",
+    "commit": "988a378"
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "wall_s": 67.8715,
+    "cpu_s": 64.7536,
+    "peak_rss_gb": 5.7265,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": false,
+    "cold": false,
+    "jobs": 1,
+    "touch": "onehour/current",
+    "commit": "988a378"
+   },
+   {
+    "label": "before: update, web_master.py",
+    "wall_s": 68.1079,
+    "cpu_s": 65.1578,
+    "peak_rss_gb": 5.6767,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": false,
+    "cold": false,
+    "jobs": 1,
+    "touch": "src/idf_transit/web_master.py",
+    "commit": "988a378"
+   },
+   {
+    "label": "before: exact, after a published export",
+    "wall_s": 251.8762,
+    "cpu_s": 249.2348,
+    "peak_rss_gb": 5.9354,
+    "brotli_files": 5811,
+    "brotli_mb_in": 159.8479,
+    "exact": true,
+    "full": true,
+    "cold": false,
+    "jobs": 1,
+    "touch": "",
+    "commit": "988a378"
+   },
+   {
+    "label": "before: exact, warm, full",
+    "wall_s": 67.2698,
+    "cpu_s": 64.5512,
+    "peak_rss_gb": 6.1933,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": true,
+    "full": true,
+    "cold": false,
+    "jobs": 1,
+    "touch": "",
+    "commit": "988a378"
+   },
+   {
+    "label": "after: cold",
+    "wall_s": 296.0425,
+    "cpu_s": 293.8745,
+    "peak_rss_gb": 5.4257,
+    "brotli_files": 5980,
+    "brotli_mb_in": 321.7356,
+    "exact": false,
+    "full": true,
+    "cold": true,
+    "jobs": 1,
+    "touch": "",
+    "commit": "f6b13fe"
+   },
+   {
+    "label": "after: warm, full",
+    "wall_s": 34.191,
+    "cpu_s": 32.2059,
+    "peak_rss_gb": 4.2022,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": true,
+    "cold": false,
+    "jobs": 1,
+    "touch": "",
+    "commit": "f6b13fe"
+   },
+   {
+    "label": "after: update, nothing changed",
+    "wall_s": 1.0346,
+    "cpu_s": 1.0533,
+    "peak_rss_gb": 0.5254,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": false,
+    "cold": false,
+    "jobs": 1,
+    "touch": "",
+    "commit": "f6b13fe"
+   },
+   {
+    "label": "after: update, a template",
+    "wall_s": 2.7206,
+    "cpu_s": 2.7367,
+    "peak_rss_gb": 0.8124,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": false,
+    "cold": false,
+    "jobs": 1,
+    "touch": "src/idf_transit/templates/map/90-controls.js",
+    "commit": "f6b13fe"
+   },
+   {
+    "label": "after: update, worker.js",
+    "wall_s": 2.7597,
+    "cpu_s": 2.675,
+    "peak_rss_gb": 0.8358,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": false,
+    "cold": false,
+    "jobs": 1,
+    "touch": "src/idf_transit/templates/web/worker.js",
+    "commit": "f6b13fe"
+   },
+   {
+    "label": "after: update, tab_layers.py",
+    "wall_s": 6.0655,
+    "cpu_s": 6.2553,
+    "peak_rss_gb": 0.8286,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": false,
+    "cold": false,
+    "jobs": 1,
+    "touch": "src/idf_transit/tab_layers.py",
+    "commit": "f6b13fe"
+   },
+   {
+    "label": "after: update, a one-hour city",
+    "wall_s": 6.0282,
+    "cpu_s": 6.2307,
+    "peak_rss_gb": 0.8258,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": false,
+    "cold": false,
+    "jobs": 1,
+    "touch": "onehour/current",
+    "commit": "f6b13fe"
+   },
+   {
+    "label": "after: update, web_master.py",
+    "wall_s": 25.1911,
+    "cpu_s": 23.8157,
+    "peak_rss_gb": 4.9364,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": false,
+    "full": false,
+    "cold": false,
+    "jobs": 1,
+    "touch": "src/idf_transit/web_master.py",
+    "commit": "f6b13fe"
+   },
+   {
+    "label": "after: exact, cold",
+    "wall_s": 330.6399,
+    "cpu_s": 329.4509,
+    "peak_rss_gb": 5.5296,
+    "brotli_files": 5980,
+    "brotli_mb_in": 321.7356,
+    "exact": true,
+    "full": true,
+    "cold": true,
+    "jobs": 1,
+    "touch": "",
+    "commit": "f6b13fe"
+   },
+   {
+    "label": "after: exact, after a published export",
+    "wall_s": 31.0735,
+    "cpu_s": 28.6171,
+    "peak_rss_gb": 5.6915,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": true,
+    "full": true,
+    "cold": false,
+    "jobs": 1,
+    "touch": "",
+    "commit": "f6b13fe"
+   },
+   {
+    "label": "after: exact, warm, full",
+    "wall_s": 29.5669,
+    "cpu_s": 28.3762,
+    "peak_rss_gb": 5.397,
+    "brotli_files": 0,
+    "brotli_mb_in": 0.0,
+    "exact": true,
+    "full": true,
+    "cold": false,
+    "jobs": 1,
+    "touch": "",
+    "commit": "f6b13fe"
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "wall_s": 104.3581,
+    "cpu_s": 304.354,
+    "peak_rss_gb": 5.4199,
+    "brotli_files": 5980,
+    "brotli_mb_in": 321.7356,
+    "exact": false,
+    "full": true,
+    "cold": true,
+    "jobs": 4,
+    "touch": "",
+    "commit": "f6b13fe"
+   }
+  ],
+  "stages": [
+   {
+    "label": "before: cold",
+    "stage": "static_site.export_master",
+    "wall_s": 293.8071,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "web_master.build",
+    "wall_s": 54.1982,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "static_site._put_days",
+    "wall_s": 44.2001,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "static_site._layers",
+    "wall_s": 31.3274,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "web_master._pairs",
+    "wall_s": 24.0398,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "web_master._egress",
+    "wall_s": 23.1621,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "web_master._patterns",
+    "wall_s": 5.2206,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.1329,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "static_site._page",
+    "wall_s": 3.0067,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "static_site.master_blocks",
+    "wall_s": 2.5444,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "web_master._cells",
+    "wall_s": 1.0072,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "static_site.master_planner",
+    "wall_s": 0.9136,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7451,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "static_site.write_version",
+    "wall_s": 0.4365,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "web_master._vertices",
+    "wall_s": 0.4258,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "static_site._outputs",
+    "wall_s": 0.3767,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.3759,
+    "calls": 24
+   },
+   {
+    "label": "before: cold",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.3255,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "web_master._stops",
+    "wall_s": 0.2346,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.2213,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "static_site._engine",
+    "wall_s": 0.2124,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.1428,
+    "calls": 2
+   },
+   {
+    "label": "before: cold",
+    "stage": "web_master._members",
+    "wall_s": 0.1053,
+    "calls": 1
+   },
+   {
+    "label": "before: cold",
+    "stage": "station_pages.write",
+    "wall_s": 0.0895,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "static_site.export_master",
+    "wall_s": 59.0618,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "web_master.build",
+    "wall_s": 53.4813,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "web_master._pairs",
+    "wall_s": 23.678,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "web_master._egress",
+    "wall_s": 22.8472,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "web_master._patterns",
+    "wall_s": 5.183,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "static_site._layers",
+    "wall_s": 4.005,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.1401,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "static_site._page",
+    "wall_s": 3.104,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "static_site.master_blocks",
+    "wall_s": 2.497,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "web_master._cells",
+    "wall_s": 0.9887,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "static_site.master_planner",
+    "wall_s": 0.9231,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7467,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "static_site.write_version",
+    "wall_s": 0.4571,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "web_master._vertices",
+    "wall_s": 0.4243,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "static_site._brotli_prune",
+    "wall_s": 0.4156,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "static_site._outputs",
+    "wall_s": 0.3922,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.3469,
+    "calls": 24
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.3221,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "web_master._stops",
+    "wall_s": 0.2249,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.221,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "static_site._engine",
+    "wall_s": 0.2117,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.1551,
+    "calls": 2
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "web_master._members",
+    "wall_s": 0.1325,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "station_pages.write",
+    "wall_s": 0.098,
+    "calls": 1
+   },
+   {
+    "label": "before: warm, full",
+    "stage": "static_site._put_days",
+    "wall_s": 0.0708,
+    "calls": 1
+   },
+   {
+    "label": "before: update, nothing changed",
+    "stage": "static_site._update_plan",
+    "wall_s": 0.407,
+    "calls": 1
+   },
+   {
+    "label": "before: update, nothing changed",
+    "stage": "static_site._outputs",
+    "wall_s": 0.3692,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a template",
+    "stage": "static_site._page",
+    "wall_s": 3.0027,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a template",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7936,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a template",
+    "stage": "static_site._outputs",
+    "wall_s": 0.7664,
+    "calls": 2
+   },
+   {
+    "label": "before: update, a template",
+    "stage": "static_site.write_version",
+    "wall_s": 0.4524,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a template",
+    "stage": "static_site._update_plan",
+    "wall_s": 0.402,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a template",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.2302,
+    "calls": 1
+   },
+   {
+    "label": "before: update, worker.js",
+    "stage": "static_site._page",
+    "wall_s": 3.1412,
+    "calls": 1
+   },
+   {
+    "label": "before: update, worker.js",
+    "stage": "webmap.live_page",
+    "wall_s": 0.8105,
+    "calls": 1
+   },
+   {
+    "label": "before: update, worker.js",
+    "stage": "static_site._outputs",
+    "wall_s": 0.8071,
+    "calls": 2
+   },
+   {
+    "label": "before: update, worker.js",
+    "stage": "static_site.write_version",
+    "wall_s": 0.4681,
+    "calls": 1
+   },
+   {
+    "label": "before: update, worker.js",
+    "stage": "static_site._update_plan",
+    "wall_s": 0.4356,
+    "calls": 1
+   },
+   {
+    "label": "before: update, worker.js",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.2445,
+    "calls": 1
+   },
+   {
+    "label": "before: update, worker.js",
+    "stage": "static_site._engine",
+    "wall_s": 0.0962,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "static_site.export_master",
+    "wall_s": 59.2162,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "web_master.build",
+    "wall_s": 53.6079,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "web_master._pairs",
+    "wall_s": 23.5925,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "web_master._egress",
+    "wall_s": 23.0427,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "web_master._patterns",
+    "wall_s": 5.2038,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "static_site._layers",
+    "wall_s": 3.9975,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.1421,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "static_site._page",
+    "wall_s": 3.057,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "static_site.master_blocks",
+    "wall_s": 2.5328,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "web_master._cells",
+    "wall_s": 0.9992,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "static_site.master_planner",
+    "wall_s": 0.924,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "static_site._outputs",
+    "wall_s": 0.7812,
+    "calls": 2
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7445,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "static_site.write_version",
+    "wall_s": 0.4552,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "web_master._vertices",
+    "wall_s": 0.427,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "static_site._update_plan",
+    "wall_s": 0.4259,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.3358,
+    "calls": 24
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.3065,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.2367,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "web_master._stops",
+    "wall_s": 0.2092,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "static_site._engine",
+    "wall_s": 0.2013,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.1527,
+    "calls": 2
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "web_master._members",
+    "wall_s": 0.1308,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "station_pages.write",
+    "wall_s": 0.0863,
+    "calls": 1
+   },
+   {
+    "label": "before: update, tab_layers.py",
+    "stage": "static_site._put_days",
+    "wall_s": 0.0683,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "static_site.export_master",
+    "wall_s": 59.3969,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "web_master.build",
+    "wall_s": 53.9598,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "web_master._pairs",
+    "wall_s": 23.8816,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "web_master._egress",
+    "wall_s": 23.116,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "web_master._patterns",
+    "wall_s": 5.1894,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "static_site._layers",
+    "wall_s": 3.9594,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "static_site._page",
+    "wall_s": 3.1186,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.105,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "static_site.master_blocks",
+    "wall_s": 2.4883,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "web_master._cells",
+    "wall_s": 0.997,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "static_site.master_planner",
+    "wall_s": 0.9244,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7522,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "static_site.write_version",
+    "wall_s": 0.4361,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "web_master._vertices",
+    "wall_s": 0.4188,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "static_site._outputs",
+    "wall_s": 0.3793,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.3368,
+    "calls": 24
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.308,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.2629,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "web_master._stops",
+    "wall_s": 0.2253,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "static_site._engine",
+    "wall_s": 0.2036,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.1397,
+    "calls": 2
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "web_master._members",
+    "wall_s": 0.1292,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "station_pages.write",
+    "wall_s": 0.0888,
+    "calls": 1
+   },
+   {
+    "label": "before: update, a one-hour city",
+    "stage": "static_site._put_days",
+    "wall_s": 0.0639,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "static_site.export_master",
+    "wall_s": 59.2746,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "web_master.build",
+    "wall_s": 53.8603,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "web_master._pairs",
+    "wall_s": 23.8544,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "web_master._egress",
+    "wall_s": 22.993,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "web_master._patterns",
+    "wall_s": 5.2482,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "static_site._layers",
+    "wall_s": 3.9622,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.1125,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "static_site._page",
+    "wall_s": 3.0557,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "static_site.master_blocks",
+    "wall_s": 2.4819,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "web_master._cells",
+    "wall_s": 0.9902,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "static_site.master_planner",
+    "wall_s": 0.9222,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "static_site._outputs",
+    "wall_s": 0.795,
+    "calls": 2
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7464,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "static_site._update_plan",
+    "wall_s": 0.4483,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "static_site.write_version",
+    "wall_s": 0.4472,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "web_master._vertices",
+    "wall_s": 0.427,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.3299,
+    "calls": 24
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.3096,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.2494,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "web_master._stops",
+    "wall_s": 0.2129,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "static_site._engine",
+    "wall_s": 0.2015,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.1389,
+    "calls": 2
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "web_master._members",
+    "wall_s": 0.1318,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "station_pages.write",
+    "wall_s": 0.0827,
+    "calls": 1
+   },
+   {
+    "label": "before: update, web_master.py",
+    "stage": "static_site._put_days",
+    "wall_s": 0.0646,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "static_site.export_master",
+    "wall_s": 243.6204,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "web_master.build",
+    "wall_s": 53.6555,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "web_master._pairs",
+    "wall_s": 23.6228,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "web_master._egress",
+    "wall_s": 23.0848,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "web_master._patterns",
+    "wall_s": 5.1774,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "static_site._layers",
+    "wall_s": 3.9533,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.1029,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "static_site._page",
+    "wall_s": 2.9881,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "static_site.master_blocks",
+    "wall_s": 2.4356,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "web_master._cells",
+    "wall_s": 0.9953,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "static_site.master_planner",
+    "wall_s": 0.9238,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7415,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "web_master._vertices",
+    "wall_s": 0.423,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "static_site.write_version",
+    "wall_s": 0.4121,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "static_site._outputs",
+    "wall_s": 0.3557,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.3317,
+    "calls": 24
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.3163,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.2389,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "web_master._stops",
+    "wall_s": 0.2208,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "static_site._engine",
+    "wall_s": 0.2033,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.1499,
+    "calls": 2
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "web_master._members",
+    "wall_s": 0.1279,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "station_pages.write",
+    "wall_s": 0.0793,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, after a published export",
+    "stage": "static_site._put_days",
+    "wall_s": 0.0737,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "static_site.export_master",
+    "wall_s": 58.9014,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "web_master.build",
+    "wall_s": 53.731,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "web_master._pairs",
+    "wall_s": 23.8099,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "web_master._egress",
+    "wall_s": 22.9025,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "web_master._patterns",
+    "wall_s": 5.2378,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "static_site._layers",
+    "wall_s": 3.9436,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.089,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "static_site._page",
+    "wall_s": 3.0632,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "static_site.master_blocks",
+    "wall_s": 2.5138,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "web_master._cells",
+    "wall_s": 0.9932,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "static_site.master_planner",
+    "wall_s": 0.9312,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7417,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "static_site.write_version",
+    "wall_s": 0.4549,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "web_master._vertices",
+    "wall_s": 0.4299,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "static_site._outputs",
+    "wall_s": 0.3931,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.3326,
+    "calls": 24
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.31,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "web_master._stops",
+    "wall_s": 0.2247,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.2182,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "static_site._engine",
+    "wall_s": 0.2009,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.1408,
+    "calls": 2
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "web_master._members",
+    "wall_s": 0.1313,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "station_pages.write",
+    "wall_s": 0.0895,
+    "calls": 1
+   },
+   {
+    "label": "before: exact, warm, full",
+    "stage": "static_site._put_days",
+    "wall_s": 0.0658,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "static_site.export_master",
+    "wall_s": 258.7786,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "static_site._put_days",
+    "wall_s": 44.8357,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "static_site._layers",
+    "wall_s": 33.8872,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "web_master.build",
+    "wall_s": 18.1337,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "web_master._egress",
+    "wall_s": 10.1913,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "web_master._pairs",
+    "wall_s": 3.695,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.1987,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "static_site.master_blocks",
+    "wall_s": 2.4952,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "web_master._patterns",
+    "wall_s": 2.4235,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "static_site._page",
+    "wall_s": 1.417,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "web_master._cells",
+    "wall_s": 1.0568,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "static_site.master_planner",
+    "wall_s": 0.9364,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "webmap.live_page",
+    "wall_s": 0.8559,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "static_site.write_version",
+    "wall_s": 0.7212,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "static_site._outputs",
+    "wall_s": 0.6421,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "web_master._vertices",
+    "wall_s": 0.4141,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.3147,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "static_site._engine",
+    "wall_s": 0.245,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.2346,
+    "calls": 24
+   },
+   {
+    "label": "after: cold",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.2274,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "web_master._stops",
+    "wall_s": 0.223,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.1418,
+    "calls": 2
+   },
+   {
+    "label": "after: cold",
+    "stage": "web_master._members",
+    "wall_s": 0.1289,
+    "calls": 1
+   },
+   {
+    "label": "after: cold",
+    "stage": "station_pages.write",
+    "wall_s": 0.1067,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "static_site.export_master",
+    "wall_s": 27.362,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "web_master.build",
+    "wall_s": 21.1217,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "web_master._egress",
+    "wall_s": 12.0312,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "web_master._pairs",
+    "wall_s": 4.3969,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "static_site._layers",
+    "wall_s": 4.1151,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.3116,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "static_site.master_blocks",
+    "wall_s": 3.0015,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "web_master._patterns",
+    "wall_s": 2.7126,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "static_site._page",
+    "wall_s": 1.3223,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "web_master._cells",
+    "wall_s": 1.0345,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "static_site.master_planner",
+    "wall_s": 1.0171,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "webmap.live_page",
+    "wall_s": 0.8207,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "web_master._vertices",
+    "wall_s": 0.4895,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "static_site.write_version",
+    "wall_s": 0.3452,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.3043,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "static_site._outputs",
+    "wall_s": 0.2749,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "web_master._stops",
+    "wall_s": 0.2732,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.2569,
+    "calls": 24
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.2497,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "static_site._engine",
+    "wall_s": 0.2101,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "web_master._members",
+    "wall_s": 0.1816,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.1478,
+    "calls": 2
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "station_pages.write",
+    "wall_s": 0.0879,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "static_site._brotli_prune",
+    "wall_s": 0.0717,
+    "calls": 1
+   },
+   {
+    "label": "after: warm, full",
+    "stage": "static_site._put_days",
+    "wall_s": 0.0703,
+    "calls": 1
+   },
+   {
+    "label": "after: update, nothing changed",
+    "stage": "static_site._update_plan",
+    "wall_s": 0.3246,
+    "calls": 1
+   },
+   {
+    "label": "after: update, nothing changed",
+    "stage": "static_site._outputs",
+    "wall_s": 0.283,
+    "calls": 1
+   },
+   {
+    "label": "after: update, a template",
+    "stage": "static_site._page",
+    "wall_s": 1.5668,
+    "calls": 1
+   },
+   {
+    "label": "after: update, a template",
+    "stage": "webmap.live_page",
+    "wall_s": 0.8338,
+    "calls": 1
+   },
+   {
+    "label": "after: update, a template",
+    "stage": "static_site._outputs",
+    "wall_s": 0.3653,
+    "calls": 2
+   },
+   {
+    "label": "after: update, a template",
+    "stage": "static_site._update_plan",
+    "wall_s": 0.3075,
+    "calls": 1
+   },
+   {
+    "label": "after: update, a template",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.2283,
+    "calls": 1
+   },
+   {
+    "label": "after: update, a template",
+    "stage": "static_site.write_version",
+    "wall_s": 0.1522,
+    "calls": 1
+   },
+   {
+    "label": "after: update, worker.js",
+    "stage": "static_site._page",
+    "wall_s": 1.558,
+    "calls": 1
+   },
+   {
+    "label": "after: update, worker.js",
+    "stage": "webmap.live_page",
+    "wall_s": 0.8099,
+    "calls": 1
+   },
+   {
+    "label": "after: update, worker.js",
+    "stage": "static_site._outputs",
+    "wall_s": 0.3513,
+    "calls": 2
+   },
+   {
+    "label": "after: update, worker.js",
+    "stage": "static_site._update_plan",
+    "wall_s": 0.288,
+    "calls": 1
+   },
+   {
+    "label": "after: update, worker.js",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.2294,
+    "calls": 1
+   },
+   {
+    "label": "after: update, worker.js",
+    "stage": "static_site.write_version",
+    "wall_s": 0.1565,
+    "calls": 1
+   },
+   {
+    "label": "after: update, worker.js",
+    "stage": "static_site._engine",
+    "wall_s": 0.0971,
+    "calls": 1
+   },
+   {
+    "label": "after: update, worker.js",
+    "stage": "station_pages.write",
+    "wall_s": 0.066,
+    "calls": 1
+   },
+   {
+    "label": "after: update, tab_layers.py",
+    "stage": "static_site._layers",
+    "wall_s": 3.7805,
+    "calls": 1
+   },
+   {
+    "label": "after: update, tab_layers.py",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.1014,
+    "calls": 1
+   },
+   {
+    "label": "after: update, tab_layers.py",
+    "stage": "static_site._page",
+    "wall_s": 1.1733,
+    "calls": 1
+   },
+   {
+    "label": "after: update, tab_layers.py",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7832,
+    "calls": 1
+   },
+   {
+    "label": "after: update, tab_layers.py",
+    "stage": "static_site._outputs",
+    "wall_s": 0.3513,
+    "calls": 2
+   },
+   {
+    "label": "after: update, tab_layers.py",
+    "stage": "static_site._update_plan",
+    "wall_s": 0.2871,
+    "calls": 1
+   },
+   {
+    "label": "after: update, tab_layers.py",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.2418,
+    "calls": 1
+   },
+   {
+    "label": "after: update, tab_layers.py",
+    "stage": "static_site.write_version",
+    "wall_s": 0.162,
+    "calls": 1
+   },
+   {
+    "label": "after: update, tab_layers.py",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.157,
+    "calls": 24
+   },
+   {
+    "label": "after: update, a one-hour city",
+    "stage": "static_site._layers",
+    "wall_s": 3.7351,
+    "calls": 1
+   },
+   {
+    "label": "after: update, a one-hour city",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.0923,
+    "calls": 1
+   },
+   {
+    "label": "after: update, a one-hour city",
+    "stage": "static_site._page",
+    "wall_s": 1.1406,
+    "calls": 1
+   },
+   {
+    "label": "after: update, a one-hour city",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7663,
+    "calls": 1
+   },
+   {
+    "label": "after: update, a one-hour city",
+    "stage": "static_site._outputs",
+    "wall_s": 0.3822,
+    "calls": 2
+   },
+   {
+    "label": "after: update, a one-hour city",
+    "stage": "static_site._update_plan",
+    "wall_s": 0.3176,
+    "calls": 1
+   },
+   {
+    "label": "after: update, a one-hour city",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.2298,
+    "calls": 1
+   },
+   {
+    "label": "after: update, a one-hour city",
+    "stage": "static_site.write_version",
+    "wall_s": 0.1601,
+    "calls": 1
+   },
+   {
+    "label": "after: update, a one-hour city",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.1211,
+    "calls": 24
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "static_site.export_master",
+    "wall_s": 23.9325,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "web_master.build",
+    "wall_s": 18.3738,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "web_master._egress",
+    "wall_s": 10.4733,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "web_master._pairs",
+    "wall_s": 3.6888,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "static_site.master_blocks",
+    "wall_s": 2.589,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "web_master._patterns",
+    "wall_s": 2.4622,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "web_master._cells",
+    "wall_s": 0.9933,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "static_site.master_planner",
+    "wall_s": 0.9355,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "static_site._outputs",
+    "wall_s": 0.453,
+    "calls": 2
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "web_master._vertices",
+    "wall_s": 0.4294,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "static_site.write_version",
+    "wall_s": 0.3111,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "static_site._update_plan",
+    "wall_s": 0.2874,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.2369,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "web_master._stops",
+    "wall_s": 0.2172,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.1402,
+    "calls": 2
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "web_master._members",
+    "wall_s": 0.1076,
+    "calls": 1
+   },
+   {
+    "label": "after: update, web_master.py",
+    "stage": "static_site._put_days",
+    "wall_s": 0.0633,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "static_site.export_master",
+    "wall_s": 296.0624,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "static_site._put_days",
+    "wall_s": 45.8975,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "static_site._layers",
+    "wall_s": 31.8374,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "web_master.build",
+    "wall_s": 18.01,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "web_master._egress",
+    "wall_s": 10.3496,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "web_master._pairs",
+    "wall_s": 3.4952,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.1536,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "static_site.master_blocks",
+    "wall_s": 2.6624,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "web_master._patterns",
+    "wall_s": 2.4458,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "static_site._page",
+    "wall_s": 1.2709,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "web_master._cells",
+    "wall_s": 0.9766,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "static_site.master_planner",
+    "wall_s": 0.9298,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7735,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "web_master._vertices",
+    "wall_s": 0.4206,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "static_site.write_version",
+    "wall_s": 0.3237,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.2966,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "static_site._outputs",
+    "wall_s": 0.262,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.2523,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.234,
+    "calls": 24
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "web_master._stops",
+    "wall_s": 0.2227,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "static_site._engine",
+    "wall_s": 0.1867,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.142,
+    "calls": 2
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "web_master._members",
+    "wall_s": 0.0968,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, cold",
+    "stage": "station_pages.write",
+    "wall_s": 0.0854,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "static_site.export_master",
+    "wall_s": 24.6125,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "web_master.build",
+    "wall_s": 19.4217,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "web_master._egress",
+    "wall_s": 11.3941,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "static_site._layers",
+    "wall_s": 3.9627,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "web_master._pairs",
+    "wall_s": 3.7487,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.1774,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "static_site.master_blocks",
+    "wall_s": 2.5092,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "web_master._patterns",
+    "wall_s": 2.4885,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "static_site._page",
+    "wall_s": 1.2618,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "web_master._cells",
+    "wall_s": 1.0075,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "static_site.master_planner",
+    "wall_s": 0.9253,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7668,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "web_master._vertices",
+    "wall_s": 0.4157,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "static_site.write_version",
+    "wall_s": 0.3317,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.3004,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "static_site._outputs",
+    "wall_s": 0.2662,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.2597,
+    "calls": 24
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "web_master._stops",
+    "wall_s": 0.2219,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.1959,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "static_site._engine",
+    "wall_s": 0.1888,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "web_master._members",
+    "wall_s": 0.1425,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.138,
+    "calls": 2
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "station_pages.write",
+    "wall_s": 0.0848,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, after a published export",
+    "stage": "static_site._put_days",
+    "wall_s": 0.0807,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "static_site.export_master",
+    "wall_s": 23.137,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "web_master.build",
+    "wall_s": 17.8928,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "web_master._egress",
+    "wall_s": 10.2993,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "static_site._layers",
+    "wall_s": 3.9272,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "web_master._pairs",
+    "wall_s": 3.4518,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.1842,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "static_site.master_blocks",
+    "wall_s": 2.5333,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "web_master._patterns",
+    "wall_s": 2.4154,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "static_site._page",
+    "wall_s": 1.2645,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "web_master._cells",
+    "wall_s": 0.9987,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "static_site.master_planner",
+    "wall_s": 0.9211,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7725,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "web_master._vertices",
+    "wall_s": 0.4197,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "static_site.write_version",
+    "wall_s": 0.3234,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.2992,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "static_site._outputs",
+    "wall_s": 0.2641,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.2372,
+    "calls": 24
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.2298,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "web_master._stops",
+    "wall_s": 0.2235,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "static_site._engine",
+    "wall_s": 0.1903,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.14,
+    "calls": 2
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "station_pages.write",
+    "wall_s": 0.0861,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "web_master._members",
+    "wall_s": 0.0831,
+    "calls": 1
+   },
+   {
+    "label": "after: exact, warm, full",
+    "stage": "static_site._put_days",
+    "wall_s": 0.0639,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "static_site.export_master",
+    "wall_s": 89.9398,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "web_master.build",
+    "wall_s": 18.1001,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "static_site._layers",
+    "wall_s": 11.5725,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "web_master._egress",
+    "wall_s": 10.3461,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "web_master._pairs",
+    "wall_s": 3.4316,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "tab_layers.fill_layer",
+    "wall_s": 3.1843,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "static_site.master_blocks",
+    "wall_s": 2.5821,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "web_master._patterns",
+    "wall_s": 2.4274,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "static_site._page",
+    "wall_s": 1.3205,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "web_master._cells",
+    "wall_s": 1.1532,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "static_site.master_planner",
+    "wall_s": 0.9202,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "webmap.live_page",
+    "wall_s": 0.7796,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "web_master._vertices",
+    "wall_s": 0.4203,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "static_site.write_version",
+    "wall_s": 0.3339,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "vector_tiles.copy",
+    "wall_s": 0.3182,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "static_site._outputs",
+    "wall_s": 0.2665,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "static_site.master_egress",
+    "wall_s": 0.2498,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "tab_layers.onehour_layer",
+    "wall_s": 0.2332,
+    "calls": 24
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "web_master._stops",
+    "wall_s": 0.227,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "static_site._engine",
+    "wall_s": 0.2083,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "static_site.encode_master_transit",
+    "wall_s": 0.1398,
+    "calls": 2
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "station_pages.write",
+    "wall_s": 0.0965,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "web_master._members",
+    "wall_s": 0.0919,
+    "calls": 1
+   },
+   {
+    "label": "after: cold, 4 jobs",
+    "stage": "static_site._put_days",
+    "wall_s": 0.0668,
+    "calls": 1
+   }
+  ]
+ },
+ "stamp": {
+  "script": "web_export_speed.py",
+  "argv": [
+   "outputs/speed-web",
+   "--record",
+   "after: cold, 4 jobs",
+   "--full",
+   "--cold",
+   "--jobs",
+   "4"
+  ],
+  "scenario": "current",
+  "commit": "f6b13fe",
+  "time": "2026-12-22T15:35:27"
+ }
+}

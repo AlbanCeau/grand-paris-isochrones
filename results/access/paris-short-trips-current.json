@@ -1,0 +1,117 @@
+{
+ "name": "access/paris-short-trips-current",
+ "headline": {
+  "origins": 400,
+  "minutes": 20,
+  "scenario": "current",
+  "residents_reached_mean": 222255,
+  "jobs_reached_mean": 198963
+ },
+ "tables": {
+  "by_class": [
+   {
+    "what": "residents",
+    "class": "walk only",
+    "mean_reached": 92292,
+    "share": 0.415
+   },
+   {
+    "what": "residents",
+    "class": "GPE",
+    "mean_reached": 5,
+    "share": 0.0
+   },
+   {
+    "what": "residents",
+    "class": "metro",
+    "mean_reached": 99512,
+    "share": 0.448
+   },
+   {
+    "what": "residents",
+    "class": "RER",
+    "mean_reached": 766,
+    "share": 0.003
+   },
+   {
+    "what": "residents",
+    "class": "Transilien",
+    "mean_reached": 283,
+    "share": 0.001
+   },
+   {
+    "what": "residents",
+    "class": "tram",
+    "mean_reached": 7169,
+    "share": 0.032
+   },
+   {
+    "what": "residents",
+    "class": "bus",
+    "mean_reached": 22228,
+    "share": 0.1
+   },
+   {
+    "what": "residents",
+    "class": "other",
+    "mean_reached": 0,
+    "share": 0.0
+   },
+   {
+    "what": "jobs",
+    "class": "walk only",
+    "mean_reached": 71296,
+    "share": 0.358
+   },
+   {
+    "what": "jobs",
+    "class": "GPE",
+    "mean_reached": 2,
+    "share": 0.0
+   },
+   {
+    "what": "jobs",
+    "class": "metro",
+    "mean_reached": 101056,
+    "share": 0.508
+   },
+   {
+    "what": "jobs",
+    "class": "RER",
+    "mean_reached": 1973,
+    "share": 0.01
+   },
+   {
+    "what": "jobs",
+    "class": "Transilien",
+    "mean_reached": 301,
+    "share": 0.002
+   },
+   {
+    "what": "jobs",
+    "class": "tram",
+    "mean_reached": 4453,
+    "share": 0.022
+   },
+   {
+    "what": "jobs",
+    "class": "bus",
+    "mean_reached": 19883,
+    "share": 0.1
+   },
+   {
+    "what": "jobs",
+    "class": "other",
+    "mean_reached": 0,
+    "share": 0.0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "paris_short_trips.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T00:43:38"
+ }
+}

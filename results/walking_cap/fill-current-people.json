@@ -1,0 +1,143 @@
+{
+ "name": "walking_cap/fill-current-people",
+ "headline": {
+  "where": "people",
+  "origins": 400,
+  "departure": "2026-12-22 08:00",
+  "unreached": 2351035.7513,
+  "engine_reaches": 9346.8675,
+  "page_fills": 22041.4188,
+  "within_5": 309.2038,
+  "page_sooner_by_over_5": 355.66,
+  "page_later_by_over_5": 8682.0037,
+  "cells_unreached": 242991.4925,
+  "cells_unreached_none": 242279.1875,
+  "within_5_pct": 3.3081
+ },
+ "tables": {
+  "page": [
+   {
+    "case": "no_cap",
+    "minutes": 30,
+    "page_residents_pct": 0.0134,
+    "p5_of_origins": 0.0,
+    "p95_of_origins": 0.6679,
+    "max": 12.4715,
+    "origins_over_1_pct": 5.0
+   },
+   {
+    "case": "no_cap",
+    "minutes": 45,
+    "page_residents_pct": 0.0213,
+    "p5_of_origins": 0.0,
+    "p95_of_origins": 8.0982,
+    "max": 225.3608,
+    "origins_over_1_pct": 10.75
+   },
+   {
+    "case": "no_cap",
+    "minutes": 60,
+    "page_residents_pct": 0.0207,
+    "p5_of_origins": -0.002,
+    "p95_of_origins": 5.1145,
+    "max": 348.3708,
+    "origins_over_1_pct": 9.5
+   },
+   {
+    "case": "no_cap",
+    "minutes": 90,
+    "page_residents_pct": 0.0483,
+    "p5_of_origins": -0.0236,
+    "p95_of_origins": 6.28,
+    "max": 940.1886,
+    "origins_over_1_pct": 6.0
+   },
+   {
+    "case": "all_60",
+    "minutes": 30,
+    "page_residents_pct": 0.0134,
+    "p5_of_origins": 0.0,
+    "p95_of_origins": 0.6679,
+    "max": 12.4715,
+    "origins_over_1_pct": 5.0
+   },
+   {
+    "case": "all_60",
+    "minutes": 45,
+    "page_residents_pct": 0.0215,
+    "p5_of_origins": 0.0,
+    "p95_of_origins": 8.1444,
+    "max": 225.3608,
+    "origins_over_1_pct": 11.0
+   },
+   {
+    "case": "all_60",
+    "minutes": 60,
+    "page_residents_pct": 0.0211,
+    "p5_of_origins": 0.0,
+    "p95_of_origins": 5.1419,
+    "max": 346.3255,
+    "origins_over_1_pct": 9.75
+   },
+   {
+    "case": "all_60",
+    "minutes": 90,
+    "page_residents_pct": 0.048,
+    "p5_of_origins": -0.0002,
+    "p95_of_origins": 4.4609,
+    "max": 852.367,
+    "origins_over_1_pct": 5.75
+   },
+   {
+    "case": "all_the_way_60",
+    "minutes": 30,
+    "page_residents_pct": 0.0134,
+    "p5_of_origins": 0.0,
+    "p95_of_origins": 0.6679,
+    "max": 12.4715,
+    "origins_over_1_pct": 5.0
+   },
+   {
+    "case": "all_the_way_60",
+    "minutes": 45,
+    "page_residents_pct": 0.0179,
+    "p5_of_origins": 0.0,
+    "p95_of_origins": 8.0629,
+    "max": 225.3608,
+    "origins_over_1_pct": 10.75
+   },
+   {
+    "case": "all_the_way_60",
+    "minutes": 60,
+    "page_residents_pct": 0.0114,
+    "p5_of_origins": 0.0,
+    "p95_of_origins": 4.4465,
+    "max": 153.1167,
+    "origins_over_1_pct": 9.0
+   },
+   {
+    "case": "all_the_way_60",
+    "minutes": 90,
+    "page_residents_pct": 0.0018,
+    "p5_of_origins": 0.0,
+    "p95_of_origins": 0.2511,
+    "max": 77.4557,
+    "origins_over_1_pct": 4.0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "fill",
+   "--where",
+   "people",
+   "--origins",
+   "400",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "734ea70-dirty",
+  "time": "2026-12-25T13:20:18"
+ }
+}

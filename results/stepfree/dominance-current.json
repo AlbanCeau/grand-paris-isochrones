@@ -1,0 +1,107 @@
+{
+ "name": "stepfree/dominance-current",
+ "headline": {
+  "cells_faster": 9,
+  "Nation_cells": 4,
+  "Créteil_cells": 3,
+  "Saint-Denis_cells": 2
+ },
+ "tables": {
+  "origins": [
+   {
+    "origin": "Nation",
+    "cells": 4,
+    "residents": 240,
+    "reached_only_step_free": 0,
+    "max_gain_min": 3.0
+   },
+   {
+    "origin": "Créteil",
+    "cells": 3,
+    "residents": 212,
+    "reached_only_step_free": 0,
+    "max_gain_min": 2.0
+   },
+   {
+    "origin": "Saint-Denis",
+    "cells": 2,
+    "residents": 68,
+    "reached_only_step_free": 0,
+    "max_gain_min": 1.0
+   }
+  ],
+  "metro_step_free_stops": [
+   {
+    "line": "1",
+    "step_free/served": "0/50"
+   },
+   {
+    "line": "2",
+    "step_free/served": "0/50"
+   },
+   {
+    "line": "3",
+    "step_free/served": "0/50"
+   },
+   {
+    "line": "4",
+    "step_free/served": "0/58"
+   },
+   {
+    "line": "5",
+    "step_free/served": "0/44"
+   },
+   {
+    "line": "6",
+    "step_free/served": "0/56"
+   },
+   {
+    "line": "7",
+    "step_free/served": "0/76"
+   },
+   {
+    "line": "8",
+    "step_free/served": "0/76"
+   },
+   {
+    "line": "9",
+    "step_free/served": "0/74"
+   },
+   {
+    "line": "10",
+    "step_free/served": "0/41"
+   },
+   {
+    "line": "11",
+    "step_free/served": "12/38"
+   },
+   {
+    "line": "12",
+    "step_free/served": "0/62"
+   },
+   {
+    "line": "13",
+    "step_free/served": "2/65"
+   },
+   {
+    "line": "14",
+    "step_free/served": "41/42"
+   },
+   {
+    "line": "3B",
+    "step_free/served": "0/8"
+   },
+   {
+    "line": "7B",
+    "step_free/served": "0/13"
+   }
+  ]
+ },
+ "stamp": {
+  "script": "check_stepfree_dominance.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T01:01:58"
+ }
+}

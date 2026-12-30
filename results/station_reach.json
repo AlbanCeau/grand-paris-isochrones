@@ -1,0 +1,191 @@
+{
+ "name": "station_reach",
+ "headline": {
+  "R1_vincennes_vs_20e": {
+   "30min_residents": {
+    "vincennes_median": 524528,
+    "20e_median": 803211,
+    "share_of_20e_below_vincennes_median": 0.0
+   },
+   "30min_jobs": {
+    "vincennes_median": 373914,
+    "20e_median": 576079,
+    "share_of_20e_below_vincennes_median": 0.013
+   },
+   "45min_residents": {
+    "vincennes_median": 2523950,
+    "20e_median": 2251775,
+    "share_of_20e_below_vincennes_median": 0.719
+   },
+   "45min_jobs": {
+    "vincennes_median": 2169268,
+    "20e_median": 1969760,
+    "share_of_20e_below_vincennes_median": 0.686
+   },
+   "60min_residents": {
+    "vincennes_median": 5536307,
+    "20e_median": 4975795,
+    "share_of_20e_below_vincennes_median": 0.802
+   },
+   "60min_jobs": {
+    "vincennes_median": 3700799,
+    "20e_median": 3517481,
+    "share_of_20e_below_vincennes_median": 0.796
+   }
+  },
+  "at_or_above_paris_median": {
+   "GPE_current_30min_residents_400m": 0,
+   "GPE_current_30min_residents_800m": 0,
+   "GPE_current_30min_residents_1000m": 0,
+   "GPE_current_30min_residents_2000m": 0,
+   "GPE_current_30min_jobs_400m": 0,
+   "GPE_current_30min_jobs_800m": 0,
+   "GPE_current_30min_jobs_1000m": 0,
+   "GPE_current_30min_jobs_2000m": 0,
+   "GPE_current_45min_residents_400m": 2,
+   "GPE_current_45min_residents_800m": 0,
+   "GPE_current_45min_residents_1000m": 0,
+   "GPE_current_45min_residents_2000m": 0,
+   "GPE_current_45min_jobs_400m": 3,
+   "GPE_current_45min_jobs_800m": 0,
+   "GPE_current_45min_jobs_1000m": 0,
+   "GPE_current_45min_jobs_2000m": 0,
+   "GPE_current_60min_residents_400m": 3,
+   "GPE_current_60min_residents_800m": 1,
+   "GPE_current_60min_residents_1000m": 0,
+   "GPE_current_60min_residents_2000m": 0,
+   "GPE_current_60min_jobs_400m": 3,
+   "GPE_current_60min_jobs_800m": 2,
+   "GPE_current_60min_jobs_1000m": 0,
+   "GPE_current_60min_jobs_2000m": 0,
+   "GPE_gpe2031_30min_residents_400m": 1,
+   "GPE_gpe2031_30min_residents_800m": 0,
+   "GPE_gpe2031_30min_residents_1000m": 0,
+   "GPE_gpe2031_30min_residents_2000m": 0,
+   "GPE_gpe2031_30min_jobs_400m": 0,
+   "GPE_gpe2031_30min_jobs_800m": 0,
+   "GPE_gpe2031_30min_jobs_1000m": 0,
+   "GPE_gpe2031_30min_jobs_2000m": 0,
+   "GPE_gpe2031_45min_residents_400m": 7,
+   "GPE_gpe2031_45min_residents_800m": 2,
+   "GPE_gpe2031_45min_residents_1000m": 1,
+   "GPE_gpe2031_45min_residents_2000m": 0,
+   "GPE_gpe2031_45min_jobs_400m": 3,
+   "GPE_gpe2031_45min_jobs_800m": 1,
+   "GPE_gpe2031_45min_jobs_1000m": 0,
+   "GPE_gpe2031_45min_jobs_2000m": 0,
+   "GPE_gpe2031_60min_residents_400m": 26,
+   "GPE_gpe2031_60min_residents_800m": 8,
+   "GPE_gpe2031_60min_residents_1000m": 7,
+   "GPE_gpe2031_60min_residents_2000m": 0,
+   "GPE_gpe2031_60min_jobs_400m": 25,
+   "GPE_gpe2031_60min_jobs_800m": 10,
+   "GPE_gpe2031_60min_jobs_1000m": 6,
+   "GPE_gpe2031_60min_jobs_2000m": 0,
+   "RER_current_30min_residents_400m": 0,
+   "RER_current_30min_residents_800m": 0,
+   "RER_current_30min_residents_1000m": 0,
+   "RER_current_30min_residents_2000m": 0,
+   "RER_current_30min_jobs_400m": 0,
+   "RER_current_30min_jobs_800m": 0,
+   "RER_current_30min_jobs_1000m": 0,
+   "RER_current_30min_jobs_2000m": 0,
+   "RER_current_45min_residents_400m": 6,
+   "RER_current_45min_residents_800m": 0,
+   "RER_current_45min_residents_1000m": 0,
+   "RER_current_45min_residents_2000m": 0,
+   "RER_current_45min_jobs_400m": 4,
+   "RER_current_45min_jobs_800m": 0,
+   "RER_current_45min_jobs_1000m": 0,
+   "RER_current_45min_jobs_2000m": 0,
+   "RER_current_60min_residents_400m": 11,
+   "RER_current_60min_residents_800m": 2,
+   "RER_current_60min_residents_1000m": 0,
+   "RER_current_60min_residents_2000m": 0,
+   "RER_current_60min_jobs_400m": 9,
+   "RER_current_60min_jobs_800m": 3,
+   "RER_current_60min_jobs_1000m": 0,
+   "RER_current_60min_jobs_2000m": 0
+  },
+  "paris_median": {
+   "30min_residents": 856793,
+   "30min_jobs": 897391,
+   "45min_residents": 3015998,
+   "45min_jobs": 2640098,
+   "60min_residents": 5777299,
+   "60min_jobs": 3851994
+  }
+ },
+ "tables": {
+  "paris": [
+   {
+    "budget_min": 30,
+    "measure": "residents",
+    "p10": 630293.0,
+    "p25": 721903.0,
+    "p50": 856793.0,
+    "p75": 1025143.0,
+    "p90": 1215051.0
+   },
+   {
+    "budget_min": 30,
+    "measure": "jobs",
+    "p10": 546684.0,
+    "p25": 693003.0,
+    "p50": 897391.0,
+    "p75": 1126329.0,
+    "p90": 1353186.0
+   },
+   {
+    "budget_min": 45,
+    "measure": "residents",
+    "p10": 2158840.0,
+    "p25": 2583452.0,
+    "p50": 3015998.0,
+    "p75": 3428668.0,
+    "p90": 3829104.0
+   },
+   {
+    "budget_min": 45,
+    "measure": "jobs",
+    "p10": 2023507.0,
+    "p25": 2352824.0,
+    "p50": 2640098.0,
+    "p75": 2869823.0,
+    "p90": 3078449.0
+   },
+   {
+    "budget_min": 60,
+    "measure": "residents",
+    "p10": 4753048.0,
+    "p25": 5308137.0,
+    "p50": 5777299.0,
+    "p75": 6220311.0,
+    "p90": 6656013.0
+   },
+   {
+    "budget_min": 60,
+    "measure": "jobs",
+    "p10": 3513517.0,
+    "p25": 3689246.0,
+    "p50": 3851994.0,
+    "p75": 3992200.0,
+    "p90": 4127752.0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "station_reach.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T00:44:36",
+  "matrices": [
+   "ac0d644cea6e7a6e",
+   "fbf253300052a541"
+  ],
+  "gpe_stations": 51,
+  "rer_stations": 84,
+  "min_activity": 1000
+ }
+}

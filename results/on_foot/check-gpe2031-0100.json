@@ -1,0 +1,49 @@
+{
+ "name": "on_foot/check-gpe2031-0100",
+ "headline": {
+  "scenario": "gpe2031",
+  "departure": "2026-12-23 01:00",
+  "origins": 1500,
+  "cells": 79722,
+  "differ_from_the_long_way": 0,
+  "slower": 0,
+  "pairs_changed_pct": 1.3945,
+  "newly_reached_pct": 1.1988,
+  "walks_changed_min": [
+   30,
+   119
+  ],
+  "minutes_sooner": {
+   "pairs_pct": 0.1957,
+   "median": 13.0,
+   "mean": 16.6578,
+   "90%": 37.0,
+   "most": 89
+  },
+  "newly_reached_median_min": 90.0,
+  "origins_with_a_change_pct": 100.0,
+  "ms_an_origin_one_core": 0.7272,
+  "threads": 4,
+  "s_to_prepare": 0.1009,
+  "s_a_matrix": 28.5856,
+  "long_way_s_a_matrix": 194.4027,
+  "timed": "beside a one-core job, nice 10"
+ },
+ "tables": {},
+ "stamp": {
+  "script": "on_foot.py",
+  "argv": [
+   "check",
+   "--scenario",
+   "gpe2031",
+   "--hour",
+   "01:00",
+   "--record",
+   "--timed",
+   "beside a one-core job, nice 10"
+  ],
+  "scenario": "gpe2031",
+  "commit": "52f6134-dirty",
+  "time": "2026-12-25T14:10:11"
+ }
+}

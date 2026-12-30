@@ -1,0 +1,25 @@
+=== per request: 291 of 300 with a time on both sides
+turning up at random     model − PRIM: median -2.5 min, mean -5.1, mean |diff| 5.7, within ±3: 52%, ±5: 61%
+timed (trip caught)      model − PRIM: median -3.7 min, mean -5.0, mean |diff| 5.6, within ±3: 43%, ±5: 55%
+wait removed by timing   model − PRIM: median +0.1 min, mean -0.1, mean |diff| 3.2, within ±3: 66%, ±5: 79%
+wait removed: model median 4.0 min (mean 6.3), PRIM median 3.9 (mean 6.4); correlation 0.75
+
+=== per pair (the 5 requests' figures): 59 pairs
+all      n= 59 | random: model − PRIM median -5.1, |diff| 5.6 | timed: median -4.9, |diff| 5.7 | gain from timing: model 5.5, PRIM 5.1 (medians)
+gain>=5  n= 29 | random: model − PRIM median -5.7, |diff| 5.7 | timed: median -5.9, |diff| 6.9 | gain from timing: model 7.0, PRIM 5.5 (medians)
+random   n= 30 | random: model − PRIM median -4.8, |diff| 5.5 | timed: median -4.6, |diff| 4.6 | gain from timing: model 4.5, PRIM 4.8 (medians)
+model over the full hour (60 departures): gain from timing median 5.0 min, sampled requests 5.5
+largest timed gaps:
+ pair    kind  minute  model_untimed  prim_untimed  model_trip  prim_trip            prim_route
+   50 gain>=5      53           61.0          91.0        57.0       84.1         14 > A > 6516
+   12 gain>=5      46           59.0          87.6        59.0       86.0              1102 > J
+   30 gain>=5      39           80.0         105.4        69.0       95.8               A > 432
+   38 gain>=5       0           38.0          67.4        38.0       63.8           5315 > 5214
+   17  random      21           66.0          83.4        61.0       82.3 450 > TVM > 382 > 319
+   34 gain>=5      27           82.0          92.6        69.0       90.2           T3a > B > D
+   34 gain>=5      51           70.0          93.8        70.0       89.4           T3a > B > D
+   34 gain>=5      39           70.0          89.3        69.0       87.9    T3a > B > D > 1632
+   57  random      21           82.0          99.1        79.0       96.4              5307 > B
+   23  random      28           78.0          93.2        76.0       92.9          6145 > 9 > 5
+
+→ outputs/validation/prim_timed_20270105.csv

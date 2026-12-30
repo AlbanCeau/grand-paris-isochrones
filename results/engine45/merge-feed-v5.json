@@ -1,0 +1,90 @@
+{
+ "name": "engine45/merge-feed-v5",
+ "headline": {
+  "merged": "master 05bf34c (corrected feed v5) into engine, caedeea",
+  "rust_equals_r5": "7/7 networks, 74/74 files each",
+  "r5_all_7_min": 16.1,
+  "rust_all_7_min": 3.3,
+  "speedup_whole_bundle": 4.9,
+  "jvm_tier": "34 passed, 9 skipped (golden rows: no matrix for feed v5 yet)",
+  "verify_bundle": "findSplit 0 mismatches on 65,525 points, 80 origins identical (day and night)",
+  "fast_tier": "563 passed, 2 failed on master's own tests, fixed on master in b906d20"
+ },
+ "tables": {
+  "networks": [
+   {
+    "network": "current",
+    "r5_bundle_s": 144,
+    "rust_build_s": 12.8,
+    "rust_cells_s": 13.1,
+    "rust_bundle_s": 25.9,
+    "rust_peak_gb": 2.77,
+    "files_identical": "74/74 files identical"
+   },
+   {
+    "network": "gpe2027",
+    "r5_bundle_s": 142,
+    "rust_build_s": 12.9,
+    "rust_cells_s": 13.3,
+    "rust_bundle_s": 26.2,
+    "rust_peak_gb": 2.75,
+    "files_identical": "74/74 files identical"
+   },
+   {
+    "network": "gpe2029",
+    "r5_bundle_s": 142,
+    "rust_build_s": 13.2,
+    "rust_cells_s": 13.5,
+    "rust_bundle_s": 26.7,
+    "rust_peak_gb": 2.56,
+    "files_identical": "74/74 files identical"
+   },
+   {
+    "network": "gpe2031",
+    "r5_bundle_s": 144,
+    "rust_build_s": 13.0,
+    "rust_cells_s": 13.5,
+    "rust_bundle_s": 26.5,
+    "rust_peak_gb": 2.71,
+    "files_identical": "74/74 files identical"
+   },
+   {
+    "network": "l15s",
+    "r5_bundle_s": 144,
+    "rust_build_s": 12.9,
+    "rust_cells_s": 13.3,
+    "rust_bundle_s": 26.2,
+    "rust_peak_gb": 2.82,
+    "files_identical": "74/74 files identical"
+   },
+   {
+    "network": "current-stepfree",
+    "r5_bundle_s": 124,
+    "rust_build_s": 20.9,
+    "rust_cells_s": 11.6,
+    "rust_bundle_s": 32.5,
+    "rust_peak_gb": 3.3,
+    "files_identical": "74/74 files identical"
+   },
+   {
+    "network": "gpe2031-stepfree",
+    "r5_bundle_s": 123,
+    "rust_build_s": 21.0,
+    "rust_cells_s": 11.6,
+    "rust_bundle_s": 32.6,
+    "rust_peak_gb": 3.37,
+    "files_identical": "74/74 files identical"
+   }
+  ]
+ },
+ "stamp": {
+  "script": "-",
+  "argv": [
+   "/private/tmp/claude-501/s/433913613257/scratchpad/merge-checks"
+  ],
+  "scenario": "current",
+  "commit": "caedeea-dirty",
+  "time": "2026-12-20T22:25:13",
+  "note": "R5 from cold caches (measure_build --record), Rust by netbuild.build + add_cells, both on the same machine in one sequence"
+ }
+}

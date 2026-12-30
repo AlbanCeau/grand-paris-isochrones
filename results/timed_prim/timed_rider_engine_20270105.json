@@ -1,0 +1,330 @@
+{
+ "name": "timed_prim/timed_rider_engine_20270105",
+ "headline": {
+  "requests": 300,
+  "compared": 284,
+  "request_median_gap_min": -0.6333,
+  "request_median_abs_gap_min": 3.0833,
+  "request_faster_share": 0.5528,
+  "pairs": 58,
+  "pair_median_gap_min": -0.4125,
+  "pair_median_abs_gap_min": 2.4333,
+  "with_prototype": 281,
+  "prototype_request_median_gap_min": 0.4167,
+  "prototype_request_median_abs_gap_min": 2.0333,
+  "prototype_pair_median_gap_min": 0.5917,
+  "prototype_pair_median_abs_gap_min": 1.55,
+  "engine_same_requests_median_gap_min": -0.6333,
+  "engine_same_requests_median_abs_gap_min": 3.0,
+  "engine_minus_prototype_median_min": 0.15,
+  "engine_minus_prototype_median_abs_min": 0.9333,
+  "engine_equals_prototype_share": 0.3132,
+  "same_lines_as_prim": 161,
+  "same_lines_engine_minus_prototype_median_abs_min": 0.6167,
+  "same_lines_engine_equals_prototype_share": 0.4286,
+  "same_lines_engine_median_abs_gap_min": 2.5333
+ },
+ "tables": {
+  "pairs": [
+   {
+    "pair": 0,
+    "engine_gap": -6.32,
+    "prototype_gap": -6.33
+   },
+   {
+    "pair": 1,
+    "engine_gap": 3.1,
+    "prototype_gap": 2.32
+   },
+   {
+    "pair": 2,
+    "engine_gap": -1.4,
+    "prototype_gap": -0.63
+   },
+   {
+    "pair": 3,
+    "engine_gap": -5.2,
+    "prototype_gap": -1.47
+   },
+   {
+    "pair": 4,
+    "engine_gap": 3.18,
+    "prototype_gap": 4.27
+   },
+   {
+    "pair": 5,
+    "engine_gap": 5.2,
+    "prototype_gap": 4.85
+   },
+   {
+    "pair": 6,
+    "engine_gap": -6.45,
+    "prototype_gap": 0.82
+   },
+   {
+    "pair": 7,
+    "engine_gap": -8.2,
+    "prototype_gap": 1.2
+   },
+   {
+    "pair": 8,
+    "engine_gap": 0.28,
+    "prototype_gap": -0.13
+   },
+   {
+    "pair": 9,
+    "engine_gap": 5.87,
+    "prototype_gap": 1.37
+   },
+   {
+    "pair": 10,
+    "engine_gap": 2.05,
+    "prototype_gap": 1.12
+   },
+   {
+    "pair": 11,
+    "engine_gap": 0.4,
+    "prototype_gap": -0.28
+   },
+   {
+    "pair": 12,
+    "engine_gap": -4.54,
+    "prototype_gap": -0.23
+   },
+   {
+    "pair": 13,
+    "engine_gap": -3.82,
+    "prototype_gap": -3.97
+   },
+   {
+    "pair": 14,
+    "engine_gap": -5.88,
+    "prototype_gap": -1.3
+   },
+   {
+    "pair": 15,
+    "engine_gap": 5.4,
+    "prototype_gap": 4.92
+   },
+   {
+    "pair": 16,
+    "engine_gap": -0.46,
+    "prototype_gap": 3.43
+   },
+   {
+    "pair": 17,
+    "engine_gap": 2.0,
+    "prototype_gap": 2.58
+   },
+   {
+    "pair": 18,
+    "engine_gap": 0.08,
+    "prototype_gap": 1.98
+   },
+   {
+    "pair": 19,
+    "engine_gap": -0.57,
+    "prototype_gap": -0.88
+   },
+   {
+    "pair": 20,
+    "engine_gap": -3.27,
+    "prototype_gap": -2.95
+   },
+   {
+    "pair": 21,
+    "engine_gap": 1.53,
+    "prototype_gap": 2.42
+   },
+   {
+    "pair": 22,
+    "engine_gap": 0.32,
+    "prototype_gap": -0.13
+   },
+   {
+    "pair": 23,
+    "engine_gap": -5.95,
+    "prototype_gap": -1.63
+   },
+   {
+    "pair": 25,
+    "engine_gap": -2.62,
+    "prototype_gap": -0.95
+   },
+   {
+    "pair": 26,
+    "engine_gap": 3.79,
+    "prototype_gap": 0.25
+   },
+   {
+    "pair": 27,
+    "engine_gap": -3.25,
+    "prototype_gap": -3.9
+   },
+   {
+    "pair": 28,
+    "engine_gap": -0.11,
+    "prototype_gap": 2.8
+   },
+   {
+    "pair": 29,
+    "engine_gap": -2.78,
+    "prototype_gap": -4.9
+   },
+   {
+    "pair": 30,
+    "engine_gap": -1.82,
+    "prototype_gap": 2.0
+   },
+   {
+    "pair": 31,
+    "engine_gap": -2.15,
+    "prototype_gap": -0.75
+   },
+   {
+    "pair": 32,
+    "engine_gap": -2.33,
+    "prototype_gap": -2.45
+   },
+   {
+    "pair": 33,
+    "engine_gap": 6.77,
+    "prototype_gap": 6.38
+   },
+   {
+    "pair": 34,
+    "engine_gap": -5.0,
+    "prototype_gap": 1.25
+   },
+   {
+    "pair": 35,
+    "engine_gap": -0.37,
+    "prototype_gap": 2.43
+   },
+   {
+    "pair": 36,
+    "engine_gap": -2.12,
+    "prototype_gap": 0.18
+   },
+   {
+    "pair": 37,
+    "engine_gap": 0.88,
+    "prototype_gap": 0.45
+   },
+   {
+    "pair": 38,
+    "engine_gap": 2.82,
+    "prototype_gap": 2.42
+   },
+   {
+    "pair": 40,
+    "engine_gap": 1.94,
+    "prototype_gap": 2.43
+   },
+   {
+    "pair": 41,
+    "engine_gap": 0.82,
+    "prototype_gap": -0.27
+   },
+   {
+    "pair": 42,
+    "engine_gap": -5.78,
+    "prototype_gap": 0.73
+   },
+   {
+    "pair": 43,
+    "engine_gap": 0.38,
+    "prototype_gap": 0.2
+   },
+   {
+    "pair": 44,
+    "engine_gap": -6.35,
+    "prototype_gap": 0.45
+   },
+   {
+    "pair": 45,
+    "engine_gap": -3.67,
+    "prototype_gap": -1.28
+   },
+   {
+    "pair": 46,
+    "engine_gap": -7.8,
+    "prototype_gap": -3.17
+   },
+   {
+    "pair": 47,
+    "engine_gap": -1.31,
+    "prototype_gap": -1.0
+   },
+   {
+    "pair": 48,
+    "engine_gap": 2.33,
+    "prototype_gap": 2.0
+   },
+   {
+    "pair": 49,
+    "engine_gap": 1.63,
+    "prototype_gap": 1.15
+   },
+   {
+    "pair": 50,
+    "engine_gap": 6.33,
+    "prototype_gap": 1.28
+   },
+   {
+    "pair": 51,
+    "engine_gap": 1.17,
+    "prototype_gap": 3.88
+   },
+   {
+    "pair": 52,
+    "engine_gap": -0.63,
+    "prototype_gap": 1.47
+   },
+   {
+    "pair": 53,
+    "engine_gap": -1.98,
+    "prototype_gap": -2.28
+   },
+   {
+    "pair": 54,
+    "engine_gap": 0.64,
+    "prototype_gap": 4.56
+   },
+   {
+    "pair": 55,
+    "engine_gap": 4.1,
+    "prototype_gap": 3.4
+   },
+   {
+    "pair": 56,
+    "engine_gap": 3.53,
+    "prototype_gap": 2.55
+   },
+   {
+    "pair": 57,
+    "engine_gap": 0.67,
+    "prototype_gap": 2.25
+   },
+   {
+    "pair": 58,
+    "engine_gap": -2.53,
+    "prototype_gap": 0.07
+   },
+   {
+    "pair": 59,
+    "engine_gap": -1.85,
+    "prototype_gap": -0.12
+   }
+  ]
+ },
+ "stamp": {
+  "script": "timed_rider_engine.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "d657990-dirty",
+  "time": "2026-12-21T22:29:06",
+  "date": "2027-01-05",
+  "seed": 21
+ }
+}

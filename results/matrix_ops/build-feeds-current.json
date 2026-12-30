@@ -1,0 +1,34 @@
+{
+ "name": "matrix_ops/build-feeds-current",
+ "headline": {
+  "s": 94.3687,
+  "peak_gb": 4.0301
+ },
+ "tables": {
+  "stages": [
+   {
+    "stage": "full timetable",
+    "s": 20.3966,
+    "cpu_s": 20.5601,
+    "load": 2.4243
+   },
+   {
+    "stage": "corrected feed",
+    "s": 73.9721,
+    "cpu_s": 86.2981,
+    "load": 2.3115
+   }
+  ]
+ },
+ "stamp": {
+  "script": "matrix_ops.py",
+  "argv": [
+   "build",
+   "feeds",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "ca73e90-dirty",
+  "time": "2026-12-24T20:14:42"
+ }
+}

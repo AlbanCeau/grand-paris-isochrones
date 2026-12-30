@@ -1,0 +1,48 @@
+line,length_m,stock,source,note
+A,224,"MI 09, two units",https://fr.wikipedia.org/wiki/MI09,112 m a unit
+B,210,"MI 79 / MI 84, two units",https://fr.wikipedia.org/wiki/MI79,105.05 m a unit
+C,207,"Z 20900 (4 cars), two units",https://fr.wikipedia.org/wiki/Z_20900,"103.5 m a unit, the double is arithmetic"
+D,260,"Z 20500 (5 cars), two units",https://fr.wikipedia.org/wiki/Z_20500,260 m for two coupled units
+E,224,"Z 58000 (RER NG, 6 cars), two units",https://fr.wikipedia.org/wiki/Z_58000,"112 m a unit, double units in service not confirmed"
+1,90.28,"MP 05, 6 cars",https://fr.wikipedia.org/wiki/MP_05,
+2,75.8,"MF 01, 5 cars",https://fr.wikipedia.org/wiki/MF_01,infobox says 75.6
+3,75.4,"MF 67, 5 cars",https://fr.wikipedia.org/wiki/MF_67,
+3B,45,"MF 67, 3 cars",https://fr.wikipedia.org/wiki/MF_67,estimate from the car lengths
+4,90.28,"MP 89 CA / MP 14, 6 cars",https://fr.wikipedia.org/wiki/MP_89,6-car MP 89
+5,75.8,"MF 01, 5 cars",https://fr.wikipedia.org/wiki/MF_01,
+6,75,"MP 89 CC, 5 cars",https://fr.wikipedia.org/wiki/MP_89,"only the 6-car length is sourced, 5 cars about 75"
+7,77.41,"MF 77, 5 cars",https://fr.wikipedia.org/wiki/MF_77,
+7B,62,"MF 19, 4 cars",https://fr.wikipedia.org/wiki/MF_19,in service since 14 Dec 2026
+8,77.41,"MF 77, 5 cars",https://fr.wikipedia.org/wiki/MF_77,
+9,75.8,"MF 01, 5 cars",https://fr.wikipedia.org/wiki/MF_01,
+10,77.4,"MF 67 / MF 19, 5 cars",https://fr.wikipedia.org/wiki/MF_19,the longer MF 19 version
+11,75,"MP 14, 5 cars",https://www.iledefrance-mobilites.fr/actualites/prolongement-ligne-11-premiere-rame-metro-mp14,5 cars chosen to fit 75 m platforms
+12,75.4,"MF 67, 5 cars",https://fr.wikipedia.org/wiki/MF_67,
+13,77.41,"MF 77, 5 cars",https://fr.wikipedia.org/wiki/MF_77,
+14,120,"MP 14, 8 cars",https://fr.wikipedia.org/wiki/MP_14,
+H,112.5,"Z 50000 Francilien, 8 cars",https://fr.wikipedia.org/wiki/Z_50000,"double units (225 m) not confirmed in service, single unit kept"
+J,94.31,"Z 50000 Francilien, 7 cars",https://fr.wikipedia.org/wiki/Ligne_J_du_Transilien,"built to run coupled (190 m platforms at Saint-Lazare), current use not stated, single unit kept"
+K,225,"Z 50000 Francilien, 8 cars, two units",https://fr.wikipedia.org/wiki/Ligne_K_du_Transilien,seats given for a two-unit train
+L,188.62,"Z 50000 Francilien, 7 cars, two units",https://fr.wikipedia.org/wiki/Ligne_L_du_Transilien,"94.31 m a unit. Double units by default, single only on Sundays, holidays and evenings (the user, 2026-12-20)"
+N,219.8,"Z 57000 Regio 2N, 8 cars, two units",https://fr.wikipedia.org/wiki/Z_57000,"109.91 m a unit, double-unit capacity in a Transilien release"
+P,112.5,"Z 50000 Francilien, 8 cars",https://fr.wikipedia.org/wiki/Ligne_P_du_Transilien,"double units not confirmed, single unit kept"
+R,219.8,"Z 57000 Regio 2N, 8 cars, two units",https://fr.wikipedia.org/wiki/Ligne_R_du_Transilien,"109.91 m a unit, two coupled units pictured"
+U,197.5,"Z 8800 (Z 2N), 4 cars, two units",https://fr.wikipedia.org/wiki/Ligne_U_du_Transilien,"coupled in pairs at rush hour, 98.76 m a unit (https://fr.wikipedia.org/wiki/Z_8800)"
+V,98.76,"Z 2N (Z 5600 / Z 8800), 4 cars",https://fr.wikipedia.org/wiki/Z_5600,"5 sets, a 6-car Z 5600 (147.32 m) not confirmed"
+T1,37,"Citadis 305 (TW20)",https://fr.wikipedia.org/wiki/Alstom_Citadis,"'Citadis 305 - 32 à 37 mètres': the model's longest, the line's own length not found (T1's article, read 2026-12-21)"
+T2,65,"Citadis 302, coupled pairs",https://fr.wikipedia.org/wiki/Ligne_2_du_tramway_d%27%C3%8Ele-de-France,"'Les rames doubles Citadis de soixante-cinq mètres' (from a summary of the article, not checked word for word)"
+T3a,44,"Citadis 402",https://fr.wikipedia.org/wiki/Alstom_Citadis,"'Citadis 402 - 44 mètres': the model's length, the line's article gives none"
+T3b,44,"Citadis 402",https://fr.wikipedia.org/wiki/Alstom_Citadis,"'Citadis 402 - 44 mètres': the model's length, the line's article gives none"
+T4,42,"Citadis Dualis (U 53700)",https://fr.wikipedia.org/wiki/Alstom_Citadis_Dualis,"'bicourant, 42 m de long'. Double or triple units possible, not confirmed on the line: single kept"
+T5,25,"Translohr STE3",https://fr.wikipedia.org/wiki/NTL_Translohr,"'STE3 (3 caisses) | 25 m'"
+T6,46,"Translohr STE6",https://fr.wikipedia.org/wiki/NTL_Translohr,"'STE6 (6 caisses) | 46 m'"
+T7,32.7,"Citadis 302",https://fr.wikipedia.org/wiki/Ligne_7_du_tramway_d%27%C3%8Ele-de-France,"'de 32,7 m de long' (from a summary of the article, not checked word for word)"
+T8,32,"Citadis 302",https://fr.wikipedia.org/wiki/Ligne_8_du_tramway_d%27%C3%8Ele-de-France,"'Elles sont longues de 32 mètres' (from a summary of the article, not checked word for word)"
+T9,45,"Citadis 405 (X05)",https://fr.wikipedia.org/wiki/Ligne_9_du_tramway_d%27%C3%8Ele-de-France,"'22 tramways de 45 mètres de long' (from a summary of the article, not checked word for word)"
+T10,45,"Citadis 405 (X05)",https://fr.wikipedia.org/wiki/Ligne_10_du_tramway_d%27%C3%8Ele-de-France,"'13 rames de 45 m de long environ' (from a summary of the article, not checked word for word)"
+T11,42,"Citadis Dualis (U 53600)",https://fr.wikipedia.org/wiki/Ligne_11_Express_du_tramway_d%27%C3%8Ele-de-France,"'42 m de longueur' (from a summary of the article). Double or triple units possible, not confirmed: single kept"
+T12,42,"Citadis Dualis (U 52600)",https://fr.wikipedia.org/wiki/Ligne_12_Express_du_tramway_d%27%C3%8Ele-de-France,"42 m a unit (from a summary of the article). 'peuvent circuler en unités doubles (soit 84 mètres)': possible, not confirmed, single kept"
+T13,42,"Citadis Dualis (U 53800)",https://fr.wikipedia.org/wiki/Ligne_13_Express_du_tramway_d%27%C3%8Ele-de-France,"42 m (from a summary of the article). Double or triple units possible, not confirmed: single kept"
+T14,42,"Citadis Dualis (U 53600)",https://fr.wikipedia.org/wiki/Alstom_Citadis_Dualis,"the stock's length (U 53600 as U 53700, 42 m), the line's article gives none"
+ORLYVAL,26,"VAL 206, two cars",https://fr.wikipedia.org/wiki/VAL_206,"'Longueur totale | 26 m'"
+CDG VAL,26,"VAL 208 NG, two cars",https://fr.wikipedia.org/wiki/CDGVAL,"'deux voitures de vingt-six mètres de longueur' (from a summary of the article), line 1 in single units"

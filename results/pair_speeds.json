@@ -1,0 +1,137 @@
+{
+ "name": "pair_speeds",
+ "headline": {
+  "city_45": {
+   "kmh_mean": 8.07,
+   "kmh_ratio": 8.54
+  },
+  "city_60": {
+   "kmh_mean": 9.92,
+   "kmh_ratio": 10.53
+  },
+  "city_75": {
+   "kmh_mean": 11.02,
+   "kmh_ratio": 11.65
+  },
+  "paris": {
+   "kmh_mean": 8.25,
+   "kmh_ratio": 8.72
+  },
+  "paris_inside_peripherique": {
+   "kmh_mean": 8.23,
+   "kmh_ratio": 8.7
+  },
+  "petite_couronne": {
+   "kmh_mean": 11.66,
+   "kmh_ratio": 12.16
+  },
+  "paris_and_petite_couronne": {
+   "kmh_mean": 11.36,
+   "kmh_ratio": 11.91
+  }
+ },
+ "tables": {
+  "areas": [
+   {
+    "area": "city_45",
+    "cells": 1156.0,
+    "pairs": 1335180.0,
+    "kmh_mean": 8.07,
+    "kmh_ratio": 8.54,
+    "km_mean": 3.98,
+    "min_mean": 28.0,
+    "pairs_zero_min": 0.0,
+    "pairs_unreached": 0.0,
+    "pairs_over_budget": 0.0,
+    "share_over_budget": 0.0
+   },
+   {
+    "area": "city_60",
+    "cells": 3144.0,
+    "pairs": 9881592.0,
+    "kmh_mean": 9.92,
+    "kmh_ratio": 10.53,
+    "km_mean": 6.52,
+    "min_mean": 37.1,
+    "pairs_zero_min": 0.0,
+    "pairs_unreached": 0.0,
+    "pairs_over_budget": 0.0,
+    "share_over_budget": 0.0
+   },
+   {
+    "area": "city_75",
+    "cells": 6339.0,
+    "pairs": 40176582.0,
+    "kmh_mean": 11.02,
+    "kmh_ratio": 11.65,
+    "km_mean": 8.74,
+    "min_mean": 45.0,
+    "pairs_zero_min": 0.0,
+    "pairs_unreached": 0.0,
+    "pairs_over_budget": 0.0,
+    "share_over_budget": 0.0
+   },
+   {
+    "area": "paris",
+    "cells": 2033.0,
+    "pairs": 4131056.0,
+    "kmh_mean": 8.25,
+    "kmh_ratio": 8.72,
+    "km_mean": 4.85,
+    "min_mean": 33.4,
+    "pairs_zero_min": 0.0,
+    "pairs_unreached": 0.0,
+    "pairs_over_budget": null,
+    "share_over_budget": null
+   },
+   {
+    "area": "paris_inside_peripherique",
+    "cells": 1913.0,
+    "pairs": 3657656.0,
+    "kmh_mean": 8.23,
+    "kmh_ratio": 8.7,
+    "km_mean": 4.81,
+    "min_mean": 33.2,
+    "pairs_zero_min": 0.0,
+    "pairs_unreached": 0.0,
+    "pairs_over_budget": null,
+    "share_over_budget": null
+   },
+   {
+    "area": "petite_couronne",
+    "cells": 11718.0,
+    "pairs": 135382248.0,
+    "kmh_mean": 11.66,
+    "kmh_ratio": 12.16,
+    "km_mean": 13.4,
+    "min_mean": 66.1,
+    "pairs_zero_min": 0.0,
+    "pairs_unreached": 1917558.0,
+    "pairs_over_budget": null,
+    "share_over_budget": null
+   },
+   {
+    "area": "paris_and_petite_couronne",
+    "cells": 13751.0,
+    "pairs": 187139804.0,
+    "kmh_mean": 11.36,
+    "kmh_ratio": 11.91,
+    "km_mean": 11.45,
+    "min_mean": 57.7,
+    "pairs_zero_min": 0.0,
+    "pairs_unreached": 1936446.0,
+    "pairs_over_budget": null,
+    "share_over_budget": null
+   }
+  ]
+ },
+ "stamp": {
+  "script": "pair_speeds.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T00:43:46",
+  "matrix": "ac0d644cea6e7a6e",
+  "network": "8bacfd204a0cd7bf"
+ }
+}

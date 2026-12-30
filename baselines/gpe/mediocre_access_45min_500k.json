@@ -1,0 +1,106 @@
+{
+ "minutes": 45,
+ "threshold": 500000,
+ "tests": {
+  "residents": {
+   "Paris": {
+    "residents": 1973636,
+    "current": 7,
+    "gpe2031": 7,
+    "gpe2031_lifted": 0
+   },
+   "Petite couronne": {
+    "residents": 4468002,
+    "current": 1000818,
+    "gpe2031": 669104,
+    "gpe2031_lifted": 331714
+   },
+   "Grande couronne": {
+    "residents": 5396178,
+    "current": 4929186,
+    "gpe2031": 4866592,
+    "gpe2031_lifted": 62594
+   }
+  },
+  "jobs": {
+   "Paris": {
+    "residents": 1973636,
+    "current": 75,
+    "gpe2031": 75,
+    "gpe2031_lifted": 0
+   },
+   "Petite couronne": {
+    "residents": 4468002,
+    "current": 1716281,
+    "gpe2031": 1374179,
+    "gpe2031_lifted": 342102
+   },
+   "Grande couronne": {
+    "residents": 5396178,
+    "current": 5132748,
+    "gpe2031": 5113577,
+    "gpe2031_lifted": 19170
+   }
+  },
+  "residents_and_jobs_both": {
+   "Paris": {
+    "residents": 1973636,
+    "current": 7,
+    "gpe2031": 7,
+    "gpe2031_lifted": 0
+   },
+   "Petite couronne": {
+    "residents": 4468002,
+    "current": 996809,
+    "gpe2031": 668894,
+    "gpe2031_lifted": 327915
+   },
+   "Grande couronne": {
+    "residents": 5396178,
+    "current": 4922808,
+    "gpe2031": 4861136,
+    "gpe2031_lifted": 61672
+   }
+  },
+  "residents_plus_jobs": {
+   "Paris": {
+    "residents": 1973636,
+    "current": 3,
+    "gpe2031": 3,
+    "gpe2031_lifted": 0
+   },
+   "Petite couronne": {
+    "residents": 4468002,
+    "current": 538622,
+    "gpe2031": 360814,
+    "gpe2031_lifted": 177808
+   },
+   "Grande couronne": {
+    "residents": 5396178,
+    "current": 4487928,
+    "gpe2031": 4432100,
+    "gpe2031_lifted": 55828
+   }
+  }
+ },
+ "median_resident": {
+  "Paris": {
+   "current_residents": 3048152,
+   "current_jobs": 2655376,
+   "gpe2031_residents": 3123302,
+   "gpe2031_jobs": 2693325
+  },
+  "Petite couronne": {
+   "current_residents": 1018098,
+   "current_jobs": 794745,
+   "gpe2031_residents": 1334636,
+   "gpe2031_jobs": 1017632
+  },
+  "Grande couronne": {
+   "current_residents": 129248,
+   "current_jobs": 50210,
+   "gpe2031_residents": 130218,
+   "gpe2031_jobs": 50916
+  }
+ }
+}

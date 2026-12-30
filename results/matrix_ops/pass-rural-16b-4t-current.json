@@ -1,0 +1,144 @@
+{
+ "name": "matrix_ops/pass-rural-16b-4t-current",
+ "headline": {
+  "threads": 4,
+  "group": "rural",
+  "blocks": 16,
+  "blocks_in_all": 312,
+  "s_per_block": 0.1244,
+  "s_low": 0.1239,
+  "s_high": 0.1267,
+  "core_s_per_block": 0.4862,
+  "all_blocks_s": 38.8002,
+  "egress table_s": 0.6154,
+  "access rows_s": 0.0808,
+  "walks_s": 5.8237,
+  "boardings_s": 1.4326,
+  "pairs": 326541312,
+  "differ": 0,
+  "unexplained": 0,
+  "set_aside_pairs": 0,
+  "set_aside_origins": 0,
+  "redo_s": 0.0725,
+  "redo_ms_per_origin": 72.4614,
+  "differ_after_redo": 0,
+  "reach_curves_checked": 128,
+  "reach_curves_same": 128,
+  "peak_gb": 8.0575,
+  "load": 2.7324
+ },
+ "tables": {
+  "operations": [
+   {
+    "operation": "mins",
+    "per_block": 1174645
+   },
+   {
+    "operation": "egress",
+    "per_block": 5936
+   },
+   {
+    "operation": "boards",
+    "per_block": 119155
+   },
+   {
+    "operation": "kept",
+    "per_block": 50032
+   },
+   {
+    "operation": "flagged",
+    "per_block": 0
+   },
+   {
+    "operation": "combine",
+    "per_block": 9753498
+   },
+   {
+    "operation": "distinct",
+    "per_block": 1343248
+   },
+   {
+    "operation": "mins, share lowering a label (4 blocks)",
+    "pct": 2.5332
+   },
+   {
+    "operation": "combine, share lowering a label (4 blocks)",
+    "pct": 1.9631
+   },
+   {
+    "operation": "walks, vertices",
+    "per_origin": 2327
+   },
+   {
+    "operation": "walks, points",
+    "per_origin": 98
+   },
+   {
+    "operation": "rides",
+    "in_all": 507123
+   },
+   {
+    "operation": "trips",
+    "in_all": 28681
+   },
+   {
+    "operation": "boardings",
+    "in_all": 506956
+   },
+   {
+    "operation": "sources",
+    "in_all": 5524049
+   },
+   {
+    "operation": "sources_all",
+    "in_all": 8812319
+   },
+   {
+    "operation": "origins",
+    "in_all": 157239
+   },
+   {
+    "operation": "origin_boardings",
+    "in_all": 27677709
+   },
+   {
+    "operation": "origin_boardings_all",
+    "in_all": 42702784
+   }
+  ],
+  "set_aside_by_blocks": [
+   {
+    "blocks": 1,
+    "origins": 0.0
+   },
+   {
+    "blocks": 2,
+    "origins": 0.0
+   },
+   {
+    "blocks": 4,
+    "origins": 0.0
+   },
+   {
+    "blocks": 8,
+    "origins": 0.0
+   },
+   {
+    "blocks": 16,
+    "origins": 0.0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "matrix_ops.py",
+  "argv": [
+   "pass",
+   "--group",
+   "rural",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "ca73e90-dirty",
+  "time": "2026-12-24T20:07:30"
+ }
+}

@@ -1,0 +1,2 @@
+station,from_line,to_line,reason,source
+Pont Cardinet,L,14,"no corridor between the Transilien station and the line 14 station: the change goes out to the street and in again","the user, 2026-12-20: ""I think this deserves to be routed at the surface"""

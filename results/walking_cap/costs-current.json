@@ -1,0 +1,220 @@
+{
+ "name": "walking_cap/costs-current",
+ "headline": {
+  "runs": 7,
+  "threads": 4,
+  "load": 4.9565,
+  "chatelet_30_ms": 83.0938,
+  "chatelet_45_ms": 93.0439,
+  "chatelet_60_ms": 101.5271,
+  "chatelet_120_ms": 131.1315
+ },
+ "tables": {
+  "clicks": [
+   {
+    "origin": "Châtelet",
+    "cap": 30,
+    "walk_ms": 6.673,
+    "search_ms": 61.1375,
+    "click_ms": 113.1412,
+    "click_threads_ms": 83.0938,
+    "first_stops": 1028,
+    "street_vertices": 54562
+   },
+   {
+    "origin": "Châtelet",
+    "cap": 45,
+    "walk_ms": 11.7848,
+    "search_ms": 66.7753,
+    "click_ms": 122.6875,
+    "click_threads_ms": 93.0439,
+    "first_stops": 2195,
+    "street_vertices": 112671
+   },
+   {
+    "origin": "Châtelet",
+    "cap": 60,
+    "walk_ms": 16.8005,
+    "search_ms": 72.4568,
+    "click_ms": 133.1037,
+    "click_threads_ms": 101.5271,
+    "first_stops": 3683,
+    "street_vertices": 180302
+   },
+   {
+    "origin": "Châtelet",
+    "cap": 120,
+    "walk_ms": 33.8775,
+    "search_ms": 85.5567,
+    "click_ms": 161.9973,
+    "click_threads_ms": 131.1315,
+    "first_stops": 9670,
+    "street_vertices": 400383
+   },
+   {
+    "origin": "Massy",
+    "cap": 30,
+    "walk_ms": 4.1257,
+    "search_ms": 35.9331,
+    "click_ms": 80.3919,
+    "click_threads_ms": 52.9785,
+    "first_stops": 282,
+    "street_vertices": 9381
+   },
+   {
+    "origin": "Massy",
+    "cap": 45,
+    "walk_ms": 4.5156,
+    "search_ms": 36.5935,
+    "click_ms": 81.6269,
+    "click_threads_ms": 54.2954,
+    "first_stops": 515,
+    "street_vertices": 16880
+   },
+   {
+    "origin": "Massy",
+    "cap": 60,
+    "walk_ms": 5.1838,
+    "search_ms": 37.9948,
+    "click_ms": 82.7123,
+    "click_threads_ms": 56.3402,
+    "first_stops": 723,
+    "street_vertices": 24349
+   },
+   {
+    "origin": "Massy",
+    "cap": 120,
+    "walk_ms": 10.1853,
+    "search_ms": 44.5373,
+    "click_ms": 95.17,
+    "click_threads_ms": 68.5145,
+    "first_stops": 3268,
+    "street_vertices": 98220
+   },
+   {
+    "origin": "Cergy",
+    "cap": 30,
+    "walk_ms": 3.8668,
+    "search_ms": 33.8352,
+    "click_ms": 78.5418,
+    "click_threads_ms": 55.2777,
+    "first_stops": 179,
+    "street_vertices": 8010
+   },
+   {
+    "origin": "Cergy",
+    "cap": 45,
+    "walk_ms": 4.7749,
+    "search_ms": 40.7536,
+    "click_ms": 81.4793,
+    "click_threads_ms": 53.4254,
+    "first_stops": 342,
+    "street_vertices": 14377
+   },
+   {
+    "origin": "Cergy",
+    "cap": 60,
+    "walk_ms": 5.161,
+    "search_ms": 37.9305,
+    "click_ms": 80.026,
+    "click_threads_ms": 53.8687,
+    "first_stops": 598,
+    "street_vertices": 23740
+   },
+   {
+    "origin": "Cergy",
+    "cap": 120,
+    "walk_ms": 7.4385,
+    "search_ms": 38.9103,
+    "click_ms": 84.6852,
+    "click_threads_ms": 57.9362,
+    "first_stops": 1554,
+    "street_vertices": 55335
+   },
+   {
+    "origin": "Provins",
+    "cap": 30,
+    "walk_ms": 3.7557,
+    "search_ms": 3.8689,
+    "click_ms": 16.8208,
+    "click_threads_ms": 10.3622,
+    "first_stops": 124,
+    "street_vertices": 2410
+   },
+   {
+    "origin": "Provins",
+    "cap": 45,
+    "walk_ms": 3.7345,
+    "search_ms": 3.8366,
+    "click_ms": 16.9245,
+    "click_threads_ms": 10.4436,
+    "first_stops": 146,
+    "street_vertices": 2730
+   },
+   {
+    "origin": "Provins",
+    "cap": 60,
+    "walk_ms": 3.825,
+    "search_ms": 3.7944,
+    "click_ms": 16.8197,
+    "click_threads_ms": 10.5389,
+    "first_stops": 153,
+    "street_vertices": 3099
+   },
+   {
+    "origin": "Provins",
+    "cap": 120,
+    "walk_ms": 3.8876,
+    "search_ms": 3.9339,
+    "click_ms": 17.4383,
+    "click_threads_ms": 11.1286,
+    "first_stops": 259,
+    "street_vertices": 5800
+   }
+  ],
+  "matrix_scaled_from_a_sample": [
+   {
+    "cap": 30,
+    "walks_all_the_way_s": 16.3682,
+    "pass_s": 50.8513,
+    "first_walks": 7552297,
+    "blocks_timed": 13,
+    "blocks": 312
+   },
+   {
+    "cap": 45,
+    "walks_all_the_way_s": 18.887,
+    "pass_s": 51.06,
+    "first_walks": 7563106,
+    "blocks_timed": 13,
+    "blocks": 312
+   },
+   {
+    "cap": 60,
+    "walks_all_the_way_s": 33.8145,
+    "pass_s": 51.4987,
+    "first_walks": 7563127,
+    "blocks_timed": 13,
+    "blocks": 312
+   },
+   {
+    "cap": 120,
+    "walks_all_the_way_s": 122.738,
+    "pass_s": 50.9618,
+    "first_walks": 7563127,
+    "blocks_timed": 13,
+    "blocks": 312
+   }
+  ]
+ },
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "costs",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "734ea70-dirty",
+  "time": "2026-12-25T13:03:14"
+ }
+}

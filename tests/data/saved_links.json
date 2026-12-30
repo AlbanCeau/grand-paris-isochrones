@@ -1,0 +1,14 @@
+{
+ "about": "Links as saved pictures and shared addresses carry them, made by the site online on 2026-12-26 (f1f47be), and the station pages'. Never edit a link: it is printed somewhere. `opens`: the link of the map it opens, when it isn't itself (a value replaced in 98-link.js LINK_NOW, or a short link in full). Each new kind of link is added here.",
+ "links": {
+  "isochrone_compared": {"link": "#o=2.34620,48.86204&n=gpe2031&dep=08:30&m=gain&cut=45&c=2.36000,48.85000&z=10.7"},
+  "isochrone_stepfree_timed": {"link": "#o=2.37440,48.84430&n=current&sf=1&dep=08:00&m=time&cut=60&col=line&timed=1&off=bus,tram&c=2.36000,48.85000&z=10.7"},
+  "isochrone_lines_hidden": {"link": "#o=2.23800,48.89180&n=current&dep=08:00&m=time&cut=60&off=rer&hide=1&sq=1&c=2.36000,48.85000&z=10.7"},
+  "isochrone_density": {"link": "#o=2.34620,48.86204&n=current&dep=08:00&m=time&cut=60&den=pop&c=2.36000,48.85000&z=10.7"},
+  "city_compared": {"link": "#t=city&n=gpe2029&min=75&m=gain&c=2.36000,48.85000&z=10.7"},
+  "residents_compared": {"link": "#t=pop&n=gpe2031&kind=within&m=gain&cut=60&c=2.36000,48.85000&z=10.7"},
+  "jobs_by_number": {"link": "#t=jobs&n=current&kind=needed&m=reach&cut=3&c=2.36000,48.85000&z=10.7"},
+  "station_page": {"link": "#o=2.32630,48.81010&n=gpe2027&m=gain&cut=45&z=10.6",
+                   "opens": "#o=2.32630,48.81010&n=gpe2027&dep=08:00&m=gain&cut=45&c=2.32630,48.81010&z=10.6"}
+ }
+}

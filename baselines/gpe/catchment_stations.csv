@@ -1,0 +1,60 @@
+station,lines,residents,jobs,residents_new,jobs_new
+Les Agnettes,15,74124,14345,0,0
+La Défense,15,68254,180168,0,0
+Bois-Colombes,15,60596,12307,0,0
+Châtillon - Montrouge,15,57985,48584,0,0
+Pont de Sèvres,15,55218,51642,0,0
+Mairie d'Aubervilliers,15,55108,23668,0,0
+Issy RER,15,50184,63201,0,0
+Vitry Centre,15,49852,11901,16810,7018
+Fort d'Issy - Vanves - Clamart,15,46666,6393,0,0
+Nanterre La Boule,15,46196,23801,14450,4038
+Nogent - Le Perreux,15,44604,9291,0,0
+Villejuif Louis Aragon,15,43962,13096,87,143
+Bécon-les-Bruyères,15,43218,22629,0,0
+Fort d'Aubervilliers,15,40744,7860,0,0
+Saint-Maur - Créteil,15,36500,10487,463,32
+Bobigny Pablo Picasso,15,35048,20324,8,0
+Bagneux,15,35046,21230,0,0
+Rueil - Suresnes Mont-Valérien,15,34730,9278,22967,3848
+Champigny Centre,15,34440,10693,11522,2637
+Pont de Bondy,15,33612,8371,13600,2420
+La Courneuve Six Routes,16 · 17,33480,11286,3454,1198
+Créteil L'Echat,15,31884,24386,0,0
+Clichy - Montfermeil,16,31787,5591,31787,5591
+Le Vert de Maisons,15,31522,13554,0,0
+Bondy,15,30885,7057,476,1587
+Chelles,16,30599,6272,622,316
+Sevran - Beaudottes,16,30323,5384,1121,102
+Saint-Cloud,15,30117,15198,0,0
+Massy Opéra,18,27479,5380,728,1215
+Noisy - Champs,15 · 16,27436,13171,446,39
+Nanterre La Folie,15,27354,41722,0,0
+Massy - Palaiseau,18,27064,27579,0,14
+Versailles Chantiers,18,25688,27394,123,0
+Val de Fontenay,15,25310,24897,0,0
+Aulnay,16,25270,9756,20930,8992
+Saint-Denis Pleyel,15 · 16 · 17,25028,50361,0,0
+Stade de France,15,24801,40272,0,0
+Le Bourget RER,16 · 17,24670,9506,22,895
+Arcueil - Cachan,15,23252,7214,0,0
+Rosny Bois-Perrier,15,22988,11876,0,0
+Sevran - Livry,16,22848,4569,189,12
+Le Blanc-Mesnil,16,21998,6591,8258,2567
+Drancy - Bobigny,15,21380,10895,7959,1879
+Le Bourget Aéroport,17,17674,4035,15816,3312
+Villejuif Institut Gustave Roussy,15,15554,10421,0,0
+Les Grésillons,15,15282,29157,0,0
+Bry - Villiers - Champigny,15,12125,7662,1582,1997
+Saint-Quentin Est,18,11692,5721,11692,5721
+Antonypôle,18,10248,8901,1315,6824
+Les Ardoines,15,8569,2465,0,0
+CEA Saint-Aubin,18,1988,5230,1988,5230
+Orsay - Gif,18,1848,10654,1363,10275
+Satory,18,1416,1704,1416,1704
+Palaiseau,18,730,5021,178,4128
+Le Mesnil-Amelot,17,162,5,162,5
+Parc des Expositions,17,98,8851,98,154
+Triangle de Gonesse,17,0,0,0,0
+Aéroport Charles de Gaulle T2,17,0,1769,0,0
+Aéroport d'Orly,18,0,7221,0,0

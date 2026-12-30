@@ -1,0 +1,744 @@
+{
+ "name": "matrix_ops/counts-current",
+ "headline": {
+  "random_merge_transfer_useful_pct": 1.2721,
+  "random_scans_useful_pct": 19.4686,
+  "random_entries_useful_pct": 3.2932,
+  "dense_merge_transfer_useful_pct": 3.861,
+  "dense_scans_useful_pct": 17.2179,
+  "dense_entries_useful_pct": 4.4908,
+  "rural_merge_transfer_useful_pct": 0.1146,
+  "rural_scans_useful_pct": 15.7931,
+  "rural_entries_useful_pct": 2.1081
+ },
+ "tables": {
+  "operations": [
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "rounds",
+    "mean": 480
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "rounds_scanning",
+    "mean": 167
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "rounds_lowering",
+    "mean": 130
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "merged",
+    "mean": 727671
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "merged_lowering",
+    "mean": 516277
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "patterns",
+    "mean": 82733
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "patterns_lowering",
+    "mean": 16107
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "visits",
+    "mean": 1782873
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "visits_riding",
+    "mean": 1204522
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "visits_useful",
+    "mean": 237430
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "alights",
+    "mean": 1204017
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "alights_lowering",
+    "mean": 114410
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "alights_lowering_best",
+    "mean": 60463
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "alights_lowering_any_round",
+    "mean": 45260
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "transfers",
+    "mean": 2054037
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "transfers_lowering",
+    "mean": 189513
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "transfers_lowering_any_round",
+    "mean": 136401
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "sources",
+    "mean": 103786
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "recorded",
+    "mean": 682636
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "recorded_new",
+    "mean": 63626
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "points",
+    "mean": 79722
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "points_by_stop",
+    "mean": 31105
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "entries",
+    "mean": 3229609
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "entries_read",
+    "mean": 1855527
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "entries_winning",
+    "mean": 61106
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "entries_in_bound",
+    "mean": 1253462
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "points_one_entry",
+    "mean": 3635
+   },
+   {
+    "group": "random",
+    "origins": 253,
+    "operation": "arrivals_new",
+    "mean": 156326
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "rounds",
+    "mean": 480
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "rounds_scanning",
+    "mean": 370
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "rounds_lowering",
+    "mean": 334
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "merged",
+    "mean": 2635696
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "merged_lowering",
+    "mean": 1599918
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "patterns",
+    "mean": 299389
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "patterns_lowering",
+    "mean": 51548
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "visits",
+    "mean": 6619493
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "visits_riding",
+    "mean": 4319872
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "visits_useful",
+    "mean": 688144
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "alights",
+    "mean": 4318063
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "alights_lowering",
+    "mean": 302229
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "alights_lowering_best",
+    "mean": 151674
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "alights_lowering_any_round",
+    "mean": 98193
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "transfers",
+    "mean": 5555190
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "transfers_lowering",
+    "mean": 539403
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "transfers_lowering_any_round",
+    "mean": 326313
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "sources",
+    "mean": 282055
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "recorded",
+    "mean": 1395667
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "recorded_new",
+    "mean": 150450
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "points",
+    "mean": 79722
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "points_by_stop",
+    "mean": 57485
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "entries",
+    "mean": 3229609
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "entries_read",
+    "mean": 2926387
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "entries_winning",
+    "mean": 131418
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "entries_in_bound",
+    "mean": 1134367
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "points_one_entry",
+    "mean": 4918
+   },
+   {
+    "group": "dense",
+    "origins": 100,
+    "operation": "arrivals_new",
+    "mean": 430716
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "rounds",
+    "mean": 480
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "rounds_scanning",
+    "mean": 57
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "rounds_lowering",
+    "mean": 18
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "merged",
+    "mean": 53473
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "merged_lowering",
+    "mean": 49108
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "patterns",
+    "mean": 6828
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "patterns_lowering",
+    "mean": 1078
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "visits",
+    "mean": 137358
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "visits_riding",
+    "mean": 89902
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "visits_useful",
+    "mean": 15533
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "alights",
+    "mean": 89860
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "alights_lowering",
+    "mean": 7618
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "alights_lowering_best",
+    "mean": 4435
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "alights_lowering_any_round",
+    "mean": 4050
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "transfers",
+    "mean": 146560
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "transfers_lowering",
+    "mean": 12862
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "transfers_lowering_any_round",
+    "mean": 11722
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "sources",
+    "mean": 6761
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "recorded",
+    "mean": 65482
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "recorded_new",
+    "mean": 5377
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "points",
+    "mean": 79722
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "points_by_stop",
+    "mean": 6913
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "entries",
+    "mean": 3229609
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "entries_read",
+    "mean": 423773
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "entries_winning",
+    "mean": 8933
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "entries_in_bound",
+    "mean": 414632
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "points_one_entry",
+    "mean": 1682
+   },
+   {
+    "group": "rural",
+    "origins": 98,
+    "operation": "arrivals_new",
+    "mean": 16706
+   }
+  ],
+  "ratios": [
+   {
+    "group": "random",
+    "stage": "rounds",
+    "computed": 480,
+    "useful": 130,
+    "useful_pct": 27.078
+   },
+   {
+    "group": "random",
+    "stage": "merge, GPU checks",
+    "computed": 25996320,
+    "useful": 516277,
+    "useful_pct": 1.986
+   },
+   {
+    "group": "random",
+    "stage": "scan, GPU pattern tests",
+    "computed": 2457600,
+    "useful": 16107,
+    "useful_pct": 0.655
+   },
+   {
+    "group": "random",
+    "stage": "scan, patterns scanned",
+    "computed": 82733,
+    "useful": 16107,
+    "useful_pct": 19.469
+   },
+   {
+    "group": "random",
+    "stage": "scan, stop visits",
+    "computed": 1782873,
+    "useful": 237430,
+    "useful_pct": 13.317
+   },
+   {
+    "group": "random",
+    "stage": "transfers, GPU stop checks",
+    "computed": 22746780,
+    "useful": 103786,
+    "useful_pct": 0.456
+   },
+   {
+    "group": "random",
+    "stage": "transfers relaxed",
+    "computed": 2054037,
+    "useful": 189513,
+    "useful_pct": 9.226
+   },
+   {
+    "group": "random",
+    "stage": "record, GPU checks",
+    "computed": 3249540,
+    "useful": 63626,
+    "useful_pct": 1.958
+   },
+   {
+    "group": "random",
+    "stage": "propagation, table entries",
+    "computed": 3229609,
+    "useful": 61106,
+    "useful_pct": 1.892
+   },
+   {
+    "group": "random",
+    "stage": "propagation, entries of reached stops",
+    "computed": 1855527,
+    "useful": 61106,
+    "useful_pct": 3.293
+   },
+   {
+    "group": "dense",
+    "stage": "rounds",
+    "computed": 480,
+    "useful": 334,
+    "useful_pct": 69.485
+   },
+   {
+    "group": "dense",
+    "stage": "merge, GPU checks",
+    "computed": 25996320,
+    "useful": 1599918,
+    "useful_pct": 6.154
+   },
+   {
+    "group": "dense",
+    "stage": "scan, GPU pattern tests",
+    "computed": 2457600,
+    "useful": 51548,
+    "useful_pct": 2.098
+   },
+   {
+    "group": "dense",
+    "stage": "scan, patterns scanned",
+    "computed": 299389,
+    "useful": 51548,
+    "useful_pct": 17.218
+   },
+   {
+    "group": "dense",
+    "stage": "scan, stop visits",
+    "computed": 6619493,
+    "useful": 688144,
+    "useful_pct": 10.396
+   },
+   {
+    "group": "dense",
+    "stage": "transfers, GPU stop checks",
+    "computed": 22746780,
+    "useful": 282055,
+    "useful_pct": 1.24
+   },
+   {
+    "group": "dense",
+    "stage": "transfers relaxed",
+    "computed": 5555190,
+    "useful": 539403,
+    "useful_pct": 9.71
+   },
+   {
+    "group": "dense",
+    "stage": "record, GPU checks",
+    "computed": 3249540,
+    "useful": 150450,
+    "useful_pct": 4.63
+   },
+   {
+    "group": "dense",
+    "stage": "propagation, table entries",
+    "computed": 3229609,
+    "useful": 131418,
+    "useful_pct": 4.069
+   },
+   {
+    "group": "dense",
+    "stage": "propagation, entries of reached stops",
+    "computed": 2926387,
+    "useful": 131418,
+    "useful_pct": 4.491
+   },
+   {
+    "group": "rural",
+    "stage": "rounds",
+    "computed": 480,
+    "useful": 18,
+    "useful_pct": 3.741
+   },
+   {
+    "group": "rural",
+    "stage": "merge, GPU checks",
+    "computed": 25996320,
+    "useful": 49108,
+    "useful_pct": 0.189
+   },
+   {
+    "group": "rural",
+    "stage": "scan, GPU pattern tests",
+    "computed": 2457600,
+    "useful": 1078,
+    "useful_pct": 0.044
+   },
+   {
+    "group": "rural",
+    "stage": "scan, patterns scanned",
+    "computed": 6828,
+    "useful": 1078,
+    "useful_pct": 15.793
+   },
+   {
+    "group": "rural",
+    "stage": "scan, stop visits",
+    "computed": 137358,
+    "useful": 15533,
+    "useful_pct": 11.309
+   },
+   {
+    "group": "rural",
+    "stage": "transfers, GPU stop checks",
+    "computed": 22746780,
+    "useful": 6761,
+    "useful_pct": 0.03
+   },
+   {
+    "group": "rural",
+    "stage": "transfers relaxed",
+    "computed": 146560,
+    "useful": 12862,
+    "useful_pct": 8.776
+   },
+   {
+    "group": "rural",
+    "stage": "record, GPU checks",
+    "computed": 3249540,
+    "useful": 5377,
+    "useful_pct": 0.165
+   },
+   {
+    "group": "rural",
+    "stage": "propagation, table entries",
+    "computed": 3229609,
+    "useful": 8933,
+    "useful_pct": 0.277
+   },
+   {
+    "group": "rural",
+    "stage": "propagation, entries of reached stops",
+    "computed": 423773,
+    "useful": 8933,
+    "useful_pct": 2.108
+   }
+  ]
+ },
+ "stamp": {
+  "script": "matrix_ops.py",
+  "argv": [
+   "counts",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "ca73e90-dirty",
+  "time": "2026-12-24T20:01:44"
+ }
+}

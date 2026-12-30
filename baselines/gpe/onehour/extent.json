@@ -1,0 +1,88 @@
+[
+ {
+  "minutes": 60,
+  "scenario": "current",
+  "residents": 2743316,
+  "Paris": 1886632,
+  "Petite couronne": 836801,
+  "Grande couronne": 19883,
+  "petite_couronne_share": 0.187,
+  "L15_stations_reached": 15,
+  "L15_stations": 36,
+  "L15_stations_missed": [
+   "Pont de Sèvres",
+   "Issy RER",
+   "Fort d'Issy - Vanves - Clamart",
+   "Châtillon - Montrouge",
+   "Villejuif Louis Aragon",
+   "Vitry Centre",
+   "Les Ardoines",
+   "Créteil L'Echat",
+   "Champigny Centre",
+   "Bry - Villiers - Champigny",
+   "Noisy - Champs",
+   "Nogent - Le Perreux",
+   "Rosny Bois-Perrier",
+   "Bondy",
+   "Pont de Bondy",
+   "Bobigny Pablo Picasso",
+   "Drancy - Bobigny",
+   "Les Grésillons",
+   "Bois-Colombes",
+   "Nanterre La Boule",
+   "Rueil - Suresnes Mont-Valérien"
+  ]
+ },
+ {
+  "minutes": 60,
+  "scenario": "gpe2031",
+  "residents": 2818002,
+  "Paris": 1846884,
+  "Petite couronne": 950280,
+  "Grande couronne": 20838,
+  "petite_couronne_share": 0.213,
+  "L15_stations_reached": 23,
+  "L15_stations": 36,
+  "L15_stations_missed": [
+   "Pont de Sèvres",
+   "Issy RER",
+   "Fort d'Issy - Vanves - Clamart",
+   "Châtillon - Montrouge",
+   "Villejuif Louis Aragon",
+   "Vitry Centre",
+   "Les Ardoines",
+   "Créteil L'Echat",
+   "Champigny Centre",
+   "Bry - Villiers - Champigny",
+   "Noisy - Champs",
+   "Nogent - Le Perreux",
+   "Rosny Bois-Perrier"
+  ]
+ },
+ {
+  "minutes": 90,
+  "scenario": "current",
+  "residents": 5794206,
+  "Paris": 1973604,
+  "Petite couronne": 3333994,
+  "Grande couronne": 486607,
+  "petite_couronne_share": 0.746,
+  "L15_stations_reached": 35,
+  "L15_stations": 36,
+  "L15_stations_missed": [
+   "Bry - Villiers - Champigny"
+  ]
+ },
+ {
+  "minutes": 90,
+  "scenario": "gpe2031",
+  "residents": 6124825,
+  "Paris": 1973615,
+  "Petite couronne": 3672444,
+  "Grande couronne": 478766,
+  "petite_couronne_share": 0.822,
+  "L15_stations_reached": 36,
+  "L15_stations": 36,
+  "L15_stations_missed": []
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "name": "gpe_change_rule",
+ "headline": {
+  "changes": 39,
+  "published, median s": 240.0,
+  "rule, median s": 185.0,
+  "rule less published, median s": -46.0,
+  "rule less published, mean abs s": 75,
+  "with half a platform less published, median s": 26.0,
+  "with half a platform less published, mean abs s": 68
+ },
+ "tables": {},
+ "stamp": {
+  "script": "gpe_change_rule.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "84dcf20-dirty",
+  "time": "2026-12-30T01:59:22"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "name": "matrix_ops/build-bundle-gpe2031",
+ "headline": {
+  "s": 40.4186,
+  "peak_gb": 7.3518
+ },
+ "tables": {
+  "stages": [
+   {
+    "stage": "scenario feed",
+    "s": 13.2861,
+    "cpu_s": 12.8035,
+    "load": 3.1411
+   },
+   {
+    "stage": "network",
+    "s": 13.7723,
+    "cpu_s": 26.8463,
+    "load": 2.9648
+   },
+   {
+    "stage": "bundle opened",
+    "s": 0.3168,
+    "cpu_s": 0.3054,
+    "load": 2.9648
+   },
+   {
+    "stage": "cells to stops",
+    "s": 13.0433,
+    "cpu_s": 84.5895,
+    "load": 4.1919
+   }
+  ]
+ },
+ "stamp": {
+  "script": "matrix_ops.py",
+  "argv": [
+   "build",
+   "bundle",
+   "--scenario",
+   "gpe2031",
+   "--record"
+  ],
+  "scenario": "gpe2031",
+  "commit": "ca73e90-dirty",
+  "time": "2026-12-24T20:11:57"
+ }
+}

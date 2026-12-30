@@ -1,0 +1,56 @@
+{
+ "name": "matrix_ops/whole-gpe2031",
+ "headline": {
+  "s": 355.7791,
+  "network": "870b1573c1d9e61e",
+  "matrix": "91b4fc2baa76f03a",
+  "peak_gb": 5.532,
+  "peak_gb_of_its_subprocesses": 2.4639
+ },
+ "tables": {
+  "stages": [
+   {
+    "stage": "streets extract",
+    "s": 42.8,
+    "load": 2.3
+   },
+   {
+    "stage": "full timetable",
+    "s": 18.0,
+    "load": 2.2
+   },
+   {
+    "stage": "corrected feed",
+    "s": 62.5,
+    "load": 2.4
+   },
+   {
+    "stage": "scenario feed",
+    "s": 14.0,
+    "load": 2.2
+   },
+   {
+    "stage": "network and cells to stops",
+    "s": 28.2,
+    "load": 3.2
+   },
+   {
+    "stage": "matrix and reach curves",
+    "s": 190.2,
+    "load": 2.6
+   }
+  ]
+ },
+ "stamp": {
+  "script": "matrix_ops.py",
+  "argv": [
+   "whole",
+   "--scenario",
+   "gpe2031",
+   "--record"
+  ],
+  "scenario": "gpe2031",
+  "commit": "da661a2",
+  "time": "2026-12-24T23:22:18"
+ }
+}

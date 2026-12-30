@@ -1,0 +1,71 @@
+{
+ "name": "engine46/speed-current",
+ "headline": {
+  "load_peak_mb": 479.2,
+  "Châtelet_search_ms": 64.0,
+  "Châtelet_click_ms": 112.7,
+  "Châtelet_click_cores_ms": 77.1,
+  "Massy_search_ms": 38.9,
+  "Massy_click_ms": 80.4,
+  "Massy_click_cores_ms": 48.8,
+  "Cergy_search_ms": 34.9,
+  "Cergy_click_ms": 74.3,
+  "Cergy_click_cores_ms": 45.0,
+  "Provins_search_ms": 2.7,
+  "Provins_click_ms": 12.6,
+  "Provins_click_cores_ms": 6.7
+ },
+ "tables": {
+  "clicks": [
+   {
+    "origin": "Châtelet",
+    "access": 5.0,
+    "search": 64.0,
+    "search_tagged": 67.7,
+    "click": 112.7,
+    "propagation": 43.7,
+    "click_cores": 77.1
+   },
+   {
+    "origin": "Massy",
+    "access": 2.3,
+    "search": 38.9,
+    "search_tagged": 40.6,
+    "click": 80.4,
+    "propagation": 39.2,
+    "click_cores": 48.8
+   },
+   {
+    "origin": "Cergy",
+    "access": 2.3,
+    "search": 34.9,
+    "search_tagged": 36.7,
+    "click": 74.3,
+    "propagation": 37.1,
+    "click_cores": 45.0
+   },
+   {
+    "origin": "Provins",
+    "access": 2.1,
+    "search": 2.7,
+    "search_tagged": 2.9,
+    "click": 12.6,
+    "propagation": 7.8,
+    "click_cores": 6.7
+   }
+  ]
+ },
+ "stamp": {
+  "script": "engine_speed.py",
+  "argv": [
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "0b2cd5b-dirty",
+  "time": "2026-12-21T17:43:56",
+  "runs": 7,
+  "departure": "08:00",
+  "threads": 1,
+  "cores": 8
+ }
+}

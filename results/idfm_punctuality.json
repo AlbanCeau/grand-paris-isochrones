@@ -1,0 +1,2834 @@
+{
+ "name": "idfm_punctuality",
+ "headline": {
+  "months": 14,
+  "first": "2025-09",
+  "last": "2026-10",
+  "figures": 359,
+  "metro_mean": 95.4641,
+  "metro_full_marks": 0.3265
+ },
+ "tables": {
+  "lines": [
+   {
+    "line": "1",
+    "months": 14,
+    "mean": 100.0,
+    "low": 100.0,
+    "high": 100.0,
+    "met": 14,
+    "target": 99.5,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "2",
+    "months": 14,
+    "mean": 98.5507,
+    "low": 96.06,
+    "high": 100.0,
+    "met": 13,
+    "target": 96.5,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "3",
+    "months": 14,
+    "mean": 92.9457,
+    "low": 89.37,
+    "high": 100.0,
+    "met": 8,
+    "target": 92.0,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "4",
+    "months": 14,
+    "mean": 99.9757,
+    "low": 99.66,
+    "high": 100.0,
+    "met": 14,
+    "target": 98.0,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "5",
+    "months": 14,
+    "mean": 99.2421,
+    "low": 96.91,
+    "high": 100.0,
+    "met": 12,
+    "target": 98.0,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "6",
+    "months": 14,
+    "mean": 89.8457,
+    "low": 81.82,
+    "high": 100.0,
+    "met": 5,
+    "target": 92.0,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "7",
+    "months": 14,
+    "mean": 93.6464,
+    "low": 89.36,
+    "high": 100.0,
+    "met": 8,
+    "target": 92.5,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "8",
+    "months": 14,
+    "mean": 91.0579,
+    "low": 86.17,
+    "high": 97.24,
+    "met": 5,
+    "target": 91.0,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "9",
+    "months": 14,
+    "mean": 96.9836,
+    "low": 89.11,
+    "high": 100.0,
+    "met": 9,
+    "target": 97.0,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "10",
+    "months": 14,
+    "mean": 98.345,
+    "low": 96.88,
+    "high": 100.0,
+    "met": 14,
+    "target": 96.5,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "11",
+    "months": 14,
+    "mean": 97.9643,
+    "low": 93.22,
+    "high": 100.0,
+    "met": 12,
+    "target": 96.5,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "12",
+    "months": 14,
+    "mean": 89.8686,
+    "low": 85.77,
+    "high": 98.54,
+    "met": 1,
+    "target": 92.5,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "13",
+    "months": 14,
+    "mean": 88.0714,
+    "low": 83.31,
+    "high": 96.09,
+    "met": 1,
+    "target": 92.0,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "14",
+    "months": 14,
+    "mean": 100.0,
+    "low": 100.0,
+    "high": 100.0,
+    "met": 14,
+    "target": 99.5,
+    "sncf": null,
+    "sncf_max_diff": null
+   },
+   {
+    "line": "A",
+    "months": 14,
+    "mean": 94.3521,
+    "low": 91.76,
+    "high": 96.94,
+    "met": 13,
+    "target": 92.0,
+    "sncf": 88.2272,
+    "sncf_max_diff": 13.291
+   },
+   {
+    "line": "B",
+    "months": 14,
+    "mean": 87.7429,
+    "low": 82.03,
+    "high": 91.11,
+    "met": 5,
+    "target": 89.0,
+    "sncf": 85.3744,
+    "sncf_max_diff": 4.344
+   },
+   {
+    "line": "C",
+    "months": 14,
+    "mean": 87.3079,
+    "low": 82.59,
+    "high": 90.57,
+    "met": 2,
+    "target": 90.0,
+    "sncf": 87.4329,
+    "sncf_max_diff": 0.257
+   },
+   {
+    "line": "D",
+    "months": 14,
+    "mean": 82.8886,
+    "low": 77.29,
+    "high": 87.93,
+    "met": 0,
+    "target": 90.0,
+    "sncf": 82.8438,
+    "sncf_max_diff": 0.632
+   },
+   {
+    "line": "E",
+    "months": 13,
+    "mean": 90.0531,
+    "low": 86.48,
+    "high": 92.56,
+    "met": 0,
+    "target": 93.0,
+    "sncf": 90.0541,
+    "sncf_max_diff": 0.005
+   },
+   {
+    "line": "H",
+    "months": 13,
+    "mean": 94.4054,
+    "low": 91.53,
+    "high": 96.36,
+    "met": 4,
+    "target": 95.0,
+    "sncf": 94.4059,
+    "sncf_max_diff": 0.005
+   },
+   {
+    "line": "J",
+    "months": 13,
+    "mean": 91.5215,
+    "low": 84.28,
+    "high": 95.44,
+    "met": 7,
+    "target": 92.0,
+    "sncf": 91.5215,
+    "sncf_max_diff": 0.006
+   },
+   {
+    "line": "K",
+    "months": 12,
+    "mean": 93.7925,
+    "low": 90.43,
+    "high": 96.26,
+    "met": 7,
+    "target": 93.0,
+    "sncf": 93.7933,
+    "sncf_max_diff": 0.005
+   },
+   {
+    "line": "L",
+    "months": 12,
+    "mean": 93.3108,
+    "low": 88.68,
+    "high": 96.55,
+    "met": 6,
+    "target": 93.5,
+    "sncf": 93.3115,
+    "sncf_max_diff": 0.005
+   },
+   {
+    "line": "N",
+    "months": 11,
+    "mean": 94.1373,
+    "low": 90.24,
+    "high": 97.06,
+    "met": 8,
+    "target": 93.5,
+    "sncf": 94.1359,
+    "sncf_max_diff": 0.005
+   },
+   {
+    "line": "P",
+    "months": 11,
+    "mean": 90.7827,
+    "low": 84.14,
+    "high": 94.15,
+    "met": 6,
+    "target": 91.0,
+    "sncf": 90.7831,
+    "sncf_max_diff": 0.004
+   },
+   {
+    "line": "R",
+    "months": 11,
+    "mean": 87.2436,
+    "low": 82.75,
+    "high": 93.52,
+    "met": 3,
+    "target": 90.0,
+    "sncf": 87.2427,
+    "sncf_max_diff": 0.005
+   },
+   {
+    "line": "U",
+    "months": 11,
+    "mean": 92.1573,
+    "low": 87.53,
+    "high": 95.82,
+    "met": 5,
+    "target": 94.0,
+    "sncf": 92.1575,
+    "sncf_max_diff": 0.005
+   }
+  ],
+  "months": [
+   {
+    "month": "2025-09",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "1",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "2",
+    "result": 100.0,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "2",
+    "result": 98.01,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "2",
+    "result": 96.06,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "2",
+    "result": 98.0,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "2",
+    "result": 97.36,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "2",
+    "result": 99.64,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "2",
+    "result": 96.58,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "2",
+    "result": 98.91,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "2",
+    "result": 98.22,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "2",
+    "result": 99.8,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "2",
+    "result": 99.81,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "2",
+    "result": 100.0,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "2",
+    "result": 97.32,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "2",
+    "result": 100.0,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "3",
+    "result": 91.41,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "3",
+    "result": 90.88,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "3",
+    "result": 89.37,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "3",
+    "result": 89.85,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "3",
+    "result": 90.78,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "3",
+    "result": 90.85,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "3",
+    "result": 92.1,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "3",
+    "result": 94.2,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "3",
+    "result": 93.34,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "3",
+    "result": 95.57,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "3",
+    "result": 94.4,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "3",
+    "result": 100.0,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "3",
+    "result": 96.43,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "3",
+    "result": 92.06,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "4",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "4",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "4",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "4",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "4",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "4",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "4",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "4",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "4",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "4",
+    "result": 99.66,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "4",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "4",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "4",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "4",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "5",
+    "result": 98.57,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "5",
+    "result": 97.31,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "5",
+    "result": 99.66,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "5",
+    "result": 96.91,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "5",
+    "result": 98.57,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "5",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "5",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "5",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "5",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "5",
+    "result": 98.37,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "5",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "5",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "5",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "5",
+    "result": 100.0,
+    "target": 98.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "6",
+    "result": 86.62,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "6",
+    "result": 85.69,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "6",
+    "result": 81.82,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "6",
+    "result": 85.72,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "6",
+    "result": 84.97,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "6",
+    "result": 91.27,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "6",
+    "result": 92.2,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "6",
+    "result": 92.47,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "6",
+    "result": 88.9,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "6",
+    "result": 88.98,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "6",
+    "result": 90.29,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "6",
+    "result": 100.0,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "6",
+    "result": 93.63,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "6",
+    "result": 95.28,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "7",
+    "result": 90.99,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "7",
+    "result": 91.95,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "7",
+    "result": 92.14,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "7",
+    "result": 93.27,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "7",
+    "result": 96.55,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "7",
+    "result": 95.93,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "7",
+    "result": 94.52,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "7",
+    "result": 91.47,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "7",
+    "result": 95.33,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "7",
+    "result": 92.9,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "7",
+    "result": 94.22,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "7",
+    "result": 100.0,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "7",
+    "result": 89.36,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "7",
+    "result": 92.42,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "8",
+    "result": 90.85,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "8",
+    "result": 88.46,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "8",
+    "result": 90.46,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "8",
+    "result": 90.02,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "8",
+    "result": 89.33,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "8",
+    "result": 93.06,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "8",
+    "result": 91.84,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "8",
+    "result": 90.04,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "8",
+    "result": 92.87,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "8",
+    "result": 90.83,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "8",
+    "result": 93.76,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "8",
+    "result": 97.24,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "8",
+    "result": 89.88,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "8",
+    "result": 86.17,
+    "target": 91.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "9",
+    "result": 92.08,
+    "target": 96.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "9",
+    "result": 94.04,
+    "target": 96.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "9",
+    "result": 90.39,
+    "target": 96.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "9",
+    "result": 89.11,
+    "target": 96.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "9",
+    "result": 99.45,
+    "target": 97.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "9",
+    "result": 100.0,
+    "target": 97.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "9",
+    "result": 100.0,
+    "target": 97.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "9",
+    "result": 99.7,
+    "target": 97.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "9",
+    "result": 99.92,
+    "target": 97.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "9",
+    "result": 99.32,
+    "target": 97.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "9",
+    "result": 94.7,
+    "target": 97.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "9",
+    "result": 100.0,
+    "target": 97.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "9",
+    "result": 100.0,
+    "target": 97.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "9",
+    "result": 99.06,
+    "target": 97.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "10",
+    "result": 97.75,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "10",
+    "result": 99.76,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "10",
+    "result": 97.27,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "10",
+    "result": 98.18,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "10",
+    "result": 97.59,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "10",
+    "result": 97.87,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "10",
+    "result": 96.88,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "10",
+    "result": 97.08,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "10",
+    "result": 100.0,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "10",
+    "result": 99.22,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "10",
+    "result": 100.0,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "10",
+    "result": 100.0,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "10",
+    "result": 98.18,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "10",
+    "result": 97.05,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "11",
+    "result": 97.75,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "11",
+    "result": 98.09,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "11",
+    "result": 98.99,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "11",
+    "result": 95.95,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "11",
+    "result": 93.22,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "11",
+    "result": 97.53,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "11",
+    "result": 99.35,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "11",
+    "result": 97.91,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "11",
+    "result": 100.0,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "11",
+    "result": 98.49,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "11",
+    "result": 99.29,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "11",
+    "result": 100.0,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "11",
+    "result": 96.7,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "11",
+    "result": 98.23,
+    "target": 96.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "12",
+    "result": 90.19,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "12",
+    "result": 86.91,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "12",
+    "result": 87.17,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "12",
+    "result": 85.77,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "12",
+    "result": 89.26,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "12",
+    "result": 88.62,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "12",
+    "result": 89.49,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "12",
+    "result": 88.97,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "12",
+    "result": 91.52,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "12",
+    "result": 92.03,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "12",
+    "result": 89.12,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "12",
+    "result": 98.54,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "12",
+    "result": 90.61,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "12",
+    "result": 89.96,
+    "target": 92.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "13",
+    "result": 90.93,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "13",
+    "result": 87.72,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "13",
+    "result": 87.67,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "13",
+    "result": 87.12,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "13",
+    "result": 83.69,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "13",
+    "result": 86.83,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "13",
+    "result": 88.72,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "13",
+    "result": 89.28,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "13",
+    "result": 89.1,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "13",
+    "result": 86.23,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "13",
+    "result": 89.25,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "13",
+    "result": 96.09,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "13",
+    "result": 83.31,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "13",
+    "result": 87.06,
+    "target": 92.0,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-10",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-11",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-12",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-01",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-02",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-03",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-04",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-05",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-06",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-07",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-08",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-09",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2026-10",
+    "line": "14",
+    "result": 100.0,
+    "target": 99.5,
+    "sncf": null
+   },
+   {
+    "month": "2025-09",
+    "line": "A",
+    "result": 95.4,
+    "target": 92.0,
+    "sncf": 92.104
+   },
+   {
+    "month": "2025-10",
+    "line": "A",
+    "result": 93.74,
+    "target": 92.0,
+    "sncf": 88.732
+   },
+   {
+    "month": "2025-11",
+    "line": "A",
+    "result": 93.7,
+    "target": 92.0,
+    "sncf": 86.429
+   },
+   {
+    "month": "2025-12",
+    "line": "A",
+    "result": 92.45,
+    "target": 92.0,
+    "sncf": 87.194
+   },
+   {
+    "month": "2026-01",
+    "line": "A",
+    "result": 91.76,
+    "target": 92.0,
+    "sncf": 84.136
+   },
+   {
+    "month": "2026-02",
+    "line": "A",
+    "result": 94.2,
+    "target": 92.0,
+    "sncf": 87.887
+   },
+   {
+    "month": "2026-03",
+    "line": "A",
+    "result": 96.94,
+    "target": 92.0,
+    "sncf": 93.185
+   },
+   {
+    "month": "2026-04",
+    "line": "A",
+    "result": 94.92,
+    "target": 92.0,
+    "sncf": 88.108
+   },
+   {
+    "month": "2026-05",
+    "line": "A",
+    "result": 95.09,
+    "target": 92.0,
+    "sncf": 91.614
+   },
+   {
+    "month": "2026-06",
+    "line": "A",
+    "result": 92.87,
+    "target": 92.0,
+    "sncf": 79.579
+   },
+   {
+    "month": "2026-07",
+    "line": "A",
+    "result": 94.31,
+    "target": 92.0,
+    "sncf": 86.97
+   },
+   {
+    "month": "2026-08",
+    "line": "A",
+    "result": 96.45,
+    "target": 92.0,
+    "sncf": 93.652
+   },
+   {
+    "month": "2026-09",
+    "line": "A",
+    "result": 95.24,
+    "target": 92.0,
+    "sncf": 89.423
+   },
+   {
+    "month": "2026-10",
+    "line": "A",
+    "result": 93.86,
+    "target": 92.0,
+    "sncf": 86.168
+   },
+   {
+    "month": "2025-09",
+    "line": "B",
+    "result": 88.36,
+    "target": 89.0,
+    "sncf": 85.757
+   },
+   {
+    "month": "2025-10",
+    "line": "B",
+    "result": 87.56,
+    "target": 89.0,
+    "sncf": 84.145
+   },
+   {
+    "month": "2025-11",
+    "line": "B",
+    "result": 85.47,
+    "target": 89.0,
+    "sncf": 81.126
+   },
+   {
+    "month": "2025-12",
+    "line": "B",
+    "result": 90.98,
+    "target": 89.0,
+    "sncf": 88.576
+   },
+   {
+    "month": "2026-01",
+    "line": "B",
+    "result": 86.81,
+    "target": 89.0,
+    "sncf": 84.72
+   },
+   {
+    "month": "2026-02",
+    "line": "B",
+    "result": 89.43,
+    "target": 89.0,
+    "sncf": 87.157
+   },
+   {
+    "month": "2026-03",
+    "line": "B",
+    "result": 91.11,
+    "target": 89.0,
+    "sncf": 89.52
+   },
+   {
+    "month": "2026-04",
+    "line": "B",
+    "result": 89.48,
+    "target": 89.0,
+    "sncf": 87.511
+   },
+   {
+    "month": "2026-05",
+    "line": "B",
+    "result": 87.96,
+    "target": 89.0,
+    "sncf": 85.461
+   },
+   {
+    "month": "2026-06",
+    "line": "B",
+    "result": 82.03,
+    "target": 89.0,
+    "sncf": 78.218
+   },
+   {
+    "month": "2026-07",
+    "line": "B",
+    "result": 86.05,
+    "target": 89.0,
+    "sncf": 84.551
+   },
+   {
+    "month": "2026-08",
+    "line": "B",
+    "result": 90.27,
+    "target": 89.0,
+    "sncf": 90.088
+   },
+   {
+    "month": "2026-09",
+    "line": "B",
+    "result": 88.05,
+    "target": 89.0,
+    "sncf": 85.089
+   },
+   {
+    "month": "2026-10",
+    "line": "B",
+    "result": 84.84,
+    "target": 89.0,
+    "sncf": 83.323
+   },
+   {
+    "month": "2025-09",
+    "line": "C",
+    "result": 90.41,
+    "target": 90.0,
+    "sncf": 90.414
+   },
+   {
+    "month": "2025-10",
+    "line": "C",
+    "result": 89.04,
+    "target": 90.0,
+    "sncf": 89.03
+   },
+   {
+    "month": "2025-11",
+    "line": "C",
+    "result": 87.0,
+    "target": 90.0,
+    "sncf": 87.003
+   },
+   {
+    "month": "2025-12",
+    "line": "C",
+    "result": 90.57,
+    "target": 90.0,
+    "sncf": 90.569
+   },
+   {
+    "month": "2026-01",
+    "line": "C",
+    "result": 82.59,
+    "target": 90.0,
+    "sncf": 82.755
+   },
+   {
+    "month": "2026-02",
+    "line": "C",
+    "result": 87.49,
+    "target": 90.0,
+    "sncf": 87.604
+   },
+   {
+    "month": "2026-03",
+    "line": "C",
+    "result": 87.63,
+    "target": 90.0,
+    "sncf": 87.83
+   },
+   {
+    "month": "2026-04",
+    "line": "C",
+    "result": 89.88,
+    "target": 90.0,
+    "sncf": 89.99
+   },
+   {
+    "month": "2026-05",
+    "line": "C",
+    "result": 87.07,
+    "target": 90.0,
+    "sncf": 87.233
+   },
+   {
+    "month": "2026-06",
+    "line": "C",
+    "result": 85.39,
+    "target": 90.0,
+    "sncf": 85.595
+   },
+   {
+    "month": "2026-07",
+    "line": "C",
+    "result": 84.88,
+    "target": 90.0,
+    "sncf": 85.137
+   },
+   {
+    "month": "2026-08",
+    "line": "C",
+    "result": 88.52,
+    "target": 90.0,
+    "sncf": 88.738
+   },
+   {
+    "month": "2026-09",
+    "line": "C",
+    "result": 86.38,
+    "target": 90.0,
+    "sncf": 86.567
+   },
+   {
+    "month": "2026-10",
+    "line": "C",
+    "result": 85.46,
+    "target": 90.0,
+    "sncf": 85.595
+   },
+   {
+    "month": "2025-09",
+    "line": "D",
+    "result": 86.15,
+    "target": 90.0,
+    "sncf": 86.155
+   },
+   {
+    "month": "2025-10",
+    "line": "D",
+    "result": 83.77,
+    "target": 90.0,
+    "sncf": 83.138
+   },
+   {
+    "month": "2025-11",
+    "line": "D",
+    "result": 82.96,
+    "target": 90.0,
+    "sncf": 82.956
+   },
+   {
+    "month": "2025-12",
+    "line": "D",
+    "result": 87.93,
+    "target": 90.0,
+    "sncf": 87.928
+   },
+   {
+    "month": "2026-01",
+    "line": "D",
+    "result": 80.45,
+    "target": 90.0,
+    "sncf": 80.455
+   },
+   {
+    "month": "2026-02",
+    "line": "D",
+    "result": 82.24,
+    "target": 90.0,
+    "sncf": 82.236
+   },
+   {
+    "month": "2026-03",
+    "line": "D",
+    "result": 85.05,
+    "target": 90.0,
+    "sncf": 85.05
+   },
+   {
+    "month": "2026-04",
+    "line": "D",
+    "result": 84.03,
+    "target": 90.0,
+    "sncf": 84.033
+   },
+   {
+    "month": "2026-05",
+    "line": "D",
+    "result": 83.08,
+    "target": 90.0,
+    "sncf": 83.083
+   },
+   {
+    "month": "2026-06",
+    "line": "D",
+    "result": 77.29,
+    "target": 90.0,
+    "sncf": 77.29
+   },
+   {
+    "month": "2026-07",
+    "line": "D",
+    "result": 81.61,
+    "target": 90.0,
+    "sncf": 81.612
+   },
+   {
+    "month": "2026-08",
+    "line": "D",
+    "result": 85.26,
+    "target": 90.0,
+    "sncf": 85.257
+   },
+   {
+    "month": "2026-09",
+    "line": "D",
+    "result": 82.24,
+    "target": 90.0,
+    "sncf": 82.24
+   },
+   {
+    "month": "2026-10",
+    "line": "D",
+    "result": 78.38,
+    "target": 90.0,
+    "sncf": 78.38
+   },
+   {
+    "month": "2025-09",
+    "line": "E",
+    "result": 91.72,
+    "target": 93.0,
+    "sncf": 91.718
+   },
+   {
+    "month": "2025-11",
+    "line": "E",
+    "result": 91.13,
+    "target": 93.0,
+    "sncf": 91.13
+   },
+   {
+    "month": "2025-12",
+    "line": "E",
+    "result": 92.56,
+    "target": 93.0,
+    "sncf": 92.561
+   },
+   {
+    "month": "2026-01",
+    "line": "E",
+    "result": 86.48,
+    "target": 93.0,
+    "sncf": 86.481
+   },
+   {
+    "month": "2026-02",
+    "line": "E",
+    "result": 86.74,
+    "target": 93.0,
+    "sncf": 86.742
+   },
+   {
+    "month": "2026-03",
+    "line": "E",
+    "result": 90.66,
+    "target": 93.0,
+    "sncf": 90.661
+   },
+   {
+    "month": "2026-04",
+    "line": "E",
+    "result": 90.94,
+    "target": 93.0,
+    "sncf": 90.945
+   },
+   {
+    "month": "2026-05",
+    "line": "E",
+    "result": 89.54,
+    "target": 93.0,
+    "sncf": 89.535
+   },
+   {
+    "month": "2026-06",
+    "line": "E",
+    "result": 88.73,
+    "target": 93.0,
+    "sncf": 88.73
+   },
+   {
+    "month": "2026-07",
+    "line": "E",
+    "result": 90.79,
+    "target": 93.0,
+    "sncf": 90.792
+   },
+   {
+    "month": "2026-08",
+    "line": "E",
+    "result": 92.16,
+    "target": 93.0,
+    "sncf": 92.161
+   },
+   {
+    "month": "2026-09",
+    "line": "E",
+    "result": 89.68,
+    "target": 93.0,
+    "sncf": 89.683
+   },
+   {
+    "month": "2026-10",
+    "line": "E",
+    "result": 89.56,
+    "target": 93.0,
+    "sncf": 89.564
+   },
+   {
+    "month": "2025-09",
+    "line": "H",
+    "result": 94.32,
+    "target": 95.0,
+    "sncf": 94.321
+   },
+   {
+    "month": "2025-11",
+    "line": "H",
+    "result": 94.49,
+    "target": 95.0,
+    "sncf": 94.494
+   },
+   {
+    "month": "2025-12",
+    "line": "H",
+    "result": 96.36,
+    "target": 95.0,
+    "sncf": 96.359
+   },
+   {
+    "month": "2026-01",
+    "line": "H",
+    "result": 93.18,
+    "target": 95.0,
+    "sncf": 93.185
+   },
+   {
+    "month": "2026-02",
+    "line": "H",
+    "result": 95.65,
+    "target": 95.0,
+    "sncf": 95.652
+   },
+   {
+    "month": "2026-03",
+    "line": "H",
+    "result": 93.84,
+    "target": 95.0,
+    "sncf": 93.845
+   },
+   {
+    "month": "2026-04",
+    "line": "H",
+    "result": 95.71,
+    "target": 95.0,
+    "sncf": 95.714
+   },
+   {
+    "month": "2026-05",
+    "line": "H",
+    "result": 94.87,
+    "target": 95.0,
+    "sncf": 94.865
+   },
+   {
+    "month": "2026-06",
+    "line": "H",
+    "result": 91.53,
+    "target": 95.0,
+    "sncf": 91.527
+   },
+   {
+    "month": "2026-07",
+    "line": "H",
+    "result": 94.2,
+    "target": 95.0,
+    "sncf": 94.196
+   },
+   {
+    "month": "2026-08",
+    "line": "H",
+    "result": 94.87,
+    "target": 95.0,
+    "sncf": 94.871
+   },
+   {
+    "month": "2026-09",
+    "line": "H",
+    "result": 95.38,
+    "target": 95.0,
+    "sncf": 95.379
+   },
+   {
+    "month": "2026-10",
+    "line": "H",
+    "result": 92.87,
+    "target": 95.0,
+    "sncf": 92.869
+   },
+   {
+    "month": "2025-09",
+    "line": "J",
+    "result": 95.44,
+    "target": 92.0,
+    "sncf": 95.441
+   },
+   {
+    "month": "2025-11",
+    "line": "J",
+    "result": 91.35,
+    "target": 92.0,
+    "sncf": 91.35
+   },
+   {
+    "month": "2025-12",
+    "line": "J",
+    "result": 93.72,
+    "target": 92.0,
+    "sncf": 93.718
+   },
+   {
+    "month": "2026-01",
+    "line": "J",
+    "result": 90.95,
+    "target": 92.0,
+    "sncf": 90.953
+   },
+   {
+    "month": "2026-02",
+    "line": "J",
+    "result": 92.95,
+    "target": 92.0,
+    "sncf": 92.954
+   },
+   {
+    "month": "2026-03",
+    "line": "J",
+    "result": 94.54,
+    "target": 92.0,
+    "sncf": 94.545
+   },
+   {
+    "month": "2026-04",
+    "line": "J",
+    "result": 86.5,
+    "target": 92.0,
+    "sncf": 86.496
+   },
+   {
+    "month": "2026-05",
+    "line": "J",
+    "result": 93.33,
+    "target": 92.0,
+    "sncf": 93.333
+   },
+   {
+    "month": "2026-06",
+    "line": "J",
+    "result": 84.28,
+    "target": 92.0,
+    "sncf": 84.28
+   },
+   {
+    "month": "2026-07",
+    "line": "J",
+    "result": 87.26,
+    "target": 92.0,
+    "sncf": 87.256
+   },
+   {
+    "month": "2026-08",
+    "line": "J",
+    "result": 93.07,
+    "target": 92.0,
+    "sncf": 93.065
+   },
+   {
+    "month": "2026-09",
+    "line": "J",
+    "result": 95.11,
+    "target": 92.0,
+    "sncf": 95.115
+   },
+   {
+    "month": "2026-10",
+    "line": "J",
+    "result": 91.28,
+    "target": 92.0,
+    "sncf": 91.274
+   },
+   {
+    "month": "2025-09",
+    "line": "K",
+    "result": 90.43,
+    "target": 93.0,
+    "sncf": 90.428
+   },
+   {
+    "month": "2025-11",
+    "line": "K",
+    "result": 90.94,
+    "target": 93.0,
+    "sncf": 90.939
+   },
+   {
+    "month": "2025-12",
+    "line": "K",
+    "result": 94.37,
+    "target": 93.0,
+    "sncf": 94.366
+   },
+   {
+    "month": "2026-01",
+    "line": "K",
+    "result": 94.66,
+    "target": 93.0,
+    "sncf": 94.661
+   },
+   {
+    "month": "2026-02",
+    "line": "K",
+    "result": 95.91,
+    "target": 93.0,
+    "sncf": 95.909
+   },
+   {
+    "month": "2026-03",
+    "line": "K",
+    "result": 95.77,
+    "target": 93.0,
+    "sncf": 95.773
+   },
+   {
+    "month": "2026-04",
+    "line": "K",
+    "result": 92.52,
+    "target": 93.0,
+    "sncf": 92.524
+   },
+   {
+    "month": "2026-06",
+    "line": "K",
+    "result": 93.08,
+    "target": 93.0,
+    "sncf": 93.078
+   },
+   {
+    "month": "2026-07",
+    "line": "K",
+    "result": 92.83,
+    "target": 93.0,
+    "sncf": 92.831
+   },
+   {
+    "month": "2026-08",
+    "line": "K",
+    "result": 95.81,
+    "target": 93.0,
+    "sncf": 95.812
+   },
+   {
+    "month": "2026-09",
+    "line": "K",
+    "result": 96.26,
+    "target": 93.0,
+    "sncf": 96.263
+   },
+   {
+    "month": "2026-10",
+    "line": "K",
+    "result": 92.93,
+    "target": 93.0,
+    "sncf": 92.935
+   },
+   {
+    "month": "2025-09",
+    "line": "L",
+    "result": 94.03,
+    "target": 93.5,
+    "sncf": 94.029
+   },
+   {
+    "month": "2025-11",
+    "line": "L",
+    "result": 91.92,
+    "target": 93.5,
+    "sncf": 91.915
+   },
+   {
+    "month": "2025-12",
+    "line": "L",
+    "result": 95.1,
+    "target": 93.5,
+    "sncf": 95.101
+   },
+   {
+    "month": "2026-01",
+    "line": "L",
+    "result": 91.1,
+    "target": 93.5,
+    "sncf": 91.101
+   },
+   {
+    "month": "2026-02",
+    "line": "L",
+    "result": 93.47,
+    "target": 93.5,
+    "sncf": 93.47
+   },
+   {
+    "month": "2026-03",
+    "line": "L",
+    "result": 93.87,
+    "target": 93.5,
+    "sncf": 93.873
+   },
+   {
+    "month": "2026-04",
+    "line": "L",
+    "result": 94.77,
+    "target": 93.5,
+    "sncf": 94.768
+   },
+   {
+    "month": "2026-06",
+    "line": "L",
+    "result": 88.68,
+    "target": 93.5,
+    "sncf": 88.684
+   },
+   {
+    "month": "2026-07",
+    "line": "L",
+    "result": 93.1,
+    "target": 93.5,
+    "sncf": 93.102
+   },
+   {
+    "month": "2026-08",
+    "line": "L",
+    "result": 96.55,
+    "target": 93.5,
+    "sncf": 96.554
+   },
+   {
+    "month": "2026-09",
+    "line": "L",
+    "result": 95.04,
+    "target": 93.5,
+    "sncf": 95.045
+   },
+   {
+    "month": "2026-10",
+    "line": "L",
+    "result": 92.1,
+    "target": 93.5,
+    "sncf": 92.096
+   },
+   {
+    "month": "2025-09",
+    "line": "N",
+    "result": 97.06,
+    "target": 93.5,
+    "sncf": 97.057
+   },
+   {
+    "month": "2025-11",
+    "line": "N",
+    "result": 95.39,
+    "target": 93.5,
+    "sncf": 95.391
+   },
+   {
+    "month": "2025-12",
+    "line": "N",
+    "result": 96.4,
+    "target": 93.5,
+    "sncf": 96.397
+   },
+   {
+    "month": "2026-01",
+    "line": "N",
+    "result": 90.24,
+    "target": 93.5,
+    "sncf": 90.244
+   },
+   {
+    "month": "2026-03",
+    "line": "N",
+    "result": 94.13,
+    "target": 93.5,
+    "sncf": 94.128
+   },
+   {
+    "month": "2026-04",
+    "line": "N",
+    "result": 94.86,
+    "target": 93.5,
+    "sncf": 94.86
+   },
+   {
+    "month": "2026-06",
+    "line": "N",
+    "result": 90.39,
+    "target": 93.5,
+    "sncf": 90.388
+   },
+   {
+    "month": "2026-07",
+    "line": "N",
+    "result": 94.74,
+    "target": 93.5,
+    "sncf": 94.744
+   },
+   {
+    "month": "2026-08",
+    "line": "N",
+    "result": 95.52,
+    "target": 93.5,
+    "sncf": 95.515
+   },
+   {
+    "month": "2026-09",
+    "line": "N",
+    "result": 94.83,
+    "target": 93.5,
+    "sncf": 94.825
+   },
+   {
+    "month": "2026-10",
+    "line": "N",
+    "result": 91.95,
+    "target": 93.5,
+    "sncf": 91.946
+   },
+   {
+    "month": "2025-09",
+    "line": "P",
+    "result": 93.01,
+    "target": 91.0,
+    "sncf": 93.012
+   },
+   {
+    "month": "2025-11",
+    "line": "P",
+    "result": 91.6,
+    "target": 91.0,
+    "sncf": 91.602
+   },
+   {
+    "month": "2025-12",
+    "line": "P",
+    "result": 94.15,
+    "target": 91.0,
+    "sncf": 94.147
+   },
+   {
+    "month": "2026-01",
+    "line": "P",
+    "result": 84.14,
+    "target": 91.0,
+    "sncf": 84.141
+   },
+   {
+    "month": "2026-03",
+    "line": "P",
+    "result": 90.41,
+    "target": 91.0,
+    "sncf": 90.413
+   },
+   {
+    "month": "2026-04",
+    "line": "P",
+    "result": 91.91,
+    "target": 91.0,
+    "sncf": 91.911
+   },
+   {
+    "month": "2026-06",
+    "line": "P",
+    "result": 89.5,
+    "target": 91.0,
+    "sncf": 89.503
+   },
+   {
+    "month": "2026-07",
+    "line": "P",
+    "result": 94.15,
+    "target": 91.0,
+    "sncf": 94.149
+   },
+   {
+    "month": "2026-08",
+    "line": "P",
+    "result": 92.93,
+    "target": 91.0,
+    "sncf": 92.929
+   },
+   {
+    "month": "2026-09",
+    "line": "P",
+    "result": 89.43,
+    "target": 91.0,
+    "sncf": 89.431
+   },
+   {
+    "month": "2026-10",
+    "line": "P",
+    "result": 87.38,
+    "target": 91.0,
+    "sncf": 87.376
+   },
+   {
+    "month": "2025-09",
+    "line": "R",
+    "result": 85.42,
+    "target": 90.0,
+    "sncf": 85.425
+   },
+   {
+    "month": "2025-11",
+    "line": "R",
+    "result": 91.02,
+    "target": 90.0,
+    "sncf": 91.017
+   },
+   {
+    "month": "2025-12",
+    "line": "R",
+    "result": 89.61,
+    "target": 90.0,
+    "sncf": 89.614
+   },
+   {
+    "month": "2026-01",
+    "line": "R",
+    "result": 87.5,
+    "target": 90.0,
+    "sncf": 87.497
+   },
+   {
+    "month": "2026-03",
+    "line": "R",
+    "result": 93.52,
+    "target": 90.0,
+    "sncf": 93.515
+   },
+   {
+    "month": "2026-04",
+    "line": "R",
+    "result": 90.94,
+    "target": 90.0,
+    "sncf": 90.938
+   },
+   {
+    "month": "2026-06",
+    "line": "R",
+    "result": 85.43,
+    "target": 90.0,
+    "sncf": 85.427
+   },
+   {
+    "month": "2026-07",
+    "line": "R",
+    "result": 85.73,
+    "target": 90.0,
+    "sncf": 85.733
+   },
+   {
+    "month": "2026-08",
+    "line": "R",
+    "result": 82.75,
+    "target": 90.0,
+    "sncf": 82.748
+   },
+   {
+    "month": "2026-09",
+    "line": "R",
+    "result": 84.95,
+    "target": 90.0,
+    "sncf": 84.949
+   },
+   {
+    "month": "2026-10",
+    "line": "R",
+    "result": 82.81,
+    "target": 90.0,
+    "sncf": 82.807
+   },
+   {
+    "month": "2025-09",
+    "line": "U",
+    "result": 91.24,
+    "target": 94.0,
+    "sncf": 91.239
+   },
+   {
+    "month": "2025-11",
+    "line": "U",
+    "result": 90.59,
+    "target": 94.0,
+    "sncf": 90.588
+   },
+   {
+    "month": "2025-12",
+    "line": "U",
+    "result": 94.72,
+    "target": 94.0,
+    "sncf": 94.715
+   },
+   {
+    "month": "2026-01",
+    "line": "U",
+    "result": 89.13,
+    "target": 94.0,
+    "sncf": 89.135
+   },
+   {
+    "month": "2026-03",
+    "line": "U",
+    "result": 88.27,
+    "target": 94.0,
+    "sncf": 88.27
+   },
+   {
+    "month": "2026-04",
+    "line": "U",
+    "result": 93.01,
+    "target": 94.0,
+    "sncf": 93.014
+   },
+   {
+    "month": "2026-06",
+    "line": "U",
+    "result": 87.53,
+    "target": 94.0,
+    "sncf": 87.534
+   },
+   {
+    "month": "2026-07",
+    "line": "U",
+    "result": 95.07,
+    "target": 94.0,
+    "sncf": 95.071
+   },
+   {
+    "month": "2026-08",
+    "line": "U",
+    "result": 95.82,
+    "target": 94.0,
+    "sncf": 95.815
+   },
+   {
+    "month": "2026-09",
+    "line": "U",
+    "result": 94.2,
+    "target": 94.0,
+    "sncf": 94.201
+   },
+   {
+    "month": "2026-10",
+    "line": "U",
+    "result": 94.15,
+    "target": 94.0,
+    "sncf": 94.15
+   }
+  ]
+ },
+ "stamp": {
+  "script": "idfm_punctuality.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "b703b60-dirty",
+  "time": "2026-12-22T14:48:50"
+ }
+}

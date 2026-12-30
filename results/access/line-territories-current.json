@@ -1,0 +1,897 @@
+{
+ "name": "access/line-territories-current",
+ "headline": {
+  "Châtelet": {
+   "RER A": {
+    "solid": 0.0892,
+    "hatched": 0.0538
+   },
+   "RER B": {
+    "solid": 0.0869,
+    "hatched": 0.0474
+   },
+   "RER D": {
+    "solid": 0.0304,
+    "hatched": 0.0278
+   },
+   "M14": {
+    "solid": 0.0502,
+    "hatched": 0.007
+   },
+   "M4": {
+    "solid": 0.05,
+    "hatched": 0.0037
+   },
+   "RER C": {
+    "solid": 0.0426,
+    "hatched": 0.0082
+   },
+   "RER E": {
+    "solid": 0.0355,
+    "hatched": 0.0117
+   },
+   "M11": {
+    "solid": 0.0395,
+    "hatched": 0.0032
+   },
+   "Transilien L": {
+    "solid": 0.0359,
+    "hatched": 0.0045
+   },
+   "M13": {
+    "solid": 0.0365,
+    "hatched": 0.0021
+   },
+   "M7": {
+    "solid": 0.0347,
+    "hatched": 0.0005
+   },
+   "M9": {
+    "solid": 0.0345,
+    "hatched": 0.0005
+   },
+   "M12": {
+    "solid": 0.0243,
+    "hatched": 0.002
+   },
+   "M3": {
+    "solid": 0.025,
+    "hatched": 0.0011
+   },
+   "M5": {
+    "solid": 0.0211,
+    "hatched": 0.0008
+   },
+   "M1": {
+    "solid": 0.0194,
+    "hatched": 0.0016
+   },
+   "M10": {
+    "solid": 0.0205,
+    "hatched": 0.0003
+   },
+   "M8": {
+    "solid": 0.0166,
+    "hatched": 0.0001
+   },
+   "M6": {
+    "solid": 0.016,
+    "hatched": 0.0
+   },
+   "Transilien U": {
+    "solid": 0.0122,
+    "hatched": 0.0029
+   },
+   "T2": {
+    "solid": 0.0105,
+    "hatched": 0.0012
+   },
+   "M2": {
+    "solid": 0.0096,
+    "hatched": 0.0
+   },
+   "Walking only": {
+    "solid": 0.0089,
+    "hatched": 0.0
+   },
+   "Transilien J": {
+    "solid": 0.0086,
+    "hatched": 0.0001
+   },
+   "Transilien H": {
+    "solid": 0.0062,
+    "hatched": 0.0021
+   },
+   "T4": {
+    "solid": 0.0071,
+    "hatched": 0.0005
+   },
+   "T1": {
+    "solid": 0.0068,
+    "hatched": 0.0003
+   },
+   "T9": {
+    "solid": 0.007,
+    "hatched": 0.0
+   },
+   "T6": {
+    "solid": 0.0057,
+    "hatched": 0.0
+   },
+   "T11": {
+    "solid": 0.005,
+    "hatched": 0.0001
+   },
+   "T10": {
+    "solid": 0.005,
+    "hatched": 0.0
+   },
+   "Bus or tram only": {
+    "solid": 0.0031,
+    "hatched": 0.0
+   },
+   "Transilien N": {
+    "solid": 0.0024,
+    "hatched": 0.0005
+   },
+   "T3a": {
+    "solid": 0.0024,
+    "hatched": 0.0
+   },
+   "T3b": {
+    "solid": 0.002,
+    "hatched": 0.0
+   },
+   "T5": {
+    "solid": 0.0013,
+    "hatched": 0.0
+   },
+   "T8": {
+    "solid": 0.0012,
+    "hatched": 0.0
+   },
+   "Transilien P": {
+    "solid": 0.0002,
+    "hatched": 0.0007
+   },
+   "T7": {
+    "solid": 0.0005,
+    "hatched": 0.0
+   },
+   "M7B": {
+    "solid": 0.0004,
+    "hatched": 0.0
+   },
+   "C1": {
+    "solid": 0.0003,
+    "hatched": 0.0
+   },
+   "M3B": {
+    "solid": 0.0001,
+    "hatched": 0.0
+   },
+   "_unreached_share": 0.0
+  },
+  "Gare du Nord": {
+   "RER B": {
+    "solid": 0.0895,
+    "hatched": 0.0461
+   },
+   "RER A": {
+    "solid": 0.074,
+    "hatched": 0.0418
+   },
+   "RER E": {
+    "solid": 0.0518,
+    "hatched": 0.0233
+   },
+   "RER C": {
+    "solid": 0.058,
+    "hatched": 0.011
+   },
+   "RER D": {
+    "solid": 0.0329,
+    "hatched": 0.0245
+   },
+   "Transilien L": {
+    "solid": 0.0491,
+    "hatched": 0.0059
+   },
+   "M5": {
+    "solid": 0.0476,
+    "hatched": 0.0052
+   },
+   "M4": {
+    "solid": 0.0409,
+    "hatched": 0.0041
+   },
+   "M9": {
+    "solid": 0.0366,
+    "hatched": 0.0012
+   },
+   "M13": {
+    "solid": 0.0343,
+    "hatched": 0.0033
+   },
+   "M8": {
+    "solid": 0.032,
+    "hatched": 0.0002
+   },
+   "M14": {
+    "solid": 0.0267,
+    "hatched": 0.0037
+   },
+   "M7": {
+    "solid": 0.0253,
+    "hatched": 0.0007
+   },
+   "M2": {
+    "solid": 0.0249,
+    "hatched": 0.0002
+   },
+   "M3": {
+    "solid": 0.0216,
+    "hatched": 0.0008
+   },
+   "M11": {
+    "solid": 0.0171,
+    "hatched": 0.0034
+   },
+   "M12": {
+    "solid": 0.0178,
+    "hatched": 0.0005
+   },
+   "M1": {
+    "solid": 0.0135,
+    "hatched": 0.0005
+   },
+   "Walking only": {
+    "solid": 0.0137,
+    "hatched": 0.0
+   },
+   "Bus or tram only": {
+    "solid": 0.0114,
+    "hatched": 0.0
+   },
+   "T2": {
+    "solid": 0.0091,
+    "hatched": 0.001
+   },
+   "M6": {
+    "solid": 0.0096,
+    "hatched": 0.0
+   },
+   "M10": {
+    "solid": 0.0087,
+    "hatched": 0.0
+   },
+   "Transilien J": {
+    "solid": 0.0083,
+    "hatched": 0.0002
+   },
+   "Transilien H": {
+    "solid": 0.0048,
+    "hatched": 0.0033
+   },
+   "T3b": {
+    "solid": 0.0072,
+    "hatched": 0.0006
+   },
+   "T4": {
+    "solid": 0.0066,
+    "hatched": 0.0002
+   },
+   "T1": {
+    "solid": 0.0062,
+    "hatched": 0.0006
+   },
+   "T3a": {
+    "solid": 0.0059,
+    "hatched": 0.0
+   },
+   "T11": {
+    "solid": 0.0053,
+    "hatched": 0.0006
+   },
+   "T10": {
+    "solid": 0.005,
+    "hatched": 0.0
+   },
+   "T6": {
+    "solid": 0.0048,
+    "hatched": 0.0
+   },
+   "T9": {
+    "solid": 0.0046,
+    "hatched": 0.0
+   },
+   "M7B": {
+    "solid": 0.0037,
+    "hatched": 0.0
+   },
+   "Transilien U": {
+    "solid": 0.0008,
+    "hatched": 0.0023
+   },
+   "Transilien N": {
+    "solid": 0.0014,
+    "hatched": 0.0001
+   },
+   "T5": {
+    "solid": 0.0012,
+    "hatched": 0.0
+   },
+   "T8": {
+    "solid": 0.0012,
+    "hatched": 0.0
+   },
+   "Transilien P": {
+    "solid": 0.0002,
+    "hatched": 0.0006
+   },
+   "C1": {
+    "solid": 0.0005,
+    "hatched": 0.0
+   },
+   "Transilien K": {
+    "solid": 0.0,
+    "hatched": 0.0002
+   },
+   "T7": {
+    "solid": 0.0001,
+    "hatched": 0.0
+   },
+   "M3B": {
+    "solid": 0.0001,
+    "hatched": 0.0
+   },
+   "_unreached_share": 0.0
+  },
+  "Saint-Lazare": {
+   "RER A": {
+    "solid": 0.0701,
+    "hatched": 0.0438
+   },
+   "RER B": {
+    "solid": 0.066,
+    "hatched": 0.0268
+   },
+   "M13": {
+    "solid": 0.0728,
+    "hatched": 0.015
+   },
+   "M14": {
+    "solid": 0.0514,
+    "hatched": 0.02
+   },
+   "RER E": {
+    "solid": 0.0469,
+    "hatched": 0.0224
+   },
+   "M9": {
+    "solid": 0.0588,
+    "hatched": 0.0039
+   },
+   "Transilien L": {
+    "solid": 0.0508,
+    "hatched": 0.008
+   },
+   "M3": {
+    "solid": 0.0481,
+    "hatched": 0.0033
+   },
+   "M12": {
+    "solid": 0.0448,
+    "hatched": 0.0039
+   },
+   "RER C": {
+    "solid": 0.0318,
+    "hatched": 0.0046
+   },
+   "M11": {
+    "solid": 0.032,
+    "hatched": 0.0031
+   },
+   "RER D": {
+    "solid": 0.0189,
+    "hatched": 0.0146
+   },
+   "M7": {
+    "solid": 0.0298,
+    "hatched": 0.0009
+   },
+   "M8": {
+    "solid": 0.0268,
+    "hatched": 0.0012
+   },
+   "M6": {
+    "solid": 0.0215,
+    "hatched": 0.0001
+   },
+   "M5": {
+    "solid": 0.017,
+    "hatched": 0.0007
+   },
+   "M1": {
+    "solid": 0.0164,
+    "hatched": 0.0003
+   },
+   "Transilien J": {
+    "solid": 0.0149,
+    "hatched": 0.0012
+   },
+   "M4": {
+    "solid": 0.0119,
+    "hatched": 0.0005
+   },
+   "T6": {
+    "solid": 0.0099,
+    "hatched": 0.0013
+   },
+   "M2": {
+    "solid": 0.0103,
+    "hatched": 0.0
+   },
+   "T1": {
+    "solid": 0.0076,
+    "hatched": 0.0017
+   },
+   "T9": {
+    "solid": 0.009,
+    "hatched": 0.0
+   },
+   "M10": {
+    "solid": 0.0078,
+    "hatched": 0.0
+   },
+   "T4": {
+    "solid": 0.0066,
+    "hatched": 0.0
+   },
+   "Walking only": {
+    "solid": 0.0054,
+    "hatched": 0.0
+   },
+   "Transilien H": {
+    "solid": 0.0049,
+    "hatched": 0.0002
+   },
+   "Bus or tram only": {
+    "solid": 0.005,
+    "hatched": 0.0
+   },
+   "T10": {
+    "solid": 0.0045,
+    "hatched": 0.0
+   },
+   "T2": {
+    "solid": 0.004,
+    "hatched": 0.0
+   },
+   "Transilien U": {
+    "solid": 0.0023,
+    "hatched": 0.0015
+   },
+   "Transilien N": {
+    "solid": 0.0035,
+    "hatched": 0.0001
+   },
+   "T5": {
+    "solid": 0.0019,
+    "hatched": 0.0
+   },
+   "T8": {
+    "solid": 0.0016,
+    "hatched": 0.0
+   },
+   "T3b": {
+    "solid": 0.0015,
+    "hatched": 0.0
+   },
+   "T11": {
+    "solid": 0.0014,
+    "hatched": 0.0001
+   },
+   "T3a": {
+    "solid": 0.001,
+    "hatched": 0.0
+   },
+   "M3B": {
+    "solid": 0.0008,
+    "hatched": 0.0
+   },
+   "C1": {
+    "solid": 0.0006,
+    "hatched": 0.0
+   },
+   "T7": {
+    "solid": 0.0005,
+    "hatched": 0.0
+   },
+   "Transilien P": {
+    "solid": 0.0002,
+    "hatched": 0.0
+   },
+   "_unreached_share": 0.0
+  },
+  "Montparnasse": {
+   "RER B": {
+    "solid": 0.0763,
+    "hatched": 0.0399
+   },
+   "RER A": {
+    "solid": 0.068,
+    "hatched": 0.0405
+   },
+   "M13": {
+    "solid": 0.0812,
+    "hatched": 0.0101
+   },
+   "M6": {
+    "solid": 0.0651,
+    "hatched": 0.008
+   },
+   "RER E": {
+    "solid": 0.0385,
+    "hatched": 0.0158
+   },
+   "M7": {
+    "solid": 0.0396,
+    "hatched": 0.003
+   },
+   "M11": {
+    "solid": 0.0372,
+    "hatched": 0.0029
+   },
+   "Transilien L": {
+    "solid": 0.0344,
+    "hatched": 0.0058
+   },
+   "M8": {
+    "solid": 0.0348,
+    "hatched": 0.0032
+   },
+   "M4": {
+    "solid": 0.0325,
+    "hatched": 0.0032
+   },
+   "M9": {
+    "solid": 0.033,
+    "hatched": 0.0012
+   },
+   "M1": {
+    "solid": 0.0261,
+    "hatched": 0.0043
+   },
+   "M12": {
+    "solid": 0.0278,
+    "hatched": 0.0018
+   },
+   "M5": {
+    "solid": 0.0259,
+    "hatched": 0.0003
+   },
+   "M3": {
+    "solid": 0.0244,
+    "hatched": 0.0
+   },
+   "RER D": {
+    "solid": 0.018,
+    "hatched": 0.0054
+   },
+   "RER C": {
+    "solid": 0.0212,
+    "hatched": 0.0019
+   },
+   "M10": {
+    "solid": 0.0187,
+    "hatched": 0.0036
+   },
+   "Transilien N": {
+    "solid": 0.0131,
+    "hatched": 0.0045
+   },
+   "M2": {
+    "solid": 0.0136,
+    "hatched": 0.0
+   },
+   "T6": {
+    "solid": 0.011,
+    "hatched": 0.0012
+   },
+   "M14": {
+    "solid": 0.0098,
+    "hatched": 0.001
+   },
+   "Bus or tram only": {
+    "solid": 0.0109,
+    "hatched": 0.0
+   },
+   "Transilien J": {
+    "solid": 0.0098,
+    "hatched": 0.0007
+   },
+   "Transilien H": {
+    "solid": 0.0091,
+    "hatched": 0.0007
+   },
+   "T2": {
+    "solid": 0.0092,
+    "hatched": 0.0003
+   },
+   "Walking only": {
+    "solid": 0.0075,
+    "hatched": 0.0
+   },
+   "T9": {
+    "solid": 0.0069,
+    "hatched": 0.0
+   },
+   "T1": {
+    "solid": 0.0059,
+    "hatched": 0.0009
+   },
+   "T4": {
+    "solid": 0.0064,
+    "hatched": 0.0
+   },
+   "Transilien U": {
+    "solid": 0.0041,
+    "hatched": 0.001
+   },
+   "T10": {
+    "solid": 0.0043,
+    "hatched": 0.0
+   },
+   "T11": {
+    "solid": 0.0033,
+    "hatched": 0.0001
+   },
+   "T3b": {
+    "solid": 0.0027,
+    "hatched": 0.0
+   },
+   "C1": {
+    "solid": 0.0024,
+    "hatched": 0.0002
+   },
+   "T7": {
+    "solid": 0.0012,
+    "hatched": 0.0011
+   },
+   "T8": {
+    "solid": 0.0011,
+    "hatched": 0.0
+   },
+   "T5": {
+    "solid": 0.0009,
+    "hatched": 0.0
+   },
+   "Transilien P": {
+    "solid": 0.0002,
+    "hatched": 0.0006
+   },
+   "T3a": {
+    "solid": 0.0003,
+    "hatched": 0.0
+   },
+   "M3B": {
+    "solid": 0.0001,
+    "hatched": 0.0
+   },
+   "TER": {
+    "solid": 0.0,
+    "hatched": 0.0
+   },
+   "ORLYVAL": {
+    "solid": 0.0,
+    "hatched": 0.0
+   },
+   "_unreached_share": 0.0001
+  },
+  "Gare de Lyon": {
+   "RER A": {
+    "solid": 0.0761,
+    "hatched": 0.0521
+   },
+   "RER B": {
+    "solid": 0.0795,
+    "hatched": 0.0408
+   },
+   "M14": {
+    "solid": 0.059,
+    "hatched": 0.0185
+   },
+   "RER D": {
+    "solid": 0.0303,
+    "hatched": 0.0203
+   },
+   "Transilien L": {
+    "solid": 0.0431,
+    "hatched": 0.0059
+   },
+   "M13": {
+    "solid": 0.0453,
+    "hatched": 0.0036
+   },
+   "RER E": {
+    "solid": 0.0342,
+    "hatched": 0.0122
+   },
+   "RER C": {
+    "solid": 0.038,
+    "hatched": 0.0058
+   },
+   "M9": {
+    "solid": 0.0393,
+    "hatched": 0.0028
+   },
+   "M1": {
+    "solid": 0.0321,
+    "hatched": 0.0063
+   },
+   "M8": {
+    "solid": 0.0349,
+    "hatched": 0.0012
+   },
+   "M5": {
+    "solid": 0.0328,
+    "hatched": 0.0016
+   },
+   "M4": {
+    "solid": 0.0285,
+    "hatched": 0.0026
+   },
+   "M7": {
+    "solid": 0.0266,
+    "hatched": 0.0005
+   },
+   "M12": {
+    "solid": 0.0235,
+    "hatched": 0.0013
+   },
+   "M11": {
+    "solid": 0.0227,
+    "hatched": 0.0018
+   },
+   "M6": {
+    "solid": 0.0211,
+    "hatched": 0.0
+   },
+   "M2": {
+    "solid": 0.0201,
+    "hatched": 0.0
+   },
+   "M3": {
+    "solid": 0.0139,
+    "hatched": 0.0008
+   },
+   "Transilien J": {
+    "solid": 0.013,
+    "hatched": 0.0003
+   },
+   "Bus or tram only": {
+    "solid": 0.0131,
+    "hatched": 0.0
+   },
+   "T3b": {
+    "solid": 0.0122,
+    "hatched": 0.0
+   },
+   "M10": {
+    "solid": 0.0093,
+    "hatched": 0.0
+   },
+   "T2": {
+    "solid": 0.0089,
+    "hatched": 0.0003
+   },
+   "T9": {
+    "solid": 0.0083,
+    "hatched": 0.0
+   },
+   "T1": {
+    "solid": 0.0065,
+    "hatched": 0.0008
+   },
+   "Walking only": {
+    "solid": 0.0068,
+    "hatched": 0.0
+   },
+   "Transilien H": {
+    "solid": 0.0053,
+    "hatched": 0.0015
+   },
+   "T4": {
+    "solid": 0.0064,
+    "hatched": 0.0001
+   },
+   "T10": {
+    "solid": 0.0055,
+    "hatched": 0.0001
+   },
+   "Transilien U": {
+    "solid": 0.0026,
+    "hatched": 0.0023
+   },
+   "T6": {
+    "solid": 0.0046,
+    "hatched": 0.0
+   },
+   "T3a": {
+    "solid": 0.0038,
+    "hatched": 0.0
+   },
+   "T11": {
+    "solid": 0.0028,
+    "hatched": 0.0001
+   },
+   "Transilien N": {
+    "solid": 0.0019,
+    "hatched": 0.0001
+   },
+   "T5": {
+    "solid": 0.0013,
+    "hatched": 0.0
+   },
+   "M3B": {
+    "solid": 0.001,
+    "hatched": 0.0
+   },
+   "C1": {
+    "solid": 0.0007,
+    "hatched": 0.0
+   },
+   "T8": {
+    "solid": 0.0007,
+    "hatched": 0.0
+   },
+   "T7": {
+    "solid": 0.0004,
+    "hatched": 0.0
+   },
+   "Transilien P": {
+    "solid": 0.0,
+    "hatched": 0.0001
+   },
+   "_unreached_share": 0.0
+  }
+ },
+ "tables": {},
+ "stamp": {
+  "script": "line_territories.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T00:38:03",
+  "departure": "08:00",
+  "stations": {
+   "Châtelet": [
+    48.862,
+    2.3462
+   ],
+   "Gare du Nord": [
+    48.8809,
+    2.3553
+   ],
+   "Saint-Lazare": [
+    48.8763,
+    2.3253
+   ],
+   "Montparnasse": [
+    48.8412,
+    2.3205
+   ],
+   "Gare de Lyon": [
+    48.8443,
+    2.3744
+   ]
+  },
+  "area": [
+   "75",
+   "92",
+   "93",
+   "94"
+  ]
+ }
+}

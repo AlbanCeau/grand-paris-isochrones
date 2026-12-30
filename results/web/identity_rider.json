@@ -1,0 +1,40 @@
+{
+ "name": "web/identity_rider",
+ "headline": {
+  "queries": 200,
+  "identical": 200,
+  "cells_differing": 0,
+  "routes": 792,
+  "routes_identical": 792,
+  "tagged_minutes_identical": 200,
+  "tags_same_share": 1.0,
+  "answers_identical": 200,
+  "fine_queries": 40,
+  "fine_identical": 40,
+  "fine_points": 219200,
+  "fine_reached": 215200
+ },
+ "tables": {},
+ "stamp": {
+  "script": "web_identity.py",
+  "argv": [
+   "--timed",
+   "--rider"
+  ],
+  "scenario": "current",
+  "commit": "6a1716c-dirty",
+  "time": "2026-12-26T09:50:29",
+  "site_commit": "6a1716c",
+  "networks": [
+   "current",
+   "gpe2027",
+   "gpe2029",
+   "gpe2031",
+   "current-stepfree",
+   "gpe2027-stepfree",
+   "gpe2029-stepfree",
+   "gpe2031-stepfree"
+  ],
+  "seed": 0
+ }
+}

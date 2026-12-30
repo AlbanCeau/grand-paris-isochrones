@@ -1,0 +1,72 @@
+{
+ "name": "engine45/build-rust-current",
+ "headline": {
+  "total_s": 26.6,
+  "build_s": 13.01,
+  "cells_s": 13.33,
+  "build_process_peak_gb": 1.86,
+  "cells_process_peak_gb": 2.23,
+  "bundle_identical_to_reference": true
+ },
+ "tables": {
+  "steps": [
+   {
+    "step": "imports",
+    "s": 0.16
+   },
+   {
+    "step": "timetable",
+    "s": 6.56
+   },
+   {
+    "step": "streets",
+    "s": 2.87
+   },
+   {
+    "step": "grid linked",
+    "s": 0.74
+   },
+   {
+    "step": "entrances and pathways",
+    "s": 0.5
+   },
+   {
+    "step": "timetable 12-08",
+    "s": 1.09
+   },
+   {
+    "step": "timetable 12-09",
+    "s": 1.09
+   },
+   {
+    "step": "lines",
+    "s": 0.01
+   },
+   {
+    "step": "process start (build)",
+    "s": 0.14
+   },
+   {
+    "step": "cell tables",
+    "s": 13.33
+   },
+   {
+    "step": "process start (cells)",
+    "s": 0.13
+   }
+  ]
+ },
+ "stamp": {
+  "script": "measure_build.py",
+  "argv": [
+   "--scenario",
+   "current",
+   "--rust"
+  ],
+  "scenario": "current",
+  "commit": "69cd2cc-dirty",
+  "time": "2026-12-19T16:44:51",
+  "power": "battery",
+  "differing": []
+ }
+}

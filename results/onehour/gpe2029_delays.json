@@ -1,0 +1,180 @@
+{
+ "name": "onehour/gpe2029_delays",
+ "headline": {
+  "minutes": 60,
+  "residents": 2934160.0,
+  "share": 0.2479,
+  "jobs": 2682377.6419,
+  "cells": 3829,
+  "cells_populated": 3454,
+  "cells_jobs_only": 277,
+  "cells_empty_neighbours": 98,
+  "best_seed": "La Défense",
+  "near_miss_residents": {
+   "1-1 min": 160473.5,
+   "2-5 min": 749255.5,
+   "6-15 min": 1793738.5
+  },
+  "network": "93613db33fff0b3e"
+ },
+ "tables": {
+  "starts": [
+   {
+    "seed": "Gare de Lyon",
+    "candidates": 21105,
+    "candidates_M": 7.8463,
+    "start": "peel",
+    "start_M": 2.8874,
+    "final_M": 2.9335,
+    "cells": 3763,
+    "ball_M": 2.0169,
+    "ball_feasible": true,
+    "seconds": 4
+   },
+   {
+    "seed": "Gare de Lyon",
+    "candidates": 21105,
+    "candidates_M": 7.8463,
+    "start": "grow",
+    "start_M": 2.0169,
+    "final_M": 2.8348,
+    "cells": 3596,
+    "ball_M": 2.0169,
+    "ball_feasible": true,
+    "seconds": 4
+   },
+   {
+    "seed": "Gare Saint-Lazare",
+    "candidates": 19497,
+    "candidates_M": 7.6054,
+    "start": "peel",
+    "start_M": 2.8882,
+    "final_M": 2.9335,
+    "cells": 3763,
+    "ball_M": 2.2278,
+    "ball_feasible": true,
+    "seconds": 3
+   },
+   {
+    "seed": "Gare Saint-Lazare",
+    "candidates": 19497,
+    "candidates_M": 7.6054,
+    "start": "grow",
+    "start_M": 2.2278,
+    "final_M": 2.9326,
+    "cells": 3764,
+    "ball_M": 2.2278,
+    "ball_feasible": true,
+    "seconds": 3
+   },
+   {
+    "seed": "La Défense",
+    "candidates": 16017,
+    "candidates_M": 6.7369,
+    "start": "peel",
+    "start_M": 2.8945,
+    "final_M": 2.9342,
+    "cells": 3731,
+    "ball_M": 1.0334,
+    "ball_feasible": true,
+    "seconds": 3
+   },
+   {
+    "seed": "La Défense",
+    "candidates": 16017,
+    "candidates_M": 6.7369,
+    "start": "grow",
+    "start_M": 1.0334,
+    "final_M": 2.9329,
+    "cells": 3762,
+    "ball_M": 1.0334,
+    "ball_feasible": true,
+    "seconds": 3
+   },
+   {
+    "seed": "Neuilly - Porte Maillot",
+    "candidates": 15499,
+    "candidates_M": 6.7187,
+    "start": "peel",
+    "start_M": 2.8929,
+    "final_M": 2.9335,
+    "cells": 3763,
+    "ball_M": 1.2763,
+    "ball_feasible": true,
+    "seconds": 2
+   },
+   {
+    "seed": "Neuilly - Porte Maillot",
+    "candidates": 15499,
+    "candidates_M": 6.7187,
+    "start": "grow",
+    "start_M": 1.2763,
+    "final_M": 2.9268,
+    "cells": 3722,
+    "ball_M": 1.2763,
+    "ball_feasible": true,
+    "seconds": 2
+   },
+   {
+    "seed": "Denfert-Rochereau",
+    "candidates": 15489,
+    "candidates_M": 6.688,
+    "start": "peel",
+    "start_M": 2.8921,
+    "final_M": 2.9335,
+    "cells": 3763,
+    "ball_M": 1.3328,
+    "ball_feasible": true,
+    "seconds": 3
+   },
+   {
+    "seed": "Denfert-Rochereau",
+    "candidates": 15489,
+    "candidates_M": 6.688,
+    "start": "grow",
+    "start_M": 1.3328,
+    "final_M": 2.7942,
+    "cells": 3533,
+    "ball_M": 1.3328,
+    "ball_feasible": true,
+    "seconds": 3
+   },
+   {
+    "seed": "Stalingrad",
+    "candidates": 15592,
+    "candidates_M": 6.746,
+    "start": "peel",
+    "start_M": 2.8923,
+    "final_M": 2.9335,
+    "cells": 3763,
+    "ball_M": 1.559,
+    "ball_feasible": true,
+    "seconds": 3
+   },
+   {
+    "seed": "Stalingrad",
+    "candidates": 15592,
+    "candidates_M": 6.746,
+    "start": "grow",
+    "start_M": 1.559,
+    "final_M": 2.9181,
+    "cells": 3768,
+    "ball_M": 1.559,
+    "ball_feasible": true,
+    "seconds": 3
+   }
+  ]
+ },
+ "stamp": {
+  "script": "one_hour_city.py",
+  "argv": [
+   "--scenario",
+   "gpe2029",
+   "--minutes",
+   "60"
+  ],
+  "scenario": "gpe2029",
+  "commit": "930f087-dirty",
+  "time": "2026-12-22T23:25:11"
+ }
+}

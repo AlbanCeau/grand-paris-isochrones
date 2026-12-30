@@ -1,0 +1,53 @@
+{
+ "name": "on_foot/clicks-gpe2031-stepfree-0100",
+ "headline": {
+  "scenario": "gpe2031-stepfree",
+  "departure": "2026-12-23 01:00",
+  "clicks": 100,
+  "cells": 304239,
+  "differ_from_the_long_way": 0,
+  "slower": 0,
+  "walks_changed_min": [
+   30,
+   119
+  ],
+  "cells_changed": {
+   "median": 3833.0,
+   "90%": 4405.4,
+   "most": 4869
+  },
+  "newly_reached": {
+   "median": 3796.5,
+   "90%": 4379.7,
+   "most": 4869
+  },
+  "clicks_with_a_change_pct": 100.0,
+  "step_ms_one_core": {
+   "median": 0.6266,
+   "90%": 2.2213,
+   "most": 4.614
+  },
+  "click_ms_before_it_one_core": {
+   "median": 6.7403,
+   "90%": 13.6442
+  },
+  "timed": "beside the one-hour cities, 4 threads"
+ },
+ "tables": {},
+ "stamp": {
+  "script": "on_foot.py",
+  "argv": [
+   "clicks",
+   "--scenario",
+   "gpe2031-stepfree",
+   "--hour",
+   "01:00",
+   "--record",
+   "--timed",
+   "beside the one-hour cities, 4 threads"
+  ],
+  "scenario": "gpe2031-stepfree",
+  "commit": "314c4d4-dirty",
+  "time": "2026-12-25T15:00:15"
+ }
+}

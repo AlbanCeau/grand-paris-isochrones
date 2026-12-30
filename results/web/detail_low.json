@@ -1,0 +1,864 @@
+{
+ "name": "web/detail_low",
+ "headline": {
+  "pairs": 40,
+  "pairs that differ": 0,
+  "direct": 17,
+  "access": 120,
+  "egress": 120,
+  "through an entrance": 91,
+  "station links": 400,
+  "departures": 2340,
+  "journeys": 137,
+  "on foot past 30 min": 884,
+  "departures that don't arrive": 420,
+  "timetable links": 2187
+ },
+ "tables": {
+  "pairs": [
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.8387,
+    "lon": 2.3139,
+    "cell": 215443,
+    "minute": 45,
+    "journeys": 14,
+    "differences": 0,
+    "click_ms": 822,
+    "panel_ms": 361,
+    "panel_kb": 314,
+    "walks_ms": [
+     63,
+     34,
+     23,
+     25,
+     24,
+     23,
+     34,
+     24,
+     34,
+     23,
+     23,
+     34,
+     24,
+     23
+    ],
+    "walks_kb": 1083
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.0,
+    "lon": 2.0,
+    "cell": 215443,
+    "minute": 255,
+    "journeys": 0,
+    "differences": 0,
+    "click_ms": 0,
+    "panel_ms": 0,
+    "panel_kb": 0,
+    "walks_ms": [],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.7759,
+    "lon": 2.4735,
+    "cell": 179169,
+    "minute": 32,
+    "journeys": 3,
+    "differences": 0,
+    "click_ms": 171,
+    "panel_ms": 141,
+    "panel_kb": 54,
+    "walks_ms": [
+     156,
+     27,
+     25
+    ],
+    "walks_kb": 1918
+   },
+   {
+    "scenario": "current",
+    "dep": "01:00",
+    "off": [],
+    "lat": 48.9358,
+    "lon": 2.1516,
+    "cell": 38170,
+    "minute": 255,
+    "journeys": 0,
+    "differences": 0,
+    "click_ms": 103,
+    "panel_ms": 0,
+    "panel_kb": 0,
+    "walks_ms": [],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [
+     "bus"
+    ],
+    "lat": 49.007,
+    "lon": 2.522,
+    "cell": 237807,
+    "minute": 108,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 91,
+    "panel_ms": 2,
+    "panel_kb": 0,
+    "walks_ms": [
+     7
+    ],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.6354,
+    "lon": 2.7916,
+    "cell": 212250,
+    "minute": 111,
+    "journeys": 3,
+    "differences": 0,
+    "click_ms": 121,
+    "panel_ms": 94,
+    "panel_kb": 0,
+    "walks_ms": [
+     60,
+     35,
+     35
+    ],
+    "walks_kb": 563
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.8937,
+    "lon": 2.2609,
+    "cell": 175029,
+    "minute": 96,
+    "journeys": 12,
+    "differences": 0,
+    "click_ms": 192,
+    "panel_ms": 361,
+    "panel_kb": 0,
+    "walks_ms": [
+     17,
+     20,
+     14,
+     14,
+     13,
+     11,
+     11,
+     12,
+     12,
+     12,
+     11,
+     11
+    ],
+    "walks_kb": 242
+   },
+   {
+    "scenario": "current",
+    "dep": "01:00",
+    "off": [],
+    "lat": 48.7199,
+    "lon": 2.2564,
+    "cell": 166437,
+    "minute": 109,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 113,
+    "panel_ms": 9,
+    "panel_kb": 36,
+    "walks_ms": [
+     9
+    ],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [
+     "bus"
+    ],
+    "lat": 48.8185,
+    "lon": 1.9288,
+    "cell": 181708,
+    "minute": 114,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 89,
+    "panel_ms": 1,
+    "panel_kb": 0,
+    "walks_ms": [
+     3
+    ],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.8441,
+    "lon": 2.3321,
+    "cell": 181412,
+    "minute": 255,
+    "journeys": 0,
+    "differences": 0,
+    "click_ms": 285,
+    "panel_ms": 0,
+    "panel_kb": 0,
+    "walks_ms": [],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.8509,
+    "lon": 2.3191,
+    "cell": 265105,
+    "minute": 92,
+    "journeys": 10,
+    "differences": 0,
+    "click_ms": 182,
+    "panel_ms": 373,
+    "panel_kb": 0,
+    "walks_ms": [
+     27,
+     18,
+     19,
+     18,
+     28,
+     19,
+     17,
+     18,
+     19,
+     18
+    ],
+    "walks_kb": 257
+   },
+   {
+    "scenario": "current",
+    "dep": "01:00",
+    "off": [],
+    "lat": 48.7253,
+    "lon": 2.4451,
+    "cell": 165850,
+    "minute": 47,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 106,
+    "panel_ms": 22,
+    "panel_kb": 121,
+    "walks_ms": [
+     17
+    ],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [
+     "bus"
+    ],
+    "lat": 48.9022,
+    "lon": 2.1333,
+    "cell": 117026,
+    "minute": 255,
+    "journeys": 0,
+    "differences": 0,
+    "click_ms": 112,
+    "panel_ms": 0,
+    "panel_kb": 0,
+    "walks_ms": [],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.8884,
+    "lon": 2.2798,
+    "cell": 157617,
+    "minute": 117,
+    "journeys": 3,
+    "differences": 0,
+    "click_ms": 261,
+    "panel_ms": 192,
+    "panel_kb": 0,
+    "walks_ms": [
+     20,
+     12,
+     12
+    ],
+    "walks_kb": 160
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.8379,
+    "lon": 2.7179,
+    "cell": 186033,
+    "minute": 68,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 108,
+    "panel_ms": 17,
+    "panel_kb": 110,
+    "walks_ms": [
+     9
+    ],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "current",
+    "dep": "01:00",
+    "off": [],
+    "lat": 48.9712,
+    "lon": 1.9728,
+    "cell": 240614,
+    "minute": 115,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 91,
+    "panel_ms": 1,
+    "panel_kb": 0,
+    "walks_ms": [
+     7
+    ],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [
+     "bus"
+    ],
+    "lat": 48.6523,
+    "lon": 2.5635,
+    "cell": 144509,
+    "minute": 94,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 91,
+    "panel_ms": 1,
+    "panel_kb": 0,
+    "walks_ms": [
+     4
+    ],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.8564,
+    "lon": 2.2736,
+    "cell": 210133,
+    "minute": 117,
+    "journeys": 5,
+    "differences": 0,
+    "click_ms": 257,
+    "panel_ms": 212,
+    "panel_kb": 0,
+    "walks_ms": [
+     18,
+     16,
+     13,
+     14,
+     15
+    ],
+    "walks_kb": 19
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.8841,
+    "lon": 2.2685,
+    "cell": 197759,
+    "minute": 51,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 159,
+    "panel_ms": 364,
+    "panel_kb": 0,
+    "walks_ms": [
+     32
+    ],
+    "walks_kb": 289
+   },
+   {
+    "scenario": "current",
+    "dep": "01:00",
+    "off": [],
+    "lat": 48.7366,
+    "lon": 2.4239,
+    "cell": 177780,
+    "minute": 83,
+    "journeys": 9,
+    "differences": 0,
+    "click_ms": 106,
+    "panel_ms": 75,
+    "panel_kb": 52,
+    "walks_ms": [
+     18,
+     24,
+     20,
+     15,
+     17,
+     15,
+     16,
+     16,
+     17
+    ],
+    "walks_kb": 162
+   },
+   {
+    "scenario": "current",
+    "dep": "08:00",
+    "off": [
+     "bus"
+    ],
+    "lat": 48.9006,
+    "lon": 2.3034,
+    "cell": 261939,
+    "minute": 98,
+    "journeys": 4,
+    "differences": 0,
+    "click_ms": 152,
+    "panel_ms": 74,
+    "panel_kb": 0,
+    "walks_ms": [
+     33,
+     22,
+     21,
+     23
+    ],
+    "walks_kb": 102
+   },
+   {
+    "scenario": "current-stepfree",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.9262,
+    "lon": 1.981,
+    "cell": 258180,
+    "minute": 115,
+    "journeys": 4,
+    "differences": 0,
+    "click_ms": 88,
+    "panel_ms": 101,
+    "panel_kb": 16,
+    "walks_ms": [
+     13,
+     7,
+     6,
+     7
+    ],
+    "walks_kb": 133
+   },
+   {
+    "scenario": "current-stepfree",
+    "dep": "08:00",
+    "off": [],
+    "lat": 49.0457,
+    "lon": 1.9518,
+    "cell": 275026,
+    "minute": 52,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 18,
+    "panel_ms": 2,
+    "panel_kb": 0,
+    "walks_ms": [
+     5
+    ],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "current-stepfree",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.9442,
+    "lon": 2.4806,
+    "cell": 224832,
+    "minute": 57,
+    "journeys": 4,
+    "differences": 0,
+    "click_ms": 99,
+    "panel_ms": 43,
+    "panel_kb": 0,
+    "walks_ms": [
+     13,
+     55,
+     13,
+     13
+    ],
+    "walks_kb": 545
+   },
+   {
+    "scenario": "current-stepfree",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.8349,
+    "lon": 2.5029,
+    "cell": 227982,
+    "minute": 105,
+    "journeys": 5,
+    "differences": 0,
+    "click_ms": 112,
+    "panel_ms": 251,
+    "panel_kb": 0,
+    "walks_ms": [
+     22,
+     16,
+     15,
+     16,
+     18
+    ],
+    "walks_kb": 37
+   },
+   {
+    "scenario": "current-stepfree",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.8877,
+    "lon": 2.3606,
+    "cell": 174351,
+    "minute": 91,
+    "journeys": 3,
+    "differences": 0,
+    "click_ms": 170,
+    "panel_ms": 297,
+    "panel_kb": 0,
+    "walks_ms": [
+     28,
+     17,
+     17
+    ],
+    "walks_kb": 215
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.7069,
+    "lon": 2.4767,
+    "cell": 80199,
+    "minute": 93,
+    "journeys": 6,
+    "differences": 0,
+    "click_ms": 136,
+    "panel_ms": 334,
+    "panel_kb": 52,
+    "walks_ms": [
+     21,
+     22,
+     14,
+     14,
+     14,
+     15
+    ],
+    "walks_kb": 179
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "08:00",
+    "off": [
+     "metro"
+    ],
+    "lat": 48.8481,
+    "lon": 2.4989,
+    "cell": 183474,
+    "minute": 106,
+    "journeys": 6,
+    "differences": 0,
+    "click_ms": 126,
+    "panel_ms": 293,
+    "panel_kb": 0,
+    "walks_ms": [
+     26,
+     17,
+     17,
+     16,
+     16,
+     17
+    ],
+    "walks_kb": 35
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "01:00",
+    "off": [],
+    "lat": 48.7356,
+    "lon": 2.3076,
+    "cell": 155003,
+    "minute": 113,
+    "journeys": 4,
+    "differences": 0,
+    "click_ms": 113,
+    "panel_ms": 35,
+    "panel_kb": 0,
+    "walks_ms": [
+     10,
+     16,
+     12,
+     12
+    ],
+    "walks_kb": 17
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.8691,
+    "lon": 2.3856,
+    "cell": 231848,
+    "minute": 255,
+    "journeys": 0,
+    "differences": 0,
+    "click_ms": 298,
+    "panel_ms": 1,
+    "panel_kb": 0,
+    "walks_ms": [],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "08:00",
+    "off": [
+     "metro"
+    ],
+    "lat": 48.696,
+    "lon": 2.5225,
+    "cell": 157085,
+    "minute": 80,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 171,
+    "panel_ms": 19,
+    "panel_kb": 216,
+    "walks_ms": [
+     6
+    ],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "01:00",
+    "off": [],
+    "lat": 48.9253,
+    "lon": 2.9145,
+    "cell": 223731,
+    "minute": 64,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 91,
+    "panel_ms": 1,
+    "panel_kb": 0,
+    "walks_ms": [
+     4
+    ],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.7947,
+    "lon": 2.5756,
+    "cell": 223630,
+    "minute": 91,
+    "journeys": 19,
+    "differences": 0,
+    "click_ms": 171,
+    "panel_ms": 301,
+    "panel_kb": 0,
+    "walks_ms": [
+     15,
+     11,
+     10,
+     11,
+     11,
+     12,
+     12,
+     11,
+     11,
+     11,
+     10,
+     11,
+     11,
+     17,
+     11,
+     10,
+     10,
+     12,
+     12
+    ],
+    "walks_kb": 109
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "08:00",
+    "off": [
+     "metro"
+    ],
+    "lat": 48.7769,
+    "lon": 2.2764,
+    "cell": 258511,
+    "minute": 103,
+    "journeys": 2,
+    "differences": 0,
+    "click_ms": 189,
+    "panel_ms": 288,
+    "panel_kb": 0,
+    "walks_ms": [
+     19,
+     14
+    ],
+    "walks_kb": 11
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "01:00",
+    "off": [],
+    "lat": 49.0001,
+    "lon": 2.3656,
+    "cell": 225401,
+    "minute": 71,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 104,
+    "panel_ms": 69,
+    "panel_kb": 0,
+    "walks_ms": [
+     26
+    ],
+    "walks_kb": 247
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "08:00",
+    "off": [],
+    "lat": 48.4568,
+    "lon": 3.0706,
+    "cell": 40637,
+    "minute": 61,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 87,
+    "panel_ms": 0,
+    "panel_kb": 0,
+    "walks_ms": [
+     3
+    ],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "08:00",
+    "off": [
+     "metro"
+    ],
+    "lat": 48.885,
+    "lon": 2.2898,
+    "cell": 206874,
+    "minute": 115,
+    "journeys": 4,
+    "differences": 0,
+    "click_ms": 258,
+    "panel_ms": 210,
+    "panel_kb": 0,
+    "walks_ms": [
+     24,
+     18,
+     21,
+     21
+    ],
+    "walks_kb": 31
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "01:00",
+    "off": [],
+    "lat": 48.7122,
+    "lon": 2.5095,
+    "cell": 149715,
+    "minute": 69,
+    "journeys": 3,
+    "differences": 0,
+    "click_ms": 98,
+    "panel_ms": 21,
+    "panel_kb": 0,
+    "walks_ms": [
+     7,
+     9,
+     9
+    ],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "08:00",
+    "off": [],
+    "lat": 49.0089,
+    "lon": 2.2824,
+    "cell": 295406,
+    "minute": 255,
+    "journeys": 0,
+    "differences": 0,
+    "click_ms": 169,
+    "panel_ms": 0,
+    "panel_kb": 0,
+    "walks_ms": [],
+    "walks_kb": 0
+   },
+   {
+    "scenario": "gpe2031",
+    "dep": "08:00",
+    "off": [
+     "metro"
+    ],
+    "lat": 48.7086,
+    "lon": 2.04,
+    "cell": 162317,
+    "minute": 105,
+    "journeys": 1,
+    "differences": 0,
+    "click_ms": 143,
+    "panel_ms": 4,
+    "panel_kb": 18,
+    "walks_ms": [
+     5
+    ],
+    "walks_kb": 0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "detail_identity.py",
+  "argv": [
+   "--n",
+   "40",
+   "--low",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "f700346-dirty",
+  "time": "2026-12-25T16:26:53"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "name": "walking_cap/matrix-current",
+ "headline": {
+  "origins": 400,
+  "destinations": 79722,
+  "departure": "2026-12-22 08:00"
+ },
+ "tables": {
+  "cases": [
+   {
+    "case": "60",
+    "pairs_changed_pct": 0.1122,
+    "pairs_newly_within_60_pct": 1.3544,
+    "changed_pct": 0.0343,
+    "residents_60_pct": 0.1151,
+    "jobs_60_pct": 0.0384,
+    "residents_60_pct_p95_of_origins": 306.7271
+   },
+   {
+    "case": "none",
+    "pairs_changed_pct": 0.354,
+    "pairs_newly_within_60_pct": 1.3667,
+    "changed_pct": 0.0883,
+    "residents_60_pct": 0.1175,
+    "jobs_60_pct": 0.0392,
+    "residents_60_pct_p95_of_origins": 322.4332
+   },
+   {
+    "case": "all_the_way none",
+    "pairs_changed_pct": 0.3343,
+    "pairs_newly_within_60_pct": 1.3631,
+    "changed_pct": 0.0868,
+    "residents_60_pct": 0.1174,
+    "jobs_60_pct": 0.0391,
+    "residents_60_pct_p95_of_origins": 322.4332
+   },
+   {
+    "case": "change none",
+    "pairs_changed_pct": 0.0,
+    "pairs_newly_within_60_pct": 0.0,
+    "changed_pct": 0.0,
+    "residents_60_pct": 0.0,
+    "jobs_60_pct": 0.0,
+    "residents_60_pct_p95_of_origins": 0.0
+   },
+   {
+    "case": "last none",
+    "pairs_changed_pct": 0.0209,
+    "pairs_newly_within_60_pct": 0.0062,
+    "changed_pct": 0.0016,
+    "residents_60_pct": 0.0002,
+    "jobs_60_pct": 0.0001,
+    "residents_60_pct_p95_of_origins": 0.0115
+   },
+   {
+    "case": "first none",
+    "pairs_changed_pct": 0.0001,
+    "pairs_newly_within_60_pct": 0.0004,
+    "changed_pct": 0.0001,
+    "residents_60_pct": 0.0001,
+    "jobs_60_pct": 0.0,
+    "residents_60_pct_p95_of_origins": 0.0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "matrix",
+   "--origins",
+   "400",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "3f075bf",
+  "time": "2026-12-25T12:40:23"
+ }
+}

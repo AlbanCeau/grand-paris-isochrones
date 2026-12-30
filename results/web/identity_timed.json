@@ -1,0 +1,39 @@
+{
+ "name": "web/identity_timed",
+ "headline": {
+  "queries": 200,
+  "identical": 200,
+  "cells_differing": 0,
+  "routes": 792,
+  "routes_identical": 792,
+  "tagged_minutes_identical": 200,
+  "tags_same_share": 1.0,
+  "answers_identical": 200,
+  "fine_queries": 0,
+  "fine_identical": 0,
+  "fine_points": 0,
+  "fine_reached": 0
+ },
+ "tables": {},
+ "stamp": {
+  "script": "web_identity.py",
+  "argv": [
+   "--timed"
+  ],
+  "scenario": "current",
+  "commit": "58bf663",
+  "time": "2026-12-26T20:33:01",
+  "site_commit": "06685b3-dirty",
+  "networks": [
+   "current",
+   "gpe2027",
+   "gpe2029",
+   "gpe2031",
+   "current-stepfree",
+   "gpe2027-stepfree",
+   "gpe2029-stepfree",
+   "gpe2031-stepfree"
+  ],
+  "seed": 0
+ }
+}

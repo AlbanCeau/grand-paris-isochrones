@@ -1,0 +1,34 @@
+{
+ "name": "access/gpe2031-stepfree-firstmodel",
+ "headline": {
+  "network": "a08b230d64f6c578",
+  "cells": 79722,
+  "residents": 11837816,
+  "residents_30min_median": 109308,
+  "residents_30min_mean": 178303,
+  "jobs_30min_median": 42991,
+  "jobs_30min_mean": 140990,
+  "residents_45min_median": 505742,
+  "residents_45min_mean": 777689,
+  "jobs_45min_median": 263501,
+  "jobs_45min_mean": 637333,
+  "residents_60min_median": 2090959,
+  "residents_60min_mean": 2321823,
+  "jobs_60min_median": 1609508,
+  "jobs_60min_mean": 1667203
+ },
+ "tables": {},
+ "stamp": {
+  "script": "access_summary.py",
+  "argv": [
+   "--matrix",
+   "data/cache/allpairs/0c6628e20c499284",
+   "--label",
+   "gpe2031-stepfree-firstmodel"
+  ],
+  "scenario": "current",
+  "commit": "649503e-dirty",
+  "time": "2026-12-07T14:28:35",
+  "matrix": "0c6628e20c499284"
+ }
+}

@@ -1,0 +1,52 @@
+line,segment,zone,km,trips,minutes,kmh,kmh_p10,kmh_p90,stops
+A,La Défense – Nanterre - Préfecture,PC,1.24,580,1.62,46.32,44.88,46.67,0.0
+A,Noisy - Champs – Val de Fontenay,PC,7.59,376,9.45,48.17,46.95,53.05,3.0
+A,Gare de Lyon – Saint-Maur - Créteil,PC,11.92,261,14.7,48.67,46.31,49.16,5.0
+A,Gare de Lyon – Val de Fontenay,PC,9.42,376,9.7,58.28,55.93,59.97,2.0
+A,Auber – Châtelet - Les Halles,Paris,1.87,637,1.92,58.44,52.1,58.62,0.0
+A,Auber – La Défense,PC,7.26,637,6.75,64.49,62.65,66.3,1.0
+A,Châtelet - Les Halles – Gare de Lyon,Paris,3.09,637,2.5,73.76,67.84,74.18,0.0
+B,Arcueil - Cachan – Saint-Michel Notre-Dame,PC,6.65,425,13.4,29.77,29.41,30.53,6.0
+B,Arcueil - Cachan – Massy - Verrières,out,8.84,153,14.4,36.82,35.11,37.87,7.0
+B,Massy - Verrières – Saint-Michel Notre-Dame,out,15.49,15,24.08,38.6,37.69,38.95,10.0
+B,Massy - Palaiseau – Saint-Michel Notre-Dame,out,17.03,88,22.72,44.98,44.61,47.23,7.0
+B,Arcueil - Cachan – Massy - Palaiseau,out,10.38,106,13.6,45.79,38.96,47.24,4.0
+B,Le Bourget – Sevran - Livry,PC,8.15,189,10.33,47.31,47.31,47.31,3.0
+B,Châtelet - Les Halles – Saint-Michel Notre-Dame,Paris,1.08,543,1.33,48.42,48.42,49.55,0.0
+B,Parc des Expositions – Sevran - Beaudottes,PC,3.27,223,4.0,49.07,49.07,49.1,1.0
+B,Le Bourget – Sevran - Beaudottes,PC,8.42,223,10.17,49.68,48.92,50.51,3.0
+B,Châtelet - Les Halles – Gare du Nord,Paris,2.56,517,3.0,51.24,51.15,51.24,0.0
+B,Massy - Palaiseau – Massy - Verrières,out,1.51,168,1.75,51.82,39.95,52.0,0.0
+B,Aéroport Charles de Gaulle 2 (Terminal 2) – Gare du Nord,PC,28.42,72,30.5,55.92,51.42,57.52,2.0
+B,Gare du Nord – La Plaine Stade de France,PC,4.37,445,4.67,55.94,55.94,60.48,0.0
+B,Aéroport Charles de Gaulle 2 (Terminal 2) – Parc des Expositions,PC,7.51,222,8.17,56.09,37.53,60.04,1.0
+B,La Plaine Stade de France – Le Bourget,PC,4.88,428,5.17,56.65,53.14,56.65,1.0
+C,Neuilly - Porte Maillot – Saint-Michel Notre-Dame,Paris,8.92,167,21.0,25.5,24.64,25.7,8.0
+C,Issy – Saint-Michel Notre-Dame,PC,9.54,256,20.17,28.4,25.84,28.88,7.0
+C,Bibliothèque François Mitterrand – Saint-Michel Notre-Dame,Paris,3.76,473,6.83,33.04,30.82,37.63,1.0
+C,Neuilly - Porte Maillot – Porte de Clichy,Paris,2.96,170,5.17,34.47,33.35,35.62,1.0
+C,Massy - Palaiseau – Massy - Verrières,out,1.55,64,2.67,35.0,25.47,37.59,0.0
+C,Porte de Clichy – Saint-Ouen,PC,1.47,168,2.33,37.89,35.36,40.44,0.0
+C,Les Grésillons – Saint-Ouen,PC,1.91,168,3.0,38.27,37.65,40.5,0.0
+C,Juvisy – Les Ardoines,out,11.54,133,17.0,40.78,39.57,64.42,4.0
+C,Les Ardoines – Pont de Rungis Aéroport d'Orly,PC,8.8,133,12.83,41.22,40.11,44.7,3.0
+C,Bibliothèque François Mitterrand – Les Ardoines,PC,5.72,266,7.67,44.8,41.19,76.28,2.0
+C,Issy – Versailles Chantiers,out,10.12,95,13.17,46.14,39.62,47.96,3.0
+C,Massy - Verrières – Pont de Rungis Aéroport d'Orly,out,8.21,64,9.33,52.78,50.09,54.7,2.0
+C,Bibliothèque François Mitterrand – Juvisy,out,17.28,189,10.83,95.6,64.95,101.98,0.0
+D,Juvisy – Le Vert de Maisons,out,13.55,202,17.67,45.92,43.54,49.26,4.0
+D,Gare du Nord – Stade de France Saint-Denis,PC,4.01,309,5.0,48.24,48.24,57.68,0.0
+D,Châtelet - Les Halles – Gare du Nord,Paris,2.56,306,3.0,51.15,51.01,51.15,0.0
+D,Châtelet - Les Halles – Gare de Lyon,Paris,3.06,306,3.5,52.67,52.41,52.67,0.0
+D,Gare de Lyon – Le Vert de Maisons,PC,7.64,345,8.67,52.93,50.01,52.93,1.0
+D,Gare de Lyon – Juvisy,out,21.13,6,17.83,71.13,65.03,82.83,0.0
+E,La Défense – Nanterre-La-Folie,PC,1.06,386,2.17,29.36,27.27,34.76,0.0
+E,Rosny Bois Perrier – Val de Fontenay,PC,3.27,107,4.83,40.6,37.98,43.66,1.0
+E,Bondy – Magenta,PC,9.99,164,13.83,43.31,36.32,45.52,3.0
+E,Bondy – Chelles - Gournay,out,8.02,164,11.0,43.77,43.11,44.44,3.0
+E,Magenta – Val de Fontenay,PC,14.08,80,17.83,47.56,47.36,71.68,3.0
+E,Nogent - Le Perreux – Val de Fontenay,PC,1.63,107,2.0,48.78,36.64,48.85,0.0
+E,Magenta – Rosny Bois Perrier,PC,10.81,107,13.33,48.88,48.88,49.87,3.0
+E,Haussmann Saint-Lazare – Magenta,Paris,2.47,386,2.67,55.47,52.21,55.78,0.0
+E,Haussmann Saint-Lazare – Neuilly - Porte Maillot,Paris,3.36,386,3.0,67.18,67.15,71.1,0.0
+E,La Défense – Neuilly - Porte Maillot,PC,4.02,386,3.33,72.15,68.94,72.39,0.0

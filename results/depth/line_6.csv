@@ -1,0 +1,29 @@
+order,station,flights_best,direction,height_m,height_source,mezzanine,lift_drawn,structure,confidence,notes,wikipedia_oldid,drawing
+1,Charles de Gaulle - Étoile,2,down,,,no,no,loop under the square alongside line 1,medium,line 6 at the line 1 level (top): ring corridor with the gates then a flight to the platform (tagged deep: profunda),236109236,etoile.png
+2,Kléber,2,down,,,no,no,"vault, remodelled into three vaults in 1969",medium,stairs to a hall with the gates then a flight to each platform,239906002,kleber.png
+3,Boissière,2,down,,,no,no,vault,medium,single access: stairs to a hall with the gates then a flight to each platform,236108539,boissiere.png
+4,Trocadéro,2,down,,,no,no,vault,medium,stairs to a hall with the gates then a flight to the line 6 platform,241392061,trocadero.png
+5,Passy,0,level,,,no,no,"on the hillside, underground at the west end and on the Passy viaduct at the east end",medium,"no flight drawn: each entrance with its gates opens straight onto a platform, stairs only for the underpass between platforms",236809829,passy.png
+6,Bir-Hakeim,1,up,,,no,no,viaduct,high,"Wikipedia: from the space under the viaduct fixed stairs, up escalators or lifts, one flight up from the gates",240347654,bir_hakeim_champ_de_mars.png
+7,Dupleix,1,up,,,no,no,viaduct,medium,gates at street level under the viaduct then one flight up to each platform,236109071,dupleix.png
+8,La Motte-Picquet - Grenelle,1,up,,,no,no,viaduct (lines 8 and 10 underground),medium,line 6 entrance with the gates at street level then one flight up to each platform,239052258,la_motte_picquet.png
+9,Cambronne,1,up,,,no,no,viaduct,high,"Wikipedia: from the space under the viaduct fixed stairs or up escalators, one flight up",240891576,cambronne.png
+10,Sèvres-Lecourbe,1,up,,,no,no,viaduct,high,"Wikipedia: from the space under the viaduct fixed stairs or up escalators, one flight up",238801948,sevres_lecourbe.png
+11,Pasteur,2,down,,,no,no,"vault, first underground station after the viaduct",medium,stairs to a hall with the gates then a flight to each line 6 platform,240024805,pasteur.png
+12,Montparnasse Bienvenue,2,down,,,no,no,vault,low,large complex: entrance stairs to a hall with the gates then a flight to the line 6 platform,240492783,montparnasse2.png
+13,Edgar Quinet,2,down,,,no,no,vault,high,single access: stairs to a hall with the gates then a flight to each platform,229040288,edgar_quinet.png
+14,Raspail,2,down,,,no,no,vault (line 4 alongside at the same level),medium,stairs to a hall with the gates shared with line 4 then a flight to the platform,238281859,raspail.png
+15,Denfert-Rochereau,3,down,,,no,no,"vault, curved",low,"complex: stairs to a hall with the gates, a flight to a corridor level, then a flight to the line 6 platform",238366856,denfert.png
+16,Saint-Jacques,2,down,,,no,no,open air between tunnel and viaduct (Wikipedia: aérienne),medium,single access: short stairs to a hall with the gates then a flight down to each platform,238526833,st_jacques.png
+17,Glacière,1,up,,,no,no,viaduct,high,"Wikipedia: from the space under the viaduct fixed stairs or up escalators, one flight up",233276681,glaciere.png
+18,Corvisart,1,up,,,no,no,"end of the viaduct, partly on embankment at ground level",medium,"gates at street level then one flight up to each platform, Wikipedia: stairs descending under the gable",240717168,corvisart.png
+19,Place d'Italie,2,down,,,no,no,vault (line 6 platforms),medium,stairs to a hall with the gates then a flight down to the line 6 platform,240765401,place_d_italie.png
+20,Nationale,1,up,,,no,no,viaduct,high,"Wikipedia: from the space under the viaduct fixed stairs or up escalators, one flight up",240490276,nationale.png
+21,Chevaleret,1,up,,,no,no,viaduct,high,"Wikipedia: from the space under the viaduct fixed stairs or up escalators, one flight up",241662852,chevaleret.png
+22,Quai de la Gare,1,up,,,no,yes,viaduct,high,"Wikipedia: from the space under the viaduct fixed stairs, up escalators or lifts, one flight up and a lift",241638253,quai_de_la_gare.png
+23,Bercy,2,down,,,no,no,vault (line 14 below),medium,"stairs to the east hall with the gates then a flight down to each line 6 platform, lifts drawn serve line 14",241865887,bercy.png
+24,Dugommier,2,down,,,no,no,vault,high,single access: stairs to a hall with the gates then a flight to each platform (Wikipedia: stairs to the platforms),236100247,dugommier.png
+25,Daumesnil,2,down,,,no,no,vault,medium,stairs to a hall with the gates then a flight to each line 6 platform,241615895,daumesnil.png
+26,Bel-Air,0,level,,,no,no,"at street level over the old railway cutting, tunnels either side",high,no flight drawn: entrances with the gates open straight onto each platform (Wikipedia: at the surface),228288723,bel_air.png
+27,Picpus,2,down,,,no,no,vault,medium,single access: stairs to a hall with the gates then a flight to each platform,233354654,picpus.png
+28,Nation,2,down,,,no,no,terminal loop flush under the square on a metal deck,medium,"Wikipedia: flush under the roadway, stairs to a hall with the gates then a flight to the line 6 loop at the top of the complex",241983686,nation.png

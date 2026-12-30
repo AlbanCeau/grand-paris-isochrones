@@ -1,0 +1,271 @@
+{
+ "name": "full_timetable",
+ "headline": "2026-12-22",
+ "tables": {
+  "trips_on_day": {
+   "idfm": 133876,
+   "full": 133921
+  },
+  "trips_on_the_day_after": {
+   "idfm": 134037,
+   "full": 134015
+  },
+  "missing_lines_restored": 1,
+  "missing_trips_restored": 5,
+  "works": [
+   {
+    "line": "C",
+    "route_id": "IDFM:C01727",
+    "rule": "night",
+    "from_hour": 0.0,
+    "to_hour": 3.0,
+    "trips_before": 0.0,
+    "trips_after": 4.0,
+    "stops_before": 0.0,
+    "stops_after": 63.0,
+    "shuttles_removed": 5.0
+   },
+   {
+    "line": "C",
+    "route_id": "IDFM:C01727",
+    "rule": "evening, Saturday 2026-12-19",
+    "from_hour": 21.0,
+    "to_hour": 30.0,
+    "trips_before": 24.0,
+    "trips_after": 67.0,
+    "stops_before": 518.0,
+    "stops_after": 1083.0,
+    "shuttles_removed": 17.0
+   },
+   {
+    "line": "D",
+    "route_id": "IDFM:C01728",
+    "rule": "night",
+    "from_hour": 0.0,
+    "to_hour": 3.0,
+    "trips_before": 0.0,
+    "trips_after": 6.0,
+    "stops_before": 0.0,
+    "stops_after": 62.0,
+    "shuttles_removed": 31.0
+   },
+   {
+    "line": "D",
+    "route_id": "IDFM:C01728",
+    "rule": "evening, Saturday 2026-12-19",
+    "from_hour": 22.0,
+    "to_hour": 30.0,
+    "trips_before": 8.0,
+    "trips_after": 32.0,
+    "stops_before": 106.0,
+    "stops_after": 496.0,
+    "shuttles_removed": 50.0
+   },
+   {
+    "line": "R",
+    "route_id": "IDFM:C01731",
+    "rule": "night",
+    "from_hour": 0.0,
+    "to_hour": 3.0,
+    "trips_before": 0.0,
+    "trips_after": 1.0,
+    "stops_before": 0.0,
+    "stops_after": 8.0,
+    "shuttles_removed": 5.0
+   },
+   {
+    "line": "R",
+    "route_id": "IDFM:C01731",
+    "rule": "evening, Saturday 2026-12-19",
+    "from_hour": 21.0,
+    "to_hour": 30.0,
+    "trips_before": 11.0,
+    "trips_after": 16.0,
+    "stops_before": 110.0,
+    "stops_after": 167.0,
+    "shuttles_removed": 14.0
+   },
+   {
+    "line": "K",
+    "route_id": "IDFM:C01738",
+    "rule": "evening, Saturday no fuller: unchanged",
+    "from_hour": null,
+    "to_hour": null,
+    "trips_before": null,
+    "trips_after": null,
+    "stops_before": null,
+    "stops_after": null,
+    "shuttles_removed": null
+   },
+   {
+    "line": "J",
+    "route_id": "IDFM:C01739",
+    "rule": "night",
+    "from_hour": 0.0,
+    "to_hour": 3.0,
+    "trips_before": 10.0,
+    "trips_after": 10.0,
+    "stops_before": 85.0,
+    "stops_after": 94.0,
+    "shuttles_removed": 6.0
+   },
+   {
+    "line": "J",
+    "route_id": "IDFM:C01739",
+    "rule": "evening, Saturday no fuller: unchanged",
+    "from_hour": null,
+    "to_hour": null,
+    "trips_before": null,
+    "trips_after": null,
+    "stops_before": null,
+    "stops_after": null,
+    "shuttles_removed": null
+   },
+   {
+    "line": "L",
+    "route_id": "IDFM:C01740",
+    "rule": "night",
+    "from_hour": 0.0,
+    "to_hour": 3.0,
+    "trips_before": 3.0,
+    "trips_after": 12.0,
+    "stops_before": 38.0,
+    "stops_after": 157.0,
+    "shuttles_removed": 0.0
+   },
+   {
+    "line": "L",
+    "route_id": "IDFM:C01740",
+    "rule": "evening, Saturday 2026-12-26",
+    "from_hour": 20.0,
+    "to_hour": 30.0,
+    "trips_before": 38.0,
+    "trips_after": 71.0,
+    "stops_before": 519.0,
+    "stops_after": 937.0,
+    "shuttles_removed": 0.0
+   },
+   {
+    "line": "B",
+    "route_id": "IDFM:C01743",
+    "rule": "night",
+    "from_hour": 0.0,
+    "to_hour": 3.0,
+    "trips_before": 3.0,
+    "trips_after": 3.0,
+    "stops_before": 75.0,
+    "stops_after": 79.0,
+    "shuttles_removed": 0.0
+   },
+   {
+    "line": "B",
+    "route_id": "IDFM:C01743",
+    "rule": "evening, Saturday 2026-12-19",
+    "from_hour": 20.0,
+    "to_hour": 30.0,
+    "trips_before": 80.0,
+    "trips_after": 90.0,
+    "stops_before": 1915.0,
+    "stops_after": 2261.0,
+    "shuttles_removed": 0.0
+   },
+   {
+    "line": "TER",
+    "route_id": "IDFM:C01745",
+    "rule": "evening, Saturday 2026-12-19",
+    "from_hour": 23.0,
+    "to_hour": 30.0,
+    "trips_before": 0.0,
+    "trips_after": 1.0,
+    "stops_before": 0.0,
+    "stops_after": 4.0,
+    "shuttles_removed": 0.0
+   },
+   {
+    "line": "TER",
+    "route_id": "IDFM:C01746",
+    "rule": "evening, Saturday 2027-01-16",
+    "from_hour": 22.0,
+    "to_hour": 30.0,
+    "trips_before": 0.0,
+    "trips_after": 1.0,
+    "stops_before": 0.0,
+    "stops_after": 3.0,
+    "shuttles_removed": 0.0
+   },
+   {
+    "line": "TER",
+    "route_id": "IDFM:C01748",
+    "rule": "evening, Saturday 2026-12-19",
+    "from_hour": 20.0,
+    "to_hour": 30.0,
+    "trips_before": 3.0,
+    "trips_after": 4.0,
+    "stops_before": 8.0,
+    "stops_after": 16.0,
+    "shuttles_removed": 0.0
+   },
+   {
+    "line": "TER",
+    "route_id": "IDFM:C01857",
+    "rule": "evening, Saturday 2026-12-19",
+    "from_hour": 21.0,
+    "to_hour": 30.0,
+    "trips_before": 1.0,
+    "trips_after": 2.0,
+    "stops_before": 2.0,
+    "stops_after": 7.0,
+    "shuttles_removed": 0.0
+   },
+   {
+    "line": "TER",
+    "route_id": "IDFM:C01863",
+    "rule": "evening, Saturday 2027-01-09",
+    "from_hour": 20.0,
+    "to_hour": 30.0,
+    "trips_before": 3.0,
+    "trips_after": 4.0,
+    "stops_before": 6.0,
+    "stops_after": 11.0,
+    "shuttles_removed": 0.0
+   },
+   {
+    "line": "TER",
+    "route_id": "IDFM:C02375",
+    "rule": "evening, Saturday 2026-12-19",
+    "from_hour": 21.0,
+    "to_hour": 30.0,
+    "trips_before": 2.0,
+    "trips_after": 3.0,
+    "stops_before": 6.0,
+    "stops_after": 8.0,
+    "shuttles_removed": 0.0
+   }
+  ],
+  "FT1": {
+   "other_days_changed": 0,
+   "lines_changed_outside_the_plan": [],
+   "original_stop_times_kept": true,
+   "trips_without_shape": 0
+  },
+  "FT2": {
+   "rer_b_stops_from_22h": {
+    "22 December": 1136,
+    "5 January": 1136,
+    "5 January, full": 1388
+   },
+   "gap": 0.2218,
+   "holds": false
+  },
+  "FT3": {
+   "unknown_stops": 0
+  }
+ },
+ "stamp": {
+  "script": "full_timetable.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "abea15a-dirty",
+  "time": "2026-12-22T20:07:04"
+ }
+}

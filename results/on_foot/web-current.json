@@ -1,0 +1,180 @@
+{
+ "name": "on_foot/web-current",
+ "headline": {
+  "scenario": "current",
+  "clicks": [
+   {
+    "name": "Châtelet",
+    "hour": "08:00",
+    "cells": 0,
+    "new": 0,
+    "streets": {
+     "files": 21,
+     "mb": 1.725,
+     "rounds": 1,
+     "ms": 96.3
+    },
+    "click_ms": 304.7,
+    "ask_ms": 1.1,
+    "asked_enough": true,
+    "walks": {
+     "files": 0,
+     "mb": 0,
+     "rounds": 0,
+     "ms": 0.5
+    },
+    "walks_loaded_ms": 0.3,
+    "route_ms": 0.6,
+    "pairs": 222441,
+    "memory_before_mb": 168,
+    "memory_mb": 168
+   },
+   {
+    "name": "Massy",
+    "hour": "08:00",
+    "cells": 35,
+    "new": 35,
+    "streets": {
+     "files": 17,
+     "mb": 0.355,
+     "rounds": 1,
+     "ms": 20.8
+    },
+    "click_ms": 108,
+    "ask_ms": 0.5,
+    "asked_enough": false,
+    "walks": {
+     "files": 52,
+     "mb": 0.837,
+     "rounds": 2,
+     "ms": 44.2
+    },
+    "walks_loaded_ms": 0.2,
+    "route_ms": 19,
+    "pairs": 102066,
+    "memory_before_mb": 168,
+    "memory_mb": 168
+   },
+   {
+    "name": "Provins",
+    "hour": "08:00",
+    "cells": 3936,
+    "new": 3569,
+    "streets": {
+     "files": 15,
+     "mb": 0.08,
+     "rounds": 1,
+     "ms": 9.4
+    },
+    "click_ms": 17.8,
+    "ask_ms": 0.4,
+    "asked_enough": false,
+    "walks": {
+     "files": 103,
+     "mb": 0.231,
+     "rounds": 2,
+     "ms": 12.7
+    },
+    "walks_loaded_ms": 0.2,
+    "route_ms": 0.2,
+    "pairs": 8592,
+    "memory_before_mb": 168,
+    "memory_mb": 168
+   },
+   {
+    "name": "Châtelet",
+    "hour": "01:00",
+    "cells": 13,
+    "new": 12,
+    "streets": {
+     "files": 21,
+     "mb": 1.725,
+     "rounds": 1,
+     "ms": 78.8
+    },
+    "click_ms": 37.1,
+    "ask_ms": 0.3,
+    "asked_enough": false,
+    "walks": {
+     "files": 42,
+     "mb": 1.788,
+     "rounds": 4,
+     "ms": 183.8
+    },
+    "walks_loaded_ms": 0.2,
+    "route_ms": 34.1,
+    "pairs": 410192,
+    "memory_before_mb": 221,
+    "memory_mb": 252
+   },
+   {
+    "name": "Massy",
+    "hour": "01:00",
+    "cells": 2127,
+    "new": 1672,
+    "streets": {
+     "files": 17,
+     "mb": 0.355,
+     "rounds": 1,
+     "ms": 21.2
+    },
+    "click_ms": 22.5,
+    "ask_ms": 0.4,
+    "asked_enough": false,
+    "walks": {
+     "files": 82,
+     "mb": 1.342,
+     "rounds": 2,
+     "ms": 69.1
+    },
+    "walks_loaded_ms": 0.2,
+    "route_ms": 5.2,
+    "pairs": 127576,
+    "memory_before_mb": 259,
+    "memory_mb": 259
+   },
+   {
+    "name": "Provins",
+    "hour": "01:00",
+    "cells": 4935,
+    "new": 4933,
+    "streets": {
+     "files": 15,
+     "mb": 0.08,
+     "rounds": 1,
+     "ms": 9.7
+    },
+    "click_ms": 8.2,
+    "ask_ms": 0.4,
+    "asked_enough": false,
+    "walks": {
+     "files": 104,
+     "mb": 0.233,
+     "rounds": 2,
+     "ms": 12.6
+    },
+    "walks_loaded_ms": 0.2,
+    "route_ms": 0.2,
+    "pairs": 8620,
+    "memory_before_mb": 259,
+    "memory_mb": 259
+   }
+  ],
+  "timed": "beside R5's checks (Java), nice 10. The site is the export of 2026-12-25 morning (feed v9), rounded as published, with this engine"
+ },
+ "tables": {},
+ "stamp": {
+  "script": "on_foot.py",
+  "argv": [
+   "web",
+   "--site",
+   "outputs/web-on-foot",
+   "--record",
+   "--timed",
+   "beside R5's checks (Java), nice 10. The site is the export of 2026-12-25 morning (feed v9), rounded as published, with this engine"
+  ],
+  "scenario": "current",
+  "commit": "e457157-dirty",
+  "time": "2026-12-25T15:15:14"
+ }
+}

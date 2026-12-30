@@ -1,0 +1,39 @@
+order,station,flights_best,direction,height_m,height_source,mezzanine,lift_drawn,structure,confidence,notes,wikipedia_oldid,drawing
+1,La Courneuve - 8 Mai 1945,2,down,,,yes,no,under the avenue,high,stairs to a hall with the gates over the tracks then a flight to each platform (Wikipedia: escalators to the ticket hall),240649639,la_courneuve_8_mai_1945.png
+2,Fort d'Aubervilliers,2,down,,,yes,no,cut-and-cover box with a mezzanine,high,stairs to the mezzanine with the gates then a flight to each platform (Wikipedia agrees),241879705,fort_aubervilliers.png
+3,Aubervilliers - Pantin - Quatre Chemins,2,down,,,yes,no,cut-and-cover box,medium,stairs to a mezzanine with the gates then a flight to each platform,236100393,aubervilliers_pantin_quatre_chemins.png
+4,Porte de la Villette,2,down,,,no,no,two half-stations under vaults with an island platform each,medium,stairs from the bus station to a hall with the gates then a flight to the platforms,240199819,porte_de_la_villette.png
+5,Corentin Cariou,2,down,,,no,no,vault,high,stairs to a hall with the gates then a flight to each platform,239358344,corentin_cariou.png
+6,Crimée,2,down,,,no,no,vault,high,stairs to a hall with the gates then a flight to each platform,237927109,crimee.png
+7,Riquet,2,down,,,no,no,vault,medium,stairs to a hall with the gates then a flight to each platform,240199178,riquet.png
+8,Stalingrad,2,down,,,no,no,"vault (line 2 on viaduct, line 5 underground)",medium,stairs to a hall with the gates at the north-east end then a flight to the line 7 platform (Wikipedia agrees on the secondary hall),237265913,stalingrad.png
+9,Louis Blanc,2,down,,,no,no,two island stations on two levels,medium,"stairs to a hall with the gates then a flight to the upper island (towards Villejuif), lower island towards La Courneuve one flight more (3)",242137468,louis_blanc.png
+10,Château Landon,3,down,,,no,no,two half-stations under vaults,medium,"stairs to a hall with the gates, a flight to a landing, then a flight to each platform",236101549,chateau_landon.png
+11,Gare de l'Est,2,down,,,no,no,vault above line 4,low,complex: stairs to the upper hall with the gates then a flight down to the line 7 platform,240492751,est.png
+12,Poissonnière,2,down,,,no,no,vault,high,stairs to a hall with the gates then a flight to each platform,236109174,poissonniere.png
+13,Cadet,2,down,,,no,no,vault,high,single access: stairs to a hall with the gates then a flight to each platform,241189652,cadet.png
+14,Le Peletier,2,down,,,no,no,vault,high,single access: stairs to a hall with the gates then a flight to each platform,241652956,le_peletier.png
+15,Chaussée d'Antin - La Fayette,2,down,,,no,no,vault (line 9 deeper),medium,stairs or escalators to the hall with the gates then a flight to the line 7 platform,240357151,chaussee_d_antin.png
+16,Opéra,2,down,,,no,no,"vault (line 3 flush above, line 8 below)",low,three-line stack: stairs to the top hall with the gates then a flight down to the line 7 platform,241303236,opera.png
+17,Pyramides,2,down,,,no,no,vault (line 14 deeper),medium,stairs to an end hall with the gates then a flight to each platform,240490295,pyramides.png
+18,Palais Royal - Musée du Louvre,2,down,,,no,no,"vault, curved (line 1 flush under the roadway)",medium,stairs or escalators to a hall with the gates then a flight to the line 7 platform,242205873,palais_royal.png
+19,Pont Neuf,2,down,,,no,no,vault,high,stairs to a hall with the gates then a flight to each platform,240490290,pont_neuf.png
+20,Châtelet,2,down,,,no,no,vault,low,"Châtelet complex: east end, stairs to a corridor with the gates then a flight to the line 7 platform",240909342,chatelet_les_halles.png
+21,Pont Marie (Cité des Arts),3,down,,,no,no,vault,medium,"stairs to a landing, a short flight to the hall with the gates, then a flight to each platform",236109363,pont_marie.png
+22,Sully - Morland,2,down,,,no,no,vault,high,stairs to a hall with the gates then a flight to each platform,236109368,sully_morland.png
+23,Jussieu,2,down,,,no,no,vault (line 10 alongside at the same level),medium,stairs or escalator to a hall with the gates then a short flight to the line 7 platform,242376904,jussieu.png
+24,Place Monge,3,down,,,no,no,vault,medium,"tagged deep (profunda): east entrances, two flights to the hall with the gates then a flight to each platform, west side four flights",240490374,place_monge.png
+25,Censier - Daubenton,3,down,,,no,no,"vault, curved",medium,"stairs to a hall with the gates, a long flight to a lower hall, then a flight to each platform",240490341,censier_daubenton.png
+26,Les Gobelins,2,down,,,no,no,vault,medium,stairs to end halls with the gates then a flight to each platform,240492769,les_gobelins.png
+27,Place d'Italie,2,down,,,no,no,vault (line 7 platforms),medium,stairs to a hall with the gates then a flight down to the line 7 platform,240765401,place_d_italie.png
+28,Tolbiac,2,down,,,no,no,vault,medium,stairs to a hall with the gates then a short flight to each platform,241404358,tolbiac.png
+29,Maison Blanche,2,down,,,no,no,vault (line 14 deeper),medium,"north entrances: stairs to a hall with the gates then a flight to each platform, lifts drawn serve line 14, Wikipedia: line 7 about 14 m deep (line 14 about 21 m)",241908197,maison_blanche.png
+30,Porte d'Italie,2,down,,,no,no,"vault, slightly curved",medium,stairs to a hall with the gates then a flight to each platform,240490378,porte_italie.png
+31,Porte de Choisy,2,down,,,no,no,vault,medium,stairs from the tram stop to a hall with the gates then a flight to each platform,238801911,porte_de_choisy.png
+32,Porte d'Ivry,2,down,,,no,no,vault (three tracks),high,"stairs to a hall with the gates then a flight to each platform, exit escalator straight from the Mairie d'Ivry platform (Wikipedia agrees)",240492637,porte_ivry.png
+33,Pierre et Marie Curie,2,down,,,no,no,vault,high,stairs to an end hall with the gates then a short flight to each platform,240157108,pierre_et_marie_curie.png
+34,Mairie d'Ivry,1,down,,,no,no,terminal,medium,"east entrance: stairs to a corridor reaching the platform end with the gates, other entrances stairs to a hall then a flight (2)",238773218,mairie_ivry.png
+35,Villejuif - Louis Aragon,2,down,,,yes,yes,"standard layout, two platforms, mezzanine over the tracks",high,"stairs to the mezzanine with the gates over the tracks, then a flight to each platform, lifts drawn, link to the T7 terminal",241316088,villejuif_louis_aragon.png
+36,Villejuif Paul Vaillant-Couturier,2,down,,,yes,no,"standard layout, two platforms, mezzanine over the tracks",high,"stairs to the mezzanine with the gates over the tracks, then a flight to each platform, an exit-only stair from a platform",240719023,villejuif_paul_vaillant_couturier.png
+37,Villejuif Léo Lagrange,2,down,,,yes,no,not stated in the passages,high,"stairs to the mezzanine with the gates over the tracks, then a flight to each platform, exit-only escalator straight from the Villejuif-bound platform (Wikipedia agrees)",238801924,villejuif_leo_lagrange.png
+38,Le Kremlin-Bicêtre,2,down,,,yes,no,"standard layout, two platforms, mezzanine over the tracks",high,"stairs to the mezzanine with the gates over the tracks, then a flight to each platform, two exit-only stairs",240490361,le_kremlin_bicetre.png

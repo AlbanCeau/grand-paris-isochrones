@@ -1,0 +1,84 @@
+{
+ "name": "engine45/streets",
+ "headline": {
+  "street_layer_s_4_threads": 2.03,
+  "street_layer_s_1_thread": 3.6,
+  "street_layer_peak_gb": 0.57,
+  "r5_street_layer_s": 30.4,
+  "arrays_identical_to_r5": "9/9",
+  "vertices": 1664413,
+  "edge_pairs": 2214327,
+  "routable_ways": 1001849,
+  "ways": 1677768,
+  "islands_pruned_vertices_car_walk_bike": [
+   808535,
+   129227,
+   125143
+  ],
+  "networks_identical_to_r5_references": "7/7",
+  "build_current_total_s": 26.6,
+  "build_current_stepfree_total_s": 32.9
+ },
+ "tables": {
+  "networks": [
+   {
+    "network": "current",
+    "bundle_identical_to_r5_reference_files": "74/74",
+    "matrix_rows_identical": "2048/2048",
+    "engine_regression_origins_identical": "2000/2000"
+   },
+   {
+    "network": "current-stepfree",
+    "bundle_identical_to_r5_reference_files": "74/74",
+    "matrix_rows_identical": "512/512",
+    "engine_regression_origins_identical": "2000/2000"
+   },
+   {
+    "network": "gpe2027",
+    "bundle_identical_to_r5_reference_files": "74/74",
+    "matrix_rows_identical": "512/512",
+    "engine_regression_origins_identical": null
+   },
+   {
+    "network": "gpe2029",
+    "bundle_identical_to_r5_reference_files": "74/74",
+    "matrix_rows_identical": "512/512",
+    "engine_regression_origins_identical": null
+   },
+   {
+    "network": "gpe2031",
+    "bundle_identical_to_r5_reference_files": "74/74",
+    "matrix_rows_identical": "512/512",
+    "engine_regression_origins_identical": null
+   },
+   {
+    "network": "gpe2031-stepfree",
+    "bundle_identical_to_r5_reference_files": "74/74",
+    "matrix_rows_identical": "512/512",
+    "engine_regression_origins_identical": null
+   },
+   {
+    "network": "l15s",
+    "bundle_identical_to_r5_reference_files": "74/74",
+    "matrix_rows_identical": "512/512",
+    "engine_regression_origins_identical": null
+   }
+  ]
+ },
+ "stamp": {
+  "script": "-",
+  "argv": [],
+  "scenario": "current",
+  "commit": "69cd2cc-dirty",
+  "time": "2026-12-19T16:50:41",
+  "power": "battery",
+  "reference": "R5 v7.5.1 (r5py) on the extract without park_ride tags (r5_network.r5_osm)",
+  "commands": [
+   "tests/test_build_osm.py",
+   "scripts/measure_build.py --record (references)",
+   "scripts/measure_build.py --rust",
+   "scripts/engine_regression.py check --bundle",
+   "scripts/matrix_rows_check.py --bundle"
+  ]
+ }
+}

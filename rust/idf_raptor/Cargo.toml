@@ -1,0 +1,40 @@
+[package]
+name = "idf_raptor"
+version = "0.1.0"
+edition = "2021"
+description = "Port of R5's FastRaptorWorker (scheduled routes) for idf-transit"
+license = "MIT"
+
+[lib]
+name = "idf_raptor"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pyo3 = { version = "0.23", features = ["extension-module", "abi3-py310"], optional = true }
+numpy = { version = "0.23", optional = true }
+wgpu = { version = "31.0.0", optional = true }
+pollster = { version = "1.0.3", optional = true }
+bytemuck = { version = "1.25.2", features = ["derive"], optional = true }
+# the static site's files are brotli-compressed; the browser engine decodes them (wasm.rs unbrotli)
+brotli-decompressor = { version = "5", optional = true }
+# the network build (build/): GTFS feeds are zip files of CSV tables; GeographicLib for gtfs-lib's interpolation
+zip = { version = "9.10.0", default-features = false, features = ["deflate-flate2-zlib-rs"], optional = true }
+csv = { version = "1.4.0", optional = true }
+geographiclib-rs = { version = "0.2.7", optional = true }
+# OSM PBF blobs are zlib-compressed (build/pbf.rs); already in the tree through zip
+flate2 = { version = "1.1", default-features = false, features = ["zlib-rs"], optional = true }
+
+[features]
+default = ["python", "gpu", "build"]
+python = ["dep:pyo3", "dep:numpy"]
+gpu = ["dep:wgpu", "dep:pollster", "dep:bytemuck"]
+# the network build, GTFS and OSM to a bundle (ticket #45): native only
+build = ["dep:zip", "dep:csv", "dep:geographiclib-rs", "dep:flate2"]
+# the CPU engine for the browser (wasm32-unknown-unknown, plain C ABI: no bindgen)
+wasm = ["dep:brotli-decompressor"]
+# counters for ticket #82, never in the shipped engine (scripts/matrix_ops.py builds them apart)
+lab = ["python"]
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

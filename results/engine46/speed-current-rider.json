@@ -1,0 +1,108 @@
+{
+ "name": "engine46/speed-current-rider",
+ "headline": {
+  "load_peak_mb": 602.0,
+  "Châtelet_search_ms": 61.2,
+  "Châtelet_click_ms": 94.6,
+  "Châtelet_click_cores_ms": 77.8,
+  "Massy_search_ms": 36.2,
+  "Massy_click_ms": 61.6,
+  "Massy_click_cores_ms": 43.3,
+  "Cergy_search_ms": 33.7,
+  "Cergy_click_ms": 56.8,
+  "Cergy_click_cores_ms": 40.8,
+  "Provins_search_ms": 2.9,
+  "Provins_click_ms": 13.0,
+  "Provins_click_cores_ms": 7.7,
+  "planner_mb": 3.3,
+  "planner_s": 0.22,
+  "Châtelet_timed_click": 139.8,
+  "Châtelet_rider_click": 232.6,
+  "Châtelet_rider_mb": 13.4,
+  "Massy_timed_click": 88.1,
+  "Massy_rider_click": 166.7,
+  "Massy_rider_mb": 13.4,
+  "Cergy_timed_click": 81.3,
+  "Cergy_rider_click": 150.6,
+  "Cergy_rider_mb": 13.4,
+  "Provins_timed_click": 17.8,
+  "Provins_rider_click": 24.2,
+  "Provins_rider_mb": 13.4
+ },
+ "tables": {
+  "clicks": [
+   {
+    "origin": "Châtelet",
+    "access": 6.8,
+    "search": 61.2,
+    "search_tagged": 66.7,
+    "click": 94.6,
+    "propagation": 26.6,
+    "click_cores": 77.8,
+    "timed_click": 139.8,
+    "rider_search": 157.8,
+    "rider_click": 232.6,
+    "rider_mb": 13.4,
+    "search_mb": 13.0
+   },
+   {
+    "origin": "Massy",
+    "access": 3.8,
+    "search": 36.2,
+    "search_tagged": 38.2,
+    "click": 61.6,
+    "propagation": 21.6,
+    "click_cores": 43.3,
+    "timed_click": 88.1,
+    "rider_search": 81.9,
+    "rider_click": 166.7,
+    "rider_mb": 13.4,
+    "search_mb": 13.0
+   },
+   {
+    "origin": "Cergy",
+    "access": 3.8,
+    "search": 33.7,
+    "search_tagged": 36.0,
+    "click": 56.8,
+    "propagation": 19.3,
+    "click_cores": 40.8,
+    "timed_click": 81.3,
+    "rider_search": 74.2,
+    "rider_click": 150.6,
+    "rider_mb": 13.4,
+    "search_mb": 13.0
+   },
+   {
+    "origin": "Provins",
+    "access": 3.4,
+    "search": 2.9,
+    "search_tagged": 3.3,
+    "click": 13.0,
+    "propagation": 6.7,
+    "click_cores": 7.7,
+    "timed_click": 17.8,
+    "rider_search": 7.9,
+    "rider_click": 24.2,
+    "rider_mb": 13.4,
+    "search_mb": 13.0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "engine_speed.py",
+  "argv": [
+   "--runs",
+   "9",
+   "--rider",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "de050e0-dirty",
+  "time": "2026-12-25T20:09:13",
+  "runs": 9,
+  "departure": "08:00",
+  "threads": 1,
+  "cores": 8
+ }
+}

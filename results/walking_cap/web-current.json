@@ -1,0 +1,124 @@
+{
+ "name": "walking_cap/web-current",
+ "headline": {
+  "clicks": 61,
+  "table_entries_30": 4511814,
+  "table_entries_45": 4578423,
+  "table_entries_60": 4578955,
+  "table_entries_120": 4578982,
+  "streets_mb_median_30": 0.34,
+  "streets_mb_median_45": 0.45,
+  "streets_mb_median_60": 0.67,
+  "streets_mb_median_120": 2.23
+ },
+ "tables": {
+  "caps": [
+   {
+    "cap": 30,
+    "streets_mb_median": 0.34,
+    "streets_mb_p90": 0.88,
+    "files_median": 16,
+    "pairs_median": 27485,
+    "pairs_p90": 106161,
+    "over_250k_pairs_pct": 0,
+    "streets_load_ms_median": 23.19,
+    "click_ms_median": 54.42,
+    "click_ms_p90": 58.6,
+    "memory_before_mb": 127,
+    "memory_after_chatelet_mb": 167,
+    "memory_max_mb": 174,
+    "chatelet": {
+     "files": 21,
+     "mb": 1.7253,
+     "pairs": 222441,
+     "load_ms": 101.2621,
+     "click_ms": 60.6389,
+     "memory_mb": 166.527
+    }
+   },
+   {
+    "cap": 45,
+    "streets_mb_median": 0.45,
+    "streets_mb_p90": 1.35,
+    "files_median": 21,
+    "pairs_median": 36362,
+    "pairs_p90": 153837,
+    "over_250k_pairs_pct": 0,
+    "streets_load_ms_median": 29.45,
+    "click_ms_median": 54.37,
+    "click_ms_p90": 58.24,
+    "memory_before_mb": 127,
+    "memory_after_chatelet_mb": 167,
+    "memory_max_mb": 180,
+    "chatelet": {
+     "files": 22,
+     "mb": 1.7799,
+     "pairs": 228503,
+     "load_ms": 120.4004,
+     "click_ms": 60.7261,
+     "memory_mb": 166.527
+    }
+   },
+   {
+    "cap": 60,
+    "streets_mb_median": 0.67,
+    "streets_mb_p90": 1.99,
+    "files_median": 32,
+    "pairs_median": 55232,
+    "pairs_p90": 240532,
+    "over_250k_pairs_pct": 8.2,
+    "streets_load_ms_median": 45.79,
+    "click_ms_median": 54.3,
+    "click_ms_p90": 58.78,
+    "memory_before_mb": 127,
+    "memory_after_chatelet_mb": 198,
+    "memory_max_mb": 205,
+    "chatelet": {
+     "files": 40,
+     "mb": 2.7821,
+     "pairs": 340207,
+     "load_ms": 198.642,
+     "click_ms": 59.9157,
+     "memory_mb": 198.3119
+    }
+   },
+   {
+    "cap": 120,
+    "streets_mb_median": 2.23,
+    "streets_mb_p90": 5.28,
+    "files_median": 112,
+    "pairs_median": 183473,
+    "pairs_p90": 573609,
+    "over_250k_pairs_pct": 39.3,
+    "streets_load_ms_median": 155.82,
+    "click_ms_median": 54.55,
+    "click_ms_p90": 59.65,
+    "memory_before_mb": 127,
+    "memory_after_chatelet_mb": 251,
+    "memory_max_mb": 258,
+    "chatelet": {
+     "files": 133,
+     "mb": 5.8254,
+     "pairs": 628794,
+     "load_ms": 491.4273,
+     "click_ms": 62.6995,
+     "memory_mb": 251.3961
+    }
+   }
+  ]
+ },
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "web",
+   "--site",
+   "outputs/web-walking-cap",
+   "--origins",
+   "60",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "734ea70-dirty",
+  "time": "2026-12-25T13:04:35"
+ }
+}

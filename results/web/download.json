@@ -1,0 +1,25 @@
+{
+ "name": "web/download",
+ "headline": {
+  "first_network_mb": 17.5,
+  "further_network_mb": 0.21,
+  "egress_mb": 12.5,
+  "timetable_day_mb": 4.4,
+  "streets_first_click_mb_median": 0.52,
+  "streets_first_click_mb_p90": 1.6,
+  "site_mb": 129,
+  "master_mb": 70,
+  "before_master_site_mb": 624,
+  "egress_entries_kept": 0.472
+ },
+ "tables": {},
+ "stamp": {
+  "script": "-c",
+  "argv": [],
+  "scenario": "current",
+  "commit": "b66a973-dirty",
+  "time": "2026-12-08T12:54:54",
+  "networks": "current, l15s, gpe2027, gpe2029, gpe2031, current-stepfree, gpe2031-stepfree (one master network)",
+  "block_m": 1500
+ }
+}

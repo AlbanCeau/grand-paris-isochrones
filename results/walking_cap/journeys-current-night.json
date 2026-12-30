@@ -1,0 +1,63 @@
+{
+ "name": "walking_cap/journeys-current-night",
+ "headline": {
+  "where": "night",
+  "departure": "2026-12-23 01:00",
+  "journeys": 800,
+  "longest_walk_median_min": 45.6333,
+  "saved_median_min": 4.0,
+  "minutes_median": 87.0
+ },
+ "tables": {
+  "longest_walk_pct": [
+   {
+    "band": "under 30",
+    "pct": 15.6256
+   },
+   {
+    "band": "30-35",
+    "pct": 10.1947
+   },
+   {
+    "band": "35-45",
+    "pct": 23.1855
+   },
+   {
+    "band": "45-60",
+    "pct": 21.7912
+   },
+   {
+    "band": "60 or more",
+    "pct": 29.203
+   }
+  ],
+  "kind_pct": [
+   {
+    "kind": "all the way",
+    "pct": 38.5844
+   },
+   {
+    "kind": "to the first stop",
+    "pct": 45.79
+   },
+   {
+    "kind": "under 30 min, by another way",
+    "pct": 15.6256
+   }
+  ]
+ },
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "journeys",
+   "--where",
+   "night",
+   "--show",
+   "14",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "3f075bf",
+  "time": "2026-12-25T12:40:45"
+ }
+}

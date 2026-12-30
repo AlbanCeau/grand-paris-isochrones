@@ -1,0 +1,20 @@
+{
+ "about": "The input data the published results were computed from, mirrored as a GitHub release (download.py). Each file: where it goes, its source, its SHA-256. The timetable is IDFM's of 29 December 2026, whose map day is Tuesday 5 January 2027 (corrections/map_day.csv). The other files were downloaded on 22 December.",
+ "repo": "AlbanCeau/grand-paris-isochrones",
+ "tag": "data-2026-12-29",
+ "taken": "2026-12-29",
+ "files": [
+  {"name": "IDFM-gtfs.zip", "source": "gtfs", "bytes": 148798438,
+   "sha256": "7056e0ab2bdf20dc7ccf0584fd612da7889e2ba6617064b7913a8f0a05600243"},
+  {"name": "ile-de-france-latest.osm.pbf", "source": "osm", "bytes": 341860075,
+   "sha256": "2eb8afbfadfb0551136b7a8ee5e8ce1fc55c0c8d5f7207bc255a5d6e8635ad3c"},
+  {"name": "Filosofi2021_carreaux_200m_gpkg.zip", "source": "filosofi", "bytes": 309208796,
+   "sha256": "2bb4ba8d38a9c7c90313ba7018b96fd0475d331a67c1059f84ba85d5937b86ee"},
+  {"name": "DS_RP_EMPLOI_LT_PRINC_2023.parquet", "source": "rp_emploi", "bytes": 20811632,
+   "sha256": "9306495e27e7381b6c52fdc09281db74290c0034e7c34971fdc0859430b733e1"},
+  {"name": "communes-50m.geojson.gz", "source": "communes", "bytes": 17577060,
+   "sha256": "6db43cd98a7211516da64e91761100504ba3feeddc986ebe0d50f84df624cd38"},
+  {"name": "sirene_etablissements_idf.parquet", "source": "sirene", "bytes": 54220519,
+   "sha256": "eb9ecb9b5fa390a9cbb325a4fb823136768782cd54182eadd9c3cfbda0dfb9ba"}
+ ]
+}

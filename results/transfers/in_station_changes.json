@@ -1,0 +1,770 @@
+{
+ "name": "transfers/in_station_changes",
+ "headline": {
+  "changes": 1770,
+  "timed out and back in": 1770,
+  "out and back in shorter than the rule by over 5 s": 661,
+  "in stations": 96,
+  "by over 60 s": 126,
+  "seconds saved on those": {
+   "p25": 15,
+   "median": 29,
+   "p75": 50,
+   "max": 166
+  },
+  "engine longer than the rule by over 5 s": 351,
+  "median s: engine now": 152,
+  "median s: rule": 144,
+  "median s: proposal": 125,
+  "changes shortened by over 60 s against the engine now": 253
+ },
+ "tables": {
+  "most shortened out and back in": [
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "D/H",
+    "to_line": "T8",
+    "rule": 348.0,
+    "engine": 348.0,
+    "out_in": 182.0,
+    "new": 182.0,
+    "walk_m": 161
+   },
+   {
+    "station": "saint-denis-gare-de-saint-denis-saint-denis-gare",
+    "from_line": "D/H",
+    "to_line": "T8",
+    "rule": 353.0,
+    "engine": 353.0,
+    "out_in": 193.0,
+    "new": 193.0,
+    "walk_m": 177
+   },
+   {
+    "station": "rungis-la-fraternelle",
+    "from_line": "C",
+    "to_line": "T7",
+    "rule": 264.0,
+    "engine": 264.0,
+    "out_in": 128.0,
+    "new": 128.0,
+    "walk_m": 127
+   },
+   {
+    "station": "montparnasse-bienvenue-gare-montparnasse",
+    "from_line": "N",
+    "to_line": "4",
+    "rule": 921.0,
+    "engine": 921.0,
+    "out_in": 787.0,
+    "new": 787.0,
+    "walk_m": 482
+   },
+   {
+    "station": "montparnasse-bienvenue-gare-montparnasse",
+    "from_line": "N",
+    "to_line": "4",
+    "rule": 924.0,
+    "engine": 924.0,
+    "out_in": 790.0,
+    "new": 790.0,
+    "walk_m": 482
+   },
+   {
+    "station": "montparnasse-bienvenue-gare-montparnasse",
+    "from_line": "N",
+    "to_line": "12",
+    "rule": 891.0,
+    "engine": 891.0,
+    "out_in": 761.0,
+    "new": 761.0,
+    "walk_m": 501
+   },
+   {
+    "station": "chatelet-les-halles",
+    "from_line": "A",
+    "to_line": "7",
+    "rule": 629.0,
+    "engine": 629.0,
+    "out_in": 501.0,
+    "new": 501.0,
+    "walk_m": 351
+   },
+   {
+    "station": "chatelet-les-halles",
+    "from_line": "A",
+    "to_line": "7",
+    "rule": 632.0,
+    "engine": 632.0,
+    "out_in": 504.0,
+    "new": 504.0,
+    "walk_m": 351
+   },
+   {
+    "station": "montparnasse-bienvenue-gare-montparnasse",
+    "from_line": "N",
+    "to_line": "12",
+    "rule": 891.0,
+    "engine": 891.0,
+    "out_in": 763.0,
+    "new": 763.0,
+    "walk_m": 501
+   },
+   {
+    "station": "noisy-le-sec-gare-de-noisy-le-sec",
+    "from_line": "E/P",
+    "to_line": "T1",
+    "rule": 219.0,
+    "engine": 219.0,
+    "out_in": 95.0,
+    "new": 95.0,
+    "walk_m": 50
+   },
+   {
+    "station": "neuilly-porte-maillot-porte-maillot-palais-des-congres",
+    "from_line": "C",
+    "to_line": "T3b",
+    "rule": 161.0,
+    "engine": 161.0,
+    "out_in": 40.0,
+    "new": 40.0,
+    "walk_m": 34
+   },
+   {
+    "station": "rungis-la-fraternelle",
+    "from_line": "C",
+    "to_line": "T7",
+    "rule": 264.0,
+    "engine": 264.0,
+    "out_in": 145.0,
+    "new": 145.0,
+    "walk_m": 149
+   },
+   {
+    "station": "porte-de-clichy-porte-de-clichy-tribunal-de-paris",
+    "from_line": "C",
+    "to_line": "T3b",
+    "rule": 218.0,
+    "engine": 218.0,
+    "out_in": 106.0,
+    "new": 106.0,
+    "walk_m": 116
+   },
+   {
+    "station": "epinay-sur-orge",
+    "from_line": "C",
+    "to_line": "T12",
+    "rule": 320.0,
+    "engine": 320.0,
+    "out_in": 208.0,
+    "new": 208.0,
+    "walk_m": 225
+   },
+   {
+    "station": "chatelet-les-halles",
+    "from_line": "B/D",
+    "to_line": "7",
+    "rule": 634.0,
+    "engine": 634.0,
+    "out_in": 524.0,
+    "new": 524.0,
+    "walk_m": 351
+   },
+   {
+    "station": "garges-sarcelles",
+    "from_line": "D",
+    "to_line": "T5",
+    "rule": 191.0,
+    "engine": 220.6407,
+    "out_in": 81.0,
+    "new": 81.0,
+    "walk_m": 42
+   },
+   {
+    "station": "chatelet-les-halles",
+    "from_line": "B/D",
+    "to_line": "7",
+    "rule": 636.0,
+    "engine": 636.0,
+    "out_in": 527.0,
+    "new": 527.0,
+    "walk_m": 351
+   },
+   {
+    "station": "gare-de-lyon",
+    "from_line": "D",
+    "to_line": "14",
+    "rule": 218.0,
+    "engine": 218.0,
+    "out_in": 109.0,
+    "new": 109.0,
+    "walk_m": 2
+   },
+   {
+    "station": "rosa-parks",
+    "from_line": "E/P",
+    "to_line": "T3b",
+    "rule": 269.0,
+    "engine": 269.0,
+    "out_in": 161.0,
+    "new": 161.0,
+    "walk_m": 156
+   },
+   {
+    "station": "gare-de-lyon",
+    "from_line": "D",
+    "to_line": "14",
+    "rule": 220.0,
+    "engine": 220.0,
+    "out_in": 112.0,
+    "new": 112.0,
+    "walk_m": 2
+   },
+   {
+    "station": "epinay-sur-orge",
+    "from_line": "C",
+    "to_line": "T12",
+    "rule": 312.0,
+    "engine": 312.0,
+    "out_in": 204.0,
+    "new": 204.0,
+    "walk_m": 220
+   },
+   {
+    "station": "epinay-sur-orge",
+    "from_line": "C",
+    "to_line": "T12",
+    "rule": 312.0,
+    "engine": 312.0,
+    "out_in": 205.0,
+    "new": 205.0,
+    "walk_m": 221
+   },
+   {
+    "station": "gare-de-lyon",
+    "from_line": "D",
+    "to_line": "1",
+    "rule": 432.0,
+    "engine": 446.3466,
+    "out_in": 326.0,
+    "new": 326.0,
+    "walk_m": 10
+   },
+   {
+    "station": "gare-de-lyon",
+    "from_line": "D",
+    "to_line": "1",
+    "rule": 429.0,
+    "engine": 441.048,
+    "out_in": 323.0,
+    "new": 323.0,
+    "walk_m": 10
+   },
+   {
+    "station": "cite-universitaire",
+    "from_line": "B",
+    "to_line": "T3a",
+    "rule": 198.0,
+    "engine": 203.8335,
+    "out_in": 93.0,
+    "new": 93.0,
+    "walk_m": 79
+   },
+   {
+    "station": "nanterre-universite",
+    "from_line": "A",
+    "to_line": "L",
+    "rule": 155.0,
+    "engine": 155.0,
+    "out_in": 52.0,
+    "new": 52.0,
+    "walk_m": 6
+   },
+   {
+    "station": "viroflay-rive-gauche",
+    "from_line": "C/N",
+    "to_line": "T6",
+    "rule": 176.0,
+    "engine": 176.0,
+    "out_in": 73.0,
+    "new": 73.0,
+    "walk_m": 37
+   },
+   {
+    "station": "puteaux",
+    "from_line": "L/U",
+    "to_line": "T2",
+    "rule": 152.0,
+    "engine": 152.0,
+    "out_in": 49.0,
+    "new": 49.0,
+    "walk_m": 15
+   },
+   {
+    "station": "gare-d-austerlitz",
+    "from_line": "C",
+    "to_line": "5",
+    "rule": 354.0,
+    "engine": 436.9272,
+    "out_in": 253.0,
+    "new": 253.0,
+    "walk_m": 97
+   },
+   {
+    "station": "la-croix-de-berny",
+    "from_line": "B",
+    "to_line": "T10",
+    "rule": 258.0,
+    "engine": 258.0,
+    "out_in": 159.0,
+    "new": 159.0,
+    "walk_m": 159
+   },
+   {
+    "station": "gare-d-austerlitz",
+    "from_line": "C",
+    "to_line": "5",
+    "rule": 349.0,
+    "engine": 439.5934,
+    "out_in": 252.0,
+    "new": 252.0,
+    "walk_m": 97
+   },
+   {
+    "station": "porte-de-clichy-porte-de-clichy-tribunal-de-paris",
+    "from_line": "C",
+    "to_line": "14",
+    "rule": 333.0,
+    "engine": 333.0,
+    "out_in": 237.0,
+    "new": 237.0,
+    "walk_m": 130
+   },
+   {
+    "station": "rosa-parks",
+    "from_line": "E/P",
+    "to_line": "T3b",
+    "rule": 265.0,
+    "engine": 265.0,
+    "out_in": 169.0,
+    "new": 169.0,
+    "walk_m": 167
+   },
+   {
+    "station": "porte-de-clichy-porte-de-clichy-tribunal-de-paris",
+    "from_line": "C",
+    "to_line": "14",
+    "rule": 328.0,
+    "engine": 328.0,
+    "out_in": 232.0,
+    "new": 232.0,
+    "walk_m": 130
+   },
+   {
+    "station": "gare-de-lyon",
+    "from_line": "R",
+    "to_line": "14",
+    "rule": 228.0,
+    "engine": 228.0,
+    "out_in": 133.0,
+    "new": 133.0,
+    "walk_m": 2
+   },
+   {
+    "station": "gare-de-lyon",
+    "from_line": "R",
+    "to_line": "14",
+    "rule": 230.0,
+    "engine": 340.5701,
+    "out_in": 136.0,
+    "new": 136.0,
+    "walk_m": 2
+   },
+   {
+    "station": "la-croix-de-berny",
+    "from_line": "B",
+    "to_line": "T10",
+    "rule": 254.0,
+    "engine": 254.0,
+    "out_in": 160.0,
+    "new": 160.0,
+    "walk_m": 160
+   },
+   {
+    "station": "viroflay-rive-gauche",
+    "from_line": "C/N",
+    "to_line": "T6",
+    "rule": 173.0,
+    "engine": 173.0,
+    "out_in": 80.0,
+    "new": 80.0,
+    "walk_m": 46
+   },
+   {
+    "station": "juvisy",
+    "from_line": "D",
+    "to_line": "C",
+    "rule": 203.0,
+    "engine": 203.0,
+    "out_in": 110.0,
+    "new": 110.0,
+    "walk_m": 2
+   },
+   {
+    "station": "melun",
+    "from_line": "D",
+    "to_line": "R",
+    "rule": 188.0,
+    "engine": 188.0,
+    "out_in": 95.0,
+    "new": 95.0,
+    "walk_m": 0
+   }
+  ],
+  "chatelet-les-halles": [
+   {
+    "from_line": "1",
+    "to_line": "11",
+    "rule": 178.0,
+    "engine": 178.0,
+    "out_in": 188.0,
+    "new": 178.0
+   },
+   {
+    "from_line": "1",
+    "to_line": "14",
+    "rule": 211.0,
+    "engine": 211.0,
+    "out_in": 222.0,
+    "new": 211.0
+   },
+   {
+    "from_line": "1",
+    "to_line": "4",
+    "rule": 158.0,
+    "engine": 158.0,
+    "out_in": 166.0,
+    "new": 158.0
+   },
+   {
+    "from_line": "1",
+    "to_line": "7",
+    "rule": 256.0,
+    "engine": 256.0,
+    "out_in": 218.0,
+    "new": 218.0
+   },
+   {
+    "from_line": "1",
+    "to_line": "A",
+    "rule": 343.0,
+    "engine": 357.0,
+    "out_in": 361.0,
+    "new": 343.0
+   },
+   {
+    "from_line": "1",
+    "to_line": "B/D",
+    "rule": 329.0,
+    "engine": 418.0,
+    "out_in": 384.0,
+    "new": 329.0
+   },
+   {
+    "from_line": "11",
+    "to_line": "1",
+    "rule": 170.0,
+    "engine": 170.0,
+    "out_in": 188.0,
+    "new": 170.0
+   },
+   {
+    "from_line": "11",
+    "to_line": "14",
+    "rule": 306.0,
+    "engine": 306.0,
+    "out_in": 328.0,
+    "new": 306.0
+   },
+   {
+    "from_line": "11",
+    "to_line": "4",
+    "rule": 272.0,
+    "engine": 272.0,
+    "out_in": 273.0,
+    "new": 272.0
+   },
+   {
+    "from_line": "11",
+    "to_line": "7",
+    "rule": 148.0,
+    "engine": 148.0,
+    "out_in": 124.0,
+    "new": 124.0
+   },
+   {
+    "from_line": "11",
+    "to_line": "A",
+    "rule": 454.0,
+    "engine": 459.0,
+    "out_in": 468.0,
+    "new": 454.0
+   },
+   {
+    "from_line": "11",
+    "to_line": "B/D",
+    "rule": 439.0,
+    "engine": 519.0,
+    "out_in": 490.0,
+    "new": 439.0
+   },
+   {
+    "from_line": "14",
+    "to_line": "1",
+    "rule": 226.0,
+    "engine": 226.0,
+    "out_in": 222.0,
+    "new": 222.0
+   },
+   {
+    "from_line": "14",
+    "to_line": "11",
+    "rule": 330.0,
+    "engine": 330.0,
+    "out_in": 328.0,
+    "new": 328.0
+   },
+   {
+    "from_line": "14",
+    "to_line": "4",
+    "rule": 166.0,
+    "engine": 166.0,
+    "out_in": 190.0,
+    "new": 166.0
+   },
+   {
+    "from_line": "14",
+    "to_line": "7",
+    "rule": 421.0,
+    "engine": 421.0,
+    "out_in": 368.0,
+    "new": 368.0
+   },
+   {
+    "from_line": "14",
+    "to_line": "A",
+    "rule": 227.0,
+    "engine": 229.0,
+    "out_in": 308.0,
+    "new": 227.0
+   },
+   {
+    "from_line": "14",
+    "to_line": "B/D",
+    "rule": 246.0,
+    "engine": 289.0,
+    "out_in": 331.0,
+    "new": 246.0
+   },
+   {
+    "from_line": "4",
+    "to_line": "1",
+    "rule": 158.0,
+    "engine": 158.0,
+    "out_in": 166.0,
+    "new": 158.0
+   },
+   {
+    "from_line": "4",
+    "to_line": "11",
+    "rule": 280.0,
+    "engine": 280.0,
+    "out_in": 273.0,
+    "new": 273.0
+   },
+   {
+    "from_line": "4",
+    "to_line": "14",
+    "rule": 150.0,
+    "engine": 150.0,
+    "out_in": 190.0,
+    "new": 150.0
+   },
+   {
+    "from_line": "4",
+    "to_line": "7",
+    "rule": 366.0,
+    "engine": 366.0,
+    "out_in": 308.0,
+    "new": 308.0
+   },
+   {
+    "from_line": "4",
+    "to_line": "A",
+    "rule": 140.0,
+    "engine": 200.0,
+    "out_in": 229.0,
+    "new": 140.0
+   },
+   {
+    "from_line": "4",
+    "to_line": "B/D",
+    "rule": 150.0,
+    "engine": 245.0,
+    "out_in": 236.0,
+    "new": 150.0
+   },
+   {
+    "from_line": "7",
+    "to_line": "1",
+    "rule": 248.0,
+    "engine": 248.0,
+    "out_in": 218.0,
+    "new": 218.0
+   },
+   {
+    "from_line": "7",
+    "to_line": "11",
+    "rule": 148.0,
+    "engine": 148.0,
+    "out_in": 124.0,
+    "new": 124.0
+   },
+   {
+    "from_line": "7",
+    "to_line": "14",
+    "rule": 398.0,
+    "engine": 398.0,
+    "out_in": 368.0,
+    "new": 368.0
+   },
+   {
+    "from_line": "7",
+    "to_line": "4",
+    "rule": 358.0,
+    "engine": 358.0,
+    "out_in": 308.0,
+    "new": 308.0
+   },
+   {
+    "from_line": "7",
+    "to_line": "A",
+    "rule": 552.0,
+    "engine": 552.0,
+    "out_in": 502.0,
+    "new": 502.0
+   },
+   {
+    "from_line": "7",
+    "to_line": "B/D",
+    "rule": 538.0,
+    "engine": 595.0,
+    "out_in": 526.0,
+    "new": 526.0
+   },
+   {
+    "from_line": "A",
+    "to_line": "1",
+    "rule": 414.0,
+    "engine": 414.0,
+    "out_in": 361.0,
+    "new": 361.0
+   },
+   {
+    "from_line": "A",
+    "to_line": "11",
+    "rule": 533.0,
+    "engine": 533.0,
+    "out_in": 468.0,
+    "new": 468.0
+   },
+   {
+    "from_line": "A",
+    "to_line": "14",
+    "rule": 282.0,
+    "engine": 282.0,
+    "out_in": 308.0,
+    "new": 282.0
+   },
+   {
+    "from_line": "A",
+    "to_line": "4",
+    "rule": 211.0,
+    "engine": 211.0,
+    "out_in": 229.0,
+    "new": 196.0
+   },
+   {
+    "from_line": "A",
+    "to_line": "7",
+    "rule": 630.0,
+    "engine": 630.0,
+    "out_in": 502.0,
+    "new": 502.0
+   },
+   {
+    "from_line": "A",
+    "to_line": "B/D",
+    "rule": 177.0,
+    "engine": 177.0,
+    "out_in": 259.0,
+    "new": 177.0
+   },
+   {
+    "from_line": "B/D",
+    "to_line": "1",
+    "rule": 419.0,
+    "engine": 419.0,
+    "out_in": 384.0,
+    "new": 384.0
+   },
+   {
+    "from_line": "B/D",
+    "to_line": "11",
+    "rule": 537.0,
+    "engine": 537.0,
+    "out_in": 490.0,
+    "new": 490.0
+   },
+   {
+    "from_line": "B/D",
+    "to_line": "14",
+    "rule": 320.0,
+    "engine": 320.0,
+    "out_in": 331.0,
+    "new": 320.0
+   },
+   {
+    "from_line": "B/D",
+    "to_line": "4",
+    "rule": 240.0,
+    "engine": 240.0,
+    "out_in": 236.0,
+    "new": 222.0
+   },
+   {
+    "from_line": "B/D",
+    "to_line": "7",
+    "rule": 635.0,
+    "engine": 635.0,
+    "out_in": 526.0,
+    "new": 526.0
+   },
+   {
+    "from_line": "B/D",
+    "to_line": "A",
+    "rule": 196.0,
+    "engine": 196.0,
+    "out_in": 259.0,
+    "new": 196.0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "in_station_changes.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "68ea2ab",
+  "time": "2026-12-24T18:10:24"
+ }
+}

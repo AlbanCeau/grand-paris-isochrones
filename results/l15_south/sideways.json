@@ -1,0 +1,886 @@
+{
+ "name": "l15_south/sideways",
+ "headline": {
+  "check_max_abs_diff_vs_origins_reach_npz": 0.0,
+  "all": {
+   "origins": 943,
+   "residents": 416474,
+   "station_m": 1670,
+   "rail_m": 720,
+   "chatelet_min_current": 42,
+   "chatelet_min_l15s": 42,
+   "side30_current": 17678,
+   "side30_l15s": 28479,
+   "side30_gpe2031": 32346,
+   "side30_gain": 10801,
+   "side30_gain_median": 0,
+   "side30_gain_q1": 0,
+   "side30_gain_q3": 6322,
+   "side30_ratio": 1.61,
+   "side30_gt50k": 0.059,
+   "side30_gt100k": 0.029,
+   "side30_doubles": 0.14,
+   "side30_jobs_current": 13351,
+   "side30_jobs_gain": 6609,
+   "side30_jobs_gain_gpe": 8997,
+   "paris30_current": 67483,
+   "paris30_gain": 1035,
+   "paris30_jobs_current": 57313,
+   "paris30_jobs_gain": 793,
+   "corridor30_current": 162084,
+   "corridor30_gain": 2972,
+   "total30_current": 247245,
+   "total30_gain": 14808,
+   "total30_gain_gpe": 20476,
+   "side35_current": 51576,
+   "side35_l15s": 93513,
+   "side35_gpe2031": 109568,
+   "side35_gain": 41937,
+   "side35_gain_median": 8926,
+   "side35_gain_q1": 0,
+   "side35_gain_q3": 47750,
+   "side35_ratio": 1.81,
+   "side35_gt50k": 0.243,
+   "side35_gt100k": 0.126,
+   "side35_doubles": 0.256,
+   "side35_jobs_current": 36190,
+   "side35_jobs_gain": 24085,
+   "side35_jobs_gain_gpe": 33337,
+   "paris35_current": 143237,
+   "paris35_gain": 5022,
+   "paris35_jobs_current": 142497,
+   "paris35_jobs_gain": 3928,
+   "corridor35_current": 224495,
+   "corridor35_gain": 4863,
+   "total35_current": 419308,
+   "total35_gain": 51822,
+   "total35_gain_gpe": 71861,
+   "side40_current": 118883,
+   "side40_l15s": 223808,
+   "side40_gpe2031": 272073,
+   "side40_gain": 104925,
+   "side40_gain_median": 51156,
+   "side40_gain_q1": 5892,
+   "side40_gain_q3": 157036,
+   "side40_ratio": 1.88,
+   "side40_gt50k": 0.506,
+   "side40_gt100k": 0.357,
+   "side40_doubles": 0.328,
+   "side40_jobs_current": 81061,
+   "side40_jobs_gain": 56742,
+   "side40_jobs_gain_gpe": 82976,
+   "paris40_current": 273331,
+   "paris40_gain": 14942,
+   "paris40_jobs_current": 303937,
+   "paris40_jobs_gain": 12032,
+   "corridor40_current": 286066,
+   "corridor40_gain": 5677,
+   "total40_current": 678280,
+   "total40_gain": 125544,
+   "total40_gain_gpe": 181276
+  },
+  "all_unweighted_share_gt50k_35": 0.182,
+  "yardsticks": {
+   "petite_couronne_residents_30": {
+    "current": 189414,
+    "gpe2031": 200056,
+    "gain": 10642
+   },
+   "petite_couronne_jobs_30": {
+    "current": 87069,
+    "gpe2031": 93785,
+    "gain": 6716
+   },
+   "petite_couronne_residents_35": {
+    "current": 338466,
+    "gpe2031": 383590,
+    "gain": 45124
+   },
+   "petite_couronne_jobs_35": {
+    "current": 172032,
+    "gpe2031": 203777,
+    "gain": 31745
+   },
+   "petite_couronne_residents_40": {
+    "current": 581021,
+    "gpe2031": 710099,
+    "gain": 129078
+   },
+   "petite_couronne_jobs_40": {
+    "current": 349334,
+    "gpe2031": 440218,
+    "gain": 90884
+   },
+   "petite_couronne_residents_45": {
+    "current": 960264,
+    "gpe2031": 1242606,
+    "gain": 282342
+   },
+   "petite_couronne_jobs_45": {
+    "current": 690325,
+    "gpe2031": 893508,
+    "gain": 203183
+   },
+   "gpe800_residents_30": {
+    "current": 230933,
+    "gpe2031": 277156,
+    "gain": 46223
+   },
+   "gpe800_jobs_30": {
+    "current": 115723,
+    "gpe2031": 158190,
+    "gain": 42467
+   },
+   "gpe800_residents_35": {
+    "current": 407000,
+    "gpe2031": 569336,
+    "gain": 162336
+   },
+   "gpe800_jobs_35": {
+    "current": 239998,
+    "gpe2031": 374861,
+    "gain": 134863
+   },
+   "gpe800_residents_40": {
+    "current": 693620,
+    "gpe2031": 1077157,
+    "gain": 383537
+   },
+   "gpe800_jobs_40": {
+    "current": 487576,
+    "gpe2031": 783317,
+    "gain": 295741
+   },
+   "gpe800_residents_45": {
+    "current": 1106758,
+    "gpe2031": 1806630,
+    "gain": 699872
+   },
+   "gpe800_jobs_45": {
+    "current": 911044,
+    "gpe2031": 1452397,
+    "gain": 541353
+   }
+  },
+  "s1": {
+   "bus_rer_origins": 123,
+   "bus_rer_residents": 49786,
+   "bus_rer_strict_origins": 58,
+   "bus_then_any_rail_origins": 185,
+   "bus_then_any_rail_residents": 74808,
+   "top_decile_30_bus_rer": {
+    "threshold": 21628,
+    "share_origins": 0.032,
+    "share_residents": 0.018,
+    "base_origins": 0.13,
+    "base_residents": 0.12
+   },
+   "top_decile_30_bus_then_any_rail": {
+    "threshold": 21628,
+    "share_origins": 0.074,
+    "share_residents": 0.047,
+    "base_origins": 0.196,
+    "base_residents": 0.18
+   },
+   "top_decile_jobs_30_bus_rer": {
+    "threshold": 15781,
+    "share_origins": 0.053,
+    "share_residents": 0.025,
+    "base_origins": 0.13,
+    "base_residents": 0.12
+   },
+   "top_decile_30_within_1km_of_L15S": {
+    "threshold": 21628,
+    "share_origins": 0.862,
+    "share_residents": 0.934,
+    "base_origins": 0.235,
+    "base_residents": 0.276
+   },
+   "bus_rer_30": {
+    "gain_mean": 3949,
+    "gain_median": 0,
+    "gt50k": 0.015,
+    "gt100k": 0.015,
+    "gt_pc_median_gpe_gain": 0.076,
+    "jobs_gain_mean": 2907
+   },
+   "bus_rer_strict_30": {
+    "gain_mean": 6694,
+    "gain_median": 0,
+    "gt50k": 0.037,
+    "gt100k": 0.037,
+    "gt_pc_median_gpe_gain": 0.08,
+    "jobs_gain_mean": 4794
+   },
+   "bus_then_any_rail_30": {
+    "gain_mean": 3554,
+    "gain_median": 0,
+    "gt50k": 0.01,
+    "gt100k": 0.01,
+    "gt_pc_median_gpe_gain": 0.085,
+    "jobs_gain_mean": 2418
+   },
+   "walk_rer_30": {
+    "gain_mean": 8601,
+    "gain_median": 0,
+    "gt50k": 0.042,
+    "gt100k": 0.027,
+    "gt_pc_median_gpe_gain": 0.151,
+    "jobs_gain_mean": 5301
+   },
+   "walk_metro_30": {
+    "gain_mean": 18340,
+    "gain_median": 5028,
+    "gt50k": 0.12,
+    "gt100k": 0.035,
+    "gt_pc_median_gpe_gain": 0.353,
+    "jobs_gain_mean": 10665
+   },
+   "all_30": {
+    "gain_mean": 10801,
+    "gain_median": 0,
+    "gt50k": 0.059,
+    "gt100k": 0.029,
+    "gt_pc_median_gpe_gain": 0.2,
+    "jobs_gain_mean": 6609
+   },
+   "top_decile_35_bus_rer": {
+    "threshold": 97570,
+    "share_origins": 0.043,
+    "share_residents": 0.018,
+    "base_origins": 0.13,
+    "base_residents": 0.12
+   },
+   "top_decile_35_bus_then_any_rail": {
+    "threshold": 97570,
+    "share_origins": 0.064,
+    "share_residents": 0.047,
+    "base_origins": 0.196,
+    "base_residents": 0.18
+   },
+   "top_decile_jobs_35_bus_rer": {
+    "threshold": 59028,
+    "share_origins": 0.043,
+    "share_residents": 0.026,
+    "base_origins": 0.13,
+    "base_residents": 0.12
+   },
+   "top_decile_35_within_1km_of_L15S": {
+    "threshold": 97570,
+    "share_origins": 0.904,
+    "share_residents": 0.907,
+    "base_origins": 0.235,
+    "base_residents": 0.276
+   },
+   "bus_rer_35": {
+    "gain_mean": 17099,
+    "gain_median": 0,
+    "gt50k": 0.093,
+    "gt100k": 0.047,
+    "gt_pc_median_gpe_gain": 0.093,
+    "jobs_gain_mean": 9274
+   },
+   "bus_rer_strict_35": {
+    "gain_mean": 20661,
+    "gain_median": 0,
+    "gt50k": 0.08,
+    "gt100k": 0.066,
+    "gt_pc_median_gpe_gain": 0.08,
+    "jobs_gain_mean": 11035
+   },
+   "bus_then_any_rail_35": {
+    "gain_mean": 16607,
+    "gain_median": 0,
+    "gt50k": 0.098,
+    "gt100k": 0.047,
+    "gt_pc_median_gpe_gain": 0.106,
+    "jobs_gain_mean": 9617
+   },
+   "walk_rer_35": {
+    "gain_mean": 33188,
+    "gain_median": 6090,
+    "gt50k": 0.178,
+    "gt100k": 0.084,
+    "gt_pc_median_gpe_gain": 0.207,
+    "jobs_gain_mean": 18415
+   },
+   "walk_metro_35": {
+    "gain_mean": 69808,
+    "gain_median": 39467,
+    "gt50k": 0.442,
+    "gt100k": 0.243,
+    "gt_pc_median_gpe_gain": 0.479,
+    "jobs_gain_mean": 40187
+   },
+   "all_35": {
+    "gain_mean": 41937,
+    "gain_median": 8926,
+    "gt50k": 0.243,
+    "gt100k": 0.126,
+    "gt_pc_median_gpe_gain": 0.268,
+    "jobs_gain_mean": 24085
+   },
+   "top_decile_40_bus_rer": {
+    "threshold": 255076,
+    "share_origins": 0.043,
+    "share_residents": 0.04,
+    "base_origins": 0.13,
+    "base_residents": 0.12
+   },
+   "top_decile_40_bus_then_any_rail": {
+    "threshold": 255076,
+    "share_origins": 0.064,
+    "share_residents": 0.068,
+    "base_origins": 0.196,
+    "base_residents": 0.18
+   },
+   "top_decile_jobs_40_bus_rer": {
+    "threshold": 136145,
+    "share_origins": 0.053,
+    "share_residents": 0.018,
+    "base_origins": 0.13,
+    "base_residents": 0.12
+   },
+   "top_decile_40_within_1km_of_L15S": {
+    "threshold": 255076,
+    "share_origins": 0.894,
+    "share_residents": 0.93,
+    "base_origins": 0.235,
+    "base_residents": 0.276
+   },
+   "bus_rer_40": {
+    "gain_mean": 46914,
+    "gain_median": 3322,
+    "gt50k": 0.234,
+    "gt100k": 0.161,
+    "gt_pc_median_gpe_gain": 0.114,
+    "jobs_gain_mean": 23393
+   },
+   "bus_rer_strict_40": {
+    "gain_mean": 47295,
+    "gain_median": 0,
+    "gt50k": 0.148,
+    "gt100k": 0.128,
+    "gt_pc_median_gpe_gain": 0.101,
+    "jobs_gain_mean": 25341
+   },
+   "bus_then_any_rail_40": {
+    "gain_mean": 50846,
+    "gain_median": 6995,
+    "gt50k": 0.249,
+    "gt100k": 0.171,
+    "gt_pc_median_gpe_gain": 0.14,
+    "jobs_gain_mean": 27909
+   },
+   "walk_rer_40": {
+    "gain_mean": 85956,
+    "gain_median": 40194,
+    "gt50k": 0.458,
+    "gt100k": 0.274,
+    "gt_pc_median_gpe_gain": 0.225,
+    "jobs_gain_mean": 42857
+   },
+   "walk_metro_40": {
+    "gain_mean": 163960,
+    "gain_median": 132616,
+    "gt50k": 0.745,
+    "gt100k": 0.595,
+    "gt_pc_median_gpe_gain": 0.512,
+    "jobs_gain_mean": 92197
+   },
+   "all_40": {
+    "gain_mean": 104925,
+    "gain_median": 51156,
+    "gt50k": 0.506,
+    "gt100k": 0.357,
+    "gt_pc_median_gpe_gain": 0.3,
+    "jobs_gain_mean": 56742
+   },
+   "top_decile_30_by_access": {
+    "walk→metro": 45,
+    "walk→RER/Transilien": 34,
+    "walk→tram": 7,
+    "bus→metro": 4,
+    "bus→RER/Transilien": 3,
+    "mixed": 1
+   },
+   "top_decile_30_median_station_m": 504.0,
+   "top_decile_35_by_access": {
+    "walk→metro": 43,
+    "walk→RER/Transilien": 37,
+    "walk→tram": 7,
+    "bus→RER/Transilien": 4,
+    "bus→metro": 2,
+    "mixed": 1
+   },
+   "top_decile_35_median_station_m": 504.0,
+   "top_decile_40_by_access": {
+    "walk→metro": 43,
+    "walk→RER/Transilien": 37,
+    "walk→tram": 7,
+    "bus→RER/Transilien": 4,
+    "bus→metro": 2,
+    "mixed": 1
+   },
+   "top_decile_40_median_station_m": 476.5,
+   "variant_bus_rer": {
+    "origins": 123,
+    "residents": 49786,
+    "station_m": 1958,
+    "gain30": 3949,
+    "gain35": 17099,
+    "gain40": 46914,
+    "top_decile_35": 0.043,
+    "top_decile_40": 0.043
+   },
+   "variant_bus_rer_5of5": {
+    "origins": 58,
+    "residents": 20662,
+    "station_m": 2180,
+    "gain30": 6694,
+    "gain35": 20661,
+    "gain40": 47295,
+    "top_decile_35": 0.021,
+    "top_decile_40": 0.021
+   },
+   "variant_bus_rer_and_rail_ge_1km": {
+    "origins": 93,
+    "residents": 33034,
+    "station_m": 2101,
+    "gain30": 4926,
+    "gain35": 17564,
+    "gain40": 43352,
+    "top_decile_35": 0.043,
+    "top_decile_40": 0.043
+   },
+   "variant_bus_saves_ge_5min_to_chatelet": {
+    "origins": 102,
+    "residents": 39126,
+    "station_m": 2236,
+    "gain30": 1358,
+    "gain35": 9448,
+    "gain40": 33626,
+    "top_decile_35": 0.021,
+    "top_decile_40": 0.021
+   },
+   "variant_chatelet_journey_bus_then_rer": {
+    "origins": 172,
+    "residents": 72782,
+    "station_m": 1967,
+    "gain30": 4915,
+    "gain35": 20903,
+    "gain40": 57582,
+    "top_decile_35": 0.064,
+    "top_decile_40": 0.064
+   },
+   "variant_rail_ge_1km": {
+    "origins": 259,
+    "residents": 90617,
+    "station_m": 1943,
+    "gain30": 8101,
+    "gain35": 29087,
+    "gain40": 72564,
+    "top_decile_35": 0.138,
+    "top_decile_40": 0.149
+   },
+   "by_minutes_to_nearest_l15s_station_current": {
+    "(0, 8]": {
+     "origins": 49,
+     "bus_rer": 1,
+     "gain35": 230083,
+     "gain40": 407291
+    },
+    "(8, 12]": {
+     "origins": 70,
+     "bus_rer": 5,
+     "gain35": 105064,
+     "gain40": 249046
+    },
+    "(12, 16]": {
+     "origins": 150,
+     "bus_rer": 11,
+     "gain35": 49133,
+     "gain40": 145691
+    },
+    "(16, 20]": {
+     "origins": 190,
+     "bus_rer": 16,
+     "gain35": 19809,
+     "gain40": 78912
+    },
+    "(20, 25]": {
+     "origins": 214,
+     "bus_rer": 23,
+     "gain35": 1830,
+     "gain40": 17878
+    },
+    "(25, 30]": {
+     "origins": 146,
+     "bus_rer": 37,
+     "gain35": 97,
+     "gain40": 2069
+    },
+    "(30, 999]": {
+     "origins": 120,
+     "bus_rer": 30,
+     "gain35": 38,
+     "gain40": 705
+    }
+   }
+  },
+  "sensitivity": {
+   "sideways10_30": {
+    "gain_mean": 13025,
+    "gain_bus_rer": 4826,
+    "gain_walk_rer": 10545,
+    "spearman_with_15deg": 0.966,
+    "top_decile_bus_rer": 0.032,
+    "gt50k": 0.069
+   },
+   "sideways_30": {
+    "gain_mean": 10801,
+    "gain_bus_rer": 3949,
+    "gain_walk_rer": 8601,
+    "spearman_with_15deg": 1.0,
+    "top_decile_bus_rer": 0.032,
+    "gt50k": 0.059
+   },
+   "sideways30_30": {
+    "gain_mean": 2881,
+    "gain_bus_rer": 568,
+    "gain_walk_rer": 1797,
+    "spearman_with_15deg": 0.779,
+    "top_decile_bus_rer": 0.021,
+    "gt50k": 0.015
+   },
+   "outside_30": {
+    "gain_mean": 13773,
+    "gain_bus_rer": 5501,
+    "gain_walk_rer": 11442,
+    "spearman_with_15deg": 0.946,
+    "top_decile_bus_rer": 0.032,
+    "gt50k": 0.07
+   },
+   "sideways10_35": {
+    "gain_mean": 45737,
+    "gain_bus_rer": 19182,
+    "gain_walk_rer": 37286,
+    "spearman_with_15deg": 0.983,
+    "top_decile_bus_rer": 0.043,
+    "gt50k": 0.262
+   },
+   "sideways_35": {
+    "gain_mean": 41937,
+    "gain_bus_rer": 17099,
+    "gain_walk_rer": 33188,
+    "spearman_with_15deg": 1.0,
+    "top_decile_bus_rer": 0.043,
+    "gt50k": 0.243
+   },
+   "sideways30_35": {
+    "gain_mean": 18382,
+    "gain_bus_rer": 3994,
+    "gain_walk_rer": 11559,
+    "spearman_with_15deg": 0.913,
+    "top_decile_bus_rer": 0.011,
+    "gt50k": 0.112
+   },
+   "outside_35": {
+    "gain_mean": 46800,
+    "gain_bus_rer": 20020,
+    "gain_walk_rer": 38775,
+    "spearman_with_15deg": 0.975,
+    "top_decile_bus_rer": 0.043,
+    "gt50k": 0.265
+   },
+   "sideways10_40": {
+    "gain_mean": 109215,
+    "gain_bus_rer": 50902,
+    "gain_walk_rer": 91521,
+    "spearman_with_15deg": 0.994,
+    "top_decile_bus_rer": 0.032,
+    "gt50k": 0.529
+   },
+   "sideways_40": {
+    "gain_mean": 104925,
+    "gain_bus_rer": 46914,
+    "gain_walk_rer": 85956,
+    "spearman_with_15deg": 1.0,
+    "top_decile_bus_rer": 0.043,
+    "gt50k": 0.506
+   },
+   "sideways30_40": {
+    "gain_mean": 63282,
+    "gain_bus_rer": 17451,
+    "gain_walk_rer": 44455,
+    "spearman_with_15deg": 0.964,
+    "top_decile_bus_rer": 0.021,
+    "gt50k": 0.36
+   },
+   "outside_40": {
+    "gain_mean": 110602,
+    "gain_bus_rer": 51794,
+    "gain_walk_rer": 93259,
+    "spearman_with_15deg": 0.991,
+    "top_decile_bus_rer": 0.043,
+    "gt50k": 0.533
+   },
+   "share_of_reach_outside_paris_whose_journey_enters_paris": {
+    "sampled_journeys": 7080,
+    "rail_stop_names_not_matched": 0.0109,
+    "current_30_outside": 0.0156,
+    "current_30_corridor": 0.0086,
+    "current_30_sideways": 0.0835,
+    "current_35_outside": 0.0256,
+    "current_35_corridor": 0.0104,
+    "current_35_sideways": 0.1019,
+    "current_40_outside": 0.0528,
+    "current_40_corridor": 0.014,
+    "current_40_sideways": 0.1544,
+    "l15s_30_outside": 0.006,
+    "l15s_30_corridor": 0.0037,
+    "l15s_30_sideways": 0.0264,
+    "l15s_30_journeys_using_L15_that_enter_Paris": 0.0,
+    "l15s_35_outside": 0.0153,
+    "l15s_35_corridor": 0.0057,
+    "l15s_35_sideways": 0.0478,
+    "l15s_35_journeys_using_L15_that_enter_Paris": 0.0023,
+    "l15s_40_outside": 0.0264,
+    "l15s_40_corridor": 0.006,
+    "l15s_40_sideways": 0.0613,
+    "l15s_40_journeys_using_L15_that_enter_Paris": 0.0026
+   }
+  },
+  "mechanism": {
+   "origins_with_newly_reached_sideways_cells_at_40": 774,
+   "all": {
+    "origins": 774,
+    "walk→L15": 0.27,
+    "bus→L15": 0.252,
+    "RER/Transilien→L15": 0.164,
+    "metro→L15": 0.171,
+    "tram→L15": 0.089,
+    "no L15": 0.054
+   },
+   "bus_rer": {
+    "origins": 72,
+    "walk→L15": 0.214,
+    "bus→L15": 0.443,
+    "RER/Transilien→L15": 0.093,
+    "metro→L15": 0.169,
+    "tram→L15": 0.013,
+    "no L15": 0.067
+   },
+   "walk_rer": {
+    "origins": 408,
+    "walk→L15": 0.271,
+    "bus→L15": 0.266,
+    "RER/Transilien→L15": 0.311,
+    "metro→L15": 0.054,
+    "tram→L15": 0.036,
+    "no L15": 0.062
+   },
+   "walk_metro": {
+    "origins": 177,
+    "walk→L15": 0.308,
+    "bus→L15": 0.175,
+    "RER/Transilien→L15": 0.01,
+    "metro→L15": 0.39,
+    "tram→L15": 0.079,
+    "no L15": 0.038
+   },
+   "bus_metro": {
+    "origins": 49,
+    "walk→L15": 0.139,
+    "bus→L15": 0.475,
+    "RER/Transilien→L15": 0.086,
+    "metro→L15": 0.149,
+    "tram→L15": 0.098,
+    "no L15": 0.053
+   },
+   "gain35_gt50k": {
+    "origins": 172,
+    "walk→L15": 0.595,
+    "bus→L15": 0.128,
+    "RER/Transilien→L15": 0.015,
+    "metro→L15": 0.172,
+    "tram→L15": 0.071,
+    "no L15": 0.019
+   },
+   "bus_rer_gain35_gt50k": {
+    "origins": 9,
+    "walk→L15": 0.409,
+    "bus→L15": 0.311,
+    "RER/Transilien→L15": 0.0,
+    "metro→L15": 0.28,
+    "tram→L15": 0.0,
+    "no L15": 0.0
+   },
+   "beyond_1500m_gain40_gt100k": {
+    "origins": 36,
+    "walk→L15": 0.0,
+    "bus→L15": 0.15,
+    "RER/Transilien→L15": 0.153,
+    "metro→L15": 0.514,
+    "tram→L15": 0.165,
+    "no L15": 0.018
+   },
+   "profile_bus_rer_gain35_gt50k": {
+    "origins": 9,
+    "residents": 4638,
+    "station_m": 724,
+    "rail_m": 972,
+    "min_to_nearest_l15s_station_current": 11.5,
+    "chatelet_min_current": 44.2,
+    "paris_rail_boarded_at_l15s_interchange": 0.039,
+    "side35_current": 62614,
+    "side35_gain": 135947,
+    "side40_gain": 294000
+   },
+   "profile_bus_rer_gain35_le50k": {
+    "origins": 114,
+    "residents": 45148,
+    "station_m": 2085,
+    "rail_m": 1267,
+    "min_to_nearest_l15s_station_current": 26.3,
+    "chatelet_min_current": 49.9,
+    "paris_rail_boarded_at_l15s_interchange": 0.19,
+    "side35_current": 23322,
+    "side35_gain": 4889,
+    "side40_gain": 21528
+   },
+   "profile_bus_rer_gain40_gt100k": {
+    "origins": 17,
+    "residents": 8008,
+    "station_m": 810,
+    "rail_m": 895,
+    "min_to_nearest_l15s_station_current": 13.0,
+    "chatelet_min_current": 44.0,
+    "paris_rail_boarded_at_l15s_interchange": 0.057,
+    "side35_current": 59385,
+    "side35_gain": 92802,
+    "side40_gain": 222229
+   },
+   "profile_bus_rer_gain40_le100k": {
+    "origins": 106,
+    "residents": 41778,
+    "station_m": 2178,
+    "rail_m": 1306,
+    "min_to_nearest_l15s_station_current": 27.1,
+    "chatelet_min_current": 50.4,
+    "paris_rail_boarded_at_l15s_interchange": 0.198,
+    "side35_current": 20771,
+    "side35_gain": 2588,
+    "side40_gain": 13307
+   },
+   "profile_bus_rer": {
+    "origins": 123,
+    "residents": 49786,
+    "station_m": 1958,
+    "rail_m": 1240,
+    "min_to_nearest_l15s_station_current": 24.9,
+    "chatelet_min_current": 49.4,
+    "paris_rail_boarded_at_l15s_interchange": 0.176,
+    "side35_current": 26983,
+    "side35_gain": 17099,
+    "side40_gain": 46914
+   },
+   "profile_walk_rer": {
+    "origins": 515,
+    "residents": 198701,
+    "station_m": 1740,
+    "rail_m": 632,
+    "min_to_nearest_l15s_station_current": 20.3,
+    "chatelet_min_current": 40.9,
+    "paris_rail_boarded_at_l15s_interchange": 0.199,
+    "side35_current": 48177,
+    "side35_gain": 33188,
+    "side40_gain": 85956
+   },
+   "profile_all": {
+    "origins": 943,
+    "residents": 416474,
+    "station_m": 1670,
+    "rail_m": 720,
+    "min_to_nearest_l15s_station_current": 19.7,
+    "chatelet_min_current": 42.4,
+    "paris_rail_boarded_at_l15s_interchange": 0.174,
+    "side35_current": 51576,
+    "side35_gain": 41937,
+    "side40_gain": 104925
+   }
+  },
+  "far_gainers": {
+   "origins_beyond_1500m": 551,
+   "with_gain35_gt50k": 15,
+   "with_gain40_gt100k": 36
+  },
+  "opens_residents_35_all_origins": {
+   "Vitry-sur-Seine": 5893,
+   "Villejuif": 3750,
+   "Bagneux": 3474,
+   "Issy-les-Moulineaux": 3244,
+   "Montrouge": 2219,
+   "Créteil": 2047,
+   "Boulogne-Billancourt": 1917,
+   "Châtillon": 1847,
+   "Maisons-Alfort": 1767,
+   "Malakoff": 1584,
+   "Cachan": 1576,
+   "Champigny-sur-Marne": 1491
+  },
+  "opens_jobs_35_all_origins": {
+   "Créteil": 3104,
+   "Boulogne-Billancourt": 2539,
+   "Issy-les-Moulineaux": 2369,
+   "Villejuif": 2119,
+   "Montrouge": 1857,
+   "Vitry-sur-Seine": 1811,
+   "Châtillon": 1461,
+   "Bagneux": 1262,
+   "Arcueil": 903,
+   "Malakoff": 816,
+   "Maisons-Alfort": 646,
+   "Champigny-sur-Marne": 597
+  },
+  "opens_residents_40_all_origins": {
+   "Vitry-sur-Seine": 14627,
+   "Villejuif": 9199,
+   "Issy-les-Moulineaux": 6706,
+   "Bagneux": 6689,
+   "Créteil": 5272,
+   "Boulogne-Billancourt": 5199,
+   "Montrouge": 5032,
+   "Châtillon": 4150,
+   "Champigny-sur-Marne": 4076,
+   "Maisons-Alfort": 3926,
+   "Malakoff": 3433,
+   "Saint-Maur-des-Fossés": 3418
+  },
+  "opens_jobs_40_all_origins": {
+   "Créteil": 6695,
+   "Boulogne-Billancourt": 6132,
+   "Issy-les-Moulineaux": 5121,
+   "Villejuif": 4663,
+   "Montrouge": 4475,
+   "Vitry-sur-Seine": 3684,
+   "Châtillon": 3068,
+   "Bagneux": 2320,
+   "Arcueil": 2150,
+   "Malakoff": 1684,
+   "Champigny-sur-Marne": 1622,
+   "Maisons-Alfort": 1482
+  }
+ },
+ "tables": {},
+ "stamp": {
+  "script": "l15_south_sideways.py",
+  "argv": [
+   "--maps"
+  ],
+  "scenario": "current",
+  "commit": "17a3022-dirty",
+  "time": "2026-12-18T01:16:20",
+  "networks": "current,l15s,gpe2031"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "name": "asrun",
+ "headline": {
+  "trips": 600,
+  "drawn": 600,
+  "reached": 600,
+  "walk_only": 6,
+  "uses_l15": 0,
+  "share_l15": 0.0,
+  "median_minutes": 51.9167,
+  "median_minutes_l15": null,
+  "median_abs_vs_matrix": null
+ },
+ "tables": {},
+ "stamp": {
+  "script": "trip_details.py",
+  "argv": [
+   "--scenario",
+   "current",
+   "--area",
+   "paris_petite_couronne",
+   "--n",
+   "600",
+   "--seed",
+   "65",
+   "--name",
+   "asrun"
+  ],
+  "scenario": "current",
+  "commit": "6d3daf1-dirty",
+  "time": "2026-12-22T14:56:57",
+  "area": "paris_petite_couronne",
+  "n": 600,
+  "seed": 65,
+  "dep": "08:00",
+  "weights": "residents + jobs, both ends",
+  "points": "uniform within the cell"
+ }
+}

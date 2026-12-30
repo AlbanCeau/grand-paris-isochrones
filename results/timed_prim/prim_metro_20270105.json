@@ -1,0 +1,78 @@
+{
+ "name": "timed_prim/prim_metro_20270105",
+ "headline": {
+  "compared": 100,
+  "both_metro": 79,
+  "same_route": 41,
+  "rides_identical": 41,
+  "median_gap_min": -1.73,
+  "median_gap_pct": -4.5
+ },
+ "tables": {
+  "both_metro": [
+   {
+    "changes": 0,
+    "n": 21,
+    "model": 26.88,
+    "gap": -0.1,
+    "gap_mean": -0.41,
+    "pct": -0.3
+   },
+   {
+    "changes": 1,
+    "n": 40,
+    "model": 37.42,
+    "gap": -1.64,
+    "gap_mean": -1.12,
+    "pct": -3.9
+   },
+   {
+    "changes": 2,
+    "n": 18,
+    "model": 45.5,
+    "gap": -4.56,
+    "gap_mean": -5.16,
+    "pct": -9.29
+   }
+  ],
+  "same_route": [
+   {
+    "changes": 0,
+    "n": 16,
+    "gap_mean": -0.14,
+    "pct": 0.37,
+    "d_board": -0.04,
+    "d_ride": 0.0,
+    "d_change": 0.0,
+    "d_end": -0.1
+   },
+   {
+    "changes": 1,
+    "n": 22,
+    "gap_mean": -1.11,
+    "pct": -4.54,
+    "d_board": 0.71,
+    "d_ride": 0.0,
+    "d_change": -1.85,
+    "d_end": 0.03
+   },
+   {
+    "changes": 2,
+    "n": 3,
+    "gap_mean": -4.31,
+    "pct": -10.61,
+    "d_board": -0.47,
+    "d_ride": 0.0,
+    "d_change": -4.14,
+    "d_end": 0.31
+   }
+  ]
+ },
+ "stamp": {
+  "script": "prim_metro.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "b6c2c22-dirty",
+  "time": "2026-12-21T23:10:48"
+ }
+}

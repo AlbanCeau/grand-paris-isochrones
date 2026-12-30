@@ -1,0 +1,9 @@
+route_id,line,mode,begin,end,title,message_id,updated
+IDFM:C01739,J,LocalTrain,20261222T210000,20261223T030000,Ligne J : Issou Porcheville -> Mantes-la-Jolie 23/11-30/12,be31eed5-c95d-46ce-a160-6f050ec30ad5,20261221T104521
+IDFM:C01739,J,LocalTrain,20261222T224000,20261223T030000,Ligne J : Paris St-Lazare <> Mantes la Jolie 21 au 23/12,b3ee8107-1a7c-4fee-a626-ffe10dbcc9bc,20261221T162913
+IDFM:C01731,R,LocalTrain,20261222T030000,20261223T030000,Ligne R : modification des horaires des trains décembre.,9def268b-5459-42b5-b855-3bf8b17e3782,20261203T011742
+IDFM:C01731,R,LocalTrain,20261222T234500,20261223T023000,Ligne R : Paris Lyon <> Montargis - Montereau interrompu 21-24/12,5b65ac2b-2f09-488b-a5df-5de30b3b2d6a,20261129T224940
+IDFM:C01731,R,LocalTrain,20261223T030000,20261224T030000,Ligne R : modification des horaires des trains décembre.,9def268b-5459-42b5-b855-3bf8b17e3782,20261203T011742
+IDFM:C01378,8,Metro,20261207T174710,20270423T043000,Métro 8 : Travaux de rénovation - Arrêt non desservi,8b4afb19-69a1-4b52-98b7-6f4147287957,20261207T175020
+IDFM:C01743,B,RapidTransit,20261223T000000,20261223T030000,RER B : Châtelet <-> Aéroport CDG2 - Mitry - Claye 01/06-31/12,209bc1f3-4072-4aa7-9f97-b8fcc1cefc55,20261222T144420
+IDFM:C01728,D,RapidTransit,20261222T233500,20261223T030000,"RER D : Creil <> Paris Nord 07/12-01/01, en semaine dès 23h10.",cee27294-f9ac-448f-bb36-e03b9cfcf030,20261222T110212

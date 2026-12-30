@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Line 15 South: who gains, how far from the stations, and why its isochrones have gaps</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f9f9f9; color: #191919; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 900px; margin: 0 auto; padding: 28px 24px 64px; background: #ffffff; }
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 6px; }
+h2 { font-size: 1.3rem; margin: 44px 0 10px; padding-top: 14px; border-top: 1px solid #e7e7e7; }
+h3 { font-size: 1.05rem; margin: 26px 0 8px; }
+p, li { max-width: 78ch; }
+.date { color: #666666; margin: 0 0 18px; }
+.summary { background: #f4f6f8; border-left: 4px solid #257de0; padding: 12px 16px; margin: 16px 0; }
+.summary p { margin: 0; max-width: none; }
+ul { padding-left: 22px; }
+li { margin: 5px 0; }
+figure { margin: 22px 0 26px; }
+figure img { width: 100%; height: auto; display: block; border: 1px solid #e7e7e7; }
+figcaption { font-size: 0.88rem; color: #444444; margin-top: 8px; }
+table { border-collapse: collapse; margin: 14px 0 20px; font-size: 0.9rem; width: 100%; font-variant-numeric: tabular-nums; }
+caption { caption-side: top; text-align: left; font-size: 0.88rem; color: #444444; padding-bottom: 6px; }
+th, td { padding: 6px 9px; border-bottom: 1px solid #e7e7e7; text-align: left; vertical-align: top; }
+th { border-bottom: 2px solid #c2c2c2; font-weight: 600; }
+th.n, td.n { text-align: right; white-space: nowrap; }
+tr.hl td { background: #fdf1ea; font-weight: 600; }
+tr.grp td { background: #f4f6f8; font-weight: 600; }
+blockquote { margin: 6px 0; padding: 2px 0 2px 12px; border-left: 3px solid #c2c2c2; color: #333333; }
+.verdict { font-weight: 600; }
+.note { font-size: 0.88rem; color: #444444; }
+.key { display: inline-block; width: 0.8em; height: 0.8em; margin-right: 0.35em; vertical-align: baseline; }
+code { font-size: 0.88em; background: #f2f2f2; padding: 1px 4px; border-radius: 3px; }
+a { color: #1757ac; }
+.tag { font-size: 0.8rem; padding: 1px 6px; border-radius: 3px; background: #eeeeee; color: #333333; white-space: nowrap; }
+.tag.read { background: #e2f3e5; } .tag.unv { background: #fdecc8; } .tag.sec { background: #e6e9f8; }
+</style>
+</head>
+<body>
+<main>
+<h1>Line 15 South: who gains, how far from the stations, and why its isochrones have gaps</h1>
+<p class="date">2026-12-12 · Line 15 South study · figures from <code>results/l15_south/</code>, drawn by <code>scripts/l15_south_page.py</code></p>
+<div class="summary"><p>Three positions about Line 15 South (Pont de Sèvres – Noisy-Champs), written down before any test, were checked from 943 origins within 3.5 km of its stations, a band of 1.61 M residents, on three networks: the current network, + Line 15 South (l15s) and the whole GPE (gpe2031). Line 15 South about doubles the residents an origin reaches sideways, between suburbs (52k → 94k within 35 min, mean over the origins), and adds 4% towards Paris (143k → 148k). The places that reach Paris by a bus and then an RER are not the ones that gain: +17k on average and a median of 0, because they are also far from the new line (25 min from a platform on average). Beyond about 10 min from a platform the gain halves with every 3 min more; closer in it falls more slowly (+319k under 6 min, +166k at 8–10 min): the 52% of residents who are over 20 min away get 4% of it. From Créteil L'Échat on the whole GPE, 52% of the residents of the 35-min envelope are reached; of the 681k missed, 52% are on a bus or tram that is too slow or too infrequent, and 21% of the unreached area is empty land. By a first-order transfer (not a model run), a feeder at 20 km/h every 5 min would add about as much reach as the line itself (+141k against +123k residents within 40 min per band resident), and one at 15 km/h every 10 min about a quarter of it (+38k).</p></div>
+<h2 id="claims">What was claimed, and the verdicts</h2>
+<p>The positions were stated by the user on 2026-12-12, before any test, and are quoted here from <code>NOTES.md</code> (section “2026-12-12 — Line 15 South: sideways mobility and the gaps in its isochrones, preregistered”), with what was to count against each.</p>
+<table>
+<thead><tr><th>Position</th><th>As preregistered (NOTES.md)</th><th>Against it if (NOTES.md)</th><th>Verdict</th></tr></thead><tbody>
+<tr><td><strong>S1</strong><br>Sideways gains on the southern arc</td><td><blockquote>On the southern arc of line 15, at <strong>30–40 minute radii</strong>, there are places whose only way to Paris is <strong>a bus and then an RER</strong>; they will gain a lot of mobility <strong>"sideways"</strong> (orbital, between suburbs) with line 15.</blockquote></td><td><blockquote>the places with the largest orbital gains at 30–40 min are not bus-then-RER places, or their gains are small next to the GPE's average gain.</blockquote></td><td><span class="verdict">Mostly wrong by its preregistered criteria; the broader form holds.</span> Both “against” conditions are met: bus-then-RER places are 13% of origins but 3–4% of the top decile of sideways gainers, and they gain +17k within 35 min on average (median 0) against a GPE yardstick of +45k. The broader form holds: the line's gain is sideways.</td></tr>
+<tr><td><strong>S2</strong><br>Local connectivity</td><td><blockquote>Beyond the stations themselves, there are places, on the southern arc and elsewhere, where <strong>local</strong> connectivity changes a lot with line 15.</blockquote></td><td><blockquote>the large changes stay within walking distance of the stations.</blockquote></td><td><span class="verdict">Mostly wrong; a weaker form holds.</span> The large changes stay within about 15 min of a platform: the 22% of residents within 15 min get 75% of the sideways gain. Weaker form: 133k residents beyond a 15-min walk see their sideways reach double, along trams and one metro or RER stop from the line.</td></tr>
+<tr><td><strong>S3</strong><br>Sparse isochrones</td><td><blockquote>Isochrones from line 15 stations are sparse: reach runs along the rail lines with gaps between them (the user's example: a click on the southern arc near Créteil, GPE 2031, reach strung along L15, M8, RER D and the RER A branches with holes at Vitry, Champigny, Alfortville). The gaps have to be explained where they exist; the position behind the question is that <strong>missing local transit (feeders)</strong> is what keeps line 15 from serving the many (compare P2 above).</blockquote></td><td><blockquote>the gaps are mostly land with nobody in it (parks, cemeteries, rail yards, the Seine and Marne, airports, industry), or are closed at 30–40 min by walking rather than by any bus.</blockquote></td><td><span class="verdict">Partly right.</span> The gaps are populated (21% of the unreached area is empty at 35 min) and mostly a local-transit matter (52% of missed residents are on a bus or tram), but milder than described (43% are within 5 min of the cut-off), and station access weighs as much as feeders.</td></tr>
+</tbody></table>
+<h2 id="method">Method</h2><ul>
+<li><strong>Origins.</strong> 943 centres of populated cells (at least 50 residents) outside Paris, on a 400 m lattice, within 3.5 km crow-fly of a Line 15 South station. The band holds 1.61 M residents; the origin cells themselves hold 416k. Section S1 weights each origin by its own cell's residents; section S2 by the band residents nearest to it.</li>
+<li><strong>Three networks.</strong> The current network; + Line 15 South (l15s): the current network plus Line 15 South; the whole GPE (gpe2031). Today's buses on every network.</li>
+<li><strong>Times.</strong> Door to door, transit and walking, on a 200 m grid; the median over the departures of 08:00–09:00 on Tuesday 2026-12-08, in whole minutes. A place is “reached within T” when that median is at most T.</li>
+<li><strong>Sideways.</strong> Seen from an origin, a destination is <em>in Paris</em>; or in the origin's <em>own corridor</em> (outside Paris, within 15° of the origin's bearing as seen from Châtelet, the origin's neighbourhood included); or <em>sideways</em> (outside Paris and more than 15° away from that bearing).</li>
+<li><strong>Bus-then-RER place.</strong> An origin whose median journeys on the current network to at least 3 of 5 Paris targets (Châtelet, Gare de Lyon, Montparnasse, Saint-Lazare, Place d'Italie) start with a bus and then an RER or Transilien train.</li>
+<li><strong>Minutes to a platform.</strong> The model's median time on the current network between a cell and the nearest Line 15 South station point, plus 2 min from street to platform (the model's value).</li>
+</ul>
+<h2 id="s1">S1 — Sideways gains for bus-then-RER places</h2>
+<p class="verdict">Verdict: mostly wrong by its preregistered criteria; the broader form holds.</p><ul>
+<li><strong>The gain is sideways.</strong> Line 15 South multiplies the residents reached sideways by 1.6 to 1.9 at 30–40 min and adds 4% towards Paris at 35 min (Figure 1). Sideways jobs within 35 min: 36k → 60k.</li>
+<li><strong>It is concentrated.</strong> The median origin gains +8.9k sideways residents within 35 min, the upper quartile +48k; 24% of residents gain over 50k. Of the top decile of gainers, 90% are within 1 km of a station (24% of all origins are).</li>
+<li><strong>Bus-then-RER places exist but are not the big gainers.</strong> 123 of 943 origins (13%), 50k residents (12%), 49 min from Châtelet. They gain +17k sideways residents within 35 min on average, median 0, against +42k for all origins and +70k for walk-then-metro places (Figure 2).</li>
+</ul>
+<figure id="fig1"><img src="fig/fig1_sideways_vs_paris.png" width="1600" height="752" alt="Grouped bars: residents reached sideways and in Paris within 30, 35 and 40 minutes on the three networks."><figcaption><strong>Figure 1.</strong> Residents reached within 30, 35 and 40 min, sideways (left) and in Paris (right), on the current network, + Line 15 South (l15s) and the whole GPE (gpe2031). Resident-weighted means over the 943 origins (weights: residents of the origin's cell); same vertical scale in both panels, from zero. Source: <code>origins_reach.npz</code> with the weights of <code>origins.csv</code>; the sideways values equal those of <code>sideways.json</code>.</figcaption></figure>
+<table>
+<caption>Resident-weighted means over the 943 origins (<code>origins_reach.npz</code>, <code>origins.csv</code>).</caption>
+<thead><tr><th>Residents reached</th><th>Within</th><th class=n>current network</th><th class=n>+ Line 15 South (l15s)</th><th class=n>whole GPE (gpe2031)</th><th class=n>l15s / current</th><th class=n>l15s − current</th></tr></thead><tbody>
+<tr><td>Sideways</td><td>30 min</td><td class=n>18k</td><td class=n>28k</td><td class=n>32k</td><td class=n>×1.61</td><td class=n>+11k</td></tr>
+<tr><td></td><td>35 min</td><td class=n>52k</td><td class=n>94k</td><td class=n>110k</td><td class=n>×1.81</td><td class=n>+42k</td></tr>
+<tr><td></td><td>40 min</td><td class=n>119k</td><td class=n>224k</td><td class=n>272k</td><td class=n>×1.88</td><td class=n>+105k</td></tr>
+<tr><td>In Paris</td><td>30 min</td><td class=n>67k</td><td class=n>69k</td><td class=n>69k</td><td class=n>×1.02</td><td class=n>+1k</td></tr>
+<tr><td></td><td>35 min</td><td class=n>143k</td><td class=n>148k</td><td class=n>149k</td><td class=n>×1.04</td><td class=n>+5k</td></tr>
+<tr><td></td><td>40 min</td><td class=n>273k</td><td class=n>288k</td><td class=n>291k</td><td class=n>×1.05</td><td class=n>+15k</td></tr>
+<tr><td>Own corridor</td><td>30 min</td><td class=n>162k</td><td class=n>165k</td><td class=n>167k</td><td class=n>×1.02</td><td class=n>+3k</td></tr>
+<tr><td></td><td>35 min</td><td class=n>224k</td><td class=n>229k</td><td class=n>233k</td><td class=n>×1.02</td><td class=n>+4.9k</td></tr>
+<tr><td></td><td>40 min</td><td class=n>286k</td><td class=n>292k</td><td class=n>296k</td><td class=n>×1.02</td><td class=n>+5.7k</td></tr>
+</tbody></table>
+<figure id="fig2"><img src="fig/fig2_gain_by_access_type.png" width="1600" height="896" alt="Paired horizontal bars: mean and median sideways gain within 35 minutes for six access types, with a reference line at the GPE yardstick."><figcaption><strong>Figure 2.</strong> Sideways residents gained within 35 min with + Line 15 South (l15s) over the current network, by how the origin reaches Paris today: resident-weighted mean and median over the origins of each type, with the number of origins and the residents of their cells. Bars start at zero. Dashed line: the GPE yardstick, +45k residents, the gain within 35 min of the median petite-couronne resident with the whole GPE (gpe2031 − current, all destinations, not only sideways ones). Source: <code>sideways_by_access.csv</code>; yardstick: <code>sideways.json</code> (“yardsticks”, from <code>results/access/curves.json</code>).</figcaption></figure>
+<table>
+<caption>l15s − current; resident-weighted (<code>sideways_by_access.csv</code>).</caption>
+<thead><tr><th>How Paris is reached today</th><th class=n>Origins</th><th class=n>Residents (origin cells)</th><th class=n>Min to Châtelet</th><th class=n>Mean distance to a L15 South station</th><th class=n>Sideways gain within 35 min, mean</th><th class=n>median</th><th class=n>Within 40 min, mean</th></tr></thead><tbody>
+<tr><td>Walk, then RER or Transilien</td><td class=n>515</td><td class=n>199k</td><td class=n>41</td><td class=n>1.7 km</td><td class=n>+33k</td><td class=n>+6.1k</td><td class=n>+86k</td></tr>
+<tr><td>Walk, then metro</td><td class=n>178</td><td class=n>108k</td><td class=n>39</td><td class=n>1.4 km</td><td class=n>+70k</td><td class=n>+39k</td><td class=n>+164k</td></tr>
+<tr class="hl"><td>Bus, then RER or Transilien</td><td class=n>123</td><td class=n>50k</td><td class=n>49</td><td class=n>2.0 km</td><td class=n>+17k</td><td class=n>0</td><td class=n>+47k</td></tr>
+<tr><td>Bus, then metro</td><td class=n>54</td><td class=n>22k</td><td class=n>49</td><td class=n>2.0 km</td><td class=n>+17k</td><td class=n>+1.4k</td><td class=n>+64k</td></tr>
+<tr><td>Walk, then tram</td><td class=n>40</td><td class=n>19k</td><td class=n>45</td><td class=n>1.3 km</td><td class=n>+89k</td><td class=n>+45k</td><td class=n>+211k</td></tr>
+<tr><td>Mixed</td><td class=n>33</td><td class=n>18k</td><td class=n>46</td><td class=n>1.7 km</td><td class=n>+18k</td><td class=n>+1.4k</td><td class=n>+54k</td></tr>
+</tbody></table>
+<ul>
+<li>Bus-then-RER places are 13% of origins and 3.2%, 4.3% and 4.3% of the top decile of sideways gainers at 30, 35 and 40 min (<code>sideways.json</code>, “s1”).</li>
+<li>Against the GPE yardstick (+45k within 35 min): 9% of bus-then-RER residents gain more than that sideways with l15s, against 27% of all origins' residents and 48% of walk-then-metro ones.</li>
+<li>Why: far from rail by construction, they are also far from line 15: 2.0 km crow-fly and 25 min from the nearest Line 15 South station on average. The 9 that gain over 50k at 35 min are 0.7 km and 12 min away (Figure 3).</li>
+</ul>
+<figure id="fig3"><img src="fig/fig3_map_sideways_gain.png" width="1600" height="882" alt="Map of the 943 origins along Line 15 South, coloured by sideways gain within 35 minutes; bus-then-RER origins outlined in black."><figcaption><strong>Figure 3.</strong> The 943 origins (squares on the 400 m lattice), coloured by the sideways residents gained within 35 min with + Line 15 South (l15s) over the current network. The scale is binned, not linear, so that the many small gains stay visible: under 1k: 381 origins, 1–10k: 193 origins, 10–25k: 106 origins, 25–50k: 91 origins, 50–100k: 82 origins, 100–200k: 50 origins, over 200k: 40 origins; gains under 1k are grey and the top bin holds everything from 200k to the maximum, 469k. Black outline: the 123 bus-then-RER origins. Line and white dots: Line 15 South and its 16 stations (straight segments between stations, not the track). Beige: Paris. Grid coordinates in metres (EPSG:3035), equal scale both ways; true north points 6° to the right of straight up. Source: <code>sideways_origins.csv</code> (pop_sideways_35_gain, access).</figcaption></figure>
+<table>
+<caption>Examples of bus-then-RER origins, as listed in <code>sideways_examples.json</code> (the first five of each list).</caption>
+<thead><tr><th>Place (commune, first stop)</th><th>Nearest L15 South station</th><th>Journey to Châtelet today (lines, board–alight)</th><th class=n>Min</th><th class=n>Sideways residents within 35 min, current → l15s</th><th class=n>Within 40 min</th></tr></thead><tbody>
+<tr class="grp"><td colspan="6">Bus-then-RER places that gain a lot</td></tr>
+<tr><td>Champigny-sur-Marne, stop Jean-Baptiste Clément</td><td>Champigny Centre, 0.2 km</td><td>108 Jean-Baptiste Clément–Mairie → A Champigny–Châtelet - Les Halles</td><td class=n>50</td><td class=n>1k → 398k</td><td class=n>5.9k → 681k</td></tr>
+<tr><td>Champigny-sur-Marne, stop Aristide Briand - Le Plant</td><td>Champigny Centre, 0.7 km</td><td>110 Aristide Briand - Le Plant–Carrefour de la Résistance → A Joinville-le-Pont–Châtelet - Les Halles</td><td class=n>49</td><td class=n>0 → 122k</td><td class=n>1.3k → 339k</td></tr>
+<tr><td>Vitry-sur-Seine, stop Exploradôme</td><td>Vitry Centre, 0.5 km</td><td>172 Exploradôme–Dolet - Zola → D Maisons-Alfort - Alfortville–Gare de Lyon → A Gare de Lyon–Châtelet - Les Halles</td><td class=n>43</td><td class=n>80k → 182k</td><td class=n>157k → 412k</td></tr>
+<tr><td>Créteil, stop La Haye aux Moines</td><td>Créteil L'Échat, 0.9 km</td><td>TVM La Haye aux Moines–Pompadour → D Créteil Pompadour–Gare de Lyon → A Gare de Lyon–Châtelet - Les Halles</td><td class=n>40</td><td class=n>129k → 200k</td><td class=n>260k → 416k</td></tr>
+<tr><td>Créteil, stop Hôpital Intercommunal</td><td>Saint-Maur – Créteil, 1.0 km</td><td>TVM Hôpital Intercommunal–Gare de Saint-Maur - Créteil → A Saint-Maur - Créteil–Châtelet - Les Halles</td><td class=n>43</td><td class=n>87k → 153k</td><td class=n>184k → 372k</td></tr>
+<tr class="grp"><td colspan="6">Bus-then-RER places that gain nothing or almost nothing</td></tr>
+<tr><td>Champigny-sur-Marne, stop Rodin</td><td>Bry – Villiers – Champigny, 2.8 km</td><td>308 Rodin–Docteur Bring → E Villiers-sur-Marne - Le Plessis-Trévise–Val de Fontenay → A Val de Fontenay–Châtelet - Les Halles</td><td class=n>58</td><td class=n>0 → 0</td><td class=n>1.8k → 1.8k</td></tr>
+<tr><td>Créteil, stop Pointe du Lac</td><td>Le Vert de Maisons, 2.5 km</td><td>393 Pointe du Lac–Pompadour → D Créteil Pompadour–Gare de Lyon → A Gare de Lyon–Châtelet - Les Halles</td><td class=n>50</td><td class=n>32k → 32k</td><td class=n>69k → 76k</td></tr>
+<tr><td>Villiers-sur-Marne, stop Square des Allobroges</td><td>Bry – Villiers – Champigny, 1.5 km</td><td>207 Square des Allobroges–Cimetière → A Noisy-le-Grand - Mont d'Est–Châtelet - Les Halles</td><td class=n>46</td><td class=n>0 → 0</td><td class=n>5.2k → 5.2k</td></tr>
+<tr><td>Sèvres, stop Docteur Roux</td><td>Pont de Sèvres, 2.7 km</td><td>469 Docteur Roux–Mairie → L Chaville Rive Droite–La Défense → A La Défense–Châtelet - Les Halles</td><td class=n>58</td><td class=n>10k → 10k</td><td class=n>30k → 30k</td></tr>
+<tr><td>Choisy-le-Roi, stop Jean Vilar</td><td>Les Ardoines, 1.4 km</td><td>103 Jean Vilar–San Benedetto → D Le Vert de Maisons–Gare de Lyon → A Gare de Lyon–Châtelet - Les Halles</td><td class=n>41</td><td class=n>79k → 81k</td><td class=n>156k → 170k</td></tr>
+</tbody></table>
+<p>The example that fits S1 is central Champigny, 158 m from Champigny Centre: today bus 108 then RER A, 50 min to Châtelet, 1k sideways residents within 35 min; with l15s, 398k.</p>
+<table>
+<caption>Sensitivity of the claim to the definition (<code>sideways.json</code>, “sensitivity”). With 10° or with every destination outside Paris the mean gain moves by 9–12% and the ranking stays; with 30° the gain about halves and bus-then-RER places fall further behind.</caption>
+<thead><tr><th>Definition of “sideways”</th><th class=n>Mean gain within 35 min, all origins</th><th class=n>Bus-then-RER origins</th><th class=n>Rank correlation of origins with the 15° result</th><th class=n>Bus-then-RER share of the top decile</th></tr></thead><tbody>
+<tr><td>10° corridor</td><td class=n>+46k</td><td class=n>+19k</td><td class=n>0.98</td><td class=n>4.3%</td></tr>
+<tr><td>15° corridor (the convention used here)</td><td class=n>+42k</td><td class=n>+17k</td><td class=n>1.00</td><td class=n>4.3%</td></tr>
+<tr><td>30° corridor</td><td class=n>+18k</td><td class=n>+4k</td><td class=n>0.91</td><td class=n>1.1%</td></tr>
+<tr><td>Every destination outside Paris</td><td class=n>+47k</td><td class=n>+20k</td><td class=n>0.97</td><td class=n>4.3%</td></tr>
+</tbody></table>
+<p>What comes within 35 min (<code>sideways.json</code>): residents of Vitry-sur-Seine, Villejuif, Bagneux, Issy-les-Moulineaux, Montrouge, Créteil, Boulogne-Billancourt; jobs in Créteil, Boulogne-Billancourt, Issy-les-Moulineaux, Villejuif, Montrouge.</p>
+<h2 id="s2">S2 — Local connectivity beyond walking distance</h2>
+<p class="verdict">Verdict: mostly wrong; a weaker form holds.</p>
+<p>Here each origin stands for the band residents nearest to it (all but 2.4k of the band's 1.61 M); gains are + Line 15 South (l15s) minus the current network.</p><ul>
+<li><strong>Beyond about 10 min from a platform the gain halves with every 3 min more; closer in it falls more slowly (+319k under 6 min, +166k at 8–10 min).</strong> Sideways residents within 35 min: a log-linear fit on the points from 9.7 to 23.5 min gives a halving every 2.7 min; between the first point and 8–10 min the gain halves in about 5 min. For all destinations within 40 min, beyond 10 min the gain halves about every 4 min (Figure 4).</li>
+<li><strong>Half the band is out of range.</strong> 52% of its residents are over 20 min from a platform by any means; they get 4% of the sideways gain at 35 min. The 22% within 15 min get 75%; the 7% within 10 min get 40% (Figure 5).</li>
+</ul>
+<figure id="fig4"><img src="fig/fig4_gain_vs_access_minutes.png" width="1600" height="1184" alt="Two panels over minutes to a platform: the sideways gain within 35 and 40 minutes falling with access time, and the residents of the band per two minutes of access time."><figcaption><strong>Figure 4.</strong> Top: sideways residents gained with + Line 15 South (l15s) over the current network, within 35 min and within 40 min, against the minutes to a Line 15 South platform today (mean of each access-time bin, weighted by the residents the origins stand for, made non-increasing; linear scale from zero). The dashed line is a fit, not data: log-linear, on the 35-min points from 9.7 to 23.5 min, where the gain halves every 2.7 min; it is not drawn closer in, where the gain falls more slowly (+319k under 6 min, +166k at 8–10 min: a halving in about 5 min). Bottom: the band's 1.61 M residents by the same minutes, as residents per 2 min of access time; the first bin (0–6 min) and the last two (30–35 min, 35 min and over, drawn to 45) are wider, with their totals written. Source: <code>local_decay_curve.csv</code> (top), <code>local_gain_by_access.csv</code> and <code>local_gain_shares.csv</code> (bottom); the fit is computed by this page's script from <code>local_decay_curve.csv</code>.</figcaption></figure>
+<table>
+<caption>Mean gain of each bin, l15s − current (<code>local_gain_by_access.csv</code>).</caption>
+<thead><tr><th>Minutes to a platform today (any means)</th><th class=n>Origins</th><th class=n>Residents</th><th class=n>Sideways residents gained within 35 min</th><th class=n>Within 40 min</th></tr></thead><tbody>
+<tr><td>0–6</td><td class=n>11</td><td class=n>25k</td><td class=n>+319k</td><td class=n>+515k</td></tr>
+<tr><td>6–8</td><td class=n>19</td><td class=n>45k</td><td class=n>+246k</td><td class=n>+415k</td></tr>
+<tr><td>8–10</td><td class=n>19</td><td class=n>41k</td><td class=n>+166k</td><td class=n>+342k</td></tr>
+<tr><td>10–12</td><td class=n>35</td><td class=n>74k</td><td class=n>+129k</td><td class=n>+279k</td></tr>
+<tr><td>12–14</td><td class=n>53</td><td class=n>119k</td><td class=n>+89k</td><td class=n>+224k</td></tr>
+<tr><td>14–16</td><td class=n>60</td><td class=n>119k</td><td class=n>+54k</td><td class=n>+162k</td></tr>
+<tr><td>16–18</td><td class=n>79</td><td class=n>173k</td><td class=n>+37k</td><td class=n>+124k</td></tr>
+<tr><td>18–20</td><td class=n>92</td><td class=n>169k</td><td class=n>+22k</td><td class=n>+82k</td></tr>
+<tr><td>20–22</td><td class=n>97</td><td class=n>169k</td><td class=n>+10k</td><td class=n>+53k</td></tr>
+<tr><td>22–24</td><td class=n>103</td><td class=n>164k</td><td class=n>+4.3k</td><td class=n>+29k</td></tr>
+<tr><td>24–26</td><td class=n>81</td><td class=n>116k</td><td class=n>+1k</td><td class=n>+12k</td></tr>
+<tr><td>26–28</td><td class=n>75</td><td class=n>119k</td><td class=n>+0.9k</td><td class=n>+8k</td></tr>
+<tr><td>28–30</td><td class=n>69</td><td class=n>84k</td><td class=n>+0.8k</td><td class=n>+5.7k</td></tr>
+<tr><td>30–35</td><td class=n>99</td><td class=n>125k</td><td class=n>+0.1k</td><td class=n>+1.4k</td></tr>
+<tr><td>35 and over</td><td class=n>51</td><td class=n>64k</td><td class=n>0</td><td class=n>0</td></tr>
+</tbody></table>
+<figure id="fig5"><img src="fig/fig5_shares_by_access_band.png" width="1600" height="592" alt="Three stacked bars of shares by access band: residents, sideways gain within 35 minutes, gain within 40 minutes to all destinations."><figcaption><strong>Figure 5.</strong> Share of the band's residents, of the sideways gain within 35 min and of the gain within 40 min to all destinations (both l15s − current), by minutes to a Line 15 South platform today. Half the residents (beyond 20 min, grey) get 4% of the sideways gain. Source: <code>local_gain_shares.csv</code> (rows “within 10 / 15 / 20 min” and “beyond 20 min”, differenced into exclusive bands).</figcaption></figure>
+<figure id="fig6"><img src="fig/fig6_station_sheds.png" width="1600" height="1120" alt="Stacked horizontal bars per station: residents within 20 minutes of the platform on foot, added by bus and tram, added by metro and RER."><figcaption><strong>Figure 6.</strong> Residents within 20 min of each station's platform on the current network: on foot, added by bus and tram, added by metro and RER; stations in line order. Beside each name: what bus and tram add to the 20-min walk-shed, in % (bold where 35% or more). The sheds of neighbouring stations overlap, so the bars do not add up to the band. Source: <code>local_stations.csv</code> (res_walk_20, added_by_bustram_20, added_by_rail_20, bustram_over_walk_20).</figcaption></figure>
+<ul>
+<li><strong>Today's buses barely extend the stations.</strong> 126k residents (7.8% of the band) reach a platform faster by bus or tram than on foot. Residents within 20 min of a platform: 525k on foot, 630k with bus and tram, 766k with metro and RER too. Bus and tram add 35% or more to the 20-min walk-shed at five stations (Saint-Maur – Créteil, Vitry Centre, Châtillon – Montrouge, Villejuif Louis Aragon, Bagneux), nothing at Arcueil – Cachan, Les Ardoines, Le Vert de Maisons, and 0.2k residents at Bry – Villiers – Champigny and 0.4k residents at Noisy – Champs (Figure 6).</li>
+<li><strong>A bus feeder trip today goes at walking pace.</strong> Median 22 min from door to platform, 6 of them riding (13.8 km/h crow-fly between stops), 8 before boarding, 6 from the bus to the platform; door to platform, 4.5 km/h crow-fly (2057 sampled journeys, <code>local.json</code>, “feeders”).</li>
+<li><strong>The test.</strong> Yardstick: the median gain within a 10-min walk of a platform, +216k sideways residents within 35 min. Of the 1.31 M residents beyond a 15-min walk, 3.3k gain as much and 28k (2.2%) half as much.</li>
+<li><strong>The weaker form.</strong> 133k residents beyond a 15-min walk (10%) see their sideways reach within 35 min double (and grow by at least 25k): on the T9 in Vitry, the T7 south of Villejuif, the T6 in Châtillon and Clamart, and one metro or RER stop away (L'Haÿ and Chevilly on the M14, Gentilly, Malakoff, Montrouge, Cachan). For 47k of them the fastest way to the platform is a metro or RER, for 50k a bus or tram, and 29k walk 15 to 20 min (<code>local.json</code>, s2_test). Trams and rail carry them, ordinary buses hardly (<code>README.md</code>).</li>
+<li><strong>Short trips barely change.</strong> Residents reached within 20 min: +0.4%; within 25 min: +2.0%; within 30 min: +5.9%; 99%, 75% and 55% of that gain is within a 10-min walk of a platform.</li>
+<li><strong>Elsewhere.</strong> At 176 origins 3.5–12 km from the line, the mean gain with l15s is +0.9k residents within 40 min; 4 origins gain over 20k (Charenton-le-Pont, Orly (Les Saules)).</li>
+</ul>
+<h2 id="s3">S3 — The gaps in the isochrone from Créteil L'Échat</h2>
+<p class="verdict">Verdict: partly right.</p>
+<p>One origin: a click at the M8 entrance of Créteil L'Échat (48.7965, 2.4495), on the whole GPE (gpe2031). The <em>envelope</em> is the disc round the origin that holds 90% of the residents reached within T, without Paris; a <em>missed</em> resident lives in the envelope and is not reached within T. Each missed cell gets one main cause, the first that applies: the rail ride alone is over T − 15 min; the median journey rides a bus or tram; it ends with a walk of over 10 min from a rail stop; other.</p>
+<figure id="fig7"><img src="fig/fig7_creteil_isochrone_35.png" width="1600" height="1120" alt="Map of the 35-minute isochrone from Créteil L'Échat on the whole GPE: reached cells and the unreached cells of the envelope by class."><figcaption><strong>Figure 7.</strong> The isochrone from Créteil L'Échat at 35 min on the whole GPE (gpe2031), 200 m cells: reached cells, and the unreached cells of the envelope by class, with the residents (or area) of each class in the legend. Dashed circle: the envelope, radius 8.83 km. Star: the origin. Line and dots: Line 15 South (straight segments between stations). One origin only, at the M8 entrance: within 400 m of it, the residents reached within 35 min range from 0.51 M to 1.48 M. Grid coordinates in metres (EPSG:3035), equal scale both ways; true north points 6° to the right of straight up. Source: the origin's minutes to every cell (<code>gaps_isochrone_creteil.npz</code>, the server's isochrone, checked against <code>gaps.json</code>), <code>gaps_cells.csv</code> (cause35, in_local35), <code>gaps.json</code> (legend figures).</figcaption></figure>
+<table>
+<caption>The isochrone and its envelope (<code>gaps.json</code>, envelope “local”).</caption>
+<thead><tr><th></th><th class=n>30 min</th><th class=n>35 min</th><th class=n>40 min</th></tr></thead><tbody>
+<tr><td>Residents reached, whole GPE (current network)</td><td class=n>0.63 M (0.45 M)</td><td class=n>1.16 M (0.71 M)</td><td class=n>1.92 M (1.10 M)</td></tr>
+<tr><td>Envelope: radius, residents</td><td class=n>7.4 km, 1.14 M</td><td class=n>8.8 km, 1.42 M</td><td class=n>10.8 km, 1.96 M</td></tr>
+<tr><td>Residents of the envelope reached</td><td class=n>40%</td><td class=n>52%</td><td class=n>59%</td></tr>
+<tr><td>Unreached area</td><td class=n>101 km²</td><td class=n>126 km²</td><td class=n>176 km²</td></tr>
+<tr><td>of which nobody there (no resident, no job)</td><td class=n>14%</td><td class=n>21%</td><td class=n>29%</td></tr>
+<tr><td>Residents missed</td><td class=n>682k</td><td class=n>681k</td><td class=n>800k</td></tr>
+</tbody></table>
+<figure id="fig8"><img src="fig/fig8_causes_of_missed.png" width="1600" height="624" alt="Stacked horizontal bars: residents of the envelope missed at 30, 35 and 40 minutes, by main cause."><figcaption><strong>Figure 8.</strong> Residents of the envelope not reached from Créteil L'Échat on the whole GPE (gpe2031) within 30, 35 and 40 min, by main cause (the first that applies, in the order: too far by rail, on a bus or tram, long final walk, other). “Other” includes the few cells whose journey has three rail rides or more (3.7k residents at 35 min). The envelope grows with the time limit, which is why the total does not fall. Bars start at zero. Source: <code>gaps.json</code> (T → envelopes → local → causes).</figcaption></figure>
+<table>
+<caption>How close the missed residents are (<code>gaps.json</code>: missed_flags_share_residents.near_miss; window_effect → local).</caption>
+<thead><tr><th>Limit T</th><th class=n>Residents missed</th><th class=n>of which within 5 min of the cut-off (reached within T + 5)</th><th class=n>of which within T at the best departure minute</th><th class=n>Median minus best minute, cells behind a bus or tram</th></tr></thead><tbody>
+<tr><td>30 min</td><td class=n>682k</td><td class=n>40%</td><td class=n>27%</td><td class=n>4.0 min</td></tr>
+<tr><td>35 min</td><td class=n>681k</td><td class=n>43%</td><td class=n>33%</td><td class=n>4.4 min</td></tr>
+<tr><td>40 min</td><td class=n>800k</td><td class=n>48%</td><td class=n>40%</td><td class=n>4.9 min</td></tr>
+</tbody></table>
+<table>
+<caption>The named holes: residents missed on the whole GPE (gpe2031), and in brackets on the current network (<code>gaps_holes.csv</code>; mechanisms from the journeys, as written in <code>README.md</code>).</caption>
+<thead><tr><th>Place (residents)</th><th class=n>30 min</th><th class=n>35 min</th><th class=n>40 min</th><th>Mechanism at 35 min</th></tr></thead><tbody>
+<tr><td>Vitry, centre and plateau (84k)</td><td class=n>28k (84k)</td><td class=n>3.4k (80k)</td><td class=n>0.1k (63k)</td><td>closed by line 15 + walk, T9, bus 185</td></tr>
+<tr><td>Vitry, east of the RER C (6.2k)</td><td class=n>4.5k (6.1k)</td><td class=n>0.3k (5.4k)</td><td class=n>0 (0.7k)</td><td class=n>mostly industry and rail</td></tr>
+<tr><td>Alfortville (44k)</td><td class=n>0 (7.8k)</td><td class=n>0 (2.1k)</td><td class=n>0 (0)</td><td class=n>not a hole: M8, Le Vert de Maisons</td></tr>
+<tr><td>Champigny (79k)</td><td class=n>57k (79k)</td><td class=n>39k (79k)</td><td class=n>25k (79k)</td><td class=n>line 15, then 12 min for bus 437 or 208</td></tr>
+<tr><td>Saint-Maur (73k)</td><td class=n>37k (60k)</td><td class=n>14k (46k)</td><td class=n>0.7k (28k)</td><td class=n>bus 111, 317 at 10–12 km/h, or RER A + long walk</td></tr>
+<tr><td>Choisy-le-Roi (44k)</td><td class=n>27k (33k)</td><td class=n>7.1k (18k)</td><td class=n>0.4k (5.4k)</td><td class=n>line 15 + T9 south, or RER C + walk</td></tr>
+<tr><td>Thiais (31k)</td><td class=n>30k (31k)</td><td class=n>21k (26k)</td><td class=n>7k (17k)</td><td class=n>TVM or bus 185 only</td></tr>
+<tr><td>Chennevières (20k)</td><td class=n>20k (20k)</td><td class=n>20k (20k)</td><td class=n>16k (20k)</td><td class=n>two buses after Champigny Centre</td></tr>
+<tr><td>Sucy-en-Brie (25k)</td><td class=n>25k (25k)</td><td class=n>24k (24k)</td><td class=n>19k (20k)</td><td class=n>M8 then buses 308, 393</td></tr>
+</tbody></table>
+<ul>
+<li><strong>Not empty land.</strong> 21% of the unreached area is empty at 35 min (14% at 30 min, 29% at 40): 26 km², of which woods and parks 12, Orly airport 3, sports grounds 2, farmland 2, rail 2, industry 2, cemeteries 1, water 1.</li>
+<li><strong>Mostly a local-transit matter.</strong> Of the residents missed at 35 min, 52% are on a bus or tram and still over the limit (a gap of 10 min before a 10-min ride of 1.9 km, 11.7 km/h crow-fly); 27% walk over 10 min from a rail stop (16 min on average); 10% are too far by rail (Figure 8).</li>
+<li><strong>But milder than described.</strong> 43% of the missed are within 5 min of the cut-off and 33% are within 35 min at the best departure minute. Vitry and Alfortville are holes at 30 min or on the current network, not at 35–40 min: Vitry's centre misses 80k residents today and 3.4k with the whole GPE. The lasting holes are Champigny's interior (39k missed at 35 min, 25k at 40), Chennevières, Sucy and Thiais: all behind a bus.</li>
+<li><strong>Reached places are mostly reached on foot.</strong> 56% of the envelope's reached residents by rail then a walk, 41% with a bus or tram.</li>
+<li><strong>Station access weighs as much as feeders here.</strong> The click is 2 min from the M8 platform and 8 min from line 15's. From line 15's own station point, 122 m away, 1.48 M residents are within 35 min instead of 1.16 M (0.80 M instead of 0.63 M at 30 min).</li>
+</ul>
+<h2 id="unlock">What would unlock Line 15 South</h2>
+<p><strong>These are estimates by transfer and upper bounds, not model runs.</strong> A “virtual feeder” replaces each band resident's time to the platform of the nearest Line 15 South station (crow-fly) by: 3 min walk to a stop + half the headway + crow-fly × 1.3 at the given speed + 2 min to the platform (a bike: 2 min to park + crow-fly × 1.3 at 15 km/h + 2 min), never worse than today; the reach is then read off the measured curve of gain against minutes to a platform (Figure 4). No timetable, no capacity, no street is modelled. 20 km/h is a target, not an observed speed: RATP's suburban buses ran at 18.3 km/h in 2000 and 14.9 km/h in 2019 (FNAUT 2024, read; <code>literature.md</code>).</p>
+<figure id="fig9"><img src="fig/fig9_access_options.png" width="1600" height="720" alt="Horizontal bars: estimated extra residents within 40 minutes per band resident for five feeder variants and the bike, with a reference line at the line's own gain."><figcaption><strong>Figure 9.</strong> Estimated extra residents within 40 min (all destinations), mean per resident of the band, for access options to the Line 15 South platforms, on top of + Line 15 South (l15s). Each resident goes to the Line 15 South station nearest crow-fly (not the best one in time), and keeps today's time when it is shorter. Orange line: what the line itself gives over the current network, +123k (122,659 as the measured mean over the lattice; 121,490 when read off the curve). Estimates by transfer through the measured decay of the gain with access time: upper bounds, not model runs; 20 km/h is a target (RATP suburban buses: 14.9 km/h in 2019). Bars start at zero. Source: <code>local_virtual_feeder_sensitivity.csv</code> (feeders), <code>local.json</code> (virtual_feeder: bike, lattice_measured_mean).</figcaption></figure>
+<table>
+<caption>Left columns: the band (1.61 M residents), <code>local.json</code> and <code>local_virtual_feeder_sensitivity.csv</code>. Right column: share of the residents missed from Créteil L'Échat (733k at 35 min, 799k at 40) that a feeder from the best rail station within 3 km would bring within the limit (platform time + half the headway + crow-fly × 1.3 at the given speed + 2 min walk + 1.9 min margin; bike: platform time + 2 min to park + crow-fly × 1.3 at 15 km/h + 1.9 min margin; <code>gaps_feeder_range.json</code>). Transfers, not model runs.</caption>
+<thead><tr><th>Access to the platform</th><th class=n>Mean min to a platform</th><th class=n>Band residents within 15 min</th><th class=n>Estimated extra residents within 40 min, per band resident</th><th class=n>Créteil L'Échat: missed residents brought within 35 / 40 min</th></tr></thead><tbody>
+<tr><td>Today</td><td class=n>21.4</td><td class=n>342k</td><td class=n>—</td><td class=n>—</td></tr>
+<tr><td>Feeder at 20 km/h, every 5 min</td><td class=n>14.0</td><td class=n>1.00 M</td><td class=n>+141k</td><td class=n>42% / 50%</td></tr>
+<tr><td>Feeder at 15 km/h, every 5 min</td><td class=n>16.0</td><td class=n>738k</td><td class=n>+88k</td><td class=n>24% / 34%</td></tr>
+<tr><td>Feeder at 20 km/h, every 10 min</td><td class=n>16.2</td><td class=n>646k</td><td class=n>+74k</td><td class=n>26% / 33%</td></tr>
+<tr><td>Feeder at 15 km/h, every 10 min</td><td class=n>18.0</td><td class=n>436k</td><td class=n>+38k</td><td class=n>14% / 17%</td></tr>
+<tr><td>Feeder at 12 km/h, every 10 min</td><td class=n>19.4</td><td class=n>363k</td><td class=n>+18k</td><td class=n>8% / 6%</td></tr>
+<tr><td>Bike at 15 km/h, 2 min to park</td><td class=n>12.7</td><td class=n>1.09 M</td><td class=n>+201k</td><td class=n>44% / 51%</td></tr>
+</tbody></table>
+<p class="note">In the right column the 12 km/h row falls from 35 to 40 min because the envelope grows with the limit: the missed residents are not the same set. The range matters: with feeders limited to 1.5 km the 20 km/h, 5-min feeder brings 13.5% / 24.5% of the missed within 35 / 40 min; with no limit, 66.5% / 72.9% (<code>gaps_feeder_range.json</code>).</p>
+<ul>
+<li>A feeder at 20 km/h every 5 min would be worth about as much as the line (+141k against +123k); at 15 km/h every 10 min, about a quarter of it (+38k); at 12 km/h every 10 min, about today's service, +18k.</li>
+<li>Frequency counts as much as speed: 15 km/h every 5 min (+88k) does better than 20 km/h every 10 min (+74k). The bike beats every bus variant (+201k).</li>
+</ul>
+<table>
+<caption>The ten station × sector corridors with the most residents who would save 5 min or more with a feeder at 20 km/h every 5 min (<code>local.json</code>, virtual_feeder → top10_by_residents_saving_ge_5; all rows in <code>local_virtual_feeder.csv</code>). Estimates by transfer. Open doubt on the first row: the transfer may overstate what a feeder is worth in Boulogne (ticket #33).</caption>
+<thead><tr><th>Corridor (station, sector)</th><th class=n>Residents</th><th class=n>who would save 5 min or more</th><th class=n>Mean min to the platform, today → feeder</th><th class=n>Bus and tram lines that the sector's gaining origins ride today to whichever Line 15 South station they use (residents those origins stand for)</th></tr></thead><tbody>
+<tr><td>Pont de Sèvres, north <strong>(doubtful: Boulogne has the M9 and M10)</strong></td><td class=n>58k</td><td class=n>50k</td><td class=n>25 → 15</td><td class=n>467 (11.1k); T2 (10.3k); 260 (5.8k); 389 (2.0k)</td></tr>
+<tr><td>Les Ardoines, south</td><td class=n>52k</td><td class=n>44k</td><td class=n>25 → 16</td><td class=n>T9 (10.3k); TVM (0.7k); 103 (0.2k)</td></tr>
+<tr><td>Vitry Centre, north</td><td class=n>64k</td><td class=n>43k</td><td class=n>24 → 16</td><td class=n>T9 (30.3k); 180 (0.8k); 132 (0.2k); 182 (under 0.1k)</td></tr>
+<tr><td>Bry – Villiers – Champigny, east-south-east</td><td class=n>42k</td><td class=n>41k</td><td class=n>30 → 16</td><td class=n>106 (1.3k); 306 (1.3k); 110 (1.1k)</td></tr>
+<tr><td>Champigny Centre, north</td><td class=n>38k</td><td class=n>36k</td><td class=n>30 → 17</td><td class=n>317 (3.4k); 110 (0.1k)</td></tr>
+<tr><td>Pont de Sèvres, west-south-west</td><td class=n>34k</td><td class=n>32k</td><td class=n>26 → 16</td><td class=n>171 (9.4k); 179 (5.3k); 426 (0.4k); 169 (0.1k)</td></tr>
+<tr><td>Noisy – Champs, north</td><td class=n>35k</td><td class=n>32k</td><td class=n>31 → 16</td><td class=n>213 (7.8k); 100 (1.5k)</td></tr>
+<tr><td>Bry – Villiers – Champigny, north</td><td class=n>35k</td><td class=n>31k</td><td class=n>28 → 17</td><td class=n>—</td></tr>
+<tr><td>Pont de Sèvres, east-north-east</td><td class=n>44k</td><td class=n>30k</td><td class=n>20 → 13</td><td class=n>389 (0.5k)</td></tr>
+<tr><td>Fort d'Issy – Vanves – Clamart, south</td><td class=n>42k</td><td class=n>29k</td><td class=n>22 → 15</td><td class=n>T6 (17.3k); 189 (11.1k); 191 (0.7k)</td></tr>
+</tbody></table>
+<p class="note">In the last column the station ridden to is not always the corridor's own: the origins south of Les Ardoines ride the T9 to Vitry Centre.</p>
+<p>By station, all sectors together: Pont de Sèvres 147k, Bry – Villiers – Champigny 136k, Noisy – Champs 97k residents would save 5 min or more (<code>local.json</code>, virtual_feeder → by_station). The feeder planned for Bry – Villiers – Champigny, Altival, is put off to about 2034 (Wikipedia, secondary).</p>
+<h2 id="caveats">Caveats</h2><ul>
+<li>Today's buses on every network: no restructuring around the new stations, no Tzen 5, no Altival.</li>
+<li>The median over the hour penalises infrequent buses: cells behind a bus or tram sit 4–5 min over their best minute (ticket #36).</li>
+<li>GPE stations have one entrance at the station point, on today's streets: walks around Bry – Villiers – Champigny, Arcueil – Cachan, Villejuif Institut Gustave Roussy and Créteil L'Échat run 2.5–4 min over crow-fly × 1.3 (ticket #34).</li>
+<li>One origin for the gaps. Within 400 m of it, reach at 35 min ranges from 0.51 M to 1.48 M. The cause shares are stable (bus or tram 52–63%, long final walk 19–28% over the four origins tried); the list of holes shifts by about one 5-min step.</li>
+<li>Feeder and bike figures are transfers and upper bounds, not model runs; bus speeds are crow-fly between stops matched by name; the 15° corridor is a convention; times are whole minutes.</li>
+<li>On this page: the maps join stations by straight lines; Figure 3 uses a binned colour scale; Figure 4's dashed line is a fit on the points beyond 9 min (the gain falls more slowly closer in); station sheds in Figure 6 overlap.</li>
+</ul>
+<h2 id="open">Open questions</h2><ul>
+<li><strong>#33</strong> (open) — Line 15 South feeders: model runs for the ten station x sector corridors. Run the ten station × sector feeder corridors as timetabled scenarios at three service levels, and check the transfer estimates against them.</li>
+<li><strong>#34</strong> (open) — GPE station access: entrances and interchange corridors (Créteil L'Échat: 8 min from the M8 to line 15).</li>
+<li><strong>#35</strong> (open) — Planned feeders around Line 15 South as scenarios (bus restructuring, Tzen 5, Altival, T10 to Clamart).</li>
+<li><strong>#36</strong> (open) — Isochrones at the best departure minute next to the median.</li>
+<li><strong>#37</strong> (open) — Line 15 South: sources to read by hand (sites that refuse automated fetches). Read by hand the sources that refuse automated fetches (the line's socio-economic file, the DRIEA note, the EGT sheet).</li>
+<li><strong>#38</strong> (open) — Journeys newly within reach on l15s that don't use line 15. Explain the 4.6% of sampled journeys newly within 40 min on l15s that do not ride line 15.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<p>Every figure and number of this page about reach, gains and gaps comes from the model (this repository's networks and engine, files in <code>results/l15_south/</code>), not from the literature. The literature review (<code>results/l15_south/literature.md</code>, 2026-12-12) found <strong>no source that names places reaching Paris only by a bus and then an RER</strong>; the nearest is INSEE-APUR 2015 (S4, read): Villejuif-IGR, Champigny Centre and Bry-Villiers-Champigny had no heavy transit and below-average transit commuting. Each source is marked as in the review: <span class="tag read">read</span> the source's text was read; <span class="tag sec">secondary</span> Wikipedia or a page reporting another source; <span class="tag unv">unverified</span> seen only as a search-engine extract, or not read at all.</p>
+<ul>
+<li>S1 · Ville de Paris, bilan des déplacements 2022, fiche Île-de-France (OMNIL EGT 2010/2020) — <span class="tag read">read</span> · <a href="https://cdn.paris.fr/paris/2023/09/27/paris_ra2022-deplacements-en-ile-de-france-2-pages-sYJh.pdf">link</a></li>
+<li>S2 · INSEE Analyses IdF n°11 (2015) — <span class="tag read">read</span> · <a href="https://www.insee.fr/fr/statistiques/1285604">link</a></li>
+<li>S3 · INSEE IdF à la page n°353 (2011) — <span class="tag read">read</span> · <a href="https://insee.fr/fr/statistiques/fichier/1293791/alap353.pdf">link</a></li>
+<li>S4 · INSEE Analyses IdF n°16 (INSEE-APUR, 21/04/2015) — <span class="tag read">read</span> · <a href="https://www.insee.fr/fr/statistiques/1285645">link</a></li>
+<li>S5 · OMNIL, fiche Val-de-Marne EGT H2020 — <span class="tag unv">unverified (extract)</span> · <a href="https://www.omnil.fr/medias/omnil/f2b8ad66-516b-4f29-bac1-3c37b382072e__94_val-de-marne_egt_h2020.pdf">link</a></li>
+<li>S6 · IDFM, rapport environnemental 2020 — <span class="tag unv">unverified (extract)</span> · <a href="https://www.iledefrance-mobilites.fr/medias/portail-idfm/620042ba-7c73-4489-a96c-ec85bc7a66e2_rapport+environnemental+2020.pdf">link</a></li>
+<li>S7 · DRIEA, à la page n°331 — <span class="tag unv">unverified (extract)</span> · <a href="https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/alapage331_cle74de15.pdf">link</a></li>
+<li>S8 · SGP, brochure L15 Sud (Jan 2024) — <span class="tag read">read</span> · <a href="https://www.grandparisexpress.fr/sites/default/files/2024-08/240611_35261%20SGP%20L15%20Brochure%20200x265_EXE3_PF_BD.pdf">link</a></li>
+<li>S9 · Val-de-Marne, gare des Ardoines — <span class="tag read">read</span> · <a href="https://www.valdemarne.fr/vivre-en-val-de-marne/actualites/gare-des-ardoines-naissance-dun-nouveau-pole-de-transport-de-la-ligne-15-sud-a-vitry-sur-seine">link</a></li>
+<li>S10 · Cour des comptes, La Société du Grand Paris, exercices 2017 et suivants (délibéré 19/01/2024) — <span class="tag read">read</span> · <a href="https://mobilites.newstank.fr/file/public/1de36dbb371000eeef5c39c59f29e52b/rapport-cour-comptes-exercices-2017-suivants-societe-grand-paris-avril-2024.pdf">link</a></li>
+<li>S11 · SGPI counter-expertise L15 Est/Ouest (2021) — <span class="tag read">read</span> · <a href="https://info.gouv.fr/upload/media/organization/0001/01/sites_default_files_contenu_piece-jointe_2022_09_rapport_ce_l15_eo_vf.pdf">link</a></li>
+<li>S12 · IDFM, AVP L15 Sud livret 5 (2016) — <span class="tag unv">unverified (not read)</span> · <a href="https://www.iledefrance-mobilites.fr/medias/portail-idfm/60aa54f0-adb1-4dbd-ade9-f16de524c857_160412_AVP_MOA_L15S_CH_6_a_11_Livret_5.pdf">link</a></li>
+<li>S13 · DRIEA, gains d'accessibilité L15 Sud (2015) — <span class="tag unv">unverified (extract)</span> · <a href="https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/gains_accessibilite_L15.pdf">link</a></li>
+<li>S14 · INSEE Analyses IdF n°193 (12/12/2024) — <span class="tag read">read</span> · <a href="https://www.insee.fr/fr/statistiques/8306882">link</a></li>
+<li>S15 · Beaucire &amp; Drevelle, RERU 2013(3), 437–460 — <span class="tag read">read (abstract only)</span> · <a href="https://ideas.repec.org/a/cai/rerarc/reru_133_0437.html">link</a></li>
+<li>S16 · APUR, quartier de gare Les Ardoines (monographs 2014 and 2026) — <span class="tag unv">unverified (not read)</span> · <a href="https://www.apur.org/en/urban-planning/station-neighbourhood/station-neighbourhood-ardoines">link 1</a> ; <a href="https://www.apur.org/sites/default/files/documents/publication/documents-associes/insertion_bus_l15sud_cahier1.pdf">link 2</a></li>
+<li>S17 · SGP, magazine L15 Sud, May 2026 — <span class="tag read">read</span> · <a href="https://ville-cachan.fr/app/uploads/2026/05/MAG_L15Sud_-Mai_2026.pdf">link</a></li>
+<li>S18 · Bourg-la-Reine, réforme du réseau de bus — <span class="tag read">read</span> · <a href="https://www.bourg-la-reine.fr/actualite/24382/10319-reforme-du-reseau-de-bus-ce-qui-change.htm">link</a></li>
+<li>S19 · IDFM, Bords de Marne, 1 Nov 2026 — <span class="tag unv">unverified (extract)</span> · <a href="https://www.iledefrance-mobilites.fr/actualites/locales/detail/a-compter-du-1er-novembre-2026-ile-de-france-mobil">link</a></li>
+<li>S20 · IDFM, bus consultation — <span class="tag unv">unverified (extract)</span> · <a href="https://www.iledefrance-mobilites.fr/en/actualites/bus-ile-de-france-participez-consultation">link</a></li>
+<li>S21 · Wikipedia, T9 — <span class="tag sec">secondary</span> · <a href="https://fr.wikipedia.org/wiki/Ligne_9_du_tramway_d%27%C3%8Ele-de-France">link</a></li>
+<li>S22 · Wikipedia, T10 — <span class="tag sec">secondary</span> · <a href="https://fr.wikipedia.org/wiki/Ligne_10_du_tramway_d%27%C3%8Ele-de-France">link</a></li>
+<li>S23 · Wikipedia, TVM — <span class="tag sec">secondary</span> · <a href="https://fr.wikipedia.org/wiki/Trans-Val-de-Marne">link</a></li>
+<li>S24 · Wikipedia, Altival — <span class="tag sec">secondary</span> · <a href="https://fr.wikipedia.org/wiki/Altival">link</a></li>
+<li>S25 · IDFM, Tzen 5 — <span class="tag unv">unverified (extract)</span> · <a href="https://www.iledefrance-mobilites.fr/le-reseau/projets/tzen5">link</a></li>
+<li>S26 · IDFM, Câble C1 — <span class="tag unv">unverified (extract)</span> · <a href="https://www.iledefrance-mobilites.fr/le-reseau/projets/cablec1">link</a></li>
+<li>S27 · Wikipedia, Câble 1 — <span class="tag sec">secondary</span> · <a href="https://en.wikipedia.org/wiki/C%C3%A2ble_1">link</a></li>
+<li>S28 · IDFM, Bus Bords de Marne — <span class="tag unv">unverified (extract)</span> · <a href="https://www.iledefrance-mobilites.fr/le-reseau/projets/bus-bordsdemarne/questions/mis-en-service-bus">link</a></li>
+<li>S29 · Région, brochure VIF July 2026 — <span class="tag unv">unverified (extract)</span> · <a href="https://www.iledefrance.fr/sites/default/files/2026-09/brochure-vif-juillet-2026_def_web.pdf">link</a></li>
+<li>S30 · FNAUT, conférence de presse (Feb 2024), RATP data — <span class="tag read">read</span> · <a href="https://www.fnaut.fr/uploads/2024/02/CONFERENCE-DE-PRESSE-FNAUT-02.pdf">link</a></li>
+<li>S31 · Hauts-de-Seine, Lettre de la mobilité n°3 (late 2015) — <span class="tag read">read</span> · <a href="https://www.hauts-de-seine.fr/fileadmin/user_upload/Kiosque_Publications/Transport_Lettre_Mobilite/PDF_Lettre_Mobilte/DIT-SPOM-Lettre_Mobilite_N3_-_Intermodalite_Poles_M15_-_A4_-_20150901.pdf">link</a></li>
+<li>S32 · OMNIL, EGT 2010 transports collectifs — <span class="tag unv">unverified (extract)</span> · <a href="https://omnil.fr/medias/omnil/00ef85bf-a7bd-4553-99d9-cb0e16a144f2_egt2010_tc_bd-2.pdf">link</a></li>
+<li>S33 · SGP, dossier de presse pôles d'échanges (June 2021) — <span class="tag read">read</span> · <a href="https://www.grandparisexpress.fr/sites/default/files/2022-11/pm_1_146_146172-ruchd1x22b.pdf">link</a></li>
+<li>S34 · SGP, press release 25 June 2026 (DILA copy) — <span class="tag read">read</span> · <a href="https://echanges.dila.gouv.fr/OPENDATA/AMF/519/2026/06/FC519635275_20260630.pdf">link</a></li>
+<li>S35 · IDFM, press release 24 Sept 2026 — <span class="tag read">read</span> · <a href="https://presse.iledefrance-mobilites.fr/ile-de-france-mobilites-prend-acte-du-nouveau-calendrier-de-la-mise-en-service-de-la-ligne-18-en-decembre-2026-regrette-les-nouveaux-retards-annonces-sur-les-lignes-1617-et-obtient-la-mise-en-place-d/?lang=fr">link</a></li>
+</ul>
+<p class="note">Not found or not readable (ticket #37): the socio-economic file of Line 15 South (pièce H), forecast riders by access mode, time savings by pair, the Val-de-Marne EGT sheet, the DRIEA accessibility note (its Vitry Centre figures are unverified extracts and are not used here).</p>
+<p class="note">Produced by <code>scripts/l15_south_page.py</code> from <code>results/l15_south/</code> (scripts <code>l15_south_origins.py</code>, <code>l15_south_sideways.py</code>, <code>l15_south_local.py</code>, <code>l15_south_gaps.py</code>). Findings, definitions and method: <code>results/l15_south/README.md</code>; positions and verdicts: <code>NOTES.md</code>.</p>
+</main>
+</body>
+</html>

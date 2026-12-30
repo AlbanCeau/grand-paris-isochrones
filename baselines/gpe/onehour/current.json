@@ -1,0 +1,31 @@
+{
+ "minutes": 60,
+ "residents": 2743316.0,
+ "share": 0.23174172365317539,
+ "jobs": 2562157.390795516,
+ "cells": 3600,
+ "cells_populated": 3241,
+ "cells_jobs_only": 246,
+ "cells_empty_neighbours": 113,
+ "best_seed": "Ch\u00e2telet - Les Halles",
+ "settings": {
+  "network": "61b0b1672c06333f6a0a41a324f89782f72cf3fc60263d2ee33eca232d298680.transport_network",
+  "departure": "2026-12-08T08:00:00",
+  "window_min": 60,
+  "percentile": 50,
+  "max_minutes": 120,
+  "max_walk_min": 30,
+  "walk_kmh": 4.7988,
+  "transfers": "idfm",
+  "pathways": true,
+  "cells": 79722
+ },
+ "rows_computed_this_run": 0,
+ "row_seconds": 0,
+ "total_seconds": 209,
+ "near_miss_residents": {
+  "1-1 min": 146003.0,
+  "2-5 min": 780403.5,
+  "6-15 min": 1981083.0
+ }
+}

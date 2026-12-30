@@ -1,0 +1,1662 @@
+{
+ "networks": "l15s (current + Line 15 South) and gpe2031 against current; today's buses in all",
+ "window": "median over departures 08:00-09:00, Tue 2026-12-08",
+ "rules": {
+  "platform_min": 2,
+  "walk_tolerance_min": 1,
+  "none_beyond_min": 20,
+  "band_m": 3500,
+  "represent_m": 450
+ },
+ "population": {
+  "origins": 943,
+  "band_residents": 1607758,
+  "represented": 1605362,
+  "unrepresented": 2396,
+  "origin_cells_residents": 416474
+ },
+ "check_crowfly_rings_side_pop_35_l15s": {
+  "(0, 500]": 218460,
+  "(500, 1000]": 65335,
+  "(1000, 1500]": 27728,
+  "(1500, 2000]": 19160,
+  "(2000, 2500]": 7562,
+  "(2500, 3500]": 3172
+ },
+ "asymmetry_forward_minus_reverse_min": {
+  "any_means": {
+   "n": 943,
+   "mean": 0.37,
+   "median": 0.0,
+   "abs_p50": 1.0,
+   "abs_p90": 5.0,
+   "within_2_min_share": 0.727
+  },
+  "walking": {
+   "n": 483,
+   "mean": 0.23,
+   "abs_p50": 1.0,
+   "abs_p90": 4.0,
+   "within_2_min_share": 0.799
+  }
+ },
+ "gain_shares": {
+  "within 5 min of a platform (any means)": {
+   "residents": 0.0086,
+   "side_pop_35_l15s": 0.0829,
+   "all_pop_40_l15s": 0.0563,
+   "all_pop_40_gpe2031": 0.0544
+  },
+  "within 10 min": {
+   "residents": 0.0688,
+   "side_pop_35_l15s": 0.3957,
+   "all_pop_40_l15s": 0.2938,
+   "all_pop_40_gpe2031": 0.2781
+  },
+  "within 15 min": {
+   "residents": 0.2224,
+   "side_pop_35_l15s": 0.7532,
+   "all_pop_40_l15s": 0.6337,
+   "all_pop_40_gpe2031": 0.5766
+  },
+  "within 20 min": {
+   "residents": 0.4759,
+   "side_pop_35_l15s": 0.9577,
+   "all_pop_40_l15s": 0.897,
+   "all_pop_40_gpe2031": 0.8128
+  },
+  "beyond 20 min": {
+   "residents": 0.5241,
+   "side_pop_35_l15s": 0.0423,
+   "all_pop_40_l15s": 0.103,
+   "all_pop_40_gpe2031": 0.1872
+  },
+  "walk <= 10 min": {
+   "residents": 0.0688,
+   "side_pop_35_l15s": 0.3957,
+   "all_pop_40_l15s": 0.2938,
+   "all_pop_40_gpe2031": 0.2781
+  },
+  "walk <= 15 min": {
+   "residents": 0.1862,
+   "side_pop_35_l15s": 0.6612,
+   "all_pop_40_l15s": 0.5501,
+   "all_pop_40_gpe2031": 0.5082
+  },
+  "walk <= 20 min": {
+   "residents": 0.3348,
+   "side_pop_35_l15s": 0.8157,
+   "all_pop_40_l15s": 0.7351,
+   "all_pop_40_gpe2031": 0.671
+  },
+  "walk > 10 min": {
+   "residents": 0.9312,
+   "side_pop_35_l15s": 0.6043,
+   "all_pop_40_l15s": 0.7062,
+   "all_pop_40_gpe2031": 0.7219
+  },
+  "walk > 15 min": {
+   "residents": 0.8138,
+   "side_pop_35_l15s": 0.3388,
+   "all_pop_40_l15s": 0.4499,
+   "all_pop_40_gpe2031": 0.4918
+  },
+  "walk > 20 min": {
+   "residents": 0.6652,
+   "side_pop_35_l15s": 0.1843,
+   "all_pop_40_l15s": 0.2649,
+   "all_pop_40_gpe2031": 0.329
+  },
+  "forward: within 10 min": {
+   "residents": 0.0731,
+   "side_pop_35_l15s": 0.4057,
+   "all_pop_40_l15s": 0.2998,
+   "all_pop_40_gpe2031": 0.2776
+  },
+  "forward: within 15 min": {
+   "residents": 0.2116,
+   "side_pop_35_l15s": 0.7311,
+   "all_pop_40_l15s": 0.6071,
+   "all_pop_40_gpe2031": 0.5475
+  },
+  "forward: within 20 min": {
+   "residents": 0.4756,
+   "side_pop_35_l15s": 0.963,
+   "all_pop_40_l15s": 0.9052,
+   "all_pop_40_gpe2031": 0.8172
+  },
+  "shed walk": {
+   "residents": 0.3005,
+   "side_pop_35_l15s": 0.7416,
+   "all_pop_40_l15s": 0.6591,
+   "all_pop_40_gpe2031": 0.6083
+  },
+  "shed bus_tram": {
+   "residents": 0.0687,
+   "side_pop_35_l15s": 0.0794,
+   "all_pop_40_l15s": 0.1001,
+   "all_pop_40_gpe2031": 0.0847
+  },
+  "shed rail": {
+   "residents": 0.1068,
+   "side_pop_35_l15s": 0.1368,
+   "all_pop_40_l15s": 0.1378,
+   "all_pop_40_gpe2031": 0.1198
+  },
+  "shed none": {
+   "residents": 0.5241,
+   "side_pop_35_l15s": 0.0423,
+   "all_pop_40_l15s": 0.103,
+   "all_pop_40_gpe2031": 0.1872
+  }
+ },
+ "gain_by_shed": {
+  "bus_tram": {
+   "origins": 55,
+   "residents": 110224,
+   "any_min": 17.1,
+   "g_side_pop_35_l15s": 46821,
+   "g_side_pop_40_l15s": 151599,
+   "g_all_pop_40_l15s": 178842,
+   "g_all_jobs_40_l15s": 116177,
+   "g_side_pop_40_gpe2031": 186750,
+   "g_all_pop_40_gpe2031": 219436
+  },
+  "none": {
+   "origins": 575,
+   "residents": 841334,
+   "any_min": 27.1,
+   "g_side_pop_35_l15s": 3267,
+   "g_side_pop_40_l15s": 19841,
+   "g_all_pop_40_l15s": 24100,
+   "g_all_jobs_40_l15s": 14767,
+   "g_side_pop_40_gpe2031": 51975,
+   "g_all_pop_40_gpe2031": 63546
+  },
+  "rail": {
+   "origins": 80,
+   "residents": 171415,
+   "any_min": 17.5,
+   "g_side_pop_35_l15s": 51860,
+   "g_side_pop_40_l15s": 142426,
+   "g_all_pop_40_l15s": 158353,
+   "g_all_jobs_40_l15s": 81031,
+   "g_side_pop_40_gpe2031": 179734,
+   "g_all_pop_40_gpe2031": 199512
+  },
+  "walk": {
+   "origins": 233,
+   "residents": 482388,
+   "any_min": 13.7,
+   "g_side_pop_35_l15s": 99927,
+   "g_side_pop_40_l15s": 219984,
+   "g_all_pop_40_l15s": 269033,
+   "g_all_jobs_40_l15s": 156146,
+   "g_side_pop_40_gpe2031": 301699,
+   "g_all_pop_40_gpe2031": 360093
+  }
+ },
+ "s2_test": {
+  "g_side_pop_35_l15s": {
+   "yardstick_walk10_median_gain": 215922,
+   "residents_walk_le10": 110378,
+   "residents_walk_gt10": 1494984,
+   "residents_walk_gt15": 1306499,
+   "at least the walk-shed median": {
+    "residents_all": 68038,
+    "residents_walk_gt10": 10448,
+    "residents_walk_gt15": 3252,
+    "residents_walk_gt20": 3252,
+    "of_them_bus_tram_shed": 0,
+    "of_them_rail_shed": 3252,
+    "of_them_walk_shed": 0,
+    "share_of_walk_gt10": 0.007,
+    "share_of_walk_gt15": 0.002
+   },
+   "at least half of it": {
+    "residents_all": 189894,
+    "residents_walk_gt10": 87182,
+    "residents_walk_gt15": 28192,
+    "residents_walk_gt20": 14490,
+    "of_them_bus_tram_shed": 8267,
+    "of_them_rail_shed": 18284,
+    "of_them_walk_shed": 1642,
+    "share_of_walk_gt10": 0.058,
+    "share_of_walk_gt15": 0.022
+   },
+   "at least a quarter of it": {
+    "residents_all": 378835,
+    "residents_walk_gt10": 268457,
+    "residents_walk_gt15": 122480,
+    "residents_walk_gt20": 56039,
+    "of_them_bus_tram_shed": 33917,
+    "of_them_rail_shed": 64397,
+    "of_them_walk_shed": 20900,
+    "share_of_walk_gt10": 0.18,
+    "share_of_walk_gt15": 0.094
+   },
+   "reach doubled (and >= 25,000 residents more)": {
+    "residents_all": 360550,
+    "residents_walk_gt10": 258162,
+    "residents_walk_gt15": 133049,
+    "residents_walk_gt20": 67004,
+    "of_them_bus_tram_shed": 49540,
+    "of_them_rail_shed": 47079,
+    "of_them_walk_shed": 29318,
+    "share_of_walk_gt10": 0.173,
+    "share_of_walk_gt15": 0.102
+   }
+  },
+  "g_side_pop_40_l15s": {
+   "yardstick_walk10_median_gain": 393705,
+   "residents_walk_le10": 110378,
+   "residents_walk_gt10": 1494984,
+   "residents_walk_gt15": 1306499,
+   "at least the walk-shed median": {
+    "residents_all": 69074,
+    "residents_walk_gt10": 10334,
+    "residents_walk_gt15": 1438,
+    "residents_walk_gt20": 1438,
+    "of_them_bus_tram_shed": 0,
+    "of_them_rail_shed": 1438,
+    "of_them_walk_shed": 0,
+    "share_of_walk_gt10": 0.007,
+    "share_of_walk_gt15": 0.001
+   },
+   "at least half of it": {
+    "residents_all": 305142,
+    "residents_walk_gt10": 194970,
+    "residents_walk_gt15": 93691,
+    "residents_walk_gt20": 42192,
+    "of_them_bus_tram_shed": 32610,
+    "of_them_rail_shed": 46200,
+    "of_them_walk_shed": 11616,
+    "share_of_walk_gt10": 0.13,
+    "share_of_walk_gt15": 0.072
+   },
+   "at least a quarter of it": {
+    "residents_all": 564149,
+    "residents_walk_gt10": 453771,
+    "residents_walk_gt15": 273514,
+    "residents_walk_gt20": 149654,
+    "of_them_bus_tram_shed": 76822,
+    "of_them_rail_shed": 99553,
+    "of_them_walk_shed": 69624,
+    "share_of_walk_gt10": 0.304,
+    "share_of_walk_gt15": 0.209
+   },
+   "reach doubled (and >= 25,000 residents more)": {
+    "residents_all": 503876,
+    "residents_walk_gt10": 399941,
+    "residents_walk_gt15": 253138,
+    "residents_walk_gt20": 134114,
+    "of_them_bus_tram_shed": 72423,
+    "of_them_rail_shed": 66500,
+    "of_them_walk_shed": 75358,
+    "share_of_walk_gt10": 0.268,
+    "share_of_walk_gt15": 0.194
+   }
+  },
+  "g_all_pop_40_l15s": {
+   "yardstick_walk10_median_gain": 500498,
+   "residents_walk_le10": 110378,
+   "residents_walk_gt10": 1494984,
+   "residents_walk_gt15": 1306499,
+   "at least the walk-shed median": {
+    "residents_all": 63446,
+    "residents_walk_gt10": 3492,
+    "residents_walk_gt15": 1438,
+    "residents_walk_gt20": 1438,
+    "of_them_bus_tram_shed": 0,
+    "of_them_rail_shed": 1438,
+    "of_them_walk_shed": 0,
+    "share_of_walk_gt10": 0.002,
+    "share_of_walk_gt15": 0.001
+   },
+   "at least half of it": {
+    "residents_all": 265368,
+    "residents_walk_gt10": 157328,
+    "residents_walk_gt15": 56884,
+    "residents_walk_gt20": 23879,
+    "of_them_bus_tram_shed": 24555,
+    "of_them_rail_shed": 24946,
+    "of_them_walk_shed": 7384,
+    "share_of_walk_gt10": 0.105,
+    "share_of_walk_gt15": 0.044
+   },
+   "at least a quarter of it": {
+    "residents_all": 512778,
+    "residents_walk_gt10": 402400,
+    "residents_walk_gt15": 229218,
+    "residents_walk_gt20": 116636,
+    "of_them_bus_tram_shed": 64552,
+    "of_them_rail_shed": 87042,
+    "of_them_walk_shed": 55598,
+    "share_of_walk_gt10": 0.269,
+    "share_of_walk_gt15": 0.175
+   },
+   "reach doubled (and >= 25,000 residents more)": {
+    "residents_all": 17238,
+    "residents_walk_gt10": 3558,
+    "residents_walk_gt15": 0,
+    "residents_walk_gt20": 0,
+    "of_them_bus_tram_shed": 0,
+    "of_them_rail_shed": 0,
+    "of_them_walk_shed": 0,
+    "share_of_walk_gt10": 0.002,
+    "share_of_walk_gt15": 0.0
+   }
+  },
+  "g_all_pop_30_l15s": {
+   "yardstick_walk10_median_gain": 84076,
+   "residents_walk_le10": 110378,
+   "residents_walk_gt10": 1494984,
+   "residents_walk_gt15": 1306499,
+   "at least the walk-shed median": {
+    "residents_all": 65631,
+    "residents_walk_gt10": 9938,
+    "residents_walk_gt15": 2741,
+    "residents_walk_gt20": 2741,
+    "of_them_bus_tram_shed": 0,
+    "of_them_rail_shed": 2741,
+    "of_them_walk_shed": 0,
+    "share_of_walk_gt10": 0.007,
+    "share_of_walk_gt15": 0.002
+   },
+   "at least half of it": {
+    "residents_all": 153852,
+    "residents_walk_gt10": 60965,
+    "residents_walk_gt15": 20443,
+    "residents_walk_gt20": 10534,
+    "of_them_bus_tram_shed": 8267,
+    "of_them_rail_shed": 10534,
+    "of_them_walk_shed": 1642,
+    "share_of_walk_gt10": 0.041,
+    "share_of_walk_gt15": 0.016
+   },
+   "at least a quarter of it": {
+    "residents_all": 270664,
+    "residents_walk_gt10": 162416,
+    "residents_walk_gt15": 66524,
+    "residents_walk_gt20": 24432,
+    "of_them_bus_tram_shed": 21822,
+    "of_them_rail_shed": 33890,
+    "of_them_walk_shed": 10812,
+    "share_of_walk_gt10": 0.109,
+    "share_of_walk_gt15": 0.051
+   },
+   "reach doubled (and >= 25,000 residents more)": {
+    "residents_all": 6702,
+    "residents_walk_gt10": 0,
+    "residents_walk_gt15": 0,
+    "residents_walk_gt20": 0,
+    "of_them_bus_tram_shed": 0,
+    "of_them_rail_shed": 0,
+    "of_them_walk_shed": 0,
+    "share_of_walk_gt10": 0.0,
+    "share_of_walk_gt15": 0.0
+   }
+  },
+  "g_side_pop_40_gpe2031": {
+   "yardstick_walk10_median_gain": 567090,
+   "residents_walk_le10": 110378,
+   "residents_walk_gt10": 1494984,
+   "residents_walk_gt15": 1306499,
+   "at least the walk-shed median": {
+    "residents_all": 69407,
+    "residents_walk_gt10": 12716,
+    "residents_walk_gt15": 5028,
+    "residents_walk_gt20": 5028,
+    "of_them_bus_tram_shed": 0,
+    "of_them_rail_shed": 0,
+    "of_them_walk_shed": 0,
+    "share_of_walk_gt10": 0.009,
+    "share_of_walk_gt15": 0.004
+   },
+   "at least half of it": {
+    "residents_all": 267836,
+    "residents_walk_gt10": 157664,
+    "residents_walk_gt15": 72834,
+    "residents_walk_gt20": 46322,
+    "of_them_bus_tram_shed": 18916,
+    "of_them_rail_shed": 23182,
+    "of_them_walk_shed": 5468,
+    "share_of_walk_gt10": 0.105,
+    "share_of_walk_gt15": 0.056
+   },
+   "at least a quarter of it": {
+    "residents_all": 605282,
+    "residents_walk_gt10": 494904,
+    "residents_walk_gt15": 314233,
+    "residents_walk_gt20": 183814,
+    "of_them_bus_tram_shed": 66990,
+    "of_them_rail_shed": 99814,
+    "of_them_walk_shed": 74474,
+    "share_of_walk_gt10": 0.331,
+    "share_of_walk_gt15": 0.241
+   },
+   "reach doubled (and >= 25,000 residents more)": {
+    "residents_all": 662508,
+    "residents_walk_gt10": 552338,
+    "residents_walk_gt15": 380660,
+    "residents_walk_gt20": 250367,
+    "of_them_bus_tram_shed": 79546,
+    "of_them_rail_shed": 77048,
+    "of_them_walk_shed": 83542,
+    "share_of_walk_gt10": 0.369,
+    "share_of_walk_gt15": 0.291
+   }
+  },
+  "g_all_pop_40_gpe2031": {
+   "yardstick_walk10_median_gain": 672952,
+   "residents_walk_le10": 110378,
+   "residents_walk_gt10": 1494984,
+   "residents_walk_gt15": 1306499,
+   "at least the walk-shed median": {
+    "residents_all": 65300,
+    "residents_walk_gt10": 8902,
+    "residents_walk_gt15": 5028,
+    "residents_walk_gt20": 5028,
+    "of_them_bus_tram_shed": 0,
+    "of_them_rail_shed": 0,
+    "of_them_walk_shed": 0,
+    "share_of_walk_gt10": 0.006,
+    "share_of_walk_gt15": 0.004
+   },
+   "at least half of it": {
+    "residents_all": 280718,
+    "residents_walk_gt10": 170548,
+    "residents_walk_gt15": 73878,
+    "residents_walk_gt20": 48845,
+    "of_them_bus_tram_shed": 20412,
+    "of_them_rail_shed": 20197,
+    "of_them_walk_shed": 5468,
+    "share_of_walk_gt10": 0.114,
+    "share_of_walk_gt15": 0.057
+   },
+   "at least a quarter of it": {
+    "residents_all": 580324,
+    "residents_walk_gt10": 469946,
+    "residents_walk_gt15": 287108,
+    "residents_walk_gt20": 169114,
+    "of_them_bus_tram_shed": 64910,
+    "of_them_rail_shed": 80890,
+    "of_them_walk_shed": 63553,
+    "share_of_walk_gt10": 0.314,
+    "share_of_walk_gt15": 0.22
+   },
+   "reach doubled (and >= 25,000 residents more)": {
+    "residents_all": 55651,
+    "residents_walk_gt10": 33014,
+    "residents_walk_gt15": 20587,
+    "residents_walk_gt20": 19250,
+    "of_them_bus_tram_shed": 1386,
+    "of_them_rail_shed": 0,
+    "of_them_walk_shed": 1337,
+    "share_of_walk_gt10": 0.022,
+    "share_of_walk_gt15": 0.016
+   }
+  }
+ },
+ "stations_sum_overlapping": {
+  "res_any_10": 106021,
+  "res_any_15": 355556,
+  "res_any_20": 1021327,
+  "res_bustram_10": 105789,
+  "res_bustram_15": 319743,
+  "res_bustram_20": 735251,
+  "res_walk_10": 105789,
+  "res_walk_15": 297555,
+  "res_walk_20": 591675
+ },
+ "band_access_today": {
+  "residents": 1607758,
+  "walk_le_10": 105788,
+  "walk_le_15": 293314,
+  "walk_le_20": 524912,
+  "bustram_le_10": 105788,
+  "bustram_le_15": 313875,
+  "bustram_le_20": 629861,
+  "any_le_10": 106020,
+  "any_le_15": 342308,
+  "any_le_20": 766151,
+  "shed_walk": 469292,
+  "shed_bus_tram": 126135,
+  "shed_rail": 170724,
+  "shed_none": 841606
+ },
+ "feeders": {
+  "origins_beyond_10_min_walk": 894,
+  "origins_with_new_sideways_cells_40": 725,
+  "top_quartile_threshold_side_pop_40": 116933,
+  "residents_by_approach_all": {
+   "bus": 350876,
+   "metro": 225779,
+   "no line 15 leg": 72122,
+   "rail": 231089,
+   "tram": 137065,
+   "walk": 280054
+  },
+  "residents_by_approach_top_quartile": {
+   "bus": 91035,
+   "metro": 78617,
+   "no line 15 leg": 5333,
+   "rail": 15245,
+   "tram": 51136,
+   "walk": 152496
+  },
+  "top_lines_all": [
+   {
+    "feeder": "walk",
+    "mode": "walk",
+    "residents": 280054,
+    "stations": "Issy RER (35032); Pont de Sèvres (26231); Fort d'Issy - Vanves - Clamart (23718)",
+    "ride_min": 0.0,
+    "wait_est_min": NaN,
+    "ride_kmh_crow": NaN
+   },
+   {
+    "feeder": "A",
+    "mode": "rail",
+    "residents": 108486,
+    "stations": "Noisy - Champs (56096); Saint-Maur - Créteil (52390)",
+    "ride_min": 3.8,
+    "wait_est_min": 4.7,
+    "ride_kmh_crow": 47.4
+   },
+   {
+    "feeder": "8",
+    "mode": "metro",
+    "residents": 76046,
+    "stations": "Créteil L'Echat (76046)",
+    "ride_min": 3.8,
+    "wait_est_min": 3.7,
+    "ride_kmh_crow": 34.9
+   },
+   {
+    "feeder": "T9",
+    "mode": "tram",
+    "residents": 73567,
+    "stations": "Vitry Centre (73567)",
+    "ride_min": 5.9,
+    "wait_est_min": 3.4,
+    "ride_kmh_crow": 20.8
+   },
+   {
+    "feeder": "no line 15 leg",
+    "mode": "",
+    "residents": 72122,
+    "stations": "",
+    "ride_min": 0.0,
+    "wait_est_min": NaN,
+    "ride_kmh_crow": NaN
+   },
+   {
+    "feeder": "14",
+    "mode": "metro",
+    "residents": 68841,
+    "stations": "Villejuif Institut Gustave Roussy (68841)",
+    "ride_min": 4.2,
+    "wait_est_min": 3.5,
+    "ride_kmh_crow": 57.4
+   },
+   {
+    "feeder": "C",
+    "mode": "rail",
+    "residents": 60783,
+    "stations": "Les Ardoines (49380); Issy RER (11403)",
+    "ride_min": 3.2,
+    "wait_est_min": 5.0,
+    "ride_kmh_crow": 58.2
+   },
+   {
+    "feeder": "9",
+    "mode": "metro",
+    "residents": 35092,
+    "stations": "Pont de Sèvres (35092)",
+    "ride_min": 3.5,
+    "wait_est_min": 3.5,
+    "ride_kmh_crow": 26.4
+   },
+   {
+    "feeder": "T6",
+    "mode": "tram",
+    "residents": 34730,
+    "stations": "Châtillon - Montrouge (34730)",
+    "ride_min": 6.9,
+    "wait_est_min": 3.3,
+    "ride_kmh_crow": 19.3
+   },
+   {
+    "feeder": "B",
+    "mode": "rail",
+    "residents": 22951,
+    "stations": "Arcueil - Cachan (22951)",
+    "ride_min": 3.2,
+    "wait_est_min": 4.1,
+    "ride_kmh_crow": 44.9
+   },
+   {
+    "feeder": "7",
+    "mode": "metro",
+    "residents": 22942,
+    "stations": "Villejuif Louis Aragon (22942)",
+    "ride_min": 3.4,
+    "wait_est_min": 3.7,
+    "ride_kmh_crow": 30.4
+   },
+   {
+    "feeder": "189",
+    "mode": "bus",
+    "residents": 22558,
+    "stations": "Fort d'Issy - Vanves - Clamart (22558)",
+    "ride_min": 7.2,
+    "wait_est_min": 3.3,
+    "ride_kmh_crow": 11.6
+   },
+   {
+    "feeder": "188",
+    "mode": "bus",
+    "residents": 21724,
+    "stations": "Bagneux (21724)",
+    "ride_min": 9.7,
+    "wait_est_min": 3.8,
+    "ride_kmh_crow": 9.5
+   },
+   {
+    "feeder": "D",
+    "mode": "rail",
+    "residents": 21147,
+    "stations": "Le Vert de Maisons (21147)",
+    "ride_min": 2.5,
+    "wait_est_min": 3.0,
+    "ride_kmh_crow": 45.5
+   },
+   {
+    "feeder": "111",
+    "mode": "bus",
+    "residents": 20654,
+    "stations": "Saint-Maur - Créteil (20654)",
+    "ride_min": 10.4,
+    "wait_est_min": 4.1,
+    "ride_kmh_crow": 12.4
+   }
+  ],
+  "top_lines_top_quartile": [
+   {
+    "feeder": "walk",
+    "mode": "walk",
+    "residents": 152496,
+    "stations": "Issy RER (20338); Villejuif Louis Aragon (18573); Arcueil - Cachan (17390)",
+    "ride_min": 0.0,
+    "wait_est_min": NaN,
+    "ride_kmh_crow": NaN
+   },
+   {
+    "feeder": "T9",
+    "mode": "tram",
+    "residents": 33274,
+    "stations": "Vitry Centre (33274)",
+    "ride_min": 3.5,
+    "wait_est_min": 3.0,
+    "ride_kmh_crow": 21.0
+   },
+   {
+    "feeder": "14",
+    "mode": "metro",
+    "residents": 31125,
+    "stations": "Villejuif Institut Gustave Roussy (31125)",
+    "ride_min": 2.2,
+    "wait_est_min": 3.7,
+    "ride_kmh_crow": 58.8
+   },
+   {
+    "feeder": "7",
+    "mode": "metro",
+    "residents": 15124,
+    "stations": "Villejuif Louis Aragon (15124)",
+    "ride_min": 3.1,
+    "wait_est_min": 3.4,
+    "ride_kmh_crow": 28.2
+   },
+   {
+    "feeder": "13",
+    "mode": "metro",
+    "residents": 12418,
+    "stations": "Châtillon - Montrouge (12418)",
+    "ride_min": 2.4,
+    "wait_est_min": 2.6,
+    "ride_kmh_crow": 25.7
+   },
+   {
+    "feeder": "T6",
+    "mode": "tram",
+    "residents": 11158,
+    "stations": "Châtillon - Montrouge (11158)",
+    "ride_min": 3.6,
+    "wait_est_min": 3.8,
+    "ride_kmh_crow": 19.2
+   },
+   {
+    "feeder": "188",
+    "mode": "bus",
+    "residents": 10969,
+    "stations": "Bagneux (10969)",
+    "ride_min": 5.9,
+    "wait_est_min": 3.6,
+    "ride_kmh_crow": 9.8
+   },
+   {
+    "feeder": "8",
+    "mode": "metro",
+    "residents": 9405,
+    "stations": "Créteil L'Echat (9405)",
+    "ride_min": 2.8,
+    "wait_est_min": 3.4,
+    "ride_kmh_crow": 34.5
+   },
+   {
+    "feeder": "4",
+    "mode": "metro",
+    "residents": 8292,
+    "stations": "Bagneux (8292)",
+    "ride_min": 3.6,
+    "wait_est_min": 3.5,
+    "ride_kmh_crow": 24.2
+   },
+   {
+    "feeder": "197",
+    "mode": "bus",
+    "residents": 7394,
+    "stations": "Bagneux (7394)",
+    "ride_min": 6.0,
+    "wait_est_min": 3.2,
+    "ride_kmh_crow": 11.2
+   },
+   {
+    "feeder": "388",
+    "mode": "bus",
+    "residents": 6878,
+    "stations": "Bagneux (6822); Châtillon - Montrouge (56)",
+    "ride_min": 7.1,
+    "wait_est_min": 4.8,
+    "ride_kmh_crow": 11.1
+   },
+   {
+    "feeder": "T7",
+    "mode": "tram",
+    "residents": 6704,
+    "stations": "Villejuif Louis Aragon (6704)",
+    "ride_min": 3.5,
+    "wait_est_min": 4.9,
+    "ride_kmh_crow": 21.2
+   },
+   {
+    "feeder": "TVM",
+    "mode": "bus",
+    "residents": 5918,
+    "stations": "Saint-Maur - Créteil (5918)",
+    "ride_min": 3.5,
+    "wait_est_min": 3.7,
+    "ride_kmh_crow": 18.6
+   },
+   {
+    "feeder": "no line 15 leg",
+    "mode": "",
+    "residents": 5333,
+    "stations": "",
+    "ride_min": 0.0,
+    "wait_est_min": NaN,
+    "ride_kmh_crow": NaN
+   },
+   {
+    "feeder": "D",
+    "mode": "rail",
+    "residents": 5322,
+    "stations": "Le Vert de Maisons (5322)",
+    "ride_min": 2.0,
+    "wait_est_min": 3.7,
+    "ride_kmh_crow": 45.5
+   }
+  ],
+  "bus_tram_feeder_medians": {
+   "journeys": 2057,
+   "ride_min": 6.0,
+   "pre_board_min": 8.0,
+   "wait_est_min": 3.5,
+   "to_l15_min": 6.0,
+   "door_to_l15_min": 22.0,
+   "ride_kmh_crow": 13.8,
+   "door_kmh_crow": 4.5
+  }
+ },
+ "short_trips_l15s": {
+  "all_pop_20": {
+   "mean_gain": 249,
+   "mean_current": 68303,
+   "relative": 0.0036,
+   "share_of_gain_walk_le10": 0.991,
+   "share_of_gain_walk_le15": 0.997,
+   "residents_gain_25pct_and_10k": 5099,
+   "of_them_walk_gt10": 0,
+   "of_them_walk_gt15": 0
+  },
+  "all_jobs_20": {
+   "mean_gain": 215,
+   "mean_current": 36282,
+   "relative": 0.0059,
+   "share_of_gain_walk_le10": 0.995,
+   "share_of_gain_walk_le15": 0.996,
+   "residents_gain_25pct_and_10k": 5819,
+   "of_them_walk_gt10": 0,
+   "of_them_walk_gt15": 0
+  },
+  "side_pop_20": {
+   "mean_gain": 84,
+   "mean_current": 481,
+   "relative": 0.1744,
+   "share_of_gain_walk_le10": 1.0,
+   "share_of_gain_walk_le15": 1.0,
+   "residents_gain_25pct_and_10k": 2606,
+   "of_them_walk_gt10": 0,
+   "of_them_walk_gt15": 0
+  },
+  "all_pop_25": {
+   "mean_gain": 2746,
+   "mean_current": 134597,
+   "relative": 0.0204,
+   "share_of_gain_walk_le10": 0.752,
+   "share_of_gain_walk_le15": 0.904,
+   "residents_gain_25pct_and_10k": 22360,
+   "of_them_walk_gt10": 0,
+   "of_them_walk_gt15": 0
+  },
+  "all_jobs_25": {
+   "mean_gain": 1834,
+   "mean_current": 74890,
+   "relative": 0.0245,
+   "share_of_gain_walk_le10": 0.728,
+   "share_of_gain_walk_le15": 0.915,
+   "residents_gain_25pct_and_10k": 52306,
+   "of_them_walk_gt10": 8898,
+   "of_them_walk_gt15": 1802
+  },
+  "side_pop_25": {
+   "mean_gain": 1448,
+   "mean_current": 4004,
+   "relative": 0.3616,
+   "share_of_gain_walk_le10": 0.802,
+   "share_of_gain_walk_le15": 0.935,
+   "residents_gain_25pct_and_10k": 62946,
+   "of_them_walk_gt10": 7467,
+   "of_them_walk_gt15": 2741
+  },
+  "all_pop_30": {
+   "mean_gain": 14336,
+   "mean_current": 242283,
+   "relative": 0.0592,
+   "share_of_gain_walk_le10": 0.548,
+   "share_of_gain_walk_le15": 0.786,
+   "residents_gain_25pct_and_10k": 78689,
+   "of_them_walk_gt10": 19665,
+   "of_them_walk_gt15": 1438
+  },
+  "all_jobs_30": {
+   "mean_gain": 8843,
+   "mean_current": 147933,
+   "relative": 0.0598,
+   "share_of_gain_walk_le10": 0.518,
+   "share_of_gain_walk_le15": 0.763,
+   "residents_gain_25pct_and_10k": 116116,
+   "of_them_walk_gt10": 56111,
+   "of_them_walk_gt15": 22911
+  },
+  "side_pop_30": {
+   "mean_gain": 10455,
+   "mean_current": 17154,
+   "relative": 0.6095,
+   "share_of_gain_walk_le10": 0.563,
+   "share_of_gain_walk_le15": 0.804,
+   "residents_gain_25pct_and_10k": 323986,
+   "of_them_walk_gt10": 213814,
+   "of_them_walk_gt15": 95484
+  }
+ },
+ "elsewhere": {
+  "origins": 176,
+  "block_residents": 3250168,
+  "rule_big": "all-class residents within 40 min: +50,000 and +10%",
+  "walkshed_yardstick_side_pop_40": 393705,
+  "mean_g_side_pop_30_l15s": 0,
+  "mean_g_side_pop_40_l15s": 563,
+  "mean_g_all_pop_30_l15s": 7,
+  "mean_g_all_pop_40_l15s": 906,
+  "mean_g_side_pop_30_gpe2031": 2552,
+  "mean_g_side_pop_40_gpe2031": 43026,
+  "mean_g_all_pop_30_gpe2031": 4220,
+  "mean_g_all_pop_40_gpe2031": 52813,
+  "big_l15s": {
+   "origins": 0,
+   "block_residents": 0
+  },
+  "big_gpe2031": {
+   "origins": 28,
+   "block_residents": 651170
+  },
+  "side_ge_yardstick_l15s": {
+   "origins": 0,
+   "block_residents": 0
+  },
+  "side_ge_half_yardstick_l15s": {
+   "origins": 0,
+   "block_residents": 0
+  },
+  "top_l15s": [
+   {
+    "commune": "Charenton-le-Pont",
+    "rail_station": "Charenton - Écoles",
+    "rail_lines": "8",
+    "rail_station_m": 299,
+    "l15s_station": "Le Vert de Maisons",
+    "l15s_station_km": 3.7,
+    "all_pop_40_current": 1165702.5,
+    "g_all_pop_40_l15s": 42423.5,
+    "g_side_pop_40_l15s": 35346.0,
+    "g_all_pop_30_l15s": 1053.0,
+    "g_all_pop_40_gpe2031": 55778.5
+   },
+   {
+    "commune": "Charenton-le-Pont",
+    "rail_station": "Charenton - Écoles",
+    "rail_lines": "8",
+    "rail_station_m": 437,
+    "l15s_station": "Créteil L'Echat",
+    "l15s_station_km": 3.8,
+    "all_pop_40_current": 1047668.0,
+    "g_all_pop_40_l15s": 25371.5,
+    "g_side_pop_40_l15s": 18715.0,
+    "g_all_pop_30_l15s": 1053.0,
+    "g_all_pop_40_gpe2031": 32414.5
+   },
+   {
+    "commune": "Charenton-le-Pont",
+    "rail_station": "Liberté",
+    "rail_lines": "8",
+    "rail_station_m": 203,
+    "l15s_station": "Vitry Centre",
+    "l15s_station_km": 4.1,
+    "all_pop_40_current": 1201176.0,
+    "g_all_pop_40_l15s": 25115.5,
+    "g_side_pop_40_l15s": 15233.0,
+    "g_all_pop_30_l15s": 0.0,
+    "g_all_pop_40_gpe2031": 29477.5
+   },
+   {
+    "commune": "Orly",
+    "rail_station": "Les Saules",
+    "rail_lines": "C/T9",
+    "rail_station_m": 381,
+    "l15s_station": "Les Ardoines",
+    "l15s_station_km": 3.7,
+    "all_pop_40_current": 340185.5,
+    "g_all_pop_40_l15s": 21493.5,
+    "g_side_pop_40_l15s": 11166.0,
+    "g_all_pop_30_l15s": 0.0,
+    "g_all_pop_40_gpe2031": 27321.5
+   },
+   {
+    "commune": "Fontenay-sous-Bois",
+    "rail_station": "Fontenay-sous-Bois",
+    "rail_lines": "A",
+    "rail_station_m": 524,
+    "l15s_station": "Champigny Centre",
+    "l15s_station_km": 3.9,
+    "all_pop_40_current": 954212.5,
+    "g_all_pop_40_l15s": 17593.5,
+    "g_side_pop_40_l15s": 13529.5,
+    "g_all_pop_30_l15s": 0.0,
+    "g_all_pop_40_gpe2031": 21310.5
+   },
+   {
+    "commune": "Villeneuve-Saint-Georges",
+    "rail_station": "Villeneuve-Saint-Georges",
+    "rail_lines": "D",
+    "rail_station_m": 538,
+    "l15s_station": "Les Ardoines",
+    "l15s_station_km": 6.0,
+    "all_pop_40_current": 354434.0,
+    "g_all_pop_40_l15s": 15899.0,
+    "g_side_pop_40_l15s": 9244.5,
+    "g_all_pop_30_l15s": 0.0,
+    "g_all_pop_40_gpe2031": 18929.5
+   },
+   {
+    "commune": "Bussy-Saint-Georges",
+    "rail_station": "Bussy-Saint-Georges",
+    "rail_lines": "A",
+    "rail_station_m": 97,
+    "l15s_station": "Noisy - Champs",
+    "l15s_station_km": 9.6,
+    "all_pop_40_current": 246326.5,
+    "g_all_pop_40_l15s": 9263.0,
+    "g_side_pop_40_l15s": 8791.5,
+    "g_all_pop_30_l15s": 0.0,
+    "g_all_pop_40_gpe2031": 41975.5
+   },
+   {
+    "commune": "Orly",
+    "rail_station": "Orly Ville",
+    "rail_lines": "C",
+    "rail_station_m": 495,
+    "l15s_station": "Les Ardoines",
+    "l15s_station_km": 4.5,
+    "all_pop_40_current": 274452.0,
+    "g_all_pop_40_l15s": 9237.0,
+    "g_side_pop_40_l15s": 4031.5,
+    "g_all_pop_30_l15s": 0.0,
+    "g_all_pop_40_gpe2031": 10288.0
+   },
+   {
+    "commune": "Meudon",
+    "rail_station": "Vélizy 2",
+    "rail_lines": "T6",
+    "rail_station_m": 770,
+    "l15s_station": "Pont de Sèvres",
+    "l15s_station_km": 4.0,
+    "all_pop_40_current": 316916.0,
+    "g_all_pop_40_l15s": 9195.0,
+    "g_side_pop_40_l15s": 1388.5,
+    "g_all_pop_30_l15s": 0.0,
+    "g_all_pop_40_gpe2031": 17713.0
+   },
+   {
+    "commune": "Vincennes",
+    "rail_station": "Bérault",
+    "rail_lines": "1",
+    "rail_station_m": 355,
+    "l15s_station": "Saint-Maur - Créteil",
+    "l15s_station_km": 5.1,
+    "all_pop_40_current": 1802005.0,
+    "g_all_pop_40_l15s": 6773.5,
+    "g_side_pop_40_l15s": 2517.0,
+    "g_all_pop_30_l15s": 0.0,
+    "g_all_pop_40_gpe2031": 16107.0
+   },
+   {
+    "commune": "Lognes",
+    "rail_station": "Torcy",
+    "rail_lines": "A",
+    "rail_station_m": 600,
+    "l15s_station": "Noisy - Champs",
+    "l15s_station_km": 4.9,
+    "all_pop_40_current": 209923.0,
+    "g_all_pop_40_l15s": 6051.0,
+    "g_side_pop_40_l15s": 5892.0,
+    "g_all_pop_30_l15s": 0.0,
+    "g_all_pop_40_gpe2031": 32995.5
+   },
+   {
+    "commune": "Chaville",
+    "rail_station": "Chaville Rive Gauche",
+    "rail_lines": "N",
+    "rail_station_m": 318,
+    "l15s_station": "Pont de Sèvres",
+    "l15s_station_km": 3.9,
+    "all_pop_40_current": 535728.0,
+    "g_all_pop_40_l15s": 4230.5,
+    "g_side_pop_40_l15s": 4230.5,
+    "g_all_pop_30_l15s": 0.0,
+    "g_all_pop_40_gpe2031": 18542.5
+   },
+   {
+    "commune": "Vincennes",
+    "rail_station": "Bérault",
+    "rail_lines": "1",
+    "rail_station_m": 397,
+    "l15s_station": "Saint-Maur - Créteil",
+    "l15s_station_km": 5.0,
+    "all_pop_40_current": 1465519.0,
+    "g_all_pop_40_l15s": 3938.5,
+    "g_side_pop_40_l15s": 2104.0,
+    "g_all_pop_30_l15s": 0.0,
+    "g_all_pop_40_gpe2031": 5012.5
+   },
+   {
+    "commune": "Boissy-Saint-Léger",
+    "rail_station": "Boissy-Saint-Léger",
+    "rail_lines": "A",
+    "rail_station_m": 463,
+    "l15s_station": "Créteil L'Echat",
+    "l15s_station_km": 6.7,
+    "all_pop_40_current": 274681.5,
+    "g_all_pop_40_l15s": 2957.5,
+    "g_side_pop_40_l15s": 1007.5,
+    "g_all_pop_30_l15s": 0.0,
+    "g_all_pop_40_gpe2031": 3242.5
+   },
+   {
+    "commune": "Neuilly-Plaisance",
+    "rail_station": "Neuilly-Plaisance",
+    "rail_lines": "A",
+    "rail_station_m": 710,
+    "l15s_station": "Bry - Villiers - Champigny",
+    "l15s_station_km": 3.9,
+    "all_pop_40_current": 640482.0,
+    "g_all_pop_40_l15s": 2828.5,
+    "g_side_pop_40_l15s": 2803.5,
+    "g_all_pop_30_l15s": 0.0,
+    "g_all_pop_40_gpe2031": 19693.0
+   }
+  ]
+ },
+ "decay_half_life_min_side_pop_35": 3.06,
+ "decay_half_life_min_all_pop_40": 4.41,
+ "virtual_feeder": {
+  "band_residents": 1607758,
+  "formula_check_walk": {
+   "note": "model walking minutes minus crow-fly x 1.3 at 4.8 km/h + 2, cells walkable in the model",
+   "mean": 0.28,
+   "median": -0.01
+  },
+  "today": {
+   "residents_within_10": 106020,
+   "residents_within_15": 342308,
+   "residents_within_20": 766151,
+   "mean_min": 21.4,
+   "median_min": 21.0
+  },
+  "feeder": {
+   "residents_within_10": 200326,
+   "residents_within_15": 1000631,
+   "residents_within_20": 1525742,
+   "mean_min": 14.0,
+   "median_min": 13.615200000000002,
+   "mean_saving_min": 7.4,
+   "residents_saving_ge_5": 1040688,
+   "residents_saving_ge_10": 443740,
+   "est_mean_g_side_pop_35_l15s": 54643,
+   "est_mean_g_side_pop_40_l15s": 118096,
+   "est_mean_g_all_pop_40_l15s": 141066,
+   "est_mean_g_all_jobs_40_l15s": 81548,
+   "est_mean_g_all_pop_40_gpe2031": 175300
+  },
+  "bike": {
+   "residents_within_10": 535942,
+   "residents_within_15": 1091320,
+   "residents_within_20": 1491497,
+   "mean_min": 12.7,
+   "median_min": 12.164,
+   "mean_saving_min": 8.7,
+   "residents_saving_ge_5": 1262598,
+   "residents_saving_ge_10": 564444,
+   "est_mean_g_side_pop_35_l15s": 87698,
+   "est_mean_g_side_pop_40_l15s": 160265,
+   "est_mean_g_all_pop_40_l15s": 200566,
+   "est_mean_g_all_jobs_40_l15s": 117718,
+   "est_mean_g_all_pop_40_gpe2031": 262592
+  },
+  "today_curve_mean": {
+   "g_side_pop_35_l15s": 39905,
+   "g_side_pop_40_l15s": 101281,
+   "g_all_pop_40_l15s": 121490,
+   "g_all_jobs_40_l15s": 70586,
+   "g_all_pop_40_gpe2031": 166427
+  },
+  "lattice_measured_mean": {
+   "g_side_pop_35_l15s": 40491,
+   "g_side_pop_40_l15s": 102117,
+   "g_all_pop_40_l15s": 122659,
+   "g_all_jobs_40_l15s": 71288,
+   "g_all_pop_40_gpe2031": 177875
+  },
+  "sensitivity": [
+   {
+    "kmh": 20,
+    "headway_min": 5,
+    "mean_min": 14.0,
+    "mean_saving_min": 7.4,
+    "residents_within_10": 200326,
+    "residents_within_15": 1000631,
+    "residents_within_20": 1525742,
+    "residents_saving_ge_5": 1040688,
+    "est_mean_g_side_pop_35_l15s": 54643,
+    "est_mean_g_side_pop_40_l15s": 118096,
+    "est_mean_g_all_pop_40_l15s": 141066
+   },
+   {
+    "kmh": 20,
+    "headway_min": 10,
+    "mean_min": 16.2,
+    "mean_saving_min": 5.2,
+    "residents_within_10": 106020,
+    "residents_within_15": 646432,
+    "residents_within_20": 1318440,
+    "residents_saving_ge_5": 732680,
+    "est_mean_g_side_pop_35_l15s": 24663,
+    "est_mean_g_side_pop_40_l15s": 64062,
+    "est_mean_g_all_pop_40_l15s": 74015
+   },
+   {
+    "kmh": 15,
+    "headway_min": 5,
+    "mean_min": 16.0,
+    "mean_saving_min": 5.4,
+    "residents_within_10": 128988,
+    "residents_within_15": 737660,
+    "residents_within_20": 1252369,
+    "residents_saving_ge_5": 759852,
+    "est_mean_g_side_pop_35_l15s": 32300,
+    "est_mean_g_side_pop_40_l15s": 74000,
+    "est_mean_g_all_pop_40_l15s": 87506
+   },
+   {
+    "kmh": 15,
+    "headway_min": 10,
+    "mean_min": 18.0,
+    "mean_saving_min": 3.4,
+    "residents_within_10": 106020,
+    "residents_within_15": 435830,
+    "residents_within_20": 1074666,
+    "residents_saving_ge_5": 436531,
+    "est_mean_g_side_pop_35_l15s": 11785,
+    "est_mean_g_side_pop_40_l15s": 33287,
+    "est_mean_g_all_pop_40_l15s": 38086
+   },
+   {
+    "kmh": 12,
+    "headway_min": 10,
+    "mean_min": 19.4,
+    "mean_saving_min": 2.0,
+    "residents_within_10": 106020,
+    "residents_within_15": 362593,
+    "residents_within_20": 924808,
+    "residents_saving_ge_5": 227974,
+    "est_mean_g_side_pop_35_l15s": 5289,
+    "est_mean_g_side_pop_40_l15s": 15888,
+    "est_mean_g_all_pop_40_l15s": 18189
+   }
+  ],
+  "top10_by_residents_saving_ge_5": [
+   {
+    "station": "Pont de Sèvres",
+    "sector": "N",
+    "residents": 57759,
+    "residents_saving_ge_5": 50118,
+    "today_min": 25.4,
+    "feeder_min": 14.7,
+    "mean_saving_min": 10.6,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 167054,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 9648.9,
+    "today_lines": "467 (11071); T2 (10344); 260 (5769); 389 (1985)",
+    "today_ride_kmh_crow": 11.7,
+    "today_wait_est_min": 3.6
+   },
+   {
+    "station": "Les Ardoines",
+    "sector": "S",
+    "residents": 52240,
+    "residents_saving_ge_5": 43529,
+    "today_min": 24.9,
+    "feeder_min": 16.2,
+    "mean_saving_min": 8.7,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 147639,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 7712.6,
+    "today_lines": "T9 (10266); TVM (731); 103 (222)",
+    "today_ride_kmh_crow": 18.0,
+    "today_wait_est_min": 3.0
+   },
+   {
+    "station": "Vitry Centre",
+    "sector": "N",
+    "residents": 63606,
+    "residents_saving_ge_5": 42840,
+    "today_min": 23.9,
+    "feeder_min": 16.2,
+    "mean_saving_min": 7.7,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 113033,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 7189.6,
+    "today_lines": "T9 (30262); 180 (794); 132 (151); 182 (31)",
+    "today_ride_kmh_crow": 20.9,
+    "today_wait_est_min": 3.2
+   },
+   {
+    "station": "Bry - Villiers - Champigny",
+    "sector": "ESE",
+    "residents": 41586,
+    "residents_saving_ge_5": 40955,
+    "today_min": 30.4,
+    "feeder_min": 16.1,
+    "mean_saving_min": 14.3,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 171444,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 7129.7,
+    "today_lines": "106 (1323); 306 (1302); 110 (1079)",
+    "today_ride_kmh_crow": 11.4,
+    "today_wait_est_min": 3.3
+   },
+   {
+    "station": "Champigny Centre",
+    "sector": "N",
+    "residents": 37827,
+    "residents_saving_ge_5": 35684,
+    "today_min": 29.6,
+    "feeder_min": 16.7,
+    "mean_saving_min": 12.9,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 139508,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 5277.2,
+    "today_lines": "317 (3436); 110 (130)",
+    "today_ride_kmh_crow": 17.3,
+    "today_wait_est_min": 5.3
+   },
+   {
+    "station": "Pont de Sèvres",
+    "sector": "WSW",
+    "residents": 34250,
+    "residents_saving_ge_5": 32351,
+    "today_min": 25.5,
+    "feeder_min": 16.2,
+    "mean_saving_min": 9.4,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 145983,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 5000.0,
+    "today_lines": "171 (9370); 179 (5273); 426 (434); 169 (84)",
+    "today_ride_kmh_crow": 9.9,
+    "today_wait_est_min": 4.0
+   },
+   {
+    "station": "Noisy - Champs",
+    "sector": "N",
+    "residents": 35154,
+    "residents_saving_ge_5": 32190,
+    "today_min": 31.4,
+    "feeder_min": 16.3,
+    "mean_saving_min": 15.1,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 139580,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 4906.8,
+    "today_lines": "213 (7759); 100 (1496)",
+    "today_ride_kmh_crow": 10.2,
+    "today_wait_est_min": 3.9
+   },
+   {
+    "station": "Bry - Villiers - Champigny",
+    "sector": "N",
+    "residents": 35086,
+    "residents_saving_ge_5": 30605,
+    "today_min": 28.3,
+    "feeder_min": 16.8,
+    "mean_saving_min": 11.5,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 149278,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 5237.5,
+    "today_lines": NaN,
+    "today_ride_kmh_crow": NaN,
+    "today_wait_est_min": NaN
+   },
+   {
+    "station": "Pont de Sèvres",
+    "sector": "ENE",
+    "residents": 43700,
+    "residents_saving_ge_5": 29886,
+    "today_min": 19.8,
+    "feeder_min": 12.6,
+    "mean_saving_min": 7.3,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 160532,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 7015.3,
+    "today_lines": "389 (469)",
+    "today_ride_kmh_crow": 9.3,
+    "today_wait_est_min": 3.3
+   },
+   {
+    "station": "Fort d'Issy - Vanves - Clamart",
+    "sector": "S",
+    "residents": 42142,
+    "residents_saving_ge_5": 29110,
+    "today_min": 22.3,
+    "feeder_min": 15.3,
+    "mean_saving_min": 7.0,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 133862,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 5641.2,
+    "today_lines": "T6 (17319); 189 (11073); 191 (691)",
+    "today_ride_kmh_crow": 18.4,
+    "today_wait_est_min": 3.1
+   }
+  ],
+  "top10_by_estimated_reach": [
+   {
+    "station": "Pont de Sèvres",
+    "sector": "N",
+    "residents": 57759,
+    "residents_saving_ge_5": 50118,
+    "today_min": 25.4,
+    "feeder_min": 14.7,
+    "mean_saving_min": 10.6,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 167054,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 9648.9,
+    "today_lines": "467 (11071); T2 (10344); 260 (5769); 389 (1985)",
+    "today_ride_kmh_crow": 11.7,
+    "today_wait_est_min": 3.6
+   },
+   {
+    "station": "Les Ardoines",
+    "sector": "S",
+    "residents": 52240,
+    "residents_saving_ge_5": 43529,
+    "today_min": 24.9,
+    "feeder_min": 16.2,
+    "mean_saving_min": 8.7,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 147639,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 7712.6,
+    "today_lines": "T9 (10266); TVM (731); 103 (222)",
+    "today_ride_kmh_crow": 18.0,
+    "today_wait_est_min": 3.0
+   },
+   {
+    "station": "Vitry Centre",
+    "sector": "N",
+    "residents": 63606,
+    "residents_saving_ge_5": 42840,
+    "today_min": 23.9,
+    "feeder_min": 16.2,
+    "mean_saving_min": 7.7,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 113033,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 7189.6,
+    "today_lines": "T9 (30262); 180 (794); 132 (151); 182 (31)",
+    "today_ride_kmh_crow": 20.9,
+    "today_wait_est_min": 3.2
+   },
+   {
+    "station": "Bry - Villiers - Champigny",
+    "sector": "ESE",
+    "residents": 41586,
+    "residents_saving_ge_5": 40955,
+    "today_min": 30.4,
+    "feeder_min": 16.1,
+    "mean_saving_min": 14.3,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 171444,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 7129.7,
+    "today_lines": "106 (1323); 306 (1302); 110 (1079)",
+    "today_ride_kmh_crow": 11.4,
+    "today_wait_est_min": 3.3
+   },
+   {
+    "station": "Pont de Sèvres",
+    "sector": "ENE",
+    "residents": 43700,
+    "residents_saving_ge_5": 29886,
+    "today_min": 19.8,
+    "feeder_min": 12.6,
+    "mean_saving_min": 7.3,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 160532,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 7015.3,
+    "today_lines": "389 (469)",
+    "today_ride_kmh_crow": 9.3,
+    "today_wait_est_min": 3.3
+   },
+   {
+    "station": "Fort d'Issy - Vanves - Clamart",
+    "sector": "S",
+    "residents": 42142,
+    "residents_saving_ge_5": 29110,
+    "today_min": 22.3,
+    "feeder_min": 15.3,
+    "mean_saving_min": 7.0,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 133862,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 5641.2,
+    "today_lines": "T6 (17319); 189 (11073); 191 (691)",
+    "today_ride_kmh_crow": 18.4,
+    "today_wait_est_min": 3.1
+   },
+   {
+    "station": "Champigny Centre",
+    "sector": "N",
+    "residents": 37827,
+    "residents_saving_ge_5": 35684,
+    "today_min": 29.6,
+    "feeder_min": 16.7,
+    "mean_saving_min": 12.9,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 139508,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 5277.2,
+    "today_lines": "317 (3436); 110 (130)",
+    "today_ride_kmh_crow": 17.3,
+    "today_wait_est_min": 5.3
+   },
+   {
+    "station": "Bry - Villiers - Champigny",
+    "sector": "N",
+    "residents": 35086,
+    "residents_saving_ge_5": 30605,
+    "today_min": 28.3,
+    "feeder_min": 16.8,
+    "mean_saving_min": 11.5,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 149278,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 5237.5,
+    "today_lines": NaN,
+    "today_ride_kmh_crow": NaN,
+    "today_wait_est_min": NaN
+   },
+   {
+    "station": "Pont de Sèvres",
+    "sector": "WSW",
+    "residents": 34250,
+    "residents_saving_ge_5": 32351,
+    "today_min": 25.5,
+    "feeder_min": 16.2,
+    "mean_saving_min": 9.4,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 145983,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 5000.0,
+    "today_lines": "171 (9370); 179 (5273); 426 (434); 169 (84)",
+    "today_ride_kmh_crow": 9.9,
+    "today_wait_est_min": 4.0
+   },
+   {
+    "station": "Noisy - Champs",
+    "sector": "N",
+    "residents": 35154,
+    "residents_saving_ge_5": 32190,
+    "today_min": 31.4,
+    "feeder_min": 16.3,
+    "mean_saving_min": 15.1,
+    "est_feeder_g_all_pop_40_l15s_per_resident": 139580,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 4906.8,
+    "today_lines": "213 (7759); 100 (1496)",
+    "today_ride_kmh_crow": 10.2,
+    "today_wait_est_min": 3.9
+   }
+  ],
+  "by_station": [
+   {
+    "station": "Pont de Sèvres",
+    "residents": 179974,
+    "residents_saving_ge_5": 146911,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 28315.7
+   },
+   {
+    "station": "Bry - Villiers - Champigny",
+    "residents": 142106,
+    "residents_saving_ge_5": 135647,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 25751.1
+   },
+   {
+    "station": "Noisy - Champs",
+    "residents": 122267,
+    "residents_saving_ge_5": 96635,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 18008.6
+   },
+   {
+    "station": "Champigny Centre",
+    "residents": 106245,
+    "residents_saving_ge_5": 75184,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 14230.9
+   },
+   {
+    "station": "Vitry Centre",
+    "residents": 113331,
+    "residents_saving_ge_5": 65954,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 13788.1
+   },
+   {
+    "station": "Les Ardoines",
+    "residents": 89298,
+    "residents_saving_ge_5": 65458,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 13107.5
+   },
+   {
+    "station": "Fort d'Issy - Vanves - Clamart",
+    "residents": 97602,
+    "residents_saving_ge_5": 63142,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 14288.2
+   },
+   {
+    "station": "Arcueil - Cachan",
+    "residents": 79978,
+    "residents_saving_ge_5": 57736,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 12656.3
+   },
+   {
+    "station": "Saint-Maur - Créteil",
+    "residents": 81970,
+    "residents_saving_ge_5": 54805,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 12364.8
+   },
+   {
+    "station": "Créteil L'Echat",
+    "residents": 112411,
+    "residents_saving_ge_5": 54490,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 14005.3
+   },
+   {
+    "station": "Bagneux",
+    "residents": 73894,
+    "residents_saving_ge_5": 51757,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 10626.0
+   },
+   {
+    "station": "Issy RER",
+    "residents": 85124,
+    "residents_saving_ge_5": 41569,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 12918.5
+   },
+   {
+    "station": "Villejuif Institut Gustave Roussy",
+    "residents": 78027,
+    "residents_saving_ge_5": 41336,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 10489.8
+   },
+   {
+    "station": "Le Vert de Maisons",
+    "residents": 75554,
+    "residents_saving_ge_5": 33202,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 7560.6
+   },
+   {
+    "station": "Châtillon - Montrouge",
+    "residents": 93162,
+    "residents_saving_ge_5": 32645,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 10714.8
+   },
+   {
+    "station": "Villejuif Louis Aragon",
+    "residents": 76816,
+    "residents_saving_ge_5": 24215,
+    "est_feeder_g_all_pop_40_l15s_sum_M": 7973.7
+   }
+  ]
+ }
+}

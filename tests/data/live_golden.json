@@ -1,0 +1,152 @@
+{
+ "engine": {
+  "fine chatelet 08:00 current off= tagged=0": {
+   "body": "a683564ae499ed3b34540113c5ec762f5774a050625009c5dd4450ded26e7fa9",
+   "meta": "d3b9a38f4c7bbf914cb1a4afd31ea4176dd68c76a92901b3b8d7df03aa7d0689"
+  },
+  "fine chatelet 08:00 current off= tagged=1": {
+   "body": "e6857b7472b561592c45c477befc3e1d2a2d2e585174e31826d3ad00a2fd220e",
+   "meta": "1377a61ddca56b586afd2ed65e667860e670a4dcf9ccf8a97ecdae15a06f8164"
+  },
+  "fine creteil 01:00 gpe2031 off=bus tagged=0": {
+   "body": "0e5b3119490450e7dfe4d26aa7bc77997dae619fc63b6b50b2a2bbbf8f903c4d",
+   "meta": "48197165833522c0b04c70d7154900bf10ba9b4db0746d8eefc5e004a1d2e6ce"
+  },
+  "query chatelet 01:00 current ref=current baseline=1 off= tagged=0": {
+   "body": "e405ae8c8d325f8692ed142eb34a952b4909139351fc80d667e4676df1a53925",
+   "meta": "8028ae81b3a722307bfb63879d7f0f9a17efb4a1cf2052cd244e3f934090bad6"
+  },
+  "query chatelet 08:00 current ref=current baseline=1 off= tagged=0": {
+   "body": "362adcb60b1f8457aacda659a40533650ea9d13002037b5c8ab91cfd3cd3226c",
+   "meta": "b0bcbd91580218e48fa58e1aeef9f3e56b55bd50e1b4ff229af86ab75e988227"
+  },
+  "query chatelet 08:00 current ref=current baseline=1 off= tagged=1": {
+   "body": "d4fba8b8fca719b031d935fb20c3f93edc8e7f7ba2cc0de816daec85a4b2cd48",
+   "meta": "6702c05ac58b4364efb99d6d9bbef45eeeef6a6754dc07674c64f3d510582a2a"
+  },
+  "query chatelet 08:00 current ref=current baseline=1 off=bus,tram tagged=1": {
+   "body": "5fb2e9e828dce72ca731559d866bcfb9e0a834dddc553db433fa0dd88f82e0a3",
+   "meta": "f358306c7a980e58e96a201511f79c84fe8e0ef0f21611f9e49bad389c397f0b"
+  },
+  "query chatelet 08:00 current ref=current baseline=1 off=metro tagged=0": {
+   "body": "3878eb0e415fce903dd94af6c1cf2fc95683f33b02b5f554da4e7cd7f6290e37",
+   "meta": "36d44bf22d56abe6775190f6abbeeca4c4688b6603463b5041a58688f5843469"
+  },
+  "query chatelet 08:00 current-stepfree ref=current baseline=1 off= tagged=0": {
+   "body": "0883c4b776cd53b155e1345c47acb87c2aeb29e13d84bb7f2ebd704245d77d4b",
+   "meta": "afda67912e724d80bcb39df8b4ab23411867b5abd6e178cfc106c138ff90c402"
+  },
+  "query creteil 08:00 current-stepfree ref=current baseline=1 off= tagged=1": {
+   "body": "3e2af516622799237132e8768f325061e5ef40fcaf4929f33130b59b126976ab",
+   "meta": "49aa1e3275531c9cf0d265670294f0d6595f282c07e95a000e1534ffcff44c44"
+  },
+  "query creteil 17:30 current ref=current baseline=1 off= tagged=0": {
+   "body": "5f3d74e688e6a291bd9b4ee37726b4467b7d98b3f6c3fff3054d2d33690e8f47",
+   "meta": "420e6a98054826b990112741ac249a817c999d093945bed7469a25d4f10ade51"
+  },
+  "query creteil 23:00 gpe2031 ref=current baseline=1 off= tagged=0": {
+   "body": "b579479d553d05651021a9e82d5fbb8082564d5f9d09fbf7c343232d686996f2",
+   "meta": "64774b95adc322263fba70fa78483d5f3c7ea135ee8f73cb737a08db3871a835"
+  },
+  "query forest 08:00 current ref=current baseline=1 off= tagged=0": {
+   "body": "4e25222b4692c16039495f1b11bf0624e50aa2219b25ff1b7165f7cbd9329887",
+   "meta": "5e411b1432d70346b9d6912785a3afe56c4336d5b0b5e128dc5076f06d074144"
+  },
+  "query noisy 08:00 gpe2031 ref=current baseline=0 off=rer tagged=0": {
+   "body": "f9b789bf2da71ef9fdf54fa08ac435c3e90db9826b45cdc43c1a46ea0bee5ce1",
+   "meta": "75f8a409edc85e48f7931ce16984109169f746721ed0c1bd6b35b9edf11551b2"
+  },
+  "query noisy 08:00 gpe2031 ref=current baseline=1 off= tagged=0": {
+   "body": "6b9d111eb67ed2e2020a573aa1d9b149fa22daf21c82934e0c6dab395066cc7a",
+   "meta": "569c15e126dba8dae38a6e984efc7a983fc08711d6e357f2295a806921762a59"
+  },
+  "query noisy 08:00 gpe2031 ref=current baseline=1 off= tagged=1": {
+   "body": "0a83611183a6847c574a20d3d02bdc7f9ed35e89ee07ec41fcc5d7db77d4db10",
+   "meta": "48e8581ffc6b7a2113c675a8d0a17e57bfacd8dd56fb2b025b5e84e00c6f2fe3"
+  },
+  "query rambouillet 08:00 current ref=current baseline=1 off= tagged=0": {
+   "body": "4ad68e5550108bea08425417ed482f5038acbee462d7f9a1d034cf76871533d7",
+   "meta": "947e73cbd371643573f751c0b473eae18d7fccf07592d37a37800ececccc49b7"
+  },
+  "route chatelet 01:00 current off= cell=121445": "6ad0f1f19ee7e331c53a4fe7cc456adc9fc1e33e8c135394ca209095d9240849",
+  "route chatelet 01:00 current off= cell=208465": "63d16e6f30a8f9f31b3cd92daa51d50e673daa825884b482a900d3f7ced0d23b",
+  "route chatelet 01:00 current off= cell=280202": "dec5adbb799a2de6fe402561d1ca343bb025d0d13f074a9f25be4e718a1ae8cd",
+  "route chatelet 08:00 current off= cell=201110": "c7afdddfb34c5339a8981745f8ebdd796e32ea069958a2501dc9cbbf0dde5e4e",
+  "route chatelet 08:00 current off= cell=302915": "bde6e02f13e84bfd164505d2a40a1cd7add1a1108b2105cf0c1d7baa6df105e3",
+  "route chatelet 08:00 current off= cell=3804": "4f677e84f7f30d21fd404f6c662cf563cab401df939f232926a771adb664acea",
+  "route chatelet 08:00 current off=metro cell=200964": "5e0ef096a63f2777fc5db97b8c6c60af2a7699359027148a6b928e7902035b02",
+  "route chatelet 08:00 current off=metro cell=302915": "bde6e02f13e84bfd164505d2a40a1cd7add1a1108b2105cf0c1d7baa6df105e3",
+  "route chatelet 08:00 current off=metro cell=3804": "4f677e84f7f30d21fd404f6c662cf563cab401df939f232926a771adb664acea",
+  "route chatelet 08:00 current-stepfree off= cell=202483": "1c8445b6865c33790078649ed465a54ad7a3311e9ee1da6801b0c692263aea33",
+  "route chatelet 08:00 current-stepfree off= cell=299475": "891a34aa8a53d097096a13ef8bbb8f7f261672b23c188e9eecbd3ee3a4d7d62b",
+  "route chatelet 08:00 current-stepfree off= cell=3977": "5852236a21c0b93d837093be4a7362b5522dea2b199fefc060bcce2981af312d",
+  "route creteil 17:30 current off= cell=12836": "015ee2effe7d73ec026ed4676210b188eb8093ad4afca83151b6a6ee6738592d",
+  "route creteil 17:30 current off= cell=190683": "de0125569e36a8532059287312d528fe4af36eb0c21dc9e129946a8d93a41d5d",
+  "route creteil 17:30 current off= cell=301307": "c9b2d134c2e3d315e58f506d1dedd918d5afeb3f142996c38cff713aa3ca8244",
+  "route creteil 23:00 gpe2031 off= cell=203835": "250367ab440d4489f9d98467ec6c5a9632c56370f5f78deba60d5db40c4ae600",
+  "route creteil 23:00 gpe2031 off= cell=290308": "9aa382e9cdf7a6cc0bea18e25c6d7a4876826ca9fa5ed880a461e040a022f3ec",
+  "route creteil 23:00 gpe2031 off= cell=79571": "4334763dc7a17a9ae0d00f1d3503daebdb5ab5cc704a2a6d4ebf8d3ca46f95ca",
+  "route forest 08:00 current off= cell=112749": "a3811059a204540a5fbdb19ffcf73715bf3a31292d67263745f34222fe0a6f0a",
+  "route forest 08:00 current off= cell=221": "bbc86163f3604541b28c5491d3ce2d6c954b2f58c6a864989aad73336b67da9a",
+  "route forest 08:00 current off= cell=255353": "ff1348c823dde571f1e12089c0d0a8c71748610a42e2b364ceaf8936b8f030c4",
+  "route noisy 08:00 gpe2031 off= cell=202985": "a29d67664e13482fd6f469a1ad40be068cb3a9c34d331e3e49afc5aed2f89cf7",
+  "route noisy 08:00 gpe2031 off= cell=298044": "a2ddb64167d7d699b69631da1156210ee5142cdefcc781824e52acaeeed1457c",
+  "route noisy 08:00 gpe2031 off= cell=30412": "7a84dab89ece2b4f5bb5c4e3e0fd104c55e52fe283fdbf507138680e295ab41a",
+  "route noisy 08:00 gpe2031 off=rer cell=205753": "3e016081c53a46c8c02ac0d7360f35ea39e15b46da67b67ffff99fca4d3a8451",
+  "route noisy 08:00 gpe2031 off=rer cell=297276": "a7c641ed13163ba84f9bb4fd09e8abbf4f15384e349224ce5d59d2d072bdac9d",
+  "route noisy 08:00 gpe2031 off=rer cell=77144": "4f5d89505d34dde96031189c18b9950d79fd4c32375c2aa19af05ccb7c1e9b85",
+  "route rambouillet 08:00 current off= cell=193947": "dbefe8261d0214bdddc8490c544957ad8165f390571e046e86fef7081d7731af",
+  "route rambouillet 08:00 current off= cell=282312": "adf1abf22fbf6ee91cf9bfd618e776dc90de5875209563146f4cf16a4a5907f6",
+  "route rambouillet 08:00 current off= cell=88818": "3f0c2a4729de9689cdb5c498bf24eadd6bf832507bfd8df76696d3aa8b3e60ab"
+ },
+ "layers": {
+  "layer data/bus_lines.json": "6cf94e31fea6ca07999ae49d0ce4e29fb39106058858f03ba1407c6b583e532f",
+  "layer data/fill.bin": "01cac64931640373e0c9efe31a0c3100f0db1ff152d66107388a145db3a6a6bf",
+  "layer data/fill.json": "3f48cc589ce71c3351ca0d38f16ca47857508124f25b16721a9a3d01d2c4960b",
+  "layer data/index.bin": "f63b37d74cb27eab0dad890be9a1210d5408fc1adaad6aa34bdf695482b74ede",
+  "layer data/lines/current-stepfree.json": "7d09e532fc380630caac6b4b1b5174a7a9f7a308f6544bcb79eefb97b1e12306",
+  "layer data/lines/current.json": "7d09e532fc380630caac6b4b1b5174a7a9f7a308f6544bcb79eefb97b1e12306",
+  "layer data/lines/gpe2031.json": "2bf0023d74cf4c078c503dabd5dfebc9d1f8886bcea08f4001ee2f29e88f3994",
+  "layer data/markers/current-stepfree.json": "541be1c95a4afca9adff44a13b7a5ec1037ad0f9cfda71457f8ac3ac0625406d",
+  "layer data/markers/current.json": "ea04145da0e31ec5ba763f206a41f1feca31b25821ec432d7c72abc9e428ad0d",
+  "layer data/markers/gpe2031.json": "dd4cbc5eb95ba88abe5a53cd8325217cbf17c3d9029b9f7616224073f874c1e3",
+  "layer data/needed/current-stepfree.bin": "120da3acc76552ea17e3a9e198ddbe348e7bf5602ba478a485a31b21d0ca633c",
+  "layer data/needed/current-stepfree.json": "8c463be0b03b9f9ab3391bac70236103f58c33992d89a790d602e1785c4a4e95",
+  "layer data/needed/current.bin": "18d8a4b4f245108136eacc1fade4ff54033235ec3da1075be862b5dbfc68e355",
+  "layer data/needed/current.json": "1e6b4b6d361602bfec72cd7b438537afdfe617cb930163a04fbbbb08ead03919",
+  "layer data/needed/gpe2031.bin": "f306d1390484c18bcaa41ad70937cdf8d89243547423a493510805196caf1b0c",
+  "layer data/needed/gpe2031.json": "0970c3d69033b0a45ef8e8269a4c87f4331079c3fa832c311d6a1d7a93645d6a",
+  "layer data/onehour/current-45min.bin": "62cf2f2b7e6e6d75d4189e199f6f356cf203b6ba9b57da000f37e0e33d7a51cf",
+  "layer data/onehour/current-45min.json": "891e731bf3984e1534fa0e4dd5a87a40d7ae799363097e4ad89163365896417c",
+  "layer data/onehour/current-75min.bin": "54ee1127bccd99defbaae564ac57a63456575850ceabc6b4dd1ff063ea6b8beb",
+  "layer data/onehour/current-75min.json": "86cf92ef15a3a7bc97c90ba86f5f518e54a703d26143352e3c63f5777dbe4a9f",
+  "layer data/onehour/current-90min.bin": "28fa55c28eb31a25ef0b73bef8c1b8c328e2dbaa5d44cac86f7b800c21d1d07f",
+  "layer data/onehour/current-90min.json": "17b0ee8817e8b346b35d9416ede7e1f1cbf7ade947b1cd682c8f34c8c6bc53f7",
+  "layer data/onehour/current-stepfree-45min.bin": "65649c483830814be0f9bfa5002a2afc1b21beb38a036dbd6344b91224fee85c",
+  "layer data/onehour/current-stepfree-45min.json": "0b9d571f9dfd7f20dd8c625695b175d47b00fd3c41c1fdbbef8f1328b2f8e1bf",
+  "layer data/onehour/current-stepfree-75min.bin": "c317e5d8e52c5e03403d6ba601f3f8a433d0e656bbfec19e71b8dad546ab01d8",
+  "layer data/onehour/current-stepfree-75min.json": "12e5e7cb0f3459faa1e64db3ebb46917e295e064a0431c08eb33f1222b180290",
+  "layer data/onehour/current-stepfree-90min.bin": "98cfe14f81780a020640ca4dab9e9213699adab5b90aa53327af3405bb97ca1c",
+  "layer data/onehour/current-stepfree-90min.json": "edcdba9cd7f27709bd9ce135fb5c5aacba3188ff2bc4cb8872ea2b71b74c9b18",
+  "layer data/onehour/current-stepfree.bin": "eb17c69295e17db5e6e41fd1953674eab156a9f3a2e2802e4ef946319ea36766",
+  "layer data/onehour/current-stepfree.json": "eac0e2b30ff307f8b6a1f39b310ec7044dbf28cfce0a9c4ba76e7c242904130b",
+  "layer data/onehour/current.bin": "ab71229027da6f0a370bf0988e15c27ea4d73c2577d2ec1a15be1376fc57b3d6",
+  "layer data/onehour/current.json": "68ccd4ae8de748a781302c698574240844d14c58b7041548188bd381d81c0694",
+  "layer data/onehour/gpe2031-45min.bin": "22d930834863cf3b91ee4366955ca15470067c732bb27c378537df17b9cc544b",
+  "layer data/onehour/gpe2031-45min.json": "9ae8a547922ad9bedd91fd051269707b8e81865c9cd179171e780c9044e659c0",
+  "layer data/onehour/gpe2031-75min.bin": "c9627b3df7dff0f3675d2bdc31d4fce6ae4b9bb0491134bb6abec8ed7dac0ec2",
+  "layer data/onehour/gpe2031-75min.json": "19d0070f9237fe260c6850af27c04f4c730f1084611be2f35f40f8763061475b",
+  "layer data/onehour/gpe2031-90min.bin": "b3f449a0f2267bdc9107eefb6d9a6b0c177c3dab0f934252f1367b7ca1566137",
+  "layer data/onehour/gpe2031-90min.json": "046719abc5e7120daeb08083460199b09d870466a138ce7be70555c2c6437c14",
+  "layer data/onehour/gpe2031.bin": "2c99cec68b8ebde4f540829e2ff1c47ac51db247ecee488f778f210924e2d7a5",
+  "layer data/onehour/gpe2031.json": "c88567f5ff31bdb6e9962896e1ffaa439bb0fd2d74945c988c6aecdb4ee354e9",
+  "layer data/reach/current-stepfree.bin": "9bec43700ed4ce82ff3cc8fd20928aa592cc3e6e97781a733b75ec941a37db18",
+  "layer data/reach/current-stepfree.json": "5e1bcdd33887a1ad1112d486799cd244cbfdc4f8b339a3c7f91a4b00ce9c0ceb",
+  "layer data/reach/current.bin": "5d9dbb69741bdd47c3d55e3a6472281448f4a4015a0b104c50d7b4ac4fe82481",
+  "layer data/reach/current.json": "dda4cdb8bd639935cabdb039f0213c8d126afaa4ed1879d1dc372ec8fd13a2fc",
+  "layer data/reach/gpe2031.bin": "3b546030625e48f0a437dd57d6a2bdc00653e5b68920cdcae677e0aaadefcbe8",
+  "layer data/reach/gpe2031.json": "40e16baa06722fb2c658bf45653bc2be82e54bbccfa4730c7b89ba0668e5797e",
+  "layer data/weights.bin": "d498af421b491a026eeeb79fc3810a567e03ee5fa171cd7bf3ddab1091e7871e",
+  "page": "8ead337250eeb97b919cdee45eb9057d279ea8213b65de8ae443e86b35c55a7e"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "name": "access/current",
+ "headline": {
+  "network": "8bacfd204a0cd7bf",
+  "cells": 79722,
+  "residents": 11837816,
+  "residents_30min_median": 115709,
+  "residents_30min_mean": 243373,
+  "jobs_30min_median": 43130,
+  "jobs_30min_mean": 204671,
+  "residents_45min_median": 481934,
+  "residents_45min_mean": 959120,
+  "jobs_45min_median": 240601,
+  "jobs_45min_mean": 791087,
+  "residents_60min_median": 1926668,
+  "residents_60min_mean": 2422531,
+  "jobs_60min_median": 1596900,
+  "jobs_60min_mean": 1746038
+ },
+ "tables": {},
+ "stamp": {
+  "script": "access_summary.py",
+  "argv": [
+   "--scenario",
+   "current"
+  ],
+  "scenario": "current",
+  "commit": "c728ce4-dirty",
+  "time": "2026-12-18T00:36:24",
+  "matrix": "ac0d644cea6e7a6e"
+ }
+}

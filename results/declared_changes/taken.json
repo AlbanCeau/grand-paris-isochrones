@@ -1,0 +1,4039 @@
+{
+ "name": "declared_changes/taken",
+ "headline": {
+  "day": "2027-01-05",
+  "times": [
+   "08:00",
+   "12:00",
+   "18:00"
+  ],
+  "declared_pairs": 193289,
+  "between_stations": 99047,
+  "between_rail_stops": 575,
+  "tested": 391,
+  "untestable": 184,
+  "untestable_why": {
+   "only trips back into its stations": 141,
+   "second stop never left": 21,
+   "first stop never arrived at": 22
+  },
+  "trips": 801,
+  "routed": 2403,
+  "taken_changes": 131,
+  "taken_share": 0.335,
+  "station_pairs_tested": 120,
+  "station_pairs_taken": 59,
+  "taken_trips": 750,
+  "trip_outcomes": {
+   "one ride": 966,
+   "taken": 750,
+   "changes elsewhere": 621,
+   "other change between the same stations": 33,
+   "unreached": 33
+  },
+  "taken_feed_s_median": 342.0,
+  "tested_feed_s_median": 321.0,
+  "cs1_changes": 9,
+  "cs1_trips": 108,
+  "cs1_taken_trips": 14,
+  "cs1_taken_line_pairs": {
+   "C>7": 8,
+   "B>7": 6
+  },
+  "cs1_against_trips": 14,
+  "cs1_allowed_pairs_taken": [],
+  "cs1_back_taken_trips": 10,
+  "cs1_back_trips": 108,
+  "cs1_back_outcomes": {
+   "changes elsewhere": 53,
+   "one ride": 45,
+   "taken": 10
+  },
+  "cs1_outcomes": {
+   "changes elsewhere": 56,
+   "one ride": 38,
+   "taken": 14
+  },
+  "cs1_instead_changes": {
+   "": 38,
+   "Saint-Michel Notre-Dame": 16,
+   "Châtelet - Les Halles>Châtelet": 12,
+   "Saint-Michel Notre-Dame | Châtelet - Les Halles>Châtelet": 10,
+   "Saint-Michel Notre-Dame | Châtelet - Les Halles": 5,
+   "Châtelet - Les Halles": 3,
+   "Jussieu": 3,
+   "Palais Royal - Musée du Louvre": 2,
+   "Bastille": 2,
+   "Châtelet": 1,
+   "Pyramides": 1,
+   "Bibliothèque François Mitterrand": 1
+  },
+  "cs1_rides_when_taken": {
+   "C > 7": 8,
+   "B > 7": 6
+  },
+  "instead": {
+   "changes elsewhere": 621,
+   "one ride": 966,
+   "other change between the same stations": 33,
+   "unreached": 33
+  }
+ },
+ "tables": {
+  "taken": [
+   {
+    "a_name": "Aéroport d'Orly",
+    "in_line": "T7",
+    "b_name": "Aéroport d'Orly",
+    "out_line": "14",
+    "taken": 2,
+    "trips": 3,
+    "feed_s": 900,
+    "idfm_s": 900,
+    "network_s": 900.0,
+    "crow_m": 434,
+    "taken_by_time": {
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "T7>14": 2
+    },
+    "a_id": "IDFM:29894",
+    "b_id": "IDFM:490917"
+   },
+   {
+    "a_name": "Aéroport d'Orly",
+    "in_line": "14",
+    "b_name": "Aéroport d'Orly",
+    "out_line": "T7",
+    "taken": 2,
+    "trips": 3,
+    "feed_s": 900,
+    "idfm_s": 900,
+    "network_s": 900.0,
+    "crow_m": 450,
+    "taken_by_time": {
+     "08:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "14>T7": 2
+    },
+    "a_id": "IDFM:490908",
+    "b_id": "IDFM:35927"
+   },
+   {
+    "a_name": "Aéroport d'Orly",
+    "in_line": "T7",
+    "b_name": "Aéroport d'Orly",
+    "out_line": "14",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 900,
+    "idfm_s": 900,
+    "network_s": 900.0,
+    "crow_m": 443,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "T7>14": 6
+    },
+    "a_id": "IDFM:35927",
+    "b_id": "IDFM:490917"
+   },
+   {
+    "a_name": "Aéroport d'Orly",
+    "in_line": "14",
+    "b_name": "Aéroport d'Orly",
+    "out_line": "T7",
+    "taken": 4,
+    "trips": 6,
+    "feed_s": 900,
+    "idfm_s": 900,
+    "network_s": 900.0,
+    "crow_m": 440,
+    "taken_by_time": {
+     "08:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "14>T7": 4
+    },
+    "a_id": "IDFM:490908",
+    "b_id": "IDFM:29894"
+   },
+   {
+    "a_name": "Boulogne Pont de Saint-Cloud",
+    "in_line": "10",
+    "b_name": "Parc de Saint-Cloud",
+    "out_line": "T2",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 780,
+    "idfm_s": 780,
+    "network_s": 780.0,
+    "crow_m": 550,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "10>T2": 3
+    },
+    "a_id": "IDFM:21989",
+    "b_id": "IDFM:25643"
+   },
+   {
+    "a_name": "Parc de Saint-Cloud",
+    "in_line": "T2",
+    "b_name": "Boulogne Pont de Saint-Cloud",
+    "out_line": "10",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 780,
+    "idfm_s": 780,
+    "network_s": 780.0,
+    "crow_m": 562,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "T2>10": 3
+    },
+    "a_id": "IDFM:25644",
+    "b_id": "IDFM:463136"
+   },
+   {
+    "a_name": "Parc de Saint-Cloud",
+    "in_line": "T2",
+    "b_name": "Boulogne Pont de Saint-Cloud",
+    "out_line": "10",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 780,
+    "idfm_s": 780,
+    "network_s": 780.0,
+    "crow_m": 555,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "T2>10": 3
+    },
+    "a_id": "IDFM:25643",
+    "b_id": "IDFM:463136"
+   },
+   {
+    "a_name": "Boulogne Pont de Saint-Cloud",
+    "in_line": "10",
+    "b_name": "Parc de Saint-Cloud",
+    "out_line": "T2",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 780,
+    "idfm_s": 780,
+    "network_s": 780.0,
+    "crow_m": 557,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "10>T2": 3
+    },
+    "a_id": "IDFM:21989",
+    "b_id": "IDFM:25644"
+   },
+   {
+    "a_name": "La Belle Epine",
+    "in_line": "T7",
+    "b_name": "Chevilly-Larue (Marché International)",
+    "out_line": "14",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 660,
+    "idfm_s": 660,
+    "network_s": 660.0,
+    "crow_m": 268,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "T7>14": 3
+    },
+    "a_id": "IDFM:35941",
+    "b_id": "IDFM:490851"
+   },
+   {
+    "a_name": "Chevilly-Larue (Marché International)",
+    "in_line": "14",
+    "b_name": "La Belle Epine",
+    "out_line": "T7",
+    "taken": 2,
+    "trips": 3,
+    "feed_s": 660,
+    "idfm_s": 660,
+    "network_s": 660.0,
+    "crow_m": 264,
+    "taken_by_time": {
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "14>T7": 2
+    },
+    "a_id": "IDFM:490851",
+    "b_id": "IDFM:35937"
+   },
+   {
+    "a_name": "Châtelet - Les Halles",
+    "in_line": "A/B/D",
+    "b_name": "Châtelet",
+    "out_line": "7",
+    "taken": 1,
+    "trips": 12,
+    "feed_s": 649,
+    "idfm_s": 600,
+    "network_s": 649.0,
+    "crow_m": 543,
+    "taken_by_time": {
+     "18:00": 1
+    },
+    "line_pairs": {
+     "B/D>7": 1
+    },
+    "a_id": "IDFM:monomodalStopPlace:45102",
+    "b_id": "IDFM:22364"
+   },
+   {
+    "a_name": "Châtelet - Les Halles",
+    "in_line": "A/B/D",
+    "b_name": "Châtelet",
+    "out_line": "7",
+    "taken": 1,
+    "trips": 12,
+    "feed_s": 647,
+    "idfm_s": 600,
+    "network_s": 647.0,
+    "crow_m": 544,
+    "taken_by_time": {
+     "12:00": 1
+    },
+    "line_pairs": {
+     "B/D>7": 1
+    },
+    "a_id": "IDFM:monomodalStopPlace:45102",
+    "b_id": "IDFM:463060"
+   },
+   {
+    "a_name": "Pantin",
+    "in_line": "E",
+    "b_name": "Ella Fitzgerald",
+    "out_line": "T3b",
+    "taken": 1,
+    "trips": 6,
+    "feed_s": 604,
+    "idfm_s": 604,
+    "network_s": 604.0,
+    "crow_m": 439,
+    "taken_by_time": {
+     "18:00": 1
+    },
+    "line_pairs": {
+     "E>T3b": 1
+    },
+    "a_id": "IDFM:monomodalStopPlace:43176",
+    "b_id": "IDFM:24398"
+   },
+   {
+    "a_name": "Pantin",
+    "in_line": "E",
+    "b_name": "Ella Fitzgerald",
+    "out_line": "T3b",
+    "taken": 4,
+    "trips": 6,
+    "feed_s": 603,
+    "idfm_s": 603,
+    "network_s": 603.0,
+    "crow_m": 441,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "E>T3b": 4
+    },
+    "a_id": "IDFM:monomodalStopPlace:43176",
+    "b_id": "IDFM:24417"
+   },
+   {
+    "a_name": "Ella Fitzgerald",
+    "in_line": "T3b",
+    "b_name": "Pantin",
+    "out_line": "E",
+    "taken": 2,
+    "trips": 9,
+    "feed_s": 601,
+    "idfm_s": 601,
+    "network_s": 601.0,
+    "crow_m": 441,
+    "taken_by_time": {
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "T3b>E": 2
+    },
+    "a_id": "IDFM:24417",
+    "b_id": "IDFM:monomodalStopPlace:43176"
+   },
+   {
+    "a_name": "Musée de Sèvres",
+    "in_line": "T2",
+    "b_name": "Pont de Sèvres",
+    "out_line": "9",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 600,
+    "idfm_s": 600,
+    "network_s": 600.0,
+    "crow_m": 384,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "T2>9": 3
+    },
+    "a_id": "IDFM:23444",
+    "b_id": "IDFM:21938"
+   },
+   {
+    "a_name": "Choisy-le-Roi",
+    "in_line": "C",
+    "b_name": "Rouget de Lisle",
+    "out_line": "T9",
+    "taken": 13,
+    "trips": 15,
+    "feed_s": 600,
+    "idfm_s": 600,
+    "network_s": 600.0,
+    "crow_m": 396,
+    "taken_by_time": {
+     "08:00": 4,
+     "12:00": 4,
+     "18:00": 5
+    },
+    "line_pairs": {
+     "C>T9": 13
+    },
+    "a_id": "IDFM:monomodalStopPlace:43110",
+    "b_id": "IDFM:478986"
+   },
+   {
+    "a_name": "Choisy-le-Roi",
+    "in_line": "C",
+    "b_name": "Rouget de Lisle",
+    "out_line": "T9",
+    "taken": 12,
+    "trips": 15,
+    "feed_s": 600,
+    "idfm_s": 600,
+    "network_s": 600.0,
+    "crow_m": 405,
+    "taken_by_time": {
+     "08:00": 4,
+     "12:00": 4,
+     "18:00": 4
+    },
+    "line_pairs": {
+     "C>T9": 12
+    },
+    "a_id": "IDFM:monomodalStopPlace:43110",
+    "b_id": "IDFM:478978"
+   },
+   {
+    "a_name": "Rouget de Lisle",
+    "in_line": "T9",
+    "b_name": "Choisy-le-Roi",
+    "out_line": "C",
+    "taken": 15,
+    "trips": 18,
+    "feed_s": 600,
+    "idfm_s": 600,
+    "network_s": 600.0,
+    "crow_m": 405,
+    "taken_by_time": {
+     "08:00": 5,
+     "12:00": 5,
+     "18:00": 5
+    },
+    "line_pairs": {
+     "T9>C": 15
+    },
+    "a_id": "IDFM:478978",
+    "b_id": "IDFM:monomodalStopPlace:43110"
+   },
+   {
+    "a_name": "Pont de Sèvres",
+    "in_line": "9",
+    "b_name": "Musée de Sèvres",
+    "out_line": "T2",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 600,
+    "idfm_s": 600,
+    "network_s": 600.0,
+    "crow_m": 383,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "9>T2": 3
+    },
+    "a_id": "IDFM:463233",
+    "b_id": "IDFM:23444"
+   },
+   {
+    "a_name": "Musée de Sèvres",
+    "in_line": "T2",
+    "b_name": "Pont de Sèvres",
+    "out_line": "9",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 600,
+    "idfm_s": 600,
+    "network_s": 600.0,
+    "crow_m": 396,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "T2>9": 3
+    },
+    "a_id": "IDFM:22302",
+    "b_id": "IDFM:21938"
+   },
+   {
+    "a_name": "Pont de Sèvres",
+    "in_line": "9",
+    "b_name": "Musée de Sèvres",
+    "out_line": "T2",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 600,
+    "idfm_s": 600,
+    "network_s": 600.0,
+    "crow_m": 394,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "9>T2": 3
+    },
+    "a_id": "IDFM:463233",
+    "b_id": "IDFM:22302"
+   },
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "B/C",
+    "b_name": "Châtelet",
+    "out_line": "7",
+    "taken": 7,
+    "trips": 12,
+    "feed_s": 579,
+    "idfm_s": 900,
+    "network_s": 579.0,
+    "crow_m": 492,
+    "taken_by_time": {
+     "08:00": 3,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "C>7": 4,
+     "B>7": 3
+    },
+    "a_id": "IDFM:monomodalStopPlace:44877",
+    "b_id": "IDFM:463060"
+   },
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "B/C",
+    "b_name": "Châtelet",
+    "out_line": "7",
+    "taken": 7,
+    "trips": 12,
+    "feed_s": 579,
+    "idfm_s": 900,
+    "network_s": 579.0,
+    "crow_m": 497,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 3
+    },
+    "line_pairs": {
+     "C>7": 4,
+     "B>7": 3
+    },
+    "a_id": "IDFM:monomodalStopPlace:44877",
+    "b_id": "IDFM:22364"
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "7",
+    "b_name": "Châtelet - Les Halles",
+    "out_line": "A/B/D",
+    "taken": 2,
+    "trips": 12,
+    "feed_s": 552,
+    "idfm_s": 600,
+    "network_s": 606.9,
+    "crow_m": 543,
+    "taken_by_time": {
+     "08:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "7>A": 2
+    },
+    "a_id": "IDFM:22364",
+    "b_id": "IDFM:monomodalStopPlace:45102"
+   },
+   {
+    "a_name": "Stade de France Saint-Denis",
+    "in_line": "D",
+    "b_name": "Saint-Denis - Pleyel",
+    "out_line": "14",
+    "taken": 5,
+    "trips": 6,
+    "feed_s": 544,
+    "idfm_s": 960,
+    "network_s": 544.0,
+    "crow_m": 340,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "D>14": 5
+    },
+    "a_id": "IDFM:monomodalStopPlace:43204",
+    "b_id": "IDFM:490774"
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "7",
+    "b_name": "Saint-Michel Notre-Dame",
+    "out_line": "B/C",
+    "taken": 1,
+    "trips": 12,
+    "feed_s": 509,
+    "idfm_s": 900,
+    "network_s": 509.0,
+    "crow_m": 492,
+    "taken_by_time": {
+     "18:00": 1
+    },
+    "line_pairs": {
+     "7>B": 1
+    },
+    "a_id": "IDFM:463060",
+    "b_id": "IDFM:monomodalStopPlace:44877"
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "7",
+    "b_name": "Saint-Michel Notre-Dame",
+    "out_line": "B/C",
+    "taken": 9,
+    "trips": 12,
+    "feed_s": 509,
+    "idfm_s": 900,
+    "network_s": 509.0,
+    "crow_m": 497,
+    "taken_by_time": {
+     "08:00": 3,
+     "12:00": 3,
+     "18:00": 3
+    },
+    "line_pairs": {
+     "7>B": 6,
+     "7>C": 3
+    },
+    "a_id": "IDFM:22364",
+    "b_id": "IDFM:monomodalStopPlace:44877"
+   },
+   {
+    "a_name": "Maison Blanche",
+    "in_line": "14",
+    "b_name": "Porte d'Italie",
+    "out_line": "T3a",
+    "taken": 1,
+    "trips": 3,
+    "feed_s": 469,
+    "idfm_s": 469,
+    "network_s": 469.0,
+    "crow_m": 275,
+    "taken_by_time": {
+     "18:00": 1
+    },
+    "line_pairs": {
+     "14>T3a": 1
+    },
+    "a_id": "IDFM:490841",
+    "b_id": "IDFM:24117"
+   },
+   {
+    "a_name": "Maison Blanche",
+    "in_line": "14",
+    "b_name": "Porte d'Italie",
+    "out_line": "T3a",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 468,
+    "idfm_s": 468,
+    "network_s": 468.0,
+    "crow_m": 273,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "14>T3a": 3
+    },
+    "a_id": "IDFM:490848",
+    "b_id": "IDFM:24117"
+   },
+   {
+    "a_name": "Saint-Denis - Pleyel",
+    "in_line": "14",
+    "b_name": "Stade de France Saint-Denis",
+    "out_line": "D",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 465,
+    "idfm_s": 960,
+    "network_s": 465.0,
+    "crow_m": 335,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "14>D": 6
+    },
+    "a_id": "IDFM:490794",
+    "b_id": "IDFM:monomodalStopPlace:43204"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Gare Saint-Lazare",
+    "out_line": "J/L/TER",
+    "taken": 33,
+    "trips": 54,
+    "feed_s": 457,
+    "idfm_s": 480,
+    "network_s": 457.0,
+    "crow_m": 413,
+    "taken_by_time": {
+     "08:00": 10,
+     "12:00": 12,
+     "18:00": 11
+    },
+    "line_pairs": {
+     "E>J": 15,
+     "E>TER": 10,
+     "E>J/TER": 6,
+     "E>L": 2
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:monomodalStopPlace:58566"
+   },
+   {
+    "a_name": "Musée d'Orsay",
+    "in_line": "C",
+    "b_name": "Solférino",
+    "out_line": "12",
+    "taken": 2,
+    "trips": 6,
+    "feed_s": 440,
+    "idfm_s": 540,
+    "network_s": 440.0,
+    "crow_m": 330,
+    "taken_by_time": {
+     "08:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "C>12": 2
+    },
+    "a_id": "IDFM:monomodalStopPlace:45705",
+    "b_id": "IDFM:463311"
+   },
+   {
+    "a_name": "Musée d'Orsay",
+    "in_line": "C",
+    "b_name": "Solférino",
+    "out_line": "12",
+    "taken": 5,
+    "trips": 6,
+    "feed_s": 440,
+    "idfm_s": 540,
+    "network_s": 440.0,
+    "crow_m": 327,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "C>12": 5
+    },
+    "a_id": "IDFM:monomodalStopPlace:45705",
+    "b_id": "IDFM:22045"
+   },
+   {
+    "a_name": "Gare Saint-Lazare",
+    "in_line": "J/L/TER",
+    "b_name": "Haussmann Saint-Lazare",
+    "out_line": "E",
+    "taken": 22,
+    "trips": 54,
+    "feed_s": 438,
+    "idfm_s": 480,
+    "network_s": 438.0,
+    "crow_m": 413,
+    "taken_by_time": {
+     "08:00": 10,
+     "12:00": 4,
+     "18:00": 8
+    },
+    "line_pairs": {
+     "J>E": 8,
+     "TER>E": 6,
+     "J/TER>E": 4,
+     "L>E": 4
+    },
+    "a_id": "IDFM:monomodalStopPlace:58566",
+    "b_id": "IDFM:monomodalStopPlace:58718"
+   },
+   {
+    "a_name": "La Garenne-Colombes",
+    "in_line": "L",
+    "b_name": "Charlebourg",
+    "out_line": "T2",
+    "taken": 5,
+    "trips": 6,
+    "feed_s": 437,
+    "idfm_s": 437,
+    "network_s": 437.0,
+    "crow_m": 249,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "L>T2": 5
+    },
+    "a_id": "IDFM:monomodalStopPlace:47412",
+    "b_id": "IDFM:23437"
+   },
+   {
+    "a_name": "Gare du Nord",
+    "in_line": "B/D/H/K/TER",
+    "b_name": "Magenta",
+    "out_line": "E",
+    "taken": 79,
+    "trips": 99,
+    "feed_s": 436,
+    "idfm_s": 360,
+    "network_s": 436.0,
+    "crow_m": 222,
+    "taken_by_time": {
+     "08:00": 25,
+     "12:00": 26,
+     "18:00": 28
+    },
+    "line_pairs": {
+     "TER>E": 27,
+     "H>E": 24,
+     "B/K>E": 9,
+     "B>E": 9,
+     "D>E": 7,
+     "B/D>E": 3
+    },
+    "a_id": "IDFM:monomodalStopPlace:462394",
+    "b_id": "IDFM:monomodalStopPlace:58572"
+   },
+   {
+    "a_name": "Châtelet - Les Halles",
+    "in_line": "A/B/D",
+    "b_name": "Châtelet",
+    "out_line": "1",
+    "taken": 7,
+    "trips": 12,
+    "feed_s": 434,
+    "idfm_s": 420,
+    "network_s": 434.0,
+    "crow_m": 358,
+    "taken_by_time": {
+     "08:00": 3,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "A>1": 3,
+     "B/D>1": 3,
+     "A/D>1": 1
+    },
+    "a_id": "IDFM:monomodalStopPlace:45102",
+    "b_id": "IDFM:22087"
+   },
+   {
+    "a_name": "Châtelet - Les Halles",
+    "in_line": "A/B/D",
+    "b_name": "Châtelet",
+    "out_line": "1",
+    "taken": 9,
+    "trips": 12,
+    "feed_s": 432,
+    "idfm_s": 420,
+    "network_s": 432.0,
+    "crow_m": 355,
+    "taken_by_time": {
+     "08:00": 3,
+     "12:00": 3,
+     "18:00": 3
+    },
+    "line_pairs": {
+     "A>1": 3,
+     "B/D>1": 3,
+     "A/D>1": 3
+    },
+    "a_id": "IDFM:monomodalStopPlace:45102",
+    "b_id": "IDFM:463160"
+   },
+   {
+    "a_name": "La Garenne-Colombes",
+    "in_line": "L",
+    "b_name": "Charlebourg",
+    "out_line": "T2",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 426,
+    "idfm_s": 426,
+    "network_s": 426.0,
+    "crow_m": 240,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "L>T2": 6
+    },
+    "a_id": "IDFM:monomodalStopPlace:47412",
+    "b_id": "IDFM:23436"
+   },
+   {
+    "a_name": "Charlebourg",
+    "in_line": "T2",
+    "b_name": "La Garenne-Colombes",
+    "out_line": "L",
+    "taken": 2,
+    "trips": 6,
+    "feed_s": 426,
+    "idfm_s": 426,
+    "network_s": 426.0,
+    "crow_m": 240,
+    "taken_by_time": {
+     "08:00": 2
+    },
+    "line_pairs": {
+     "T2>L": 2
+    },
+    "a_id": "IDFM:23436",
+    "b_id": "IDFM:monomodalStopPlace:47412"
+   },
+   {
+    "a_name": "Vincennes",
+    "in_line": "A",
+    "b_name": "Bérault",
+    "out_line": "1",
+    "taken": 6,
+    "trips": 9,
+    "feed_s": 425,
+    "idfm_s": 720,
+    "network_s": 425.0,
+    "crow_m": 338,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "A>1": 6
+    },
+    "a_id": "IDFM:monomodalStopPlace:43224",
+    "b_id": "IDFM:22105"
+   },
+   {
+    "a_name": "Vincennes",
+    "in_line": "A",
+    "b_name": "Bérault",
+    "out_line": "1",
+    "taken": 6,
+    "trips": 9,
+    "feed_s": 421,
+    "idfm_s": 720,
+    "network_s": 421.0,
+    "crow_m": 328,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "A>1": 6
+    },
+    "a_id": "IDFM:monomodalStopPlace:43224",
+    "b_id": "IDFM:463130"
+   },
+   {
+    "a_name": "Balard",
+    "in_line": "T3a",
+    "b_name": "Suzanne Lenglen",
+    "out_line": "T2",
+    "taken": 2,
+    "trips": 3,
+    "feed_s": 420,
+    "idfm_s": 420,
+    "network_s": 420.0,
+    "crow_m": 345,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1
+    },
+    "line_pairs": {
+     "T3a>T2": 2
+    },
+    "a_id": "IDFM:24108",
+    "b_id": "IDFM:22296"
+   },
+   {
+    "a_name": "Suzanne Lenglen",
+    "in_line": "T2",
+    "b_name": "Balard",
+    "out_line": "T3a",
+    "taken": 1,
+    "trips": 3,
+    "feed_s": 420,
+    "idfm_s": 420,
+    "network_s": 420.0,
+    "crow_m": 317,
+    "taken_by_time": {
+     "08:00": 1
+    },
+    "line_pairs": {
+     "T2>T3a": 1
+    },
+    "a_id": "IDFM:22295",
+    "b_id": "IDFM:24103"
+   },
+   {
+    "a_name": "Magenta",
+    "in_line": "E",
+    "b_name": "Gare du Nord",
+    "out_line": "B/D/H/K/TER",
+    "taken": 70,
+    "trips": 99,
+    "feed_s": 417,
+    "idfm_s": 360,
+    "network_s": 417.0,
+    "crow_m": 222,
+    "taken_by_time": {
+     "08:00": 27,
+     "12:00": 22,
+     "18:00": 21
+    },
+    "line_pairs": {
+     "E>TER": 26,
+     "E>H": 22,
+     "E>B": 7,
+     "E>B/K": 7,
+     "E>D": 5,
+     "E>B/D": 3
+    },
+    "a_id": "IDFM:monomodalStopPlace:58572",
+    "b_id": "IDFM:monomodalStopPlace:462394"
+   },
+   {
+    "a_name": "Auber",
+    "in_line": "A",
+    "b_name": "Opéra",
+    "out_line": "7",
+    "taken": 2,
+    "trips": 6,
+    "feed_s": 416,
+    "idfm_s": 420,
+    "network_s": 416.0,
+    "crow_m": 330,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1
+    },
+    "line_pairs": {
+     "A>7": 2
+    },
+    "a_id": "IDFM:monomodalStopPlace:45873",
+    "b_id": "IDFM:22381"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Saint-Lazare",
+    "out_line": "14",
+    "taken": 2,
+    "trips": 6,
+    "feed_s": 410,
+    "idfm_s": 420,
+    "network_s": 410.0,
+    "crow_m": 334,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1
+    },
+    "line_pairs": {
+     "E>14": 2
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:462972"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Saint-Lazare",
+    "out_line": "14",
+    "taken": 4,
+    "trips": 6,
+    "feed_s": 407,
+    "idfm_s": 420,
+    "network_s": 407.0,
+    "crow_m": 328,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "E>14": 4
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:21962"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Saint-Lazare",
+    "out_line": "3",
+    "taken": 2,
+    "trips": 6,
+    "feed_s": 406,
+    "idfm_s": 420,
+    "network_s": 406.0,
+    "crow_m": 295,
+    "taken_by_time": {
+     "08:00": 2
+    },
+    "line_pairs": {
+     "E>3": 2
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:21963"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Saint-Lazare",
+    "out_line": "3",
+    "taken": 5,
+    "trips": 6,
+    "feed_s": 406,
+    "idfm_s": 420,
+    "network_s": 406.0,
+    "crow_m": 304,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "E>3": 5
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:462971"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Auber",
+    "out_line": "A",
+    "taken": 4,
+    "trips": 12,
+    "feed_s": 401,
+    "idfm_s": 420,
+    "network_s": 401.0,
+    "crow_m": 304,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "E>A": 4
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:monomodalStopPlace:45873"
+   },
+   {
+    "a_name": "Auber",
+    "in_line": "A",
+    "b_name": "Haussmann Saint-Lazare",
+    "out_line": "E",
+    "taken": 6,
+    "trips": 12,
+    "feed_s": 401,
+    "idfm_s": 420,
+    "network_s": 401.0,
+    "crow_m": 304,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 3,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "A>E": 6
+    },
+    "a_id": "IDFM:monomodalStopPlace:45873",
+    "b_id": "IDFM:monomodalStopPlace:58718"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Havre-Caumartin",
+    "out_line": "3",
+    "taken": 4,
+    "trips": 6,
+    "feed_s": 393,
+    "idfm_s": 348,
+    "network_s": 393.0,
+    "crow_m": 180,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "E>3": 4
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:463189"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Havre-Caumartin",
+    "out_line": "3",
+    "taken": 3,
+    "trips": 6,
+    "feed_s": 393,
+    "idfm_s": 363,
+    "network_s": 393.0,
+    "crow_m": 191,
+    "taken_by_time": {
+     "08:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "E>3": 3
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:21906"
+   },
+   {
+    "a_name": "Duroc",
+    "in_line": "10",
+    "b_name": "Falguière",
+    "out_line": "12",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 368,
+    "idfm_s": 492,
+    "network_s": 368.0,
+    "crow_m": 274,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "10>12": 3
+    },
+    "a_id": "IDFM:21970",
+    "b_id": "IDFM:463173"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Saint-Lazare",
+    "out_line": "13",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 367,
+    "idfm_s": 420,
+    "network_s": 367.0,
+    "crow_m": 295,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "E>13": 6
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:22218"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Saint-Lazare",
+    "out_line": "13",
+    "taken": 5,
+    "trips": 6,
+    "feed_s": 365,
+    "idfm_s": 420,
+    "network_s": 365.0,
+    "crow_m": 296,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "E>13": 5
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:462970"
+   },
+   {
+    "a_name": "Auber",
+    "in_line": "A",
+    "b_name": "Opéra",
+    "out_line": "8",
+    "taken": 3,
+    "trips": 6,
+    "feed_s": 360,
+    "idfm_s": 360,
+    "network_s": 360.0,
+    "crow_m": 266,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 1
+    },
+    "line_pairs": {
+     "A>8": 3
+    },
+    "a_id": "IDFM:monomodalStopPlace:45873",
+    "b_id": "IDFM:22195"
+   },
+   {
+    "a_name": "Auber",
+    "in_line": "A",
+    "b_name": "Opéra",
+    "out_line": "8",
+    "taken": 3,
+    "trips": 6,
+    "feed_s": 360,
+    "idfm_s": 360,
+    "network_s": 360.0,
+    "crow_m": 258,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "A>8": 3
+    },
+    "a_id": "IDFM:monomodalStopPlace:45873",
+    "b_id": "IDFM:463244"
+   },
+   {
+    "a_name": "Saint-Lazare",
+    "in_line": "14",
+    "b_name": "Haussmann Saint-Lazare",
+    "out_line": "E",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 355,
+    "idfm_s": 420,
+    "network_s": 358.8,
+    "crow_m": 334,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "14>E": 6
+    },
+    "a_id": "IDFM:462972",
+    "b_id": "IDFM:monomodalStopPlace:58718"
+   },
+   {
+    "a_name": "Bérault",
+    "in_line": "1",
+    "b_name": "Vincennes",
+    "out_line": "A",
+    "taken": 5,
+    "trips": 9,
+    "feed_s": 354,
+    "idfm_s": 720,
+    "network_s": 376.8,
+    "crow_m": 338,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "1>A": 5
+    },
+    "a_id": "IDFM:22105",
+    "b_id": "IDFM:monomodalStopPlace:43224"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Havre-Caumartin",
+    "out_line": "9",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 351,
+    "idfm_s": 540,
+    "network_s": 351.0,
+    "crow_m": 155,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "E>9": 6
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:463188"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Havre-Caumartin",
+    "out_line": "9",
+    "taken": 4,
+    "trips": 6,
+    "feed_s": 351,
+    "idfm_s": 540,
+    "network_s": 351.0,
+    "crow_m": 165,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 2,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "E>9": 4
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:21926"
+   },
+   {
+    "a_name": "La Chapelle",
+    "in_line": "2",
+    "b_name": "Gare du Nord",
+    "out_line": "B/D/H/K/TER",
+    "taken": 31,
+    "trips": 33,
+    "feed_s": 347,
+    "idfm_s": 480,
+    "network_s": 484.0,
+    "crow_m": 362,
+    "taken_by_time": {
+     "08:00": 10,
+     "12:00": 10,
+     "18:00": 11
+    },
+    "line_pairs": {
+     "2>TER": 10,
+     "2>H": 9,
+     "2>B": 3,
+     "2>B/D": 3,
+     "2>D": 3,
+     "2>B/K": 3
+    },
+    "a_id": "IDFM:462982",
+    "b_id": "IDFM:monomodalStopPlace:462394"
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "1",
+    "b_name": "Châtelet - Les Halles",
+    "out_line": "A/B/D",
+    "taken": 5,
+    "trips": 12,
+    "feed_s": 342,
+    "idfm_s": 420,
+    "network_s": 426.7,
+    "crow_m": 355,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "1>B/D": 3,
+     "1>A": 2
+    },
+    "a_id": "IDFM:463160",
+    "b_id": "IDFM:monomodalStopPlace:45102"
+   },
+   {
+    "a_name": "Opéra",
+    "in_line": "7",
+    "b_name": "Auber",
+    "out_line": "A",
+    "taken": 5,
+    "trips": 6,
+    "feed_s": 339,
+    "idfm_s": 420,
+    "network_s": 339.0,
+    "crow_m": 333,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "7>A": 5
+    },
+    "a_id": "IDFM:463245",
+    "b_id": "IDFM:monomodalStopPlace:45873"
+   },
+   {
+    "a_name": "Avenue Foch",
+    "in_line": "C",
+    "b_name": "Porte Dauphine",
+    "out_line": "2",
+    "taken": 3,
+    "trips": 6,
+    "feed_s": 330,
+    "idfm_s": 360,
+    "network_s": 330.0,
+    "crow_m": 271,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "C>2": 3
+    },
+    "a_id": "IDFM:monomodalStopPlace:45437",
+    "b_id": "IDFM:22111"
+   },
+   {
+    "a_name": "Champ de Mars Tour Eiffel",
+    "in_line": "C",
+    "b_name": "Bir-Hakeim",
+    "out_line": "6",
+    "taken": 7,
+    "trips": 9,
+    "feed_s": 327,
+    "idfm_s": 494,
+    "network_s": 327.0,
+    "crow_m": 289,
+    "taken_by_time": {
+     "08:00": 3,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "C>6": 7
+    },
+    "a_id": "IDFM:monomodalStopPlace:58757",
+    "b_id": "IDFM:22179"
+   },
+   {
+    "a_name": "Saint-Lazare",
+    "in_line": "3",
+    "b_name": "Haussmann Saint-Lazare",
+    "out_line": "E",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 327,
+    "idfm_s": 420,
+    "network_s": 330.9,
+    "crow_m": 304,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "3>E": 6
+    },
+    "a_id": "IDFM:462971",
+    "b_id": "IDFM:monomodalStopPlace:58718"
+   },
+   {
+    "a_name": "Havre-Caumartin",
+    "in_line": "9",
+    "b_name": "Saint-Lazare",
+    "out_line": "13",
+    "taken": 1,
+    "trips": 3,
+    "feed_s": 321,
+    "idfm_s": 491,
+    "network_s": 321.0,
+    "crow_m": 278,
+    "taken_by_time": {
+     "08:00": 1
+    },
+    "line_pairs": {
+     "9>13": 1
+    },
+    "a_id": "IDFM:463188",
+    "b_id": "IDFM:22218"
+   },
+   {
+    "a_name": "Havre-Caumartin",
+    "in_line": "3",
+    "b_name": "Saint-Lazare",
+    "out_line": "12",
+    "taken": 2,
+    "trips": 3,
+    "feed_s": 309,
+    "idfm_s": 485,
+    "network_s": 309.0,
+    "crow_m": 231,
+    "taken_by_time": {
+     "08:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "3>12": 2
+    },
+    "a_id": "IDFM:463189",
+    "b_id": "IDFM:462969"
+   },
+   {
+    "a_name": "Saint-Lazare",
+    "in_line": "12",
+    "b_name": "Havre-Caumartin",
+    "out_line": "3",
+    "taken": 1,
+    "trips": 3,
+    "feed_s": 307,
+    "idfm_s": 497,
+    "network_s": 307.0,
+    "crow_m": 243,
+    "taken_by_time": {
+     "08:00": 1
+    },
+    "line_pairs": {
+     "12>3": 1
+    },
+    "a_id": "IDFM:21964",
+    "b_id": "IDFM:21906"
+   },
+   {
+    "a_name": "Châtelet - Les Halles",
+    "in_line": "A/B/D",
+    "b_name": "Châtelet",
+    "out_line": "4",
+    "taken": 1,
+    "trips": 12,
+    "feed_s": 305,
+    "idfm_s": 413,
+    "network_s": 305.0,
+    "crow_m": 222,
+    "taken_by_time": {
+     "08:00": 1
+    },
+    "line_pairs": {
+     "A/D>4": 1
+    },
+    "a_id": "IDFM:monomodalStopPlace:45102",
+    "b_id": "IDFM:22092"
+   },
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "B/C",
+    "b_name": "Cluny - La Sorbonne",
+    "out_line": "10",
+    "taken": 10,
+    "trips": 12,
+    "feed_s": 305,
+    "idfm_s": 420,
+    "network_s": 305.0,
+    "crow_m": 248,
+    "taken_by_time": {
+     "08:00": 4,
+     "12:00": 3,
+     "18:00": 3
+    },
+    "line_pairs": {
+     "C>10": 5,
+     "B>10": 5
+    },
+    "a_id": "IDFM:monomodalStopPlace:44877",
+    "b_id": "IDFM:462944"
+   },
+   {
+    "a_name": "Châtelet - Les Halles",
+    "in_line": "A/B/D",
+    "b_name": "Châtelet",
+    "out_line": "4",
+    "taken": 9,
+    "trips": 12,
+    "feed_s": 303,
+    "idfm_s": 415,
+    "network_s": 303.0,
+    "crow_m": 220,
+    "taken_by_time": {
+     "08:00": 3,
+     "12:00": 3,
+     "18:00": 3
+    },
+    "line_pairs": {
+     "A>4": 3,
+     "B/D>4": 3,
+     "A/D>4": 3
+    },
+    "a_id": "IDFM:monomodalStopPlace:45102",
+    "b_id": "IDFM:463158"
+   },
+   {
+    "a_name": "Abbesses",
+    "in_line": "12",
+    "b_name": "Funiculaire Gare basse",
+    "out_line": "FUN",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 300,
+    "idfm_s": 300,
+    "network_s": 300.0,
+    "crow_m": 310,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "12>FUN": 3
+    },
+    "a_id": "IDFM:463116",
+    "b_id": "IDFM:463175"
+   },
+   {
+    "a_name": "Abbesses",
+    "in_line": "12",
+    "b_name": "Funiculaire Gare basse",
+    "out_line": "FUN",
+    "taken": 2,
+    "trips": 3,
+    "feed_s": 300,
+    "idfm_s": 300,
+    "network_s": 300.0,
+    "crow_m": 312,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1
+    },
+    "line_pairs": {
+     "12>FUN": 2
+    },
+    "a_id": "IDFM:22059",
+    "b_id": "IDFM:463175"
+   },
+   {
+    "a_name": "Bibliothèque François Mitterrand",
+    "in_line": "C",
+    "b_name": "Avenue de France",
+    "out_line": "T3a",
+    "taken": 13,
+    "trips": 15,
+    "feed_s": 300,
+    "idfm_s": 300,
+    "network_s": 456.6,
+    "crow_m": 451,
+    "taken_by_time": {
+     "08:00": 5,
+     "12:00": 4,
+     "18:00": 4
+    },
+    "line_pairs": {
+     "C>T3a": 13
+    },
+    "a_id": "IDFM:monomodalStopPlace:45301",
+    "b_id": "IDFM:24123"
+   },
+   {
+    "a_name": "Havre-Caumartin",
+    "in_line": "9",
+    "b_name": "Saint-Lazare",
+    "out_line": "12",
+    "taken": 2,
+    "trips": 3,
+    "feed_s": 294,
+    "idfm_s": 461,
+    "network_s": 294.0,
+    "crow_m": 208,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1
+    },
+    "line_pairs": {
+     "9>12": 2
+    },
+    "a_id": "IDFM:463188",
+    "b_id": "IDFM:462969"
+   },
+   {
+    "a_name": "Havre-Caumartin",
+    "in_line": "9",
+    "b_name": "Saint-Lazare",
+    "out_line": "12",
+    "taken": 1,
+    "trips": 3,
+    "feed_s": 294,
+    "idfm_s": 467,
+    "network_s": 294.0,
+    "crow_m": 218,
+    "taken_by_time": {
+     "08:00": 1
+    },
+    "line_pairs": {
+     "9>12": 1
+    },
+    "a_id": "IDFM:21926",
+    "b_id": "IDFM:462969"
+   },
+   {
+    "a_name": "Auber",
+    "in_line": "A",
+    "b_name": "Havre-Caumartin",
+    "out_line": "3",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 292,
+    "idfm_s": 459,
+    "network_s": 292.0,
+    "crow_m": 203,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "A>3": 6
+    },
+    "a_id": "IDFM:monomodalStopPlace:45873",
+    "b_id": "IDFM:21906"
+   },
+   {
+    "a_name": "Porte Dauphine",
+    "in_line": "2",
+    "b_name": "Avenue Foch",
+    "out_line": "C",
+    "taken": 2,
+    "trips": 6,
+    "feed_s": 292,
+    "idfm_s": 360,
+    "network_s": 292.0,
+    "crow_m": 286,
+    "taken_by_time": {
+     "08:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "2>C": 2
+    },
+    "a_id": "IDFM:463256",
+    "b_id": "IDFM:monomodalStopPlace:45437"
+   },
+   {
+    "a_name": "Saint-Lazare",
+    "in_line": "12",
+    "b_name": "Havre-Caumartin",
+    "out_line": "9",
+    "taken": 1,
+    "trips": 3,
+    "feed_s": 292,
+    "idfm_s": 464,
+    "network_s": 292.0,
+    "crow_m": 221,
+    "taken_by_time": {
+     "18:00": 1
+    },
+    "line_pairs": {
+     "12>9": 1
+    },
+    "a_id": "IDFM:21964",
+    "b_id": "IDFM:21926"
+   },
+   {
+    "a_name": "Saint-Lazare",
+    "in_line": "12",
+    "b_name": "Havre-Caumartin",
+    "out_line": "9",
+    "taken": 1,
+    "trips": 3,
+    "feed_s": 292,
+    "idfm_s": 458,
+    "network_s": 292.0,
+    "crow_m": 211,
+    "taken_by_time": {
+     "18:00": 1
+    },
+    "line_pairs": {
+     "12>9": 1
+    },
+    "a_id": "IDFM:21964",
+    "b_id": "IDFM:463188"
+   },
+   {
+    "a_name": "Auber",
+    "in_line": "A",
+    "b_name": "Havre-Caumartin",
+    "out_line": "3",
+    "taken": 3,
+    "trips": 6,
+    "feed_s": 292,
+    "idfm_s": 448,
+    "network_s": 292.0,
+    "crow_m": 204,
+    "taken_by_time": {
+     "08:00": 2,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "A>3": 3
+    },
+    "a_id": "IDFM:monomodalStopPlace:45873",
+    "b_id": "IDFM:463189"
+   },
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "B/C",
+    "b_name": "Cluny - La Sorbonne",
+    "out_line": "10",
+    "taken": 2,
+    "trips": 12,
+    "feed_s": 290,
+    "idfm_s": 420,
+    "network_s": 299.2,
+    "crow_m": 231,
+    "taken_by_time": {
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "C>10": 1,
+     "B>10": 1
+    },
+    "a_id": "IDFM:monomodalStopPlace:44877",
+    "b_id": "IDFM:21983"
+   },
+   {
+    "a_name": "Saint-Lazare",
+    "in_line": "13",
+    "b_name": "Haussmann Saint-Lazare",
+    "out_line": "E",
+    "taken": 3,
+    "trips": 6,
+    "feed_s": 289,
+    "idfm_s": 420,
+    "network_s": 298.5,
+    "crow_m": 295,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "13>E": 3
+    },
+    "a_id": "IDFM:22218",
+    "b_id": "IDFM:monomodalStopPlace:58718"
+   },
+   {
+    "a_name": "Auber",
+    "in_line": "A",
+    "b_name": "Havre-Caumartin",
+    "out_line": "9",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 289,
+    "idfm_s": 439,
+    "network_s": 289.0,
+    "crow_m": 213,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "A>9": 6
+    },
+    "a_id": "IDFM:monomodalStopPlace:45873",
+    "b_id": "IDFM:463188"
+   },
+   {
+    "a_name": "Auber",
+    "in_line": "A",
+    "b_name": "Havre-Caumartin",
+    "out_line": "9",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 289,
+    "idfm_s": 440,
+    "network_s": 289.0,
+    "crow_m": 207,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "A>9": 6
+    },
+    "a_id": "IDFM:monomodalStopPlace:45873",
+    "b_id": "IDFM:21926"
+   },
+   {
+    "a_name": "Magenta",
+    "in_line": "E",
+    "b_name": "Gare du Nord",
+    "out_line": "4",
+    "taken": 4,
+    "trips": 9,
+    "feed_s": 287,
+    "idfm_s": 360,
+    "network_s": 287.0,
+    "crow_m": 202,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "E>4": 4
+    },
+    "a_id": "IDFM:monomodalStopPlace:58572",
+    "b_id": "IDFM:22149"
+   },
+   {
+    "a_name": "Magenta",
+    "in_line": "E",
+    "b_name": "Gare du Nord",
+    "out_line": "4",
+    "taken": 9,
+    "trips": 9,
+    "feed_s": 287,
+    "idfm_s": 360,
+    "network_s": 287.0,
+    "crow_m": 193,
+    "taken_by_time": {
+     "08:00": 3,
+     "12:00": 3,
+     "18:00": 3
+    },
+    "line_pairs": {
+     "E>4": 9
+    },
+    "a_id": "IDFM:monomodalStopPlace:58572",
+    "b_id": "IDFM:463183"
+   },
+   {
+    "a_name": "Châtelet - Les Halles",
+    "in_line": "A/B/D",
+    "b_name": "Châtelet",
+    "out_line": "14",
+    "taken": 4,
+    "trips": 12,
+    "feed_s": 285,
+    "idfm_s": 360,
+    "network_s": 296.4,
+    "crow_m": 214,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "B/D>14": 3,
+     "B>14": 1
+    },
+    "a_id": "IDFM:monomodalStopPlace:45102",
+    "b_id": "IDFM:463159"
+   },
+   {
+    "a_name": "Opéra",
+    "in_line": "8",
+    "b_name": "Auber",
+    "out_line": "A",
+    "taken": 1,
+    "trips": 6,
+    "feed_s": 282,
+    "idfm_s": 360,
+    "network_s": 282.0,
+    "crow_m": 266,
+    "taken_by_time": {
+     "12:00": 1
+    },
+    "line_pairs": {
+     "8>A": 1
+    },
+    "a_id": "IDFM:22195",
+    "b_id": "IDFM:monomodalStopPlace:45873"
+   },
+   {
+    "a_name": "Opéra",
+    "in_line": "8",
+    "b_name": "Auber",
+    "out_line": "A",
+    "taken": 5,
+    "trips": 6,
+    "feed_s": 282,
+    "idfm_s": 360,
+    "network_s": 282.0,
+    "crow_m": 258,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "8>A": 5
+    },
+    "a_id": "IDFM:463244",
+    "b_id": "IDFM:monomodalStopPlace:45873"
+   },
+   {
+    "a_name": "Avron",
+    "in_line": "2",
+    "b_name": "Buzenval",
+    "out_line": "9",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 277,
+    "idfm_s": 474,
+    "network_s": 277.0,
+    "crow_m": 230,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "2>9": 3
+    },
+    "a_id": "IDFM:463125",
+    "b_id": "IDFM:463039"
+   },
+   {
+    "a_name": "Buzenval",
+    "in_line": "9",
+    "b_name": "Avron",
+    "out_line": "2",
+    "taken": 2,
+    "trips": 3,
+    "feed_s": 276,
+    "idfm_s": 455,
+    "network_s": 276.0,
+    "crow_m": 224,
+    "taken_by_time": {
+     "08:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "9>2": 2
+    },
+    "a_id": "IDFM:25084",
+    "b_id": "IDFM:22124"
+   },
+   {
+    "a_name": "Havre-Caumartin",
+    "in_line": "9",
+    "b_name": "Haussmann Saint-Lazare",
+    "out_line": "E",
+    "taken": 1,
+    "trips": 6,
+    "feed_s": 272,
+    "idfm_s": 540,
+    "network_s": 272.0,
+    "crow_m": 165,
+    "taken_by_time": {
+     "08:00": 1
+    },
+    "line_pairs": {
+     "9>E": 1
+    },
+    "a_id": "IDFM:21926",
+    "b_id": "IDFM:monomodalStopPlace:58718"
+   },
+   {
+    "a_name": "Havre-Caumartin",
+    "in_line": "9",
+    "b_name": "Haussmann Saint-Lazare",
+    "out_line": "E",
+    "taken": 1,
+    "trips": 6,
+    "feed_s": 272,
+    "idfm_s": 540,
+    "network_s": 272.0,
+    "crow_m": 155,
+    "taken_by_time": {
+     "08:00": 1
+    },
+    "line_pairs": {
+     "9>E": 1
+    },
+    "a_id": "IDFM:463188",
+    "b_id": "IDFM:monomodalStopPlace:58718"
+   },
+   {
+    "a_name": "Magenta",
+    "in_line": "E",
+    "b_name": "Gare du Nord",
+    "out_line": "5",
+    "taken": 3,
+    "trips": 9,
+    "feed_s": 269,
+    "idfm_s": 360,
+    "network_s": 270.5,
+    "crow_m": 164,
+    "taken_by_time": {
+     "08:00": 2,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "E>5": 3
+    },
+    "a_id": "IDFM:monomodalStopPlace:58572",
+    "b_id": "IDFM:22007"
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "14",
+    "b_name": "Châtelet - Les Halles",
+    "out_line": "A/B/D",
+    "taken": 6,
+    "trips": 12,
+    "feed_s": 268,
+    "idfm_s": 360,
+    "network_s": 302.1,
+    "crow_m": 217,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "14>A": 3,
+     "14>B/D": 3
+    },
+    "a_id": "IDFM:21959",
+    "b_id": "IDFM:monomodalStopPlace:45102"
+   },
+   {
+    "a_name": "Magenta",
+    "in_line": "E",
+    "b_name": "Gare du Nord",
+    "out_line": "5",
+    "taken": 7,
+    "trips": 9,
+    "feed_s": 266,
+    "idfm_s": 360,
+    "network_s": 282.2,
+    "crow_m": 160,
+    "taken_by_time": {
+     "08:00": 3,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "E>5": 7
+    },
+    "a_id": "IDFM:monomodalStopPlace:58572",
+    "b_id": "IDFM:463182"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Saint-Lazare",
+    "out_line": "12",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 260,
+    "idfm_s": 420,
+    "network_s": 260.0,
+    "crow_m": 102,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "E>12": 6
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:462969"
+   },
+   {
+    "a_name": "Haussmann Saint-Lazare",
+    "in_line": "E",
+    "b_name": "Saint-Lazare",
+    "out_line": "12",
+    "taken": 4,
+    "trips": 6,
+    "feed_s": 258,
+    "idfm_s": 420,
+    "network_s": 258.0,
+    "crow_m": 106,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "E>12": 4
+    },
+    "a_id": "IDFM:monomodalStopPlace:58718",
+    "b_id": "IDFM:21964"
+   },
+   {
+    "a_name": "Chemin Vert",
+    "in_line": "8",
+    "b_name": "Bréguet-Sabin",
+    "out_line": "5",
+    "taken": 1,
+    "trips": 3,
+    "feed_s": 246,
+    "idfm_s": 455,
+    "network_s": 246.0,
+    "crow_m": 190,
+    "taken_by_time": {
+     "08:00": 1
+    },
+    "line_pairs": {
+     "8>5": 1
+    },
+    "a_id": "IDFM:463146",
+    "b_id": "IDFM:463138"
+   },
+   {
+    "a_name": "Anvers",
+    "in_line": "2",
+    "b_name": "Funiculaire Gare basse",
+    "out_line": "FUN",
+    "taken": 2,
+    "trips": 3,
+    "feed_s": 240,
+    "idfm_s": 240,
+    "network_s": 240.0,
+    "crow_m": 233,
+    "taken_by_time": {
+     "08:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "2>FUN": 2
+    },
+    "a_id": "IDFM:463120",
+    "b_id": "IDFM:463175"
+   },
+   {
+    "a_name": "Anvers",
+    "in_line": "2",
+    "b_name": "Funiculaire Gare basse",
+    "out_line": "FUN",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 240,
+    "idfm_s": 240,
+    "network_s": 240.0,
+    "crow_m": 233,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "2>FUN": 3
+    },
+    "a_id": "IDFM:22123",
+    "b_id": "IDFM:463175"
+   },
+   {
+    "a_name": "Auber",
+    "in_line": "A",
+    "b_name": "Opéra",
+    "out_line": "3",
+    "taken": 5,
+    "trips": 6,
+    "feed_s": 236,
+    "idfm_s": 360,
+    "network_s": 236.0,
+    "crow_m": 143,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "A>3": 5
+    },
+    "a_id": "IDFM:monomodalStopPlace:45873",
+    "b_id": "IDFM:22030"
+   },
+   {
+    "a_name": "Auber",
+    "in_line": "A",
+    "b_name": "Opéra",
+    "out_line": "3",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 236,
+    "idfm_s": 360,
+    "network_s": 236.0,
+    "crow_m": 142,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "A>3": 6
+    },
+    "a_id": "IDFM:monomodalStopPlace:45873",
+    "b_id": "IDFM:463246"
+   },
+   {
+    "a_name": "Châtelet - Les Halles",
+    "in_line": "A/B/D",
+    "b_name": "Les Halles",
+    "out_line": "4",
+    "taken": 6,
+    "trips": 12,
+    "feed_s": 220,
+    "idfm_s": 300,
+    "network_s": 220.0,
+    "crow_m": 137,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "A>4": 3,
+     "B/D>4": 3
+    },
+    "a_id": "IDFM:monomodalStopPlace:45102",
+    "b_id": "IDFM:22146"
+   },
+   {
+    "a_name": "Châtelet - Les Halles",
+    "in_line": "A/B/D",
+    "b_name": "Les Halles",
+    "out_line": "4",
+    "taken": 7,
+    "trips": 12,
+    "feed_s": 220,
+    "idfm_s": 300,
+    "network_s": 220.0,
+    "crow_m": 131,
+    "taken_by_time": {
+     "08:00": 3,
+     "12:00": 1,
+     "18:00": 3
+    },
+    "line_pairs": {
+     "A>4": 3,
+     "B/D>4": 2,
+     "A/D>4": 2
+    },
+    "a_id": "IDFM:monomodalStopPlace:45102",
+    "b_id": "IDFM:463208"
+   },
+   {
+    "a_name": "Gare du Nord",
+    "in_line": "4",
+    "b_name": "Magenta",
+    "out_line": "E",
+    "taken": 5,
+    "trips": 9,
+    "feed_s": 216,
+    "idfm_s": 360,
+    "network_s": 274.3,
+    "crow_m": 193,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "4>E": 5
+    },
+    "a_id": "IDFM:463183",
+    "b_id": "IDFM:monomodalStopPlace:58572"
+   },
+   {
+    "a_name": "Gare du Nord",
+    "in_line": "4",
+    "b_name": "Magenta",
+    "out_line": "E",
+    "taken": 5,
+    "trips": 9,
+    "feed_s": 216,
+    "idfm_s": 360,
+    "network_s": 277.3,
+    "crow_m": 202,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "4>E": 5
+    },
+    "a_id": "IDFM:22149",
+    "b_id": "IDFM:monomodalStopPlace:58572"
+   },
+   {
+    "a_name": "Havre-Caumartin",
+    "in_line": "3",
+    "b_name": "Auber",
+    "out_line": "A",
+    "taken": 2,
+    "trips": 6,
+    "feed_s": 213,
+    "idfm_s": 459,
+    "network_s": 213.0,
+    "crow_m": 203,
+    "taken_by_time": {
+     "08:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "3>A": 2
+    },
+    "a_id": "IDFM:21906",
+    "b_id": "IDFM:monomodalStopPlace:45873"
+   },
+   {
+    "a_name": "Havre-Caumartin",
+    "in_line": "9",
+    "b_name": "Auber",
+    "out_line": "A",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 210,
+    "idfm_s": 440,
+    "network_s": 210.0,
+    "crow_m": 207,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "9>A": 6
+    },
+    "a_id": "IDFM:21926",
+    "b_id": "IDFM:monomodalStopPlace:45873"
+   },
+   {
+    "a_name": "Gare du Nord",
+    "in_line": "5",
+    "b_name": "Magenta",
+    "out_line": "E",
+    "taken": 9,
+    "trips": 9,
+    "feed_s": 191,
+    "idfm_s": 360,
+    "network_s": 270.5,
+    "crow_m": 164,
+    "taken_by_time": {
+     "08:00": 3,
+     "12:00": 3,
+     "18:00": 3
+    },
+    "line_pairs": {
+     "5>E": 9
+    },
+    "a_id": "IDFM:22007",
+    "b_id": "IDFM:monomodalStopPlace:58572"
+   },
+   {
+    "a_name": "Gare du Nord",
+    "in_line": "5",
+    "b_name": "Magenta",
+    "out_line": "E",
+    "taken": 4,
+    "trips": 9,
+    "feed_s": 187,
+    "idfm_s": 360,
+    "network_s": 282.2,
+    "crow_m": 160,
+    "taken_by_time": {
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "5>E": 4
+    },
+    "a_id": "IDFM:463182",
+    "b_id": "IDFM:monomodalStopPlace:58572"
+   },
+   {
+    "a_name": "Saint-Lazare",
+    "in_line": "12",
+    "b_name": "Haussmann Saint-Lazare",
+    "out_line": "E",
+    "taken": 3,
+    "trips": 6,
+    "feed_s": 181,
+    "idfm_s": 420,
+    "network_s": 181.0,
+    "crow_m": 102,
+    "taken_by_time": {
+     "08:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "12>E": 3
+    },
+    "a_id": "IDFM:462969",
+    "b_id": "IDFM:monomodalStopPlace:58718"
+   },
+   {
+    "a_name": "Boulainvilliers",
+    "in_line": "C",
+    "b_name": "La Muette",
+    "out_line": "9",
+    "taken": 5,
+    "trips": 6,
+    "feed_s": 180,
+    "idfm_s": 300,
+    "network_s": 180.0,
+    "crow_m": 134,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 1,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "C>9": 5
+    },
+    "a_id": "IDFM:monomodalStopPlace:45453",
+    "b_id": "IDFM:463203"
+   },
+   {
+    "a_name": "Boulainvilliers",
+    "in_line": "C",
+    "b_name": "La Muette",
+    "out_line": "9",
+    "taken": 2,
+    "trips": 6,
+    "feed_s": 180,
+    "idfm_s": 300,
+    "network_s": 180.0,
+    "crow_m": 134,
+    "taken_by_time": {
+     "08:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "C>9": 2
+    },
+    "a_id": "IDFM:monomodalStopPlace:45453",
+    "b_id": "IDFM:21929"
+   },
+   {
+    "a_name": "Avenue Foch",
+    "in_line": "C",
+    "b_name": "Porte Dauphine (Avenue Foch)",
+    "out_line": "T3b",
+    "taken": 1,
+    "trips": 6,
+    "feed_s": 180,
+    "idfm_s": 180,
+    "network_s": 180.0,
+    "crow_m": 59,
+    "taken_by_time": {
+     "12:00": 1
+    },
+    "line_pairs": {
+     "C>T3b": 1
+    },
+    "a_id": "IDFM:monomodalStopPlace:45437",
+    "b_id": "IDFM:490878"
+   },
+   {
+    "a_name": "Saint-Lazare",
+    "in_line": "12",
+    "b_name": "Haussmann Saint-Lazare",
+    "out_line": "E",
+    "taken": 2,
+    "trips": 6,
+    "feed_s": 179,
+    "idfm_s": 420,
+    "network_s": 179.0,
+    "crow_m": 106,
+    "taken_by_time": {
+     "18:00": 2
+    },
+    "line_pairs": {
+     "12>E": 2
+    },
+    "a_id": "IDFM:21964",
+    "b_id": "IDFM:monomodalStopPlace:58718"
+   },
+   {
+    "a_name": "Temple",
+    "in_line": "3",
+    "b_name": "République",
+    "out_line": "8",
+    "taken": 1,
+    "trips": 3,
+    "feed_s": 163,
+    "idfm_s": 720,
+    "network_s": 163.0,
+    "crow_m": 151,
+    "taken_by_time": {
+     "12:00": 1
+    },
+    "line_pairs": {
+     "3>8": 1
+    },
+    "a_id": "IDFM:463316",
+    "b_id": "IDFM:22199"
+   },
+   {
+    "a_name": "Rennes",
+    "in_line": "12",
+    "b_name": "Saint-Placide",
+    "out_line": "4",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 160,
+    "idfm_s": 399,
+    "network_s": 160.0,
+    "crow_m": 152,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "12>4": 3
+    },
+    "a_id": "IDFM:22049",
+    "b_id": "IDFM:463308"
+   },
+   {
+    "a_name": "Opéra",
+    "in_line": "3",
+    "b_name": "Auber",
+    "out_line": "A",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 158,
+    "idfm_s": 360,
+    "network_s": 158.0,
+    "crow_m": 142,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "3>A": 6
+    },
+    "a_id": "IDFM:463246",
+    "b_id": "IDFM:monomodalStopPlace:45873"
+   },
+   {
+    "a_name": "Saint-Placide",
+    "in_line": "4",
+    "b_name": "Rennes",
+    "out_line": "12",
+    "taken": 1,
+    "trips": 3,
+    "feed_s": 155,
+    "idfm_s": 345,
+    "network_s": 155.0,
+    "crow_m": 144,
+    "taken_by_time": {
+     "12:00": 1
+    },
+    "line_pairs": {
+     "4>12": 1
+    },
+    "a_id": "IDFM:463308",
+    "b_id": "IDFM:462968"
+   },
+   {
+    "a_name": "Saint-Placide",
+    "in_line": "4",
+    "b_name": "Rennes",
+    "out_line": "12",
+    "taken": 2,
+    "trips": 3,
+    "feed_s": 155,
+    "idfm_s": 333,
+    "network_s": 155.0,
+    "crow_m": 144,
+    "taken_by_time": {
+     "08:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "4>12": 2
+    },
+    "a_id": "IDFM:22138",
+    "b_id": "IDFM:462968"
+   },
+   {
+    "a_name": "Temple",
+    "in_line": "3",
+    "b_name": "République",
+    "out_line": "9",
+    "taken": 3,
+    "trips": 3,
+    "feed_s": 149,
+    "idfm_s": 401,
+    "network_s": 149.0,
+    "crow_m": 137,
+    "taken_by_time": {
+     "08:00": 1,
+     "12:00": 1,
+     "18:00": 1
+    },
+    "line_pairs": {
+     "3>9": 3
+    },
+    "a_id": "IDFM:463316",
+    "b_id": "IDFM:21918"
+   },
+   {
+    "a_name": "Les Halles",
+    "in_line": "4",
+    "b_name": "Châtelet - Les Halles",
+    "out_line": "A/B/D",
+    "taken": 2,
+    "trips": 12,
+    "feed_s": 130,
+    "idfm_s": 300,
+    "network_s": 187.4,
+    "crow_m": 131,
+    "taken_by_time": {
+     "08:00": 2
+    },
+    "line_pairs": {
+     "4>A": 1,
+     "4>B/D": 1
+    },
+    "a_id": "IDFM:463208",
+    "b_id": "IDFM:monomodalStopPlace:45102"
+   },
+   {
+    "a_name": "Les Halles",
+    "in_line": "4",
+    "b_name": "Châtelet - Les Halles",
+    "out_line": "A/B/D",
+    "taken": 3,
+    "trips": 12,
+    "feed_s": 130,
+    "idfm_s": 300,
+    "network_s": 201.0,
+    "crow_m": 137,
+    "taken_by_time": {
+     "18:00": 3
+    },
+    "line_pairs": {
+     "4>A": 1,
+     "4>A/D": 1,
+     "4>B/D": 1
+    },
+    "a_id": "IDFM:22146",
+    "b_id": "IDFM:monomodalStopPlace:45102"
+   },
+   {
+    "a_name": "La Muette",
+    "in_line": "9",
+    "b_name": "Boulainvilliers",
+    "out_line": "C",
+    "taken": 6,
+    "trips": 6,
+    "feed_s": 110,
+    "idfm_s": 300,
+    "network_s": 159.4,
+    "crow_m": 134,
+    "taken_by_time": {
+     "08:00": 2,
+     "12:00": 2,
+     "18:00": 2
+    },
+    "line_pairs": {
+     "9>C": 6
+    },
+    "a_id": "IDFM:21929",
+    "b_id": "IDFM:monomodalStopPlace:45453"
+   }
+  ],
+  "stations": [
+   {
+    "a_station": "IDFM:73688",
+    "b_station": "IDFM:71370",
+    "a_name": "Haussmann Saint-Lazare",
+    "b_name": "Saint-Lazare",
+    "changes": 9,
+    "changes_taken": 9,
+    "trips_taken": 67,
+    "longest_taken_s": 457.0,
+    "line_pairs_taken": {
+     "E>J": 15,
+     "E>13": 11,
+     "E>TER": 10,
+     "E>12": 10,
+     "E>3": 7,
+     "E>J/TER": 6,
+     "E>14": 6,
+     "E>L": 2
+    }
+   },
+   {
+    "a_station": "IDFM:474151",
+    "b_station": "IDFM:71264",
+    "a_name": "Châtelet - Les Halles",
+    "b_name": "Châtelet",
+    "changes": 9,
+    "changes_taken": 7,
+    "trips_taken": 32,
+    "longest_taken_s": 649.0,
+    "line_pairs_taken": {
+     "A>1": 6,
+     "B/D>1": 6,
+     "A/D>4": 4,
+     "A/D>1": 4,
+     "A>4": 3,
+     "B/D>4": 3,
+     "B/D>14": 3,
+     "B/D>7": 2,
+     "B>14": 1
+    }
+   },
+   {
+    "a_station": "IDFM:71370",
+    "b_station": "IDFM:73688",
+    "a_name": "Saint-Lazare",
+    "b_name": "Haussmann Saint-Lazare",
+    "changes": 9,
+    "changes_taken": 6,
+    "trips_taken": 42,
+    "longest_taken_s": 438.0,
+    "line_pairs_taken": {
+     "J>E": 8,
+     "3>E": 6,
+     "14>E": 6,
+     "TER>E": 6,
+     "12>E": 5,
+     "J/TER>E": 4,
+     "L>E": 4,
+     "13>E": 3
+    }
+   },
+   {
+    "a_station": "IDFM:71410",
+    "b_station": "IDFM:478733",
+    "a_name": "Gare du Nord",
+    "b_name": "Magenta",
+    "changes": 5,
+    "changes_taken": 5,
+    "trips_taken": 102,
+    "longest_taken_s": 436.0,
+    "line_pairs_taken": {
+     "TER>E": 27,
+     "H>E": 24,
+     "5>E": 13,
+     "4>E": 10,
+     "B/K>E": 9,
+     "B>E": 9,
+     "D>E": 7,
+     "B/D>E": 3
+    }
+   },
+   {
+    "a_station": "IDFM:478733",
+    "b_station": "IDFM:71410",
+    "a_name": "Magenta",
+    "b_name": "Gare du Nord",
+    "changes": 5,
+    "changes_taken": 5,
+    "trips_taken": 93,
+    "longest_taken_s": 417.0,
+    "line_pairs_taken": {
+     "E>TER": 26,
+     "E>H": 22,
+     "E>4": 13,
+     "E>5": 10,
+     "E>B": 7,
+     "E>B/K": 7,
+     "E>D": 5,
+     "E>B/D": 3
+    }
+   },
+   {
+    "a_station": "IDFM:478926",
+    "b_station": "IDFM:71337",
+    "a_name": "Auber",
+    "b_name": "Opéra",
+    "changes": 6,
+    "changes_taken": 5,
+    "trips_taken": 19,
+    "longest_taken_s": 416.0,
+    "line_pairs_taken": {
+     "A>3": 11,
+     "A>8": 6,
+     "A>7": 2
+    }
+   },
+   {
+    "a_station": "IDFM:478926",
+    "b_station": "IDFM:482368",
+    "a_name": "Auber",
+    "b_name": "Havre-Caumartin",
+    "changes": 4,
+    "changes_taken": 4,
+    "trips_taken": 21,
+    "longest_taken_s": 292.0,
+    "line_pairs_taken": {
+     "A>9": 12,
+     "A>3": 9
+    }
+   },
+   {
+    "a_station": "IDFM:71337",
+    "b_station": "IDFM:478926",
+    "a_name": "Opéra",
+    "b_name": "Auber",
+    "changes": 6,
+    "changes_taken": 4,
+    "trips_taken": 17,
+    "longest_taken_s": 339.0,
+    "line_pairs_taken": {
+     "8>A": 6,
+     "3>A": 6,
+     "7>A": 5
+    }
+   },
+   {
+    "a_station": "IDFM:73688",
+    "b_station": "IDFM:482368",
+    "a_name": "Haussmann Saint-Lazare",
+    "b_name": "Havre-Caumartin",
+    "changes": 4,
+    "changes_taken": 4,
+    "trips_taken": 17,
+    "longest_taken_s": 393.0,
+    "line_pairs_taken": {
+     "E>9": 10,
+     "E>3": 7
+    }
+   },
+   {
+    "a_station": "IDFM:482368",
+    "b_station": "IDFM:71370",
+    "a_name": "Havre-Caumartin",
+    "b_name": "Saint-Lazare",
+    "changes": 10,
+    "changes_taken": 4,
+    "trips_taken": 6,
+    "longest_taken_s": 321.0,
+    "line_pairs_taken": {
+     "9>12": 3,
+     "3>12": 2,
+     "9>13": 1
+    }
+   },
+   {
+    "a_station": "IDFM:71264",
+    "b_station": "IDFM:474151",
+    "a_name": "Châtelet",
+    "b_name": "Châtelet - Les Halles",
+    "changes": 9,
+    "changes_taken": 3,
+    "trips_taken": 13,
+    "longest_taken_s": 552.0,
+    "line_pairs_taken": {
+     "14>A": 3,
+     "14>B/D": 3,
+     "1>B/D": 3,
+     "1>A": 2,
+     "7>A": 2
+    }
+   },
+   {
+    "a_station": "IDFM:71370",
+    "b_station": "IDFM:482368",
+    "a_name": "Saint-Lazare",
+    "b_name": "Havre-Caumartin",
+    "changes": 10,
+    "changes_taken": 3,
+    "trips_taken": 3,
+    "longest_taken_s": 307.0,
+    "line_pairs_taken": {
+     "12>9": 2,
+     "12>3": 1
+    }
+   },
+   {
+    "a_station": "IDFM:69852",
+    "b_station": "IDFM:69846",
+    "a_name": "Choisy-le-Roi",
+    "b_name": "Rouget de Lisle",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 25,
+    "longest_taken_s": 600.0,
+    "line_pairs_taken": {
+     "C>T9": 25
+    }
+   },
+   {
+    "a_station": "IDFM:73620",
+    "b_station": "IDFM:71264",
+    "a_name": "Saint-Michel Notre-Dame",
+    "b_name": "Châtelet",
+    "changes": 9,
+    "changes_taken": 2,
+    "trips_taken": 14,
+    "longest_taken_s": 579.0,
+    "line_pairs_taken": {
+     "C>7": 8,
+     "B>7": 6
+    }
+   },
+   {
+    "a_station": "IDFM:474151",
+    "b_station": "IDFM:73794",
+    "a_name": "Châtelet - Les Halles",
+    "b_name": "Les Halles",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 13,
+    "longest_taken_s": 220.0,
+    "line_pairs_taken": {
+     "A>4": 6,
+     "B/D>4": 5,
+     "A/D>4": 2
+    }
+   },
+   {
+    "a_station": "IDFM:71651",
+    "b_station": "IDFM:71650",
+    "a_name": "Vincennes",
+    "b_name": "Bérault",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 12,
+    "longest_taken_s": 425.0,
+    "line_pairs_taken": {
+     "A>1": 12
+    }
+   },
+   {
+    "a_station": "IDFM:73620",
+    "b_station": "IDFM:73619",
+    "a_name": "Saint-Michel Notre-Dame",
+    "b_name": "Cluny - La Sorbonne",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 12,
+    "longest_taken_s": 305.0,
+    "line_pairs_taken": {
+     "C>10": 6,
+     "B>10": 6
+    }
+   },
+   {
+    "a_station": "IDFM:72148",
+    "b_station": "IDFM:72137",
+    "a_name": "La Garenne-Colombes",
+    "b_name": "Charlebourg",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 11,
+    "longest_taken_s": 437.0,
+    "line_pairs_taken": {
+     "L>T2": 11
+    }
+   },
+   {
+    "a_station": "IDFM:71264",
+    "b_station": "IDFM:73620",
+    "a_name": "Châtelet",
+    "b_name": "Saint-Michel Notre-Dame",
+    "changes": 9,
+    "changes_taken": 2,
+    "trips_taken": 10,
+    "longest_taken_s": 509.0,
+    "line_pairs_taken": {
+     "7>B": 7,
+     "7>C": 3
+    }
+   },
+   {
+    "a_station": "IDFM:482368",
+    "b_station": "IDFM:478926",
+    "a_name": "Havre-Caumartin",
+    "b_name": "Auber",
+    "changes": 4,
+    "changes_taken": 2,
+    "trips_taken": 8,
+    "longest_taken_s": 213.0,
+    "line_pairs_taken": {
+     "9>A": 6,
+     "3>A": 2
+    }
+   },
+   {
+    "a_station": "IDFM:63278",
+    "b_station": "IDFM:63284",
+    "a_name": "Aéroport d'Orly",
+    "b_name": "Aéroport d'Orly",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 8,
+    "longest_taken_s": 900.0,
+    "line_pairs_taken": {
+     "T7>14": 8
+    }
+   },
+   {
+    "a_station": "IDFM:71229",
+    "b_station": "IDFM:474150",
+    "a_name": "Boulainvilliers",
+    "b_name": "La Muette",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 7,
+    "longest_taken_s": 180.0,
+    "line_pairs_taken": {
+     "C>9": 7
+    }
+   },
+   {
+    "a_station": "IDFM:71269",
+    "b_station": "IDFM:71270",
+    "a_name": "Musée d'Orsay",
+    "b_name": "Solférino",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 7,
+    "longest_taken_s": 440.0,
+    "line_pairs_taken": {
+     "C>12": 7
+    }
+   },
+   {
+    "a_station": "IDFM:63284",
+    "b_station": "IDFM:63278",
+    "a_name": "Aéroport d'Orly",
+    "b_name": "Aéroport d'Orly",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 6,
+    "longest_taken_s": 900.0,
+    "line_pairs_taken": {
+     "14>T7": 6
+    }
+   },
+   {
+    "a_station": "IDFM:70692",
+    "b_station": "IDFM:70698",
+    "a_name": "Musée de Sèvres",
+    "b_name": "Pont de Sèvres",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 6,
+    "longest_taken_s": 600.0,
+    "line_pairs_taken": {
+     "T2>9": 6
+    }
+   },
+   {
+    "a_station": "IDFM:70698",
+    "b_station": "IDFM:70692",
+    "a_name": "Pont de Sèvres",
+    "b_name": "Musée de Sèvres",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 6,
+    "longest_taken_s": 600.0,
+    "line_pairs_taken": {
+     "9>T2": 6
+    }
+   },
+   {
+    "a_station": "IDFM:70721",
+    "b_station": "IDFM:70726",
+    "a_name": "Boulogne Pont de Saint-Cloud",
+    "b_name": "Parc de Saint-Cloud",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 6,
+    "longest_taken_s": 780.0,
+    "line_pairs_taken": {
+     "10>T2": 6
+    }
+   },
+   {
+    "a_station": "IDFM:70726",
+    "b_station": "IDFM:70721",
+    "a_name": "Parc de Saint-Cloud",
+    "b_name": "Boulogne Pont de Saint-Cloud",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 6,
+    "longest_taken_s": 780.0,
+    "line_pairs_taken": {
+     "T2>10": 6
+    }
+   },
+   {
+    "a_station": "IDFM:71419",
+    "b_station": "IDFM:73849",
+    "a_name": "Anvers",
+    "b_name": "Funiculaire Gare basse",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 5,
+    "longest_taken_s": 240.0,
+    "line_pairs_taken": {
+     "2>FUN": 5
+    }
+   },
+   {
+    "a_station": "IDFM:71432",
+    "b_station": "IDFM:73849",
+    "a_name": "Abbesses",
+    "b_name": "Funiculaire Gare basse",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 5,
+    "longest_taken_s": 300.0,
+    "line_pairs_taken": {
+     "12>FUN": 5
+    }
+   },
+   {
+    "a_station": "IDFM:72421",
+    "b_station": "IDFM:73799",
+    "a_name": "Pantin",
+    "b_name": "Ella Fitzgerald",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 5,
+    "longest_taken_s": 604.0,
+    "line_pairs_taken": {
+     "E>T3b": 5
+    }
+   },
+   {
+    "a_station": "IDFM:73794",
+    "b_station": "IDFM:474151",
+    "a_name": "Les Halles",
+    "b_name": "Châtelet - Les Halles",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 5,
+    "longest_taken_s": 130.0,
+    "line_pairs_taken": {
+     "4>A": 2,
+     "4>B/D": 2,
+     "4>A/D": 1
+    }
+   },
+   {
+    "a_station": "IDFM:70645",
+    "b_station": "IDFM:70596",
+    "a_name": "Maison Blanche",
+    "b_name": "Porte d'Italie",
+    "changes": 6,
+    "changes_taken": 2,
+    "trips_taken": 4,
+    "longest_taken_s": 469.0,
+    "line_pairs_taken": {
+     "14>T3a": 4
+    }
+   },
+   {
+    "a_station": "IDFM:71296",
+    "b_station": "IDFM:71311",
+    "a_name": "Temple",
+    "b_name": "République",
+    "changes": 7,
+    "changes_taken": 2,
+    "trips_taken": 4,
+    "longest_taken_s": 163.0,
+    "line_pairs_taken": {
+     "3>9": 3,
+     "3>8": 1
+    }
+   },
+   {
+    "a_station": "IDFM:71321",
+    "b_station": "IDFM:474152",
+    "a_name": "Avenue Foch",
+    "b_name": "Porte Dauphine",
+    "changes": 2,
+    "changes_taken": 2,
+    "trips_taken": 4,
+    "longest_taken_s": 330.0,
+    "line_pairs_taken": {
+     "C>2": 3,
+     "C>T3b": 1
+    }
+   },
+   {
+    "a_station": "IDFM:71184",
+    "b_station": "IDFM:73640",
+    "a_name": "Saint-Placide",
+    "b_name": "Rennes",
+    "changes": 4,
+    "changes_taken": 2,
+    "trips_taken": 3,
+    "longest_taken_s": 155.0,
+    "line_pairs_taken": {
+     "4>12": 3
+    }
+   },
+   {
+    "a_station": "IDFM:482368",
+    "b_station": "IDFM:73688",
+    "a_name": "Havre-Caumartin",
+    "b_name": "Haussmann Saint-Lazare",
+    "changes": 4,
+    "changes_taken": 2,
+    "trips_taken": 2,
+    "longest_taken_s": 272.0,
+    "line_pairs_taken": {
+     "9>E": 2
+    }
+   },
+   {
+    "a_station": "IDFM:71434",
+    "b_station": "IDFM:71410",
+    "a_name": "La Chapelle",
+    "b_name": "Gare du Nord",
+    "changes": 6,
+    "changes_taken": 1,
+    "trips_taken": 31,
+    "longest_taken_s": 347.0,
+    "line_pairs_taken": {
+     "2>TER": 10,
+     "2>H": 9,
+     "2>B": 3,
+     "2>B/D": 3,
+     "2>D": 3,
+     "2>B/K": 3
+    }
+   },
+   {
+    "a_station": "IDFM:69846",
+    "b_station": "IDFM:69852",
+    "a_name": "Rouget de Lisle",
+    "b_name": "Choisy-le-Roi",
+    "changes": 2,
+    "changes_taken": 1,
+    "trips_taken": 15,
+    "longest_taken_s": 600.0,
+    "line_pairs_taken": {
+     "T9>C": 15
+    }
+   },
+   {
+    "a_station": "IDFM:71572",
+    "b_station": "IDFM:427076",
+    "a_name": "Bibliothèque François Mitterrand",
+    "b_name": "Avenue de France",
+    "changes": 1,
+    "changes_taken": 1,
+    "trips_taken": 13,
+    "longest_taken_s": 300.0,
+    "line_pairs_taken": {
+     "C>T3a": 13
+    }
+   },
+   {
+    "a_station": "IDFM:73844",
+    "b_station": "IDFM:473829",
+    "a_name": "Champ de Mars Tour Eiffel",
+    "b_name": "Bir-Hakeim",
+    "changes": 1,
+    "changes_taken": 1,
+    "trips_taken": 7,
+    "longest_taken_s": 327.0,
+    "line_pairs_taken": {
+     "C>6": 7
+    }
+   },
+   {
+    "a_station": "IDFM:474150",
+    "b_station": "IDFM:71229",
+    "a_name": "La Muette",
+    "b_name": "Boulainvilliers",
+    "changes": 2,
+    "changes_taken": 1,
+    "trips_taken": 6,
+    "longest_taken_s": 110.0,
+    "line_pairs_taken": {
+     "9>C": 6
+    }
+   },
+   {
+    "a_station": "IDFM:478926",
+    "b_station": "IDFM:73688",
+    "a_name": "Auber",
+    "b_name": "Haussmann Saint-Lazare",
+    "changes": 1,
+    "changes_taken": 1,
+    "trips_taken": 6,
+    "longest_taken_s": 401.0,
+    "line_pairs_taken": {
+     "A>E": 6
+    }
+   },
+   {
+    "a_station": "IDFM:490784",
+    "b_station": "IDFM:72206",
+    "a_name": "Saint-Denis - Pleyel",
+    "b_name": "Stade de France Saint-Denis",
+    "changes": 1,
+    "changes_taken": 1,
+    "trips_taken": 6,
+    "longest_taken_s": 465.0,
+    "line_pairs_taken": {
+     "14>D": 6
+    }
+   },
+   {
+    "a_station": "IDFM:71650",
+    "b_station": "IDFM:71651",
+    "a_name": "Bérault",
+    "b_name": "Vincennes",
+    "changes": 2,
+    "changes_taken": 1,
+    "trips_taken": 5,
+    "longest_taken_s": 354.0,
+    "line_pairs_taken": {
+     "1>A": 5
+    }
+   },
+   {
+    "a_station": "IDFM:72206",
+    "b_station": "IDFM:490784",
+    "a_name": "Stade de France Saint-Denis",
+    "b_name": "Saint-Denis - Pleyel",
+    "changes": 1,
+    "changes_taken": 1,
+    "trips_taken": 5,
+    "longest_taken_s": 544.0,
+    "line_pairs_taken": {
+     "D>14": 5
+    }
+   },
+   {
+    "a_station": "IDFM:73688",
+    "b_station": "IDFM:478926",
+    "a_name": "Haussmann Saint-Lazare",
+    "b_name": "Auber",
+    "changes": 1,
+    "changes_taken": 1,
+    "trips_taken": 4,
+    "longest_taken_s": 401.0,
+    "line_pairs_taken": {
+     "E>A": 4
+    }
+   },
+   {
+    "a_station": "IDFM:69762",
+    "b_station": "IDFM:73753",
+    "a_name": "La Belle Epine",
+    "b_name": "Chevilly-Larue (Marché International)",
+    "changes": 2,
+    "changes_taken": 1,
+    "trips_taken": 3,
+    "longest_taken_s": 660.0,
+    "line_pairs_taken": {
+     "T7>14": 3
+    }
+   },
+   {
+    "a_station": "IDFM:71159",
+    "b_station": "IDFM:73641",
+    "a_name": "Duroc",
+    "b_name": "Falguière",
+    "changes": 3,
+    "changes_taken": 1,
+    "trips_taken": 3,
+    "longest_taken_s": 368.0,
+    "line_pairs_taken": {
+     "10>12": 3
+    }
+   },
+   {
+    "a_station": "IDFM:71697",
+    "b_station": "IDFM:479928",
+    "a_name": "Avron",
+    "b_name": "Buzenval",
+    "changes": 4,
+    "changes_taken": 1,
+    "trips_taken": 3,
+    "longest_taken_s": 277.0,
+    "line_pairs_taken": {
+     "2>9": 3
+    }
+   },
+   {
+    "a_station": "IDFM:73640",
+    "b_station": "IDFM:71184",
+    "a_name": "Rennes",
+    "b_name": "Saint-Placide",
+    "changes": 4,
+    "changes_taken": 1,
+    "trips_taken": 3,
+    "longest_taken_s": 160.0,
+    "line_pairs_taken": {
+     "12>4": 3
+    }
+   },
+   {
+    "a_station": "IDFM:474152",
+    "b_station": "IDFM:71321",
+    "a_name": "Porte Dauphine",
+    "b_name": "Avenue Foch",
+    "changes": 3,
+    "changes_taken": 1,
+    "trips_taken": 2,
+    "longest_taken_s": 292.0,
+    "line_pairs_taken": {
+     "2>C": 2
+    }
+   },
+   {
+    "a_station": "IDFM:479928",
+    "b_station": "IDFM:71697",
+    "a_name": "Buzenval",
+    "b_name": "Avron",
+    "changes": 4,
+    "changes_taken": 1,
+    "trips_taken": 2,
+    "longest_taken_s": 276.0,
+    "line_pairs_taken": {
+     "9>2": 2
+    }
+   },
+   {
+    "a_station": "IDFM:71073",
+    "b_station": "IDFM:71042",
+    "a_name": "Balard",
+    "b_name": "Suzanne Lenglen",
+    "changes": 6,
+    "changes_taken": 1,
+    "trips_taken": 2,
+    "longest_taken_s": 420.0,
+    "line_pairs_taken": {
+     "T3a>T2": 2
+    }
+   },
+   {
+    "a_station": "IDFM:72137",
+    "b_station": "IDFM:72148",
+    "a_name": "Charlebourg",
+    "b_name": "La Garenne-Colombes",
+    "changes": 2,
+    "changes_taken": 1,
+    "trips_taken": 2,
+    "longest_taken_s": 426.0,
+    "line_pairs_taken": {
+     "T2>L": 2
+    }
+   },
+   {
+    "a_station": "IDFM:73753",
+    "b_station": "IDFM:69762",
+    "a_name": "Chevilly-Larue (Marché International)",
+    "b_name": "La Belle Epine",
+    "changes": 2,
+    "changes_taken": 1,
+    "trips_taken": 2,
+    "longest_taken_s": 660.0,
+    "line_pairs_taken": {
+     "14>T7": 2
+    }
+   },
+   {
+    "a_station": "IDFM:73799",
+    "b_station": "IDFM:72421",
+    "a_name": "Ella Fitzgerald",
+    "b_name": "Pantin",
+    "changes": 2,
+    "changes_taken": 1,
+    "trips_taken": 2,
+    "longest_taken_s": 601.0,
+    "line_pairs_taken": {
+     "T3b>E": 2
+    }
+   },
+   {
+    "a_station": "IDFM:71042",
+    "b_station": "IDFM:71073",
+    "a_name": "Suzanne Lenglen",
+    "b_name": "Balard",
+    "changes": 6,
+    "changes_taken": 1,
+    "trips_taken": 1,
+    "longest_taken_s": 420.0,
+    "line_pairs_taken": {
+     "T2>T3a": 1
+    }
+   },
+   {
+    "a_station": "IDFM:73622",
+    "b_station": "IDFM:73621",
+    "a_name": "Chemin Vert",
+    "b_name": "Bréguet-Sabin",
+    "changes": 4,
+    "changes_taken": 1,
+    "trips_taken": 1,
+    "longest_taken_s": 246.0,
+    "line_pairs_taken": {
+     "8>5": 1
+    }
+   }
+  ],
+  "cs1": [
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "B",
+    "b_name": "Châtelet",
+    "out_line": "1",
+    "trips": 12,
+    "taken": 0,
+    "one_ride": 6,
+    "other_same": 0,
+    "elsewhere": 6,
+    "forced_over_fastest_min": 5.1333,
+    "unreached": 0
+   },
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "B",
+    "b_name": "Châtelet",
+    "out_line": "11",
+    "trips": 6,
+    "taken": 0,
+    "one_ride": 3,
+    "other_same": 0,
+    "elsewhere": 3,
+    "forced_over_fastest_min": 3.725,
+    "unreached": 0
+   },
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "B",
+    "b_name": "Châtelet",
+    "out_line": "14",
+    "trips": 12,
+    "taken": 0,
+    "one_ride": 6,
+    "other_same": 0,
+    "elsewhere": 6,
+    "forced_over_fastest_min": 13.0,
+    "unreached": 0
+   },
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "B",
+    "b_name": "Châtelet",
+    "out_line": "4",
+    "trips": 12,
+    "taken": 0,
+    "one_ride": 8,
+    "other_same": 0,
+    "elsewhere": 4,
+    "forced_over_fastest_min": 11.525,
+    "unreached": 0
+   },
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "B",
+    "b_name": "Châtelet",
+    "out_line": "7",
+    "trips": 12,
+    "taken": 6,
+    "one_ride": 5,
+    "other_same": 0,
+    "elsewhere": 1,
+    "forced_over_fastest_min": 0.875,
+    "unreached": 0
+   },
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "C",
+    "b_name": "Châtelet",
+    "out_line": "1",
+    "trips": 12,
+    "taken": 0,
+    "one_ride": 6,
+    "other_same": 0,
+    "elsewhere": 6,
+    "forced_over_fastest_min": 3.8083,
+    "unreached": 0
+   },
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "C",
+    "b_name": "Châtelet",
+    "out_line": "11",
+    "trips": 6,
+    "taken": 0,
+    "one_ride": 3,
+    "other_same": 0,
+    "elsewhere": 3,
+    "forced_over_fastest_min": 1.6,
+    "unreached": 0
+   },
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "C",
+    "b_name": "Châtelet",
+    "out_line": "14",
+    "trips": 12,
+    "taken": 0,
+    "one_ride": 1,
+    "other_same": 0,
+    "elsewhere": 11,
+    "forced_over_fastest_min": 9.4,
+    "unreached": 0
+   },
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "C",
+    "b_name": "Châtelet",
+    "out_line": "4",
+    "trips": 12,
+    "taken": 0,
+    "one_ride": 0,
+    "other_same": 0,
+    "elsewhere": 12,
+    "forced_over_fastest_min": 6.9,
+    "unreached": 0
+   },
+   {
+    "a_name": "Saint-Michel Notre-Dame",
+    "in_line": "C",
+    "b_name": "Châtelet",
+    "out_line": "7",
+    "trips": 12,
+    "taken": 8,
+    "one_ride": 0,
+    "other_same": 0,
+    "elsewhere": 4,
+    "forced_over_fastest_min": 0.0,
+    "unreached": 0
+   }
+  ],
+  "cs1_back": [
+   {
+    "a_name": "Châtelet",
+    "in_line": "1",
+    "b_name": "Saint-Michel Notre-Dame",
+    "out_line": "B",
+    "trips": 12,
+    "taken": 0,
+    "one_ride": 4,
+    "other_same": 0,
+    "elsewhere": 8,
+    "forced_over_fastest_min": null,
+    "unreached": 0
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "1",
+    "b_name": "Saint-Michel Notre-Dame",
+    "out_line": "C",
+    "trips": 12,
+    "taken": 0,
+    "one_ride": 3,
+    "other_same": 0,
+    "elsewhere": 9,
+    "forced_over_fastest_min": null,
+    "unreached": 0
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "11",
+    "b_name": "Saint-Michel Notre-Dame",
+    "out_line": "B",
+    "trips": 6,
+    "taken": 0,
+    "one_ride": 6,
+    "other_same": 0,
+    "elsewhere": 0,
+    "forced_over_fastest_min": null,
+    "unreached": 0
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "11",
+    "b_name": "Saint-Michel Notre-Dame",
+    "out_line": "C",
+    "trips": 6,
+    "taken": 0,
+    "one_ride": 3,
+    "other_same": 0,
+    "elsewhere": 3,
+    "forced_over_fastest_min": null,
+    "unreached": 0
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "14",
+    "b_name": "Saint-Michel Notre-Dame",
+    "out_line": "B",
+    "trips": 12,
+    "taken": 0,
+    "one_ride": 4,
+    "other_same": 0,
+    "elsewhere": 8,
+    "forced_over_fastest_min": null,
+    "unreached": 0
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "14",
+    "b_name": "Saint-Michel Notre-Dame",
+    "out_line": "C",
+    "trips": 12,
+    "taken": 0,
+    "one_ride": 3,
+    "other_same": 0,
+    "elsewhere": 9,
+    "forced_over_fastest_min": null,
+    "unreached": 0
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "4",
+    "b_name": "Saint-Michel Notre-Dame",
+    "out_line": "B",
+    "trips": 12,
+    "taken": 0,
+    "one_ride": 8,
+    "other_same": 0,
+    "elsewhere": 4,
+    "forced_over_fastest_min": null,
+    "unreached": 0
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "4",
+    "b_name": "Saint-Michel Notre-Dame",
+    "out_line": "C",
+    "trips": 12,
+    "taken": 0,
+    "one_ride": 6,
+    "other_same": 0,
+    "elsewhere": 6,
+    "forced_over_fastest_min": null,
+    "unreached": 0
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "7",
+    "b_name": "Saint-Michel Notre-Dame",
+    "out_line": "B",
+    "trips": 12,
+    "taken": 7,
+    "one_ride": 5,
+    "other_same": 0,
+    "elsewhere": 0,
+    "forced_over_fastest_min": null,
+    "unreached": 0
+   },
+   {
+    "a_name": "Châtelet",
+    "in_line": "7",
+    "b_name": "Saint-Michel Notre-Dame",
+    "out_line": "C",
+    "trips": 12,
+    "taken": 3,
+    "one_ride": 3,
+    "other_same": 0,
+    "elsewhere": 6,
+    "forced_over_fastest_min": null,
+    "unreached": 0
+   }
+  ]
+ },
+ "stamp": {
+  "script": "declared_changes_taken.py",
+  "argv": [],
+  "scenario": "current",
+  "commit": "b0615dd",
+  "time": "2026-12-22T16:24:19"
+ }
+}

@@ -1,0 +1,15 @@
+[package]
+name = "parity_faults"
+version = "0.1.0"
+edition = "2021"
+description = "Writes a copy of the engine's sources with small deliberate faults, one switched on at a time (ticket #83)"
+license = "MIT"
+publish = false
+
+[dependencies]
+proc-macro2 = { version = "1", features = ["span-locations"] }
+syn = { version = "2", features = ["full", "visit", "extra-traits"] }
+quote = "1"
+
+# its own workspace: never built with the engine
+[workspace]

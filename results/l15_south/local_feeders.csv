@@ -1,0 +1,140 @@
+set,feeder,mode,residents,origins,journeys,stations,ride_min,pre_board_min,wait_est_min,to_l15_min,door_to_l15_min,origin_station_km,ride_kmh_crow,door_kmh_crow
+all origins beyond a 10-min walk,walk,walk,280054,197,1143,Issy RER (35032); Pont de Sèvres (26231); Fort d'Issy - Vanves - Clamart (23718),0.0,0.0,,0.0,18.2,0.8,,2.6
+all origins beyond a 10-min walk,A,rail,108486,89,573,Noisy - Champs (56096); Saint-Maur - Créteil (52390),3.8,13.7,4.7,4.9,22.5,2.97,47.4,7.9
+all origins beyond a 10-min walk,8,metro,76046,41,262,Créteil L'Echat (76046),3.8,10.9,3.7,7.3,22.1,2.33,34.9,6.2
+all origins beyond a 10-min walk,T9,tram,73567,40,241,Vitry Centre (73567),5.9,8.0,3.4,5.2,19.1,1.99,20.8,5.9
+all origins beyond a 10-min walk,no line 15 leg,,72122,182,285,,0.0,0.0,,0.0,0.0,0.0,,
+all origins beyond a 10-min walk,14,metro,68841,46,270,Villejuif Institut Gustave Roussy (68841),4.2,11.0,3.5,4.3,21.2,2.54,57.4,6.9
+all origins beyond a 10-min walk,C,rail,60783,50,229,Les Ardoines (49380); Issy RER (11403),3.2,12.9,5.0,6.1,23.3,2.66,58.2,6.5
+all origins beyond a 10-min walk,9,metro,35092,13,86,Pont de Sèvres (35092),3.5,10.0,3.5,8.1,22.0,1.56,26.4,4.4
+all origins beyond a 10-min walk,T6,tram,34730,22,126,Châtillon - Montrouge (34730),6.9,9.7,3.3,5.9,22.5,2.32,19.3,5.8
+all origins beyond a 10-min walk,B,rail,22951,20,110,Arcueil - Cachan (22951),3.2,10.2,4.1,10.7,24.1,2.35,44.9,6.3
+all origins beyond a 10-min walk,7,metro,22942,14,86,Villejuif Louis Aragon (22942),3.4,9.2,3.7,5.3,17.8,1.73,30.4,5.4
+all origins beyond a 10-min walk,189,bus,22558,22,92,Fort d'Issy - Vanves - Clamart (22558),7.2,7.5,3.3,5.7,20.4,1.57,11.6,4.8
+all origins beyond a 10-min walk,188,bus,21724,22,70,Bagneux (21724),9.7,8.4,3.8,3.8,21.8,1.75,9.5,4.7
+all origins beyond a 10-min walk,D,rail,21147,16,77,Le Vert de Maisons (21147),2.5,12.5,3.0,6.0,21.5,1.96,45.5,5.6
+all origins beyond a 10-min walk,111,bus,20654,22,104,Saint-Maur - Créteil (20654),10.4,7.7,4.1,5.8,24.0,1.98,12.4,4.7
+all origins beyond a 10-min walk,108,bus,18258,21,114,Champigny Centre (18258),6.9,8.6,3.4,4.1,19.9,1.84,14.9,5.5
+all origins beyond a 10-min walk,N,rail,17723,26,97,Fort d'Issy - Vanves - Clamart (17723),3.6,13.2,7.0,5.1,21.9,2.63,39.9,7.3
+all origins beyond a 10-min walk,T7,tram,15540,14,75,Villejuif Louis Aragon (15540),5.7,9.5,4.4,4.3,19.9,1.83,20.5,5.9
+all origins beyond a 10-min walk,13,metro,14567,11,60,Châtillon - Montrouge (14567),2.5,7.7,3.2,5.0,15.3,1.16,25.4,4.3
+all origins beyond a 10-min walk,388,bus,14423,20,63,Bagneux (14367); Châtillon - Montrouge (56),8.7,10.4,4.8,3.8,22.8,1.71,11.1,4.7
+all origins beyond a 10-min walk,TVM,bus,13284,19,73,Saint-Maur - Créteil (13284),5.2,9.5,2.8,4.8,19.5,1.83,18.6,4.1
+all origins beyond a 10-min walk,317,bus,13258,19,59,Saint-Maur - Créteil (13258),8.0,9.2,5.1,6.0,23.2,1.8,14.3,3.9
+all origins beyond a 10-min walk,T2,tram,13228,12,52,Pont de Sèvres (10344); Issy RER (2884),3.5,9.6,2.8,12.7,25.8,2.22,30.5,5.5
+all origins beyond a 10-min walk,123,bus,12366,9,28,Issy RER (12366),6.4,5.9,3.2,6.0,18.3,1.12,9.3,3.7
+all origins beyond a 10-min walk,187,bus,11954,12,37,Arcueil - Cachan (10743); Bagneux (1211),9.3,6.8,3.6,10.8,27.0,2.35,13.9,4.6
+all origins beyond a 10-min walk,162,bus,11270,19,62,Bagneux (9686); Villejuif Institut Gustave Roussy (1584),7.2,8.3,3.5,3.8,19.3,1.49,10.4,4.4
+all origins beyond a 10-min walk,467,bus,11071,5,23,Pont de Sèvres (11071),7.8,9.4,3.9,9.3,26.5,1.67,11.4,4.0
+all origins beyond a 10-min walk,112,bus,11064,16,58,Saint-Maur - Créteil (11064),7.3,7.2,3.5,6.2,20.8,1.5,12.3,4.7
+all origins beyond a 10-min walk,197,bus,10037,10,30,Bagneux (9248); Arcueil - Cachan (789),7.4,7.8,3.1,6.0,21.2,1.69,14.2,4.7
+all origins beyond a 10-min walk,171,bus,9418,10,41,Pont de Sèvres (9418),8.0,8.4,3.7,6.3,22.8,1.76,12.1,4.3
+all origins beyond a 10-min walk,110,bus,8917,21,57,Bry - Villiers - Champigny (4870); Champigny Centre (4047),4.2,10.3,3.5,6.8,21.3,1.35,14.7,3.8
+all origins beyond a 10-min walk,172,bus,8510,16,48,Villejuif Louis Aragon (5263); Vitry Centre (2190); Créteil L'Echat (1056),8.7,8.1,4.3,5.4,22.3,1.79,12.2,4.3
+all origins beyond a 10-min walk,4,metro,8292,5,20,Bagneux (8292),3.6,5.5,3.5,7.3,16.4,1.55,24.2,5.9
+all origins beyond a 10-min walk,213,bus,8260,11,52,Noisy - Champs (8260),12.4,6.0,3.6,6.4,24.8,2.06,10.0,4.4
+all origins beyond a 10-min walk,260,bus,7556,4,12,Pont de Sèvres (7556),10.3,7.5,4.5,7.6,25.4,1.73,8.4,4.4
+all origins beyond a 10-min walk,323,bus,7504,8,20,Châtillon - Montrouge (7110); Fort d'Issy - Vanves - Clamart (394),4.2,7.8,2.8,7.1,19.1,1.46,16.2,5.0
+all origins beyond a 10-min walk,208,bus,6910,7,16,Champigny Centre (6910),8.4,7.5,3.2,12.3,28.2,2.79,14.9,5.4
+all origins beyond a 10-min walk,394,bus,6365,8,24,Fort d'Issy - Vanves - Clamart (6365),7.4,10.7,5.9,4.0,22.2,1.55,11.1,4.2
+all origins beyond a 10-min walk,185,bus,6296,9,23,Villejuif Louis Aragon (6296),11.6,8.1,4.3,5.9,25.6,2.3,11.3,4.5
+all origins beyond a 10-min walk,310,bus,5304,10,40,Noisy - Champs (5304),4.8,9.5,3.5,6.9,21.2,1.34,13.7,3.7
+all origins beyond a 10-min walk,179,bus,5273,7,38,Pont de Sèvres (5273),9.0,7.9,3.6,6.6,23.6,1.38,9.2,3.5
+all origins beyond a 10-min walk,380,bus,5238,9,31,Villejuif Institut Gustave Roussy (4249); Villejuif Louis Aragon (989),6.2,6.8,4.4,4.9,17.9,0.98,9.1,2.8
+all origins beyond a 10-min walk,180,bus,4725,12,23,Vitry Centre (4554); Villejuif Louis Aragon (172),7.7,7.3,2.9,6.0,21.0,1.51,11.1,3.7
+all origins beyond a 10-min walk,184,bus,4484,6,18,Arcueil - Cachan (4484),4.1,7.9,4.9,10.6,22.6,1.42,16.0,3.8
+all origins beyond a 10-min walk,107,bus,4228,14,23,Saint-Maur - Créteil (4228),7.8,6.1,2.5,4.4,18.3,1.24,8.5,4.1
+all origins beyond a 10-min walk,391,bus,4010,7,13,Châtillon - Montrouge (4010),1.9,10.4,4.7,6.1,18.4,1.39,29.2,4.3
+all origins beyond a 10-min walk,306,bus,3763,12,24,Saint-Maur - Créteil (2316); Bry - Villiers - Champigny (1302); Champigny Centre (145),6.6,7.6,2.9,9.0,23.3,1.45,11.0,3.9
+all origins beyond a 10-min walk,190,bus,3525,7,14,Issy RER (3525),4.6,7.0,3.3,7.9,19.5,1.35,14.4,3.9
+all origins beyond a 10-min walk,104,bus,3466,5,13,Créteil L'Echat (3466),5.6,6.7,4.6,10.2,22.5,1.55,16.8,4.2
+all origins beyond a 10-min walk,191,bus,3442,5,16,Fort d'Issy - Vanves - Clamart (2714); Châtillon - Montrouge (728),3.3,7.6,2.4,9.2,20.1,1.13,15.5,3.5
+all origins beyond a 10-min walk,100,bus,3112,3,16,Noisy - Champs (3112),4.8,15.5,7.0,6.0,26.3,1.45,13.1,3.2
+all origins beyond a 10-min walk,132,bus,2565,6,15,Vitry Centre (1544); Villejuif Louis Aragon (1021),5.3,8.9,4.2,7.3,21.5,1.15,10.1,3.2
+all origins beyond a 10-min walk,103,bus,2539,4,14,Le Vert de Maisons (2539),9.5,5.6,3.1,11.5,26.6,2.2,13.3,4.5
+all origins beyond a 10-min walk,450,bus,2513,2,5,Créteil L'Echat (2513),8.1,6.1,3.1,5.8,20.0,1.3,9.4,3.8
+all origins beyond a 10-min walk,169,bus,2503,7,11,Fort d'Issy - Vanves - Clamart (2420); Pont de Sèvres (84),7.8,6.2,2.8,4.8,18.8,1.12,9.3,3.2
+all origins beyond a 10-min walk,389,bus,2454,2,6,Pont de Sèvres (2454),6.0,8.5,1.9,8.0,22.5,1.21,9.0,3.1
+all origins beyond a 10-min walk,281,bus,2271,4,11,Saint-Maur - Créteil (1421); Créteil L'Echat (850),5.0,6.8,3.9,10.2,22.0,1.26,12.1,3.7
+all origins beyond a 10-min walk,128,bus,2158,4,12,Bagneux (2158),7.5,4.4,3.6,10.7,22.6,1.84,11.1,4.7
+all origins beyond a 10-min walk,131,bus,2158,3,13,Villejuif Institut Gustave Roussy (2158),3.1,6.1,3.5,9.7,18.9,0.96,20.8,2.7
+all origins beyond a 10-min walk,194,bus,2132,2,9,Châtillon - Montrouge (2132),5.0,5.1,3.8,8.4,18.5,1.34,14.5,4.3
+all origins beyond a 10-min walk,181,bus,1857,5,7,Le Vert de Maisons (1857),7.9,8.8,4.0,5.3,22.0,1.83,12.8,5.3
+all origins beyond a 10-min walk,106,bus,1735,5,7,Bry - Villiers - Champigny (1735),4.3,9.0,3.3,11.3,24.6,1.4,11.1,3.3
+all origins beyond a 10-min walk,286,bus,1683,2,5,Villejuif Louis Aragon (1683),7.9,5.0,2.5,4.6,17.4,1.18,8.2,4.4
+all origins beyond a 10-min walk,182,bus,1172,4,9,Les Ardoines (1172),3.4,6.7,3.0,8.4,18.5,0.81,12.3,2.9
+all origins beyond a 10-min walk,186,bus,1160,4,8,Villejuif Institut Gustave Roussy (1160),4.4,5.8,2.1,12.8,23.0,1.36,12.9,3.2
+all origins beyond a 10-min walk,290,bus,1138,2,5,Issy RER (1138),6.5,8.0,3.3,11.1,25.6,1.61,11.9,3.8
+all origins beyond a 10-min walk,V3,bus,961,2,4,Arcueil - Cachan (961),9.0,6.0,2.5,8.0,23.0,1.29,6.9,3.3
+all origins beyond a 10-min walk,68,bus,921,2,2,Châtillon - Montrouge (921),5.0,9.7,2.4,5.0,19.7,1.14,9.8,3.4
+all origins beyond a 10-min walk,372,bus,800,2,3,Le Vert de Maisons (800),6.6,5.8,5.1,5.0,17.4,1.2,10.5,4.3
+all origins beyond a 10-min walk,320,bus,775,2,5,Noisy - Champs (775),6.4,5.4,3.1,9.0,20.8,1.6,12.5,5.4
+all origins beyond a 10-min walk,289,bus,763,1,2,Issy RER (763),5.0,9.0,7.7,13.0,27.0,0.99,9.5,2.2
+all origins beyond a 10-min walk,437,bus,761,3,9,Champigny Centre (761),3.2,10.2,3.2,13.0,26.3,2.11,21.0,5.4
+all origins beyond a 10-min walk,TUVIM CV,bus,593,1,3,Fort d'Issy - Vanves - Clamart (593),2.0,3.7,1.9,13.7,19.3,1.07,8.1,3.4
+all origins beyond a 10-min walk,195,bus,580,2,3,Châtillon - Montrouge (580),9.6,9.3,0.9,10.2,29.0,2.35,8.6,5.0
+all origins beyond a 10-min walk,193,bus,472,2,2,Bagneux (472),8.5,6.2,3.8,5.0,19.6,1.35,11.4,4.0
+all origins beyond a 10-min walk,426,bus,450,2,3,Pont de Sèvres (450),6.0,4.4,2.9,6.0,16.4,0.89,8.3,3.2
+all origins beyond a 10-min walk,AMIBUS,bus,415,2,3,Châtillon - Montrouge (415),3.0,4.8,3.4,5.2,13.0,0.81,19.7,3.1
+all origins beyond a 10-min walk,CLAM,bus,336,2,3,Fort d'Issy - Vanves - Clamart (336),6.9,7.3,3.4,4.7,18.9,1.19,11.4,3.7
+all origins beyond a 10-min walk,312,bus,332,1,6,Noisy - Champs (332),5.3,8.8,5.5,7.2,21.3,1.01,15.3,2.9
+all origins beyond a 10-min walk,217,bus,228,1,1,Créteil L'Echat (228),6.0,5.0,3.6,9.0,20.0,1.45,14.2,4.4
+all origins beyond a 10-min walk,201,bus,167,1,1,Champigny Centre (167),5.0,3.0,2.4,7.0,15.0,0.96,11.1,3.8
+all origins beyond a 10-min walk,313,bus,55,1,1,Noisy - Champs (55),5.0,7.0,3.9,9.0,21.0,1.01,10.9,2.9
+top quartile of sideways gain,walk,walk,152496,101,599,Issy RER (20338); Villejuif Louis Aragon (18573); Arcueil - Cachan (17390),0.0,0.0,,0.0,15.9,0.66,,2.5
+top quartile of sideways gain,T9,tram,33274,13,88,Vitry Centre (33274),3.5,6.4,3.0,5.5,15.4,1.23,21.0,4.7
+top quartile of sideways gain,14,metro,31125,15,108,Villejuif Institut Gustave Roussy (31125),2.2,10.4,3.7,4.4,17.1,2.12,58.8,7.8
+top quartile of sideways gain,7,metro,15124,8,55,Villejuif Louis Aragon (15124),3.1,7.8,3.4,5.4,16.3,1.62,28.2,5.0
+top quartile of sideways gain,13,metro,12418,8,47,Châtillon - Montrouge (12418),2.4,6.9,2.6,5.0,14.4,1.07,25.7,4.1
+top quartile of sideways gain,T6,tram,11158,6,39,Châtillon - Montrouge (11158),3.6,6.8,3.8,5.8,16.3,1.29,19.2,4.9
+top quartile of sideways gain,188,bus,10969,10,32,Bagneux (10969),5.9,7.8,3.6,4.2,18.0,1.32,9.8,4.1
+top quartile of sideways gain,8,metro,9405,5,33,Créteil L'Echat (9405),2.8,6.4,3.4,7.4,16.6,1.63,34.5,6.7
+top quartile of sideways gain,4,metro,8292,5,20,Bagneux (8292),3.6,5.5,3.5,7.3,16.4,1.55,24.2,5.9
+top quartile of sideways gain,197,bus,7394,6,16,Bagneux (7394),6.0,8.1,3.2,5.2,19.3,1.36,11.2,4.2
+top quartile of sideways gain,388,bus,6878,10,30,Bagneux (6822); Châtillon - Montrouge (56),7.1,9.3,4.8,3.7,20.2,1.38,11.1,4.0
+top quartile of sideways gain,T7,tram,6704,3,20,Villejuif Louis Aragon (6704),3.5,8.7,4.9,4.2,16.4,1.38,21.2,4.8
+top quartile of sideways gain,TVM,bus,5918,6,24,Saint-Maur - Créteil (5918),3.5,7.0,3.7,4.8,15.4,1.24,18.6,4.4
+top quartile of sideways gain,no line 15 leg,,5333,21,21,,0.0,0.0,,0.0,0.0,0.0,,
+top quartile of sideways gain,D,rail,5322,4,24,Le Vert de Maisons (5322),2.0,7.7,3.7,6.2,15.9,1.5,45.5,5.6
+top quartile of sideways gain,162,bus,5268,10,31,Bagneux (4779); Villejuif Institut Gustave Roussy (489),4.2,8.0,3.6,3.2,15.5,1.05,9.8,4.2
+top quartile of sideways gain,123,bus,5155,3,10,Issy RER (5155),3.0,6.3,3.6,5.7,14.9,0.87,12.4,3.7
+top quartile of sideways gain,323,bus,5128,4,11,Châtillon - Montrouge (5128),3.1,6.8,3.3,7.0,17.0,1.27,18.0,4.3
+top quartile of sideways gain,108,bus,4758,5,25,Champigny Centre (4758),3.1,8.1,4.0,3.8,15.0,1.02,17.6,3.4
+top quartile of sideways gain,B,rail,4615,2,11,Arcueil - Cachan (4615),2.3,6.5,3.4,10.8,19.7,1.78,44.9,5.9
+top quartile of sideways gain,189,bus,4521,5,19,Fort d'Issy - Vanves - Clamart (4521),4.5,5.8,3.1,4.9,15.1,1.08,13.1,3.9
+top quartile of sideways gain,112,bus,3640,5,15,Saint-Maur - Créteil (3640),5.2,6.2,2.9,5.5,16.9,1.05,14.9,3.4
+top quartile of sideways gain,380,bus,3262,3,16,Villejuif Institut Gustave Roussy (2273); Villejuif Louis Aragon (989),4.6,6.0,4.4,5.2,15.8,0.73,7.5,2.4
+top quartile of sideways gain,A,rail,3173,5,23,Saint-Maur - Créteil (3173),2.7,8.7,5.1,5.8,17.2,2.13,52.1,9.1
+top quartile of sideways gain,391,bus,2647,4,9,Châtillon - Montrouge (2647),1.8,9.1,5.5,6.3,17.3,1.19,29.2,4.3
+top quartile of sideways gain,111,bus,2430,3,13,Saint-Maur - Créteil (2430),4.0,5.8,3.7,5.4,15.3,0.89,12.8,3.0
+top quartile of sideways gain,9,metro,2254,1,7,Pont de Sèvres (2254),2.4,5.4,3.6,8.6,16.4,1.35,37.4,5.1
+top quartile of sideways gain,N,rail,2136,4,7,Fort d'Issy - Vanves - Clamart (2136),2.0,8.1,3.9,5.2,15.3,1.58,41.3,6.3
+top quartile of sideways gain,107,bus,1969,3,8,Saint-Maur - Créteil (1969),4.7,4.7,2.6,4.4,13.8,0.9,10.3,4.1
+top quartile of sideways gain,286,bus,1683,2,5,Villejuif Louis Aragon (1683),7.9,5.0,2.5,4.6,17.4,1.18,8.2,4.4
+top quartile of sideways gain,191,bus,1477,3,6,Fort d'Issy - Vanves - Clamart (1477),3.8,6.3,2.8,9.0,19.1,1.12,9.6,3.5
+top quartile of sideways gain,317,bus,1430,3,8,Saint-Maur - Créteil (1430),3.6,6.4,5.4,5.3,15.2,0.91,14.6,3.3
+top quartile of sideways gain,128,bus,1375,2,7,Bagneux (1375),5.6,3.4,3.3,11.0,20.0,1.47,11.2,4.5
+top quartile of sideways gain,131,bus,1275,2,9,Villejuif Institut Gustave Roussy (1275),2.4,5.4,3.7,9.2,17.0,0.84,20.8,2.7
+top quartile of sideways gain,187,bus,1211,3,3,Bagneux (1211),2.7,7.3,4.0,9.0,18.9,1.28,19.0,4.0
+top quartile of sideways gain,172,bus,1131,3,4,Villejuif Louis Aragon (706); Créteil L'Echat (425),3.3,6.7,2.0,5.0,15.0,0.77,17.3,3.2
+top quartile of sideways gain,169,bus,1130,2,4,Fort d'Issy - Vanves - Clamart (1130),5.6,6.5,2.5,4.4,16.6,0.8,9.3,2.9
+top quartile of sideways gain,171,bus,1084,1,5,Pont de Sèvres (1084),3.6,4.6,4.0,7.2,15.4,0.86,12.4,3.4
+top quartile of sideways gain,180,bus,956,4,7,Vitry Centre (785); Villejuif Louis Aragon (172),3.0,8.0,2.0,5.5,16.5,0.82,11.7,3.1
+top quartile of sideways gain,68,bus,921,2,2,Châtillon - Montrouge (921),5.0,9.7,2.4,5.0,19.7,1.14,9.8,3.4
+top quartile of sideways gain,281,bus,850,1,2,Créteil L'Echat (850),5.0,5.0,3.6,7.0,17.0,0.7,9.6,2.5
+top quartile of sideways gain,372,bus,800,2,3,Le Vert de Maisons (800),6.6,5.8,5.1,5.0,17.4,1.2,10.5,4.3
+top quartile of sideways gain,110,bus,791,3,4,Champigny Centre (791),2.9,5.7,2.4,4.6,13.1,1.11,17.9,5.4
+top quartile of sideways gain,306,bus,602,4,4,Saint-Maur - Créteil (602),3.0,6.7,2.9,5.3,15.0,0.67,5.8,2.6
+top quartile of sideways gain,185,bus,590,1,2,Villejuif Louis Aragon (590),4.5,4.0,1.9,5.5,14.0,0.87,9.4,3.7
+top quartile of sideways gain,181,bus,554,2,3,Le Vert de Maisons (554),6.4,4.9,2.9,5.6,16.9,1.45,12.8,5.3
+top quartile of sideways gain,190,bus,502,1,1,Issy RER (502),1.0,3.0,1.7,8.0,12.0,0.67,21.7,3.3
+top quartile of sideways gain,426,bus,434,1,2,Pont de Sèvres (434),6.0,4.0,3.4,6.0,16.0,0.86,8.3,3.2
+top quartile of sideways gain,AMIBUS,bus,415,2,3,Châtillon - Montrouge (415),3.0,4.8,3.4,5.2,13.0,0.81,19.7,3.1
+top quartile of sideways gain,182,bus,380,2,3,Les Ardoines (380),2.4,5.9,3.2,9.4,17.7,0.71,13.3,2.1
+top quartile of sideways gain,193,bus,370,1,1,Bagneux (370),10.0,4.0,2.3,5.0,19.0,1.34,7.5,4.2
+top quartile of sideways gain,194,bus,293,1,1,Châtillon - Montrouge (293),6.0,6.0,4.1,6.0,18.0,1.13,10.6,3.8
+top quartile of sideways gain,179,bus,217,1,1,Pont de Sèvres (217),4.0,5.0,4.4,6.0,15.0,0.86,12.4,3.4
+top quartile of sideways gain,132,bus,180,1,2,Vitry Centre (180),5.0,4.0,2.5,5.0,14.0,0.75,8.6,3.2
+top quartile of sideways gain,394,bus,173,1,1,Fort d'Issy - Vanves - Clamart (173),4.0,4.0,3.1,6.0,14.0,0.62,8.0,2.6
+top quartile of sideways gain,201,bus,167,1,1,Champigny Centre (167),5.0,3.0,2.4,7.0,15.0,0.96,11.1,3.8
+top quartile of sideways gain,186,bus,105,1,1,Villejuif Institut Gustave Roussy (105),2.0,3.0,1.3,15.0,20.0,0.72,15.4,2.2

@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isochrones Grand Paris Express · Île-de-France</title>
+<!-- link previews (crawlers don't run the page: in French, the audience's language); scripts/preview_image.mjs -->
+<meta name="description" content="Isochrones et temps de parcours du Grand Paris Express : jusqu'où va-t-on en transports en commun en Île-de-France, depuis n'importe quel point, aujourd'hui et avec les lignes 15, 16, 17 et 18. Habitants et emplois accessibles.">
+<!-- the published page is in French only for now (00-i18n.js FR_ONLY); its canonical link is set there -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Isochrones Grand Paris Express">
+<meta property="og:title" content="Isochrones Grand Paris Express : jusqu'où en transports en commun ?">
+<meta property="og:description" content="Isochrones et temps de parcours depuis n'importe quel point de la région, aujourd'hui et avec le Grand Paris Express, et les habitants et emplois accessibles.">
+<meta property="og:url" content="https://transports.albanceau.com/">
+<meta property="og:image" content="https://transports.albanceau.com/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Carte des temps de trajet en transports en commun depuis Châtelet, sur l'Île-de-France">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication",
+ "name": "Isochrones Grand Paris Express", "url": "https://transports.albanceau.com/", "inLanguage": "fr",
+ "description": "Isochrones des transports en commun d'Île-de-France depuis n'importe quel point, aujourd'hui et avec le Grand Paris Express (lignes 15, 16, 17 et 18) : temps de parcours, habitants et emplois accessibles.",
+ "applicationCategory": "ReferenceApplication", "operatingSystem": "Any", "isAccessibleForFree": true,
+ "author": {"@type": "Person", "name": "Alban Ceau"}}</script>
+<!--__ICON__-->
+<style>/*__MAPLIBRE_CSS__*/</style>
+<style>/*__FONT_CSS__*/</style>
+<style>
+  :root {
+    --surface: #ffffff; --bg: #f3f2ee; --text: #1f1f1f; --muted: #6b6b6b;
+    --line: #e2e1dc; --accent: #2370cd;
+    font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  html, body { margin: 0; height: 100%; color: var(--text); }
+  #map { position: absolute; inset: 0; background: var(--bg); }
+  .panel {
+    position: absolute; top: 12px; left: 12px; width: 264px; max-height: calc(100% - 24px);
+    overflow: auto; background: var(--surface); border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 4px 16px rgba(0,0,0,.08);
+    padding: 14px 16px; font-size: 13px; box-sizing: border-box;
+  }
+  h1 { font-size: 15px; margin: 0 0 2px; }
+  h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted);
+       margin: 14px 0 6px; font-weight: 600; }
+  label { display: flex; align-items: center; gap: 8px; padding: 3px 0; cursor: pointer; }
+  input { margin: 0; accent-color: var(--accent); }
+  .mk { width: 11px; height: 11px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px #555;
+        flex: none; box-sizing: border-box; }
+  .swatch { width: 18px; height: 4px; border-radius: 2px; flex: none; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid #333; background: #fff; flex: none; box-sizing: border-box; }
+  .legend { margin: 8px 0 2px; }
+  .ramp { display: flex; gap: 2px; }
+  .ramp i { flex: 1; height: 10px; }
+  .ramp i:first-child { border-radius: 4px 0 0 4px; } .ramp i:last-child { border-radius: 0 4px 4px 0; }
+  /* each number centred under the edge between two colours, whatever its width: boxes without width, spread over the colours and the
+     2 px between them. The two ends inside the scale (00-palettes.js scaleInto) */
+  .ticks { display: flex; justify-content: space-between; color: var(--muted); font-size: 10.5px; height: 1.25em; line-height: 1.25;
+           margin: 3px -1px 0; font-variant-numeric: tabular-nums; }
+  .ticks span { width: 0; display: flex; justify-content: center; white-space: nowrap; }
+  .ticks span:first-child { justify-content: flex-start; } .ticks span:last-child { justify-content: flex-end; }
+  .unit { color: var(--muted); font-size: 11px; margin-top: 2px; }
+  .info {
+    position: absolute; bottom: 28px; left: 288px; width: 264px; background: var(--surface);
+    border-radius: 10px; box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 4px 16px rgba(0,0,0,.08);
+    padding: 8px; font-size: 13px; box-sizing: border-box; display: none;
+  }
+  .info .title { font-weight: 600; margin-bottom: 4px; }
+  .info .title:last-child { margin-bottom: 0; }
+  /* a line's pictograms alone: as tall as they are, so the box's margin is the same on every side (the user) */
+  .info .title:has(> .badge) { display: flex; flex-wrap: wrap; gap: 3px; } .info .title > .badge { margin: 0; }
+  .info table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+  .info td { padding: 1px 0; } .info td:last-child { text-align: right; }
+  .info .k { color: var(--muted); }
+  .info td.tt { text-align: left; font-weight: 600; padding-top: 2px; }  /* the travel time alone, no label (the user) */
+  .info .strip { display: flex; align-items: flex-start; gap: 4px; margin-top: 4px; overflow: hidden;
+                 width: max-content; max-width: 100%; }  /* its own width: fitInfo fits the box to it */
+  .info .step { display: flex; flex-direction: column; align-items: center; min-width: 20px; flex-shrink: 0; }
+  .info .step > svg { height: 20px; width: auto; }
+  .info .step sub { display: block; font-size: 11.5px; line-height: 1.3; color: var(--muted); vertical-align: baseline;
+                    font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .info .step sub .w { color: #aaa; margin-left: 2px; }
+  .info .trip-note { font-size: 10.5px; margin-top: 3px; text-align: left; }
+  .info .strip .chev { color: #8a8a8a; flex-shrink: 0; display: flex; align-items: center; height: 20px; margin: 0; padding: 0; }  /* level with the icons; not the network menu's .chev (its padding put the arrow off its box's middle) */
+  .rd { display: inline-flex; align-items: center; justify-content: center; height: 20px; min-width: 20px; box-sizing: border-box;
+        padding: 0 4px; font-weight: 700; font-size: 11px; line-height: 1; white-space: nowrap; }
+  .rd.metro { border-radius: 50%; padding: 0; width: 20px; } .rd.rail { border-radius: 4px; padding: 0 3px; }
+  .rd.tram, .rd.bus { border-radius: 3px; }
+  .info .tripbar { display: flex; height: 6px; border-radius: 3px; overflow: hidden; margin: 5px 0 2px; gap: 1px; }
+  .info .tripbar i { display: block; height: 100%; }
+  .badge { display: inline-block; min-width: 16px; padding: 1px 5px; margin: 2px 3px 0 0; border-radius: 4px;
+           font-size: 11px; font-weight: 700; text-align: center; }
+  .iso-table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; margin-top: 6px; }
+  .iso-table th { color: var(--muted); font-weight: 500; font-size: 11px; text-align: right; padding: 2px 0; }
+  .iso-table th:nth-child(2) { text-align: left; }
+  .iso-table td { padding: 2px 0; text-align: right; } .iso-table td:nth-child(2) { text-align: left; }
+  .iso-table td.cut { white-space: nowrap; }
+  .iso-table td.v2 { white-space: nowrap; }
+  .iso-table .chg { font-size: 10.5px; margin-left: 4px; }
+  .search { position: relative; margin: 8px 0 4px; }
+  .search input { width: 100%; box-sizing: border-box; font: inherit; font-size: 12.5px; padding: 5px 8px;
+                  border: 1px solid #cfcfcf; border-radius: 6px; background: #fff; }
+  .search input:focus { outline: none; border-color: #888; }
+  .suggest { position: absolute; left: 0; right: 0; top: 100%; z-index: 5; background: #fff; border: 1px solid #cfcfcf;
+             border-radius: 6px; margin-top: 2px; box-shadow: 0 4px 12px rgba(0,0,0,.12); font-size: 12px; overflow: hidden; }
+  .suggest div { padding: 5px 8px; cursor: pointer; } .suggest div.on, .suggest div:hover { background: #f0efea; }
+  .suggest div.none { color: var(--muted); cursor: default; } .suggest div.none:hover { background: none; }
+  .dash-table td:first-child { font-size: 11.5px; padding-right: 4px; }
+  .dash-table td { vertical-align: top; } .dash-table td + td, .dash-table th + th { padding-left: 8px; }
+  .iso-table .rank { font-size: 10px; color: var(--muted); line-height: 1.25; } .iso-table .rank .chg { margin-left: 0; }
+  .dash-table th:first-child, .dash-table td:first-child { text-align: left; } .iso-table .rank span { white-space: normal; } .dash-table td:nth-child(2), .dash-table th:nth-child(2) { text-align: right; }
+  #dash-here { display: inline-block; margin-top: 8px; font-size: 12px; color: #2166ac; }
+  .up { color: #1a7f37; } .down { color: #c62828; }
+  .iso-table i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -2px; }
+  .meta { color: var(--muted); font-size: 11.5px; line-height: 1.4; }
+  .progress { margin: 6px 0 2px; font-size: 11.5px; color: var(--muted); }
+  .progress .bar { height: 4px; background: #e6e6e6; border-radius: 2px; overflow: hidden; margin-bottom: 3px; }
+  .progress .bar i { display: block; height: 100%; width: 0; background: #6c149e; transition: width .2s; }
+  .computing { color: #6c149e; }
+  .waiting .big, .waiting .legend { opacity: .4; }  /* the figures before, while the new ones load (55-reach.js) */
+  .note { color: var(--muted); font-size: 11px; margin-top: 12px; line-height: 1.4; }
+  .row { display: flex; justify-content: space-between; align-items: center; padding: 3px 0; }
+  .row select { font: inherit; min-width: 0; max-width: 70%; text-overflow: ellipsis; }  /* never wider than the panel */
+  .row > span { flex: none; margin-right: 8px; }
+  /* the network menu (80-tabs.js netPicker): dates and the new lines' pictograms */
+  .net-pick { font: inherit; display: flex; align-items: center; gap: 3px; max-width: 75%; padding: 3px 6px;
+    border: 1px solid #b8b8b8; border-radius: 6px; background: #fff; color: inherit; cursor: pointer; }
+  .net-list { display: flex; flex-direction: column; gap: 3px; margin: 0 0 12px; }
+  .net-list .opt { display: flex; align-items: center; gap: 3px; padding: 6px 9px; cursor: pointer; border: 1px solid var(--line);
+                   background: #fff; }
+  .net-list .opt:hover { border-color: #b8b8b8; } .net-list .opt.on { border-color: var(--text); box-shadow: inset 3px 0 0 var(--text); font-weight: 600; }
+  .rl { display: inline-flex; align-items: center; justify-content: center; min-width: 16px; height: 16px; padding: 0 3px;
+    box-sizing: border-box; border-radius: 8px; font: 700 9px/1 system-ui, -apple-system, sans-serif; }
+  .nw { margin-left: 5px; } .rl + .nw, .pt + .nw { margin-left: 8px; } .net-list .nw { margin-left: auto; padding-left: 8px; }
+  .net-list .opt > .nw:first-child { margin-left: 0; padding-left: 0; } .pt { margin: 0 3px 0 1px; } .chev { margin-left: auto; padding-left: 8px; color: #666; }
+  input[type=range] { width: 100%; margin: 2px 0 4px; }
+  .timing { margin-top: 8px; padding: 6px 8px; background: var(--bg); border-radius: 6px;
+            font-variant-numeric: tabular-nums; font-size: 12px; line-height: 1.5; }
+  .timing b { font-size: 16px; }
+  details.drawer { margin: 14px 0 0; }
+  details.drawer > summary { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted);
+       font-weight: 600; cursor: pointer; list-style: none; margin-bottom: 6px; }
+  details.drawer > summary::-webkit-details-marker { display: none; }
+  details.drawer > summary::before { content: "▸"; display: inline-block; width: 12px; }
+  details.drawer[open] > summary::before { content: "▾"; }
+  .tabs { display: none; gap: 2px; margin: 0 0 12px; background: var(--bg); border-radius: 8px; padding: 2px; }
+  .tabs button { flex: 1; border: 0; background: none; font: inherit; font-size: 12px; padding: 5px 2px;
+                 border-radius: 6px; cursor: pointer; color: var(--muted); }
+  .tabs button.on { background: var(--surface); color: var(--text); font-weight: 600;
+                    box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+  .tabs button.na { opacity: .45; }  /* not computed for this network (syncTabs) */
+  .big { display: flex; gap: 16px; margin: 6px 0 4px; }
+  .big div { display: flex; flex-direction: column; }
+  .big b { font-size: 20px; font-variant-numeric: tabular-nums; }
+  .big span { color: var(--muted); font-size: 11px; }
+  .key { display: flex; align-items: center; gap: 8px; padding: 2px 0; }
+  /* the times or the comparison with today's network: a chevron on each side of the scale (the user) */
+  .scale { position: relative; } .scale .turn { display: none; }
+  .scale.turns { padding: 0 12px; }
+  .scale.turns .turn { display: block; position: absolute; top: -4px; bottom: 0; width: 20px; padding: 0; border: 0; background: none;
+                       color: #444; font-family: inherit; font-size: 28px; line-height: 1; cursor: pointer; }
+  .scale .turn:first-child { left: -12px; } .scale .turn:nth-child(2) { right: -12px; }
+  .scale .turn:hover, .scale .turn:focus-visible { color: var(--accent); }
+  .turn-hint { display: none; margin-top: 6px; font-size: 12px; line-height: 1.35; text-align: center; color: var(--accent); }
+  .scale.turns .turn-hint { display: block; } .scale.turns:has(.turn-hint) .turn { color: var(--accent); }
+  #live-new .key { font-size: 12px; gap: 5px; }  /* one line with its count: ticking it moves nothing */
+  .key i { width: 14px; height: 14px; border-radius: 3px; flex: none; }
+  .caps { display: flex; gap: 14px; color: var(--muted); border-bottom: 1px solid var(--line); margin-bottom: 3px; padding-bottom: 2px; }
+  .key .v { margin-left: auto; white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--muted); }
+  .no-webgl { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 24px 300px 24px 24px;
+              font-size: 15px; line-height: 1.5; color: var(--text); background: var(--bg); }
+  /* computers (15-sidebar.js): the panel is a column docked on the left, the map takes the rest of the width. Hidden
+     (.panel-off), the map takes the whole window, a handle brings the panel back, and the colour scale of the map
+     shown stays pinned over its top left corner (the panel's own, made visible: no copy) */
+  .side-btn { display: none; }
+  /* the parameters (99-params.js): all but the map's main choices, behind the gear */
+  .gear { display: flex; align-items: center; gap: 6px; font: inherit; font-size: 12.5px; padding: 4px 9px; margin: 2px 0 10px;
+          border: 1px solid #cfcfcf; background: #fff; color: #333; cursor: pointer; }
+  .gear:hover { color: #000; border-color: #999; }
+  .gear[aria-expanded="true"], .maplibregl-ctrl #params-btn[aria-expanded="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent), 0 1px 4px rgba(0,0,0,.18); }  /* as the chosen network */
+  .params { position: fixed; z-index: 6; background: var(--surface); box-sizing: border-box; padding: 14px 16px;
+            font-size: 13px; overflow: auto; }
+  .params[hidden] { display: none; }
+  .params-head { display: flex; justify-content: space-between; align-items: center; margin: 0 0 8px; }
+  .params-head button { border: 0; background: none; font-size: 20px; line-height: 1; cursor: pointer; color: var(--muted); padding: 0 2px; }
+  .tools { display: none; }
+  @media (min-width: 701px) {
+    #map { left: 0; right: 0; }
+    /* the panel as a card in the map's top left corner (99-params.js), under the networks (the user) */
+    .panel { position: static; width: 300px; max-height: calc(100vh - 160px); border: 1px solid #cfcfcf; border-radius: 6px !important;
+             box-shadow: 0 1px 4px rgba(0,0,0,.18); padding: 10px 12px; scrollbar-width: none; }
+    .card-holder { clear: both; }
+    /* the card's foot: its links only, the title ("Île-de-France") is redundant with the map (the user) */
+    .panel h1 { font-size: 0; display: flow-root; margin: 8px 0 0; padding-top: 6px; border-top: 1px solid var(--line); }
+    .panel h1 a, .panel h1 #lang { font-size: 11px !important; }
+    details.more { margin-top: 6px; }
+    #reach-title { display: none; }  /* the roll-down's own line says it */
+    details.more > summary { cursor: pointer; font-size: 13px; color: #333; padding: 4px 0; list-style: none; display: flex; align-items: center; gap: 6px; }
+    details.more > summary::-webkit-details-marker { display: none; }
+    details.more > summary::after { content: "▾"; margin-left: auto; color: #888; }
+    details.more[open] > summary::after { content: "▴"; }
+    details.more[open] > summary { border-bottom: 1px solid var(--line); margin-bottom: 6px; }  /* it scrolls, without a bar */
+    .panel::-webkit-scrollbar { display: none; }
+    .info { left: 12px; z-index: 5; }  /* over the card on its left (the user) */
+    .no-webgl { padding: 24px; }
+    .side-btn { display: block; font: inherit; font-size: 13px; line-height: 1; color: #444; background: #fff;
+                border: 1px solid #cfcfcf; border-radius: 5px; cursor: pointer; padding: 2px 6px; }
+    /* hide and show: a tab on the panel's edge, halfway down, where it can't be missed (the user) */
+    #panel-hide, #panel-show { position: fixed; top: 50%; transform: translateY(-50%); z-index: 4; width: 20px; height: 46px;
+                               padding: 0; font-size: 0; display: flex; align-items: center; justify-content: center;
+                               background: var(--surface); border: 1px solid var(--line); border-right: none;
+                               border-radius: 0; box-shadow: -2px 0 4px rgba(0,0,0,.08); }
+    #panel-hide::before, #panel-show::before { content: ""; width: 6px; height: 6px; border: solid #666;
+                               border-width: 0 0 2px 2px; transform: translateX(-1px) rotate(-135deg); }  /* a chevron, > */
+    #panel-show::before { transform: translateX(1px) rotate(45deg); }  /* < */
+    #panel-hide:hover::before, #panel-show:hover::before { border-color: #222; }
+    #panel-hide { display: none !important; }
+    #panel-show { right: 0; }
+    .tools { display: grid; grid-template-columns: auto auto; gap: 4px 6px; }
+    .tools button { box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+    .params { top: 0; right: 0; bottom: 0; width: 280px; border-left: 1px solid var(--line); box-shadow: -4px 0 12px rgba(0,0,0,.08); }
+    .panel-off .params { right: 0; }
+    .params-open #map { right: 280px; }
+    /* on the map (80-tabs.js netPicker, 99-params.js): the networks large on the top left, the gear on the top right */
+    .net-list.on-map { flex-direction: row; gap: 6px; margin: 0; }
+    .net-list.on-map .opt { padding: 9px 14px; font-size: 14px; gap: 4px; box-shadow: 0 1px 4px rgba(0,0,0,.18); border-color: #d6d6d6; }
+    .net-list.on-map .opt .rl { min-width: 20px; height: 20px; font-size: 11px; border-radius: 10px; }
+    .net-list.on-map .opt { border-radius: 6px !important; }
+    .net-list.on-map .opt.on { background: #fff; color: inherit; border-color: var(--accent); font-weight: 400;
+                               box-shadow: inset 0 0 0 1px var(--accent), 0 1px 4px rgba(0,0,0,.18); }  /* a blue outline (the user) */
+    .map-tools { display: flex; gap: 6px; }
+    #tabs.in-menu { display: none !important; }  /* 80-tabs.js shows them inline: the menu replaces them */
+    #view-select { font: inherit; font-size: 14px; padding: 8px 10px; border: 1px solid #cfcfcf; border-radius: 6px; background: #fff;
+                   color: #333; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
+    .maplibregl-ctrl #params-btn { margin: 0; padding: 9px 12px; font-size: 14px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
+    .tools button { font: inherit; font-size: 12px; padding: 4px 9px; border: 1px solid #cfcfcf; border-radius: 6px;
+                    background: #fff; color: inherit; cursor: pointer; }
+    .tools button:disabled { opacity: .5; cursor: progress; }
+    .panel-off #map { right: 0; }
+    .panel-off .panel { visibility: hidden; }
+    .panel-off #panel-hide { display: none; }
+    .panel-off #panel-show { display: flex; }
+    #panel-show { display: none; }
+    .panel-off #live-legend, .panel-off #reach-section .legend, .panel-off #live-lines,
+    .panel-off #city-keys, .panel-off #legend {
+      visibility: visible; position: fixed; left: 12px; width: 250px; z-index: 3; margin: 0; max-height: 40vh;
+      overflow: auto; box-sizing: border-box; background: var(--surface); border-radius: 8px; padding: 6px 10px;
+      box-shadow: 0 1px 3px rgba(0,0,0,.15); font-size: 12px; }
+    .panel-off #city-keys:not(:has(.key)) { display: none; }
+    .panel-off #live-lines .unit, .panel-off #live-lines .v,
+    .panel-off #city-keys .v { display: none; }
+  }
+  /* phones (MOBILE, 20-map.js; 97-mobile.js): the panel is a sheet over the bottom of the map, the hover box a card
+     above it, opened by a tap */
+  .sheet-handle { display: none; }
+  .card-act { display: flex; gap: 8px; margin-top: 8px; }
+  .card-act button { font: inherit; border-radius: 8px; border: 1px solid #cfcfcf; background: #fff; padding: 7px 12px; }
+  .card-act #card-go { flex: 1; background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  @media (max-width: 700px) {
+    /* the drawer's second page, on its right and as tall (the user): --page, 0 to 1, slides both (99-params.js). By their left, not a
+       transform: the scale and the keys the drawer holds are fixed on the map */
+    .params { inset: auto auto 0 calc((1 - var(--page, 0)) * 100vw); width: 100%; height: var(--sheet-h, 40px); font-size: 14px; padding: 40px 16px 0;
+              transition: height .18s ease, left .22s ease; overscroll-behavior: contain; touch-action: pan-y; }
+    :is(.panel, .params)::after { content: ""; display: block; height: 20px; }  /* the foot, not a padding: closed, a page is its handle's height */
+    .on-params .panel { visibility: hidden; }
+    .on-params :is(#live-legend, #reach-section .legend, #live-lines, #city-keys) { visibility: visible; }
+    details.more > summary { display: none; }  /* the sheet shows it all: no roll-down */
+    /* the networks in one row of years, the chosen one outlined in blue, as on a computer (the user) */
+    .net-list { flex-direction: row; gap: 6px; }
+    .net-list .opt { flex: 1; justify-content: center; padding: 8px 4px; border-radius: 6px !important; }
+    .net-list .opt .nw { margin: 0; padding: 0; }
+    .net-list .opt.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); font-weight: 400; }
+    .params select { font-size: 16px; }
+    .panel { top: auto; left: calc(var(--page, 0) * -100vw); bottom: 0; width: 100%; max-height: none; height: var(--sheet-h, 40px);
+             padding: 40px 16px 0; transition: height .18s ease, left .22s ease; overscroll-behavior: contain; touch-action: pan-y;
+             font-size: 14px; }
+    .dragging :is(.panel, .params, .sheet-handle) { transition: none; }
+    /* over the top of both pages */
+    .sheet-handle { display: block; position: fixed; left: 0; bottom: calc(var(--sheet-h, 40px) - 40px); width: 100%; height: 40px; z-index: 6; padding: 0; border: 0;
+                    background: var(--surface); cursor: grab; touch-action: none; transition: bottom .18s ease; }
+    .sheet-handle::before { content: ""; position: absolute; left: 50%; top: 17px; width: 40px; height: 5px;
+                            margin-left: -20px; border-radius: 3px; background: #c8c8c8; }
+    .panel select, .panel input[type=search] { font-size: 16px; }  /* 16 px: no zoom on focus (iOS) */
+    .info { left: 8px; right: 8px; width: auto; bottom: calc(var(--sheet-h, 40px) + 8px); max-height: 45vh;
+            overflow: auto; font-size: 14px; z-index: 5; }  /* over the map's controls (the credits open wide) */
+    .maplibregl-ctrl-bottom-right, .maplibregl-ctrl-bottom-left { bottom: var(--sheet-h, 40px); }
+    /* the colour scale of the map shown, pinned over the map's top (the sheet hides it when closed) */
+    #live-legend, #reach-section .legend { position: fixed; top: 8px; left: 8px; right: 58px; z-index: 4; margin: 0;
+      background: var(--surface); border-radius: 10px; padding: 6px 10px; box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+    .scale.turns { padding: 0 24px; } .scale.turns .turn { width: 34px; top: -6px; bottom: -6px; font-size: 34px; }  /* a finger's */
+    .scale .turn:first-child { left: -10px; } .scale .turn:nth-child(2) { right: -10px; }
+    /* the keys of the other colourings (last line, the city, density), pinned there too, compact:
+       the swatches and their labels wrapped, without the counts and notes (in the sheet's tables) */
+    #live-lines, #city-keys, #legend { position: fixed; top: 8px; left: 8px; right: 58px; z-index: 4; margin: 0;
+      max-height: 26vh; overflow: auto; background: var(--surface); border-radius: 10px; padding: 6px 10px;
+      box-shadow: 0 1px 3px rgba(0,0,0,.15); font-size: 12px; }
+    #live-lines, #city-list { display: flex; flex-wrap: wrap; gap: 2px 10px; }
+    #city-keys:not(:has(.key)) { display: none; }
+    /* a drawer that leaves little of the map: the keys and the buttons pinned on it would lie over each other */
+    .sheet-high :is(#live-legend, #reach-section .legend, #live-lines, #city-keys, #legend, .maplibregl-ctrl-top-right, .maplibregl-ctrl-bottom-right) { visibility: hidden; }
+    #live-lines .key, #city-keys .key { gap: 4px; padding: 0; }
+    #live-lines .key i, #city-keys .key i { width: 12px; height: 12px; }
+    #live-lines .v, #city-keys .v, #live-lines .unit { display: none; }
+    .no-webgl { padding: 24px 24px calc(var(--sheet-h, 40px) + 24px); }
+  }
+  /* the controls on the map in the page's face (MapLibre's own style sets Helvetica on its corners) */
+  .maplibregl-ctrl-top-left, .maplibregl-ctrl-top-right, .maplibregl-ctrl-bottom-right .tools {
+    font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; line-height: normal; }
+  /* the trip detail (41-detail.js): a column on the right (a phone: a sheet), its right-click menu */
+  .detail { position: fixed; top: 0; right: 0; bottom: 0; width: 360px; z-index: 7; background: var(--surface); box-sizing: border-box;
+            padding: 0 16px 14px; font-size: 13px; overflow: auto; border-left: 1px solid var(--line); box-shadow: -4px 0 12px rgba(0,0,0,.08); }
+  .detail[hidden] { display: none; }
+  .detail .params-head { position: sticky; top: 0; z-index: 3; background: var(--surface); margin: 0 -16px 8px; padding: 12px 16px 8px; border-bottom: 1px solid var(--line); }
+  .detail .detail-title { padding-right: 10px; font-size: 14px; text-transform: none; letter-spacing: 0; color: var(--text); line-height: 1.25; }
+  .detail .params-head .detail-x { font-size: 24px; padding: 2px 6px; }
+  .detail .params-head > span:last-child { display: flex; gap: 8px; align-items: center; flex: none; }
+  .params-head .detail-link { font: inherit; font-size: 11px; text-transform: none; letter-spacing: 0; border: 1px solid #cfcfcf; background: #fff;
+                 padding: 2px 7px; cursor: pointer; color: #333; }
+  .detail-open #map { right: 360px; }
+  .detail-open .params { right: 360px; } .detail-open.params-open #map { right: 640px; }  /* Parameters left of it */
+  /* a tablet held upright: beside a side panel the bar on the map is tightened (the networks slid under the view's menu), and the
+     Parameters open over the trip panel, not left of it */
+  @media (min-width: 701px) and (max-width: 950px) {
+    :is(.detail-open, .params-open) .net-list.on-map .opt { padding: 9px 7px; }
+    :is(.detail-open, .params-open) #view-select { width: 108px; }
+    :is(.detail-open, .params-open) .maplibregl-ctrl #params-btn { padding: 9px; }
+    :is(.detail-open, .params-open) .maplibregl-ctrl #params-btn span { display: none; }
+  }
+  @media (min-width: 701px) and (max-width: 1230px) {
+    .detail-open .params { right: 0; width: 360px; z-index: 8; } .detail-open.params-open #map { right: 360px; }
+  }
+  /* the corner's credits, opened (20-map.js cornerCredits) */
+  .maplibregl-ctrl-attrib .ours { display: none; } .maplibregl-ctrl-attrib.asked.maplibregl-compact-show .ours { display: block; }
+  .maplibregl-ctrl-attrib.maplibregl-compact.maplibregl-attrib-empty { display: block; }  /* the base map unticked: ours stay */
+  .detail-pts { display: grid; grid-template-columns: max-content 1fr; gap: 3px 10px; margin: 0 0 8px; font-size: 12.5px; }
+  .detail-pts dt { color: var(--muted); } .detail-pts dd { margin: 0; } .detail-pts small { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .hover-cell { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+  .arrival-flag { width: 22px; height: 28px; pointer-events: none; filter: drop-shadow(0 1px 1.5px rgba(0,0,0,.35)); }
+  .ctx-menu { position: fixed; z-index: 9; background: #fff; border: 1px solid #cfcfcf; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
+  .ctx-menu button { font: inherit; font-size: 13px; border: 0; background: none; padding: 7px 12px; cursor: pointer; }
+  .ctx-menu button:hover { background: #f1f4f9; }
+  @media (pointer: coarse) { .ctx-menu button { font-size: 15px; padding: 12px 16px; } }  /* a finger's */
+  #map { -webkit-touch-callout: none; }  /* iOS: a long press is the page's (21-press.js), not the browser's */
+  /* the hour's spread around its median, under the panel's head while its departures scroll */
+  .dep-chart { position: sticky; top: var(--head, 44px); z-index: 2; background: var(--surface); margin: 0 -16px; padding: 4px 16px 2px; border-bottom: 1px solid var(--line); }
+  .dep-chart svg { display: block; width: 100%; height: auto; cursor: pointer; touch-action: pan-y; }
+  .dep-chart text { font-size: 10.5px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+  .dep-chart line { stroke: var(--line); stroke-width: 1; } .dep-chart line.mid { stroke: #000; stroke-width: 1.4; }
+  .dep-chart .dep { fill: #7a7a7a; } .dep-chart .dep.on { fill: #3c3c3c; } .dep-chart .dep.even { fill: #000; } .dep-chart .none { fill: #efefef; shape-rendering: crispEdges; }
+  .dep-chart .at, .dep-chart .opened { fill: #dcdcdc; }
+  .dep-tip { position: absolute; top: 0; background: var(--text); color: #fff; font-size: 11.5px; padding: 1px 6px; border-radius: 3px; white-space: nowrap; pointer-events: none;
+             font-variant-numeric: tabular-nums; }
+  .dep-tip[hidden] { display: none; }
+  .dep-row { padding: 6px 4px; border-bottom: 1px solid var(--line); cursor: pointer; scroll-margin-top: var(--under, 150px); }
+  .dep-row:hover { background: #fafafa; }
+  .dep-row.map { box-shadow: inset 3px 0 0 var(--accent); }
+  .dep-head { display: flex; gap: 10px; align-items: baseline; }
+  .dep-head b { font-variant-numeric: tabular-nums; } .dep-head span { color: var(--muted); }
+  .dep-head em { margin-left: auto; font-style: normal; font-size: 11px; color: var(--accent); }
+  .dep-row .strip { display: flex; align-items: flex-start; gap: 4px; margin-top: 4px; }
+  .dep-row .step { display: flex; flex-direction: column; align-items: center; min-width: 20px; }
+  .dep-row .step > svg { height: 20px; width: auto; }
+  .dep-row .step sub { display: block; font-size: 11.5px; color: var(--muted); white-space: nowrap; vertical-align: baseline; }
+  .dep-row .step sub .w { color: #aaa; margin-left: 2px; }
+  .dep-row .chev { color: #8a8a8a; display: flex; align-items: center; height: 20px; margin: 0; padding: 0; }
+  .dep-row .trip-note { display: none; }
+  .db { margin: 8px 0 2px; border-top: 1px dashed var(--line); padding-top: 6px; }
+  .db-step { display: grid; grid-template-columns: 28px 1fr auto; gap: 6px; align-items: center; padding: 3px 0; }
+  .db-ic { display: flex; justify-content: center; } .db-ic svg { height: 18px; width: auto; }
+  .db-m { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .db-t a { color: inherit; text-decoration: underline; text-decoration-color: #9bb8de; text-underline-offset: 2px; } .db-t a:hover { color: var(--accent); }
+  .db-m { white-space: nowrap; } .db-t { font-variant-numeric: tabular-nums; }
+  .db-total { border-top: 1px solid var(--line); margin-top: 4px; font-weight: 600; } .db-total .db-m { color: inherit; }
+  .db-access .db-step { padding-left: 14px; color: var(--muted); font-size: 12px; }
+  .detail .mini { height: 150px; margin: 4px 0 8px; border: 1px solid var(--line); }
+  .db-note { font-size: 11px; margin: -4px 0 4px; }
+  .odd { font-style: normal; font-size: 11px; color: #a15c00; }  /* what the engine can't vouch for in a journey */
+  .osm-link { display: block; font-size: 11px; margin: -4px 0 8px; color: var(--accent); }
+  @media (max-width: 700px) { .detail { top: auto; left: 0; width: auto; height: 60vh; border-left: 0; border-top: 1px solid var(--line); }
+    .detail-open #map { right: 0; } }
+  /* the map's Share (96-export.js): its two buttons always there, under the word (the user) */
+  .tools { background: #fff; border: 1px solid #cfcfcf; padding: 4px 8px 7px; box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+  .tools > span { grid-column: 1 / -1; font-size: 12px; color: #333; }
+  .tools button { white-space: nowrap; }
+  /* a phone: one button in the same corner (the user), a finger's */
+  #share-phone { display: none; }
+  @media (max-width: 700px) {
+    .tools { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+    .tools > *, .no-share .tools { display: none; }
+    .tools #share-phone { display: block; font: inherit; font-size: 14px; min-height: 40px; padding: 0 14px; border: 1px solid #cfcfcf; background: #fff; color: #333;
+                          box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+  }
+  /* square corners (the user): panel, controls, boxes */
+  .panel, .info, .params, .tabs, .tabs button, .row select, .search input, .net-pick, .net-list, .net-list .opt, .tools button,
+  .side-btn, .timing, .suggest, .card-act button, #lang { border-radius: 0 !important; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+
+<div class="panel">
+  <h1>Île-de-France<button class="side-btn" id="panel-hide" title="Hide the panel" aria-label="Hide the panel">«</button></h1>
+
+  <button id="params-btn" class="gear" type="button" title="Parameters" aria-label="Parameters" aria-expanded="false"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Parameters</span></button>
+  <div class="row" id="net-row" style="display:none"><span>Network</span><select autocomplete="off" id="scenario"><option value="current">Current network</option></select></div>
+  <div class="tabs" id="tabs">
+    <button data-tab="iso" class="on">Isochrone</button>
+    <button data-tab="city" title="The largest population whose every pair of cells is within 45, 60, 75 or 90 min">City</button>
+    <button data-tab="pop">Residents</button>
+    <button data-tab="jobs">Jobs</button>
+  </div>
+
+  <div id="city-section" style="display:none">
+    <div id="city-keys"><div class="scale" id="city-scale"><button type="button" class="turn" data-turn="-1">‹</button><button type="button" class="turn" data-turn="1">›</button>
+      <div id="city-list"></div></div></div>
+    <details class="more" open><summary><span data-mirror="city-minutes"></span></summary>
+    <div class="row"><span>Every pair within</span><select autocomplete="off" id="city-minutes">
+      <option value="45">45 min</option><option value="60" selected>60 min</option><option value="75">75 min</option>
+      <option value="90">90 min</option></select></div>
+    <h2 id="city-title">One-hour city</h2>
+    <div class="meta" id="city-meta">Loading…</div>
+    <div class="big" id="city-big"></div>
+    <div class="note" id="city-note"></div>
+    </details>
+  </div>
+
+  <div id="reach-section" style="display:none">
+    <div class="legend"><div class="scale" id="reach-scale"><button type="button" class="turn" data-turn="-1">‹</button><button type="button" class="turn" data-turn="1">›</button>
+      <div class="ramp" id="reach-ramp"></div><div class="ticks" id="reach-ticks"></div>
+      <div class="unit" id="reach-unit"></div></div></div>
+    <!-- the slider between the scale and the figures, as the isochrone's (the user) -->
+    <div class="row"><span id="reach-cut-k">Within</span><b id="reach-cut-v"></b></div>
+    <input autocomplete="off" type="range" id="reach-cut" min="5" max="120" step="5" value="45">
+    <div class="big" id="reach-big"></div>
+    <details class="more" open><summary><span data-mirror="reach-title"></span></summary>
+    <h2 id="reach-title">Reachable</h2>
+    <div class="meta" id="reach-meta">Loading…</div>
+    </details>
+  </div>
+
+  <div id="live-section" style="display:none">
+    <div class="legend" id="live-legend"><div class="scale" id="live-scale">
+      <button type="button" class="turn" data-turn="-1">‹</button><button type="button" class="turn" data-turn="1">›</button>
+      <div class="ramp" id="live-ramp"></div><div class="ticks" id="live-ticks"></div>
+      <div class="unit" id="live-unit" style="display:none"></div></div>
+      <div id="live-new" style="display:none"></div></div>
+    <div id="live-lines" style="display:none"></div>
+    <!-- the time budget: between the colour scale and the figures it sets (the user) -->
+    <div class="row"><span>Show up to</span><b id="live-cut-v"></b></div>
+    <input autocomplete="off" type="range" id="live-cut" min="15" max="120" step="5" value="60">
+    <div class="big" id="live-big"></div>
+    <div class="meta" id="live-hint">Loading the pixel index…</div>
+    <div class="progress" id="live-progress" style="display:none"><div class="bar"><i></i></div><span></span></div>
+    <details class="more" open><summary><span>Departure</span> <span data-mirror="live-dep"></span></summary>
+    <div id="live-keys" style="display:none"></div>
+    <div class="row"><span>Departure</span><select autocomplete="off" id="live-dep"></select></div>
+    <div class="search" title="Addresses are looked up by the IGN's Géoplateforme (data.geopf.fr, Base Adresse Nationale)">
+      <input type="search" id="addr" placeholder="Search an address…" autocomplete="off" spellcheck="false">
+      <div class="suggest" id="addr-list" style="display:none"></div></div>
+    <table class="iso-table" id="live-reach"></table>
+    <details class="drawer" id="addr-drawer" style="display:none"><summary id="addr-sum">At this address</summary>
+      <div id="addr-dash"></div></details>
+    <div class="timing" id="live-timing" style="display:none"></div>
+    </details>
+  </div>
+
+  <div class="legend" id="legend">
+    <div class="ramp" id="ramp"></div>
+    <div class="ticks" id="ticks"></div>
+    <div class="unit" id="unit"></div>
+  </div>
+</div>
+
+<div class="tools"><button type="button" id="share-phone">Share</button><span>Share</span><button type="button" id="share-link" title="Copies a link to the map as shown">Link</button><button type="button" id="export-png" title="Saves the map as shown, with what it shows, its colour scale and its sources">Image</button></div>
+
+<div class="params" id="params" hidden>
+  <h2 class="params-head">Parameters<button type="button" id="params-close" aria-label="Close">×</button></h2>
+  <div class="row" id="sf-row" style="display:none"><label title="Without stairs: no steps or escalators; only stops and trips declared accessible (ticket #7)"><input autocomplete="off" type="checkbox" id="stepfree"> Step-free (wheelchair)</label></div>
+  <div id="params-city" style="display:none">
+    <div class="row" id="city-mode-row" style="display:none"><span>Show</span><select autocomplete="off" id="city-mode">
+      <option value="city">The city</option></select></div>
+  </div>
+  <div id="params-reach" style="display:none">
+    <div class="row"><span>Map</span><select autocomplete="off" id="reach-kind">
+      <option value="within">Reachable within a time</option><option value="needed">Time to reach a number</option></select></div>
+    <div class="row" id="reach-mode-row" style="display:none"><span>Show</span><select autocomplete="off" id="reach-mode">
+      <option value="reach">Reachable</option></select></div>
+  </div>
+  <div id="params-live">
+    <div class="row" id="live-mode-row" style="display:none"><span>Show</span><select autocomplete="off" id="live-mode">
+      <option value="time">Travel time</option></select></div>
+    <div id="live-timed-row" style="display:none" title="At random: the median over the hour's departures, waits included. Timed: the traveller leaves just in time for each trip that can be caught (the median over those trips), as with a half-hourly train">
+      <div class="row"><label><input autocomplete="off" type="checkbox" id="live-untimed" checked> Leave at random</label></div>
+      <div class="row"><label><input autocomplete="off" type="checkbox" id="live-timed"> Leave timed to the timetable</label></div>
+      <div class="meta" id="live-delays-note" style="display:none">Times include delays, estimated from Île-de-France Mobilités' official punctuality figures.</div></div>
+    <div class="row" title="Last rail mode: the metro, RER, Transilien or tram line the fastest journey (at the median departure) rides last; hatched when a bus follows it"><span>Colour by</span><select autocomplete="off" id="live-color">
+      <option value="time">Total time</option><option value="line">Last rail mode</option><option value="speed">Straight-line speed</option></select></div>
+    <label style="margin-top:4px"><input autocomplete="off" type="checkbox" data-group="live" checked> Show isochrone</label>
+  </div>
+
+  <div id="iso-section" style="display:none">
+    <h2 id="iso-title">Isochrones</h2>
+    <div class="meta" id="iso-meta"></div>
+    <label style="margin-top:4px"><input autocomplete="off" type="checkbox" data-group="isochrones" checked> Show isochrones</label>
+    <table class="iso-table" id="iso-table"></table>
+  </div>
+
+  <details class="drawer" id="density-drawer"><summary>Density (200 m grid)</summary>
+  <label><input autocomplete="off" type="radio" name="density" value="pop"> Population</label>
+  <label><input autocomplete="off" type="radio" name="density" value="jobs"> Jobs</label>
+  <label><input autocomplete="off" type="radio" name="density" value="none" checked> None</label>
+  </details>
+
+  <h2>Rail &amp; tram</h2>
+  <label title="Unchecked: the modes unchecked below are only hidden from the map, the isochrone still uses them"><input autocomplete="off" type="checkbox" id="modes-off" checked> Disable the lines</label>
+  <div class="k" id="modes-note" style="font-size:11px;margin:2px 0 4px">Unchecked modes are left out of the isochrone.</div>
+  <label title="Thin lines, coloured by the mean hue of the rail lines each route connects to"><input autocomplete="off" type="checkbox" data-group="bus" checked><span class="swatch" style="background:linear-gradient(90deg,#4dcb99,#cbcb4d,#cb7a4d);height:1px"></span> Bus</label>
+  <label><input autocomplete="off" type="checkbox" data-group="metro" checked><span class="swatch" style="background:#0055C8"></span> Metro</label>
+  <label><input autocomplete="off" type="checkbox" data-group="rer" checked><span class="swatch" style="background:#FF1400;height:5px"></span> RER</label>
+  <label><input autocomplete="off" type="checkbox" data-group="transilien" checked><span class="swatch" style="background:#00A092"></span> Transilien</label>
+  <label><input autocomplete="off" type="checkbox" data-group="tram" checked><span class="swatch" style="background:#DC9600;height:3px"></span> Tram &amp; cable</label>
+  <label><input autocomplete="off" type="checkbox" data-group="stations" checked><span class="dot"></span> Stations</label>
+
+  <h2>Reference</h2>
+  <label><input autocomplete="off" type="checkbox" data-group="departements" checked><span class="swatch" style="background:#4a4a4a;height:2px"></span> Départements</label>
+  <label><input autocomplete="off" type="checkbox" data-group="communes" checked><span class="swatch" style="background:#9a9a9a;height:1px"></span> Communes</label>
+  <label><input autocomplete="off" type="checkbox" data-group="roads" checked><span class="swatch" style="background:#8c8c8c;height:3px"></span> Major roads</label>
+  <label title="OpenStreetMap data, OpenFreeMap tiles: streets, water and parks under the map, place names over it"><input autocomplete="off" type="checkbox" data-group="basemap" checked><span class="swatch" style="background:linear-gradient(90deg,#e8e6e0,#cfd8dc)"></span> Map and place names (online)</label>
+  <label id="smooth-row" title="Cells drawn as sample points: smooth band edges and outlines instead of 200 m squares"><input autocomplete="off" type="checkbox" id="smooth" checked> Smooth drawing</label>
+  <label id="detail-row" title="The isochrone is computed for cells of 200 m. At the other levels, zooming in computes it again on a finer lattice: sharper, but several seconds of computing after each click. Fine and Finest also route the tiles round the view ahead of a pan or zoom, and can keep an older computer busy for minutes after each click">Map detail <select autocomplete="off" id="fine-detail">
+    <option value="0" selected>Standard (200 m)</option><option value="1">Detailed (100 m)</option><option value="2">Fine (25 m)</option><option value="3">Finest (10 m)</option></select></label>
+
+  <div class="note" id="sources">
+    Population: INSEE Filosofi 2021 (fiscal households).<br>
+    Jobs: INSEE census 2023 by commune, spread over Sirene establishments by headcount.<br>
+    Network: IDFM GTFS · roads: © OpenStreetMap contributors (ODbL).<br>
+    Routing engine: adapted from <a href="https://github.com/conveyal/r5" target="_blank" rel="noopener">Conveyal R5</a> (© Conveyal, MIT licence).<br>
+    Contient des informations de <a href="https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/" target="_blank" rel="noopener">Horaires prévus sur les lignes de transport en commun d'Ile-de-France (GTFS Datahub)</a>,
+    présentement mises à disposition aux conditions de la « <a href="https://cloud.fabmob.io/s/eYWWJBdM3fQiFNm" target="_blank" rel="noopener">Licence
+    Mobilités</a> ».<br>
+    Address search: IGN Géoplateforme (Base Adresse Nationale).<br>
+    GPE: SGP stations and run times; alignments from the SGP (L15 South) and OpenStreetMap.<br>
+    RER E to Mantes-la-Jolie: timetable rebuilt from IDFM's service plan.
+  </div>
+</div>
+<button type="button" class="sheet-handle" id="sheet-handle" aria-label="Panel" aria-expanded="false"></button>
+
+<div class="info" id="info"></div>
+<button class="side-btn" id="panel-show" title="Show the panel" aria-label="Show the panel">»</button>
+
+<script>/*__MAPLIBRE_JS__*/</script>
+<script>
+/*__SCRIPT__*/
+</script>
+</body>
+</html>

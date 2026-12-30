@@ -1,0 +1,22 @@
+{
+ "name": "walking_cap/backward-current",
+ "headline": {
+  "cap": 120,
+  "origins": 300,
+  "covered": false,
+  "why": "the backward pass does not cover a walk over the trip limit"
+ },
+ "tables": {},
+ "stamp": {
+  "script": "walking_cap.py",
+  "argv": [
+   "backward",
+   "--origins",
+   "300",
+   "--record"
+  ],
+  "scenario": "current",
+  "commit": "734ea70-dirty",
+  "time": "2026-12-25T13:20:46"
+ }
+}
