@@ -84,7 +84,9 @@ def test_a_setting_changed_during_a_new_click_keeps_the_new_click(page_cases):
     assert set(c["lines"]) <= _step_free_lines(), c["lines"]
 
 
-MOST_CLAMPED = 6000  # 3,894 with the trip count, 8,825 cells slower without it
+# From rue de Lévis: 6,771 cells with the trip count (7,034 on the page, which fills some in), 9,811 without it. 3,894 and 8,825
+# before Villiers - Champigny - Bry opened on the RER E and line P (new_stops): their trains beyond it take 100 s more
+MOST_CLAMPED = 8500
 
 
 @pytest.mark.parametrize("case", ["timed_gpe_against_current", "timed_gpe_against_current_mobile"])

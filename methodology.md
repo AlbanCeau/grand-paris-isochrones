@@ -14,7 +14,7 @@ Le second, celui du départ calé sur l'horaire, prépare son trajet avec un cal
 
 Pour ce qui est des nombres d'habitants et d'emplois, ce sont ceux d'aujourd'hui (Filosofi 2021, recensement 2023) dans tous les réseaux : les chiffres de fin 2027, fin 2029 et 2031 comparent des réseaux, pas des années. Ils ne comptent ni les logements et les emplois qui viendront autour des nouvelles gares (quartiers de gare, opérations d'aménagement), ni l'évolution de la population d'ici là. Les gains affichés mesurent donc ce que le réseau change pour la région telle qu'elle est. Ce qu'ils deviendront dépend aussi de ce qui sera construit. Les alentours de la gare du Triangle de Gonesse, par exemple, apparaissent comme vides pour le moment dans les données, mais font l'objet de projets d'aménagement, et il est improbable que la gare desserve des champs à terme.
 
-Dans l'ouest de la région, certains trajets s'allongent à partir de fin 2027 : le RER E vers Mantes-la-Jolie remplace des trains de la ligne J, plus rapides vers Saint-Lazare. Ces pertes ne sont pas colorées sur les cartes. Elles sont approximatives, l'horaire du RER E n'étant pas encore publié.
+Dans l'ouest de la région, certains trajets s'allongent à partir de fin 2027 : le RER E vers Mantes-la-Jolie remplace des trains de la ligne J, plus rapides vers Saint-Lazare. À partir de 2030, les trajets au-delà de Bry - Villiers - Champigny s'allongent aussi, de 1 min 40 au plus pour un même train. Ces pertes ne sont pas colorées sur les cartes. Elles sont approximatives, l'horaire du RER E n'étant pas encore publié.
 
 ## Comment ils sont calculés
 
